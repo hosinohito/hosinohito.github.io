@@ -6,8 +6,11 @@ async function decode(b64){const raw=Uint8Array.from(atob(b64),c=>c.charCodeAt(0
 const [data,topology]=await Promise.all([decode(window.FISH_DATA),decode(window.FISH_TOPOLOGY)]);
 const tips=data.tips.map((a,i)=>{let angle=TAU*(i+.5)/N-Math.PI/2;return {id:i,name:a[0],sci:a[1],order:a[2],family:a[3],status:a[4],color:a[5],angle,x:C+R*Math.cos(angle),y:C+R*Math.sin(angle),search:a.slice(0,4).join(' ').normalize('NFKC').toLowerCase()};});
 if(tips.length!==N)throw new Error('Invalid data');
-const F=10,DEPTH_STEP=420,ALIGNED_R=11500,CACHE_SIZE=3072;
-const nodes=topology.map(([parent,tip,status,label],id)=>({id,parent,tip,status,kids:[]}));
+const F=10,CACHE_SIZE=3072;
+// Most leaves are deep; diminish radial spacing as the angular lanes widen.
+// The linear component retains distinct radii rather than forcing tips onto a ring.
+function compactRadius(d){return 8000*(-Math.expm1(-d/4))+55*d;}
+const nodes=topology.map(([parent,tip,status,label,ancestorSpecies],id)=>({id,parent,tip,status,kids:[],ancestorSpecies:typeof ancestorSpecies==='string'?ancestorSpecies.trim():''}));
 for(let n of nodes)if(n.parent>=0)nodes[n.parent].kids.push(n);
 ctx.font=F+'px sans-serif';
 const labels=tips.map(t=>{const text=t.name==='和名なし'?t.sci:t.name;return {text,width:ctx.measureText(text).width};});
@@ -23,17 +26,31 @@ function coordinate(r,a){return [C+r*Math.cos(a),C+r*Math.sin(a)];}
 function boundsOf(x1,y1,x2,y2){return [Math.min(x1,x2),Math.min(y1,y2),Math.max(x1,x2),Math.max(y1,y2)];}
 function arcBounds(r,a,b){const pts=[coordinate(r,a),coordinate(r,b)];for(let z=-Math.PI/2;z<=Math.PI*1.5+1e-7;z+=Math.PI/2)if(z>a&&z<b)pts.push(coordinate(r,z));return [Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];}
 function buildGeometry(radial){
- const rr=nodes.map(n=>radial?n.depth*DEPTH_STEP:ALIGNED_R*(1-n.height/rootHeight));
- const segments=[],leaves=new Array(N);let bound=0;
+ const rr=nodes.map(n=>compactRadius(radial?n.depth:rootHeight-n.height));
+ if(radial){for(const n of nodes)if(n.tip>=0){
+  // Cap especially shallow terminal lengths using the angular lane at the parent.
+  const parentR=rr[n.parent],laneFont=Math.min(F,.68*parentR*TAU/N);
+  rr[n.id]=Math.min(rr[n.id],parentR+Math.max(35,15*laneFont));
+ }}
+ const segments=[],leaves=new Array(N),ancestors=[];let bound=0;
  for(const n of nodes){
   const r=rr[n.id],a=n.angle;bound=Math.max(bound,r);
   if(n.tip>=0){
-   const pr=rr[n.parent],mid=(r+pr)/2,[x,y]=coordinate(mid,a),[endX,endY]=coordinate(r,a),label=labels[n.tip];
-   const available=Math.max(1,r-pr),inner=pr+available*.07;const font=Math.min(F,.62*Math.max(1,inner)*TAU/N,F*available*.86/Math.max(1,label.width));
-   const tw=label.width*font/F,flip=Math.cos(a)<0,rotation=a+(flip?Math.PI:0),pad=Math.max(font*1.4,2);
+   const pr=rr[n.parent],[endX,endY]=coordinate(r,a),label=labels[n.tip];
+   const font=Math.min(F,.68*r*TAU/N),tw=label.width*font/F,gap=3+font*.3;
+   const mid=r+gap+tw/2,[x,y]=coordinate(mid,a),rotation=a+(Math.cos(a)<0?Math.PI:0),pad=Math.max(font*1.2,1);
    const half=tw/2+pad,px=Math.cos(rotation)*half,py=Math.sin(rotation)*half;
    const bbox=[x-Math.abs(px)-pad,y-Math.abs(py)-pad,x+Math.abs(px)+pad,y+Math.abs(py)+pad];
+   bound=Math.max(bound,r+gap+tw+pad);
    leaves[n.tip]={x,y,endX,endY,pr,r,angle:a,font,rotation,text:label.text,box:bbox,hitBox:[Math.min(bbox[0],endX),Math.min(bbox[1],endY),Math.max(bbox[2],endX),Math.max(bbox[3],endY)]};
+  }else if(n.parent>=0&&n.ancestorSpecies){
+   // Only explicitly named ancestral species qualify. The fourth topology
+   // field is a taxonomy-group name and is deliberately not displayed.
+   const pr=rr[n.parent],available=r-pr,tw0=ctx.measureText(n.ancestorSpecies).width;
+   const font=Math.min(F,.62*Math.max(1,pr)*TAU/N,F*available*.8/Math.max(1,tw0));
+   if(font>0){const tw=tw0*font/F,gap=font*.4,mid=r-gap-tw/2,[x,y]=coordinate(mid,a),rotation=a+(Math.cos(a)<0?Math.PI:0),pad=font*1.5;
+    const half=tw/2+pad,px=Math.cos(rotation)*half,py=Math.sin(rotation)*half;
+    ancestors.push({x,y,font,rotation,text:n.ancestorSpecies,ancestor:true,status:n.status,box:[x-Math.abs(px)-pad,y-Math.abs(py)-pad,x+Math.abs(px)+pad,y+Math.abs(py)+pad]});}
   }
   if(n.kids.length){
    const a0=n.kids[0].angle,b0=n.kids[n.kids.length-1].angle;
@@ -41,7 +58,7 @@ function buildGeometry(radial){
    for(const child of n.kids){const [x1,y1]=coordinate(r,child.angle),[x2,y2]=coordinate(rr[child.id],child.angle);segments.push({type:0,x1,y1,x2,y2,status:child.status,box:boundsOf(x1,y1,x2,y2)});}
   }
  }
- return {bound:bound+30,segments,leaves,cache:null};
+ return {bound:bound+30,segments,leaves,ancestors,cache:null};
 }
 const geometries={radial:buildGeometry(true),circle:buildGeometry(false)};
 function intersects(box,l,t,r,b){return box[2]>=l&&box[0]<=r&&box[3]>=t&&box[1]<=b;}
@@ -59,8 +76,8 @@ function paintLines(c,ps,k,cache=false){
  c.setLineDash([Math.max(6,2/k),Math.max(4,1.5/k)]);c.stroke(ps[1]);c.setLineDash([]);
 }
 function paintLabel(c,t,p,hit){
- c.save();c.translate(p.x,p.y);c.rotate(p.rotation);c.font=p.font+'px sans-serif';c.textAlign='center';c.textBaseline='bottom';
- c.fillStyle=!hit?'#808793':t.status?'#a75f1e':'#244d64';c.fillText(p.text,0,-Math.max(.35,p.font*.12));c.restore();
+ c.save();c.translate(p.x,p.y);c.rotate(p.rotation);c.font=p.font+'px sans-serif';c.textAlign='center';c.textBaseline=p.ancestor?'bottom':'middle';
+ c.fillStyle=!hit?'#808793':t.status?'#a75f1e':'#244d64';c.fillText(p.text,0,p.ancestor?-Math.max(.35,p.font*.25):0);c.restore();
 }
 function paintTip(c,t,p,k,hit,filtered){
  c.strokeStyle=filtered?(hit?'#6e459d':'#dce1e5'):t.color;c.lineWidth=hit&&filtered?Math.max(1.3/k,1.3):Math.max(.7/k,.7);
@@ -73,7 +90,7 @@ function ensureCache(g){
  const image=document.createElement('canvas');image.width=image.height=CACHE_SIZE;const c=image.getContext('2d'),k=CACHE_SIZE/(2*g.bound),min=C-g.bound;
  c.setTransform(k,0,0,k,-min*k,-min*k);
  const {ps,count}=makePaths(g,-Infinity,-Infinity,Infinity,Infinity);paintLines(c,ps,k,true);
- for(const t of tips){let p=g.leaves[t.id];paintTip(c,t,p,k,true,false);paintLabel(c,t,p,true);}
+ for(const t of tips){let p=g.leaves[t.id];paintTip(c,t,p,k,true,false);paintLabel(c,t,p,true);}for(const p of g.ancestors)paintLabel(c,p,p,true);
  g.cache={image,k,min,count};return g.cache;
 }
 let mode='radial',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
@@ -100,6 +117,7 @@ function draw(){
   if(filtered){for(const t of results){const p=g.leaves[t.id];if(p.endX>=left&&p.endX<=right&&p.endY>=top&&p.endY<=bottom){ctx.fillStyle='#6e459d';ctx.beginPath();ctx.arc(p.endX,p.endY,1.6/k,0,TAU);ctx.fill();}}}
  }else{
   const pad=3/k;const {ps,count}=makePaths(g,left-pad,top-pad,right+pad,bottom+pad);branchCount=count;paintLines(ctx,ps,k);
+  for(const p of g.ancestors)if(intersects(p.box,left,top,right,bottom)){paintLabel(ctx,p,p,true);labelCount++;}
   for(const t of tips){
    const p=g.leaves[t.id],hit=matched.has(t.id);
    if(p.endX>=left-pad&&p.endX<=right+pad&&p.endY>=top-pad&&p.endY<=bottom+pad)paintTip(ctx,t,p,k,hit,filtered);
@@ -107,7 +125,7 @@ function draw(){
   }
  }
  ctx.restore();
- if(selected){const [sx,sy]=screen(selected);if(sx>=0&&sx<=w&&sy>=0&&sy<=h){ctx.strokeStyle='#6d458f';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(sx,sy,Math.max(2,Math.min(6,3*k)),0,TAU);ctx.stroke();}}
+ if(selected){const p=coords(selected),sx=x+(p.endX-ox)*k,sy=y+(p.endY-oy)*k;if(sx>=0&&sx<=w&&sy>=0&&sy<=h){ctx.strokeStyle='#6d458f';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(sx,sy,Math.max(2,Math.min(6,3*k)),0,TAU);ctx.stroke();}}
  const z=Math.round(scale*100)+'%';if(el('zoom').textContent!==z)el('zoom').textContent=z;
  canvas.dataset.renderMode=cached?'cache':'vector';canvas.dataset.renderMs=(performance.now()-start).toFixed(2);canvas.dataset.segments=String(branchCount);canvas.dataset.labels=String(labelCount);
 }
