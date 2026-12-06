@@ -60,13 +60,89 @@ function buildGeometry(radial){
  }
  return {bound:bound+30,segments,leaves,ancestors,cache:null};
 }
-const geometries={radial:buildGeometry(true),circle:buildGeometry(false)};
+// Space-filling dendrogram: disjoint, weighted subtree regions, with branch buses
+// in their reserved margins. A square-to-disc map makes the outer boundary round.
+function buildPackedGeometry(){
+ const weights=new Float64Array(nodes.length);
+ for(let i=nodes.length-1;i>=0;i--){const n=nodes[i];
+  if(n.tip>=0)weights[i]=(labels[n.tip].width+12)*(F+8);
+  else{const sum=n.kids.reduce((a,c)=>a+weights[c.id],0);weights[i]=sum+Math.sqrt(sum)*(n.kids.length>1?8:2);}
+ }
+ const half=Math.sqrt(weights[0]*1.35)/2,segments=[],leaves=new Array(N),ancestors=[];
+ const map=(x,y)=>{const u=Math.max(-1,Math.min(1,x/half)),v=Math.max(-1,Math.min(1,y/half));return [C+half*u*Math.sqrt(1-v*v/2),C+half*v*Math.sqrt(1-u*u/2)];};
+ function pathRaw(points,status){
+  const pts=[];for(let j=1;j<points.length;j++){let [ax,ay]=points[j-1],[bx,by]=points[j],len=Math.hypot(bx-ax,by-ay);
+   const steps=Math.max(1,Math.min(40,Math.ceil(len/(half*.035))));
+   for(let i=j===1?0:1;i<=steps;i++){const t=i/steps;pts.push(map(ax+(bx-ax)*t,ay+(by-ay)*t));}
+  }if(pts.length<2)return;
+  let box=[Infinity,Infinity,-Infinity,-Infinity];for(const [x,y] of pts){box[0]=Math.min(box[0],x);box[1]=Math.min(box[1],y);box[2]=Math.max(box[2],x);box[3]=Math.max(box[3],y);}
+  segments.push({type:2,points:pts,status,box});
+ }
+ function lineWorld(a,b,status){segments.push({type:0,x1:a[0],y1:a[1],x2:b[0],y2:b[1],status,box:boundsOf(a[0],a[1],b[0],b[1])});}
+ function polygon(rect){
+  const {l,t,r,b}=rect,pts=[];
+  for(let i=0;i<8;i++)pts.push(map(l+(r-l)*i/8,t));
+  for(let i=0;i<8;i++)pts.push(map(r,t+(b-t)*i/8));
+  for(let i=0;i<8;i++)pts.push(map(r-(r-l)*i/8,b));
+  for(let i=0;i<8;i++)pts.push(map(l,b-(b-t)*i/8));
+  return pts;
+ }
+ function inside(poly,x,y){let hit=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>y)!=(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])hit=!hit;}return hit;}
+ function labelInCell(n,rect,port){
+  const {l,t,r,b}=rect,margin=Math.min(3,(r-l)*.035,(b-t)*.035),inner={l:l+margin,t:t+margin,r:r-margin,b:b-margin},poly=polygon(inner);
+  const mx=(l+r)/2,my=(t+b)/2,[x,y]=map(mx,my),v1=map(r,my),v0=map(l,my),u1=map(mx,b),u0=map(mx,t);
+  const directions=[Math.atan2(v1[1]-v0[1],v1[0]-v0[0]),Math.atan2(u1[1]-u0[1],u1[0]-u0[0])],label=labels[n.tip];
+  let best=null;
+  for(let rotation of directions){if(Math.cos(rotation)<-.000001)rotation+=Math.PI;
+   const dx=Math.cos(rotation),dy=Math.sin(rotation);
+   function fits(f){const hw=label.width*f/(2*F)+f*.26,hh=f*.70;for(const ix of [-1,0,1])for(const iy of [-1,0,1])if(!inside(poly,x+ix*hw*dx-iy*hh*dy,y+ix*hw*dy+iy*hh*dx))return false;return true;}
+   let lo=0,hi=F*1.12;for(let i=0;i<16;i++){const mid=(lo+hi)/2;if(fits(mid))lo=mid;else hi=mid;}
+   if(!best||lo>best.font)best={font:lo,rotation,dx,dy};
+  }
+  const {font,rotation,dx,dy}=best,hw=label.width*font/(2*F),pad=font*.8,point=map(port.x,port.y);
+  const ends=[[x-dx*(hw+font*.35),y-dy*(hw+font*.35)],[x+dx*(hw+font*.35),y+dy*(hw+font*.35)]];
+  const end=ends.reduce((a,b)=>Math.hypot(a[0]-point[0],a[1]-point[1])<=Math.hypot(b[0]-point[0],b[1]-point[1])?a:b);
+  lineWorld(point,end,n.status);
+  const bx=Math.abs(dx)*(hw+pad)+Math.abs(dy)*pad,by=Math.abs(dy)*(hw+pad)+Math.abs(dx)*pad;
+  const box=[x-bx,y-by,x+bx,y+by];
+  leaves[n.tip]={x,y,endX:end[0],endY:end[1],font,rotation,angle:Math.atan2(end[1]-point[1],end[0]-point[0]),text:label.text,box,hitBox:[Math.min(box[0],end[0]),Math.min(box[1],end[1]),Math.max(box[2],end[0]),Math.max(box[3],end[1])]};
+ }
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ function walk(n,rect,port){
+  if(n.tip>=0){labelInCell(n,rect,port);return;}
+  const {l,t,r,b}=rect,w=r-l,h=b-t,m=Math.min(4.5,w*.063,h*.063),splitX=w>=h;
+  const sum=n.kids.reduce((a,c)=>a+weights[c.id],0);
+  if(splitX){
+   const fromTop=port.side==='top'||(port.side!=='bottom'&&port.y<(t+b)/2),bus=fromTop?t+m:b-m;
+   const jx=clamp(port.x,l+m,r-m);
+   if(port.side==='left'||port.side==='right'){const qx=port.side==='left'?l+m:r-m;pathRaw([[port.x,port.y],[qx,port.y],[qx,bus],[jx,bus]],n.status);}
+   else pathRaw([[port.x,port.y],[jx,bus]],n.status);
+   const ct=fromTop?bus+m:t+m,cb=fromTop?b-m:bus-m,span=w-2*m;let off=l+m;const cs=[];
+   for(let i=0;i<n.kids.length;i++){let c=n.kids[i],end=i===n.kids.length-1?r-m:off+span*weights[c.id]/sum,px=(off+end)/2;cs.push({c,rect:{l:off,t:ct,r:end,b:cb},px});off=end;}
+   pathRaw([[Math.min(jx,cs[0].px),bus],[Math.max(jx,cs.at(-1).px),bus]],n.status);
+   for(const q of cs){let py=fromTop?ct:cb;pathRaw([[q.px,bus],[q.px,py]],q.c.status);walk(q.c,q.rect,{x:q.px,y:py,side:fromTop?'top':'bottom'});}
+  }else{
+   const fromLeft=port.side==='left'||(port.side!=='right'&&port.x<(l+r)/2),bus=fromLeft?l+m:r-m;
+   const jy=clamp(port.y,t+m,b-m);
+   if(port.side==='top'||port.side==='bottom'){const qy=port.side==='top'?t+m:b-m;pathRaw([[port.x,port.y],[port.x,qy],[bus,qy],[bus,jy]],n.status);}
+   else pathRaw([[port.x,port.y],[bus,jy]],n.status);
+   const cl=fromLeft?bus+m:l+m,cr=fromLeft?r-m:bus-m,span=h-2*m;let off=t+m;const cs=[];
+   for(let i=0;i<n.kids.length;i++){let c=n.kids[i],end=i===n.kids.length-1?b-m:off+span*weights[c.id]/sum,py=(off+end)/2;cs.push({c,rect:{l:cl,t:off,r:cr,b:end},py});off=end;}
+   pathRaw([[bus,Math.min(jy,cs[0].py)],[bus,Math.max(jy,cs.at(-1).py)]],n.status);
+   for(const q of cs){let px=fromLeft?cl:cr;pathRaw([[bus,q.py],[px,q.py]],q.c.status);walk(q.c,q.rect,{x:px,y:q.py,side:fromLeft?'left':'right'});}
+  }
+ }
+ walk(nodes[0],{l:-half,t:-half,r:half,b:half},{x:0,y:-half,side:'top'});
+ return {bound:half+25,segments,leaves,ancestors,cache:null,maxK:Math.max(32,18/Math.min(...leaves.map(p=>p.font)))};
+}
+const geometries={packed:buildPackedGeometry(),radial:buildGeometry(true),circle:buildGeometry(false)};
 function intersects(box,l,t,r,b){return box[2]>=l&&box[0]<=r&&box[3]>=t&&box[1]<=b;}
 function makePaths(g,l,t,r,b){
  const ps=[new Path2D(),new Path2D()];let count=0;
  for(const e of g.segments){
   if(!intersects(e.box,l,t,r,b))continue;count++;let p=ps[e.status];
   if(e.type===1){let [x,y]=coordinate(e.r,e.a);p.moveTo(x,y);p.arc(C,C,e.r,e.a,e.b);}
+  else if(e.type===2){p.moveTo(...e.points[0]);for(let i=1;i<e.points.length;i++)p.lineTo(...e.points[i]);}
   else{p.moveTo(e.x1,e.y1);p.lineTo(e.x2,e.y2);}
  }
  return {ps,count};
@@ -93,7 +169,7 @@ function ensureCache(g){
  for(const t of tips){let p=g.leaves[t.id];paintTip(c,t,p,k,true,false);paintLabel(c,t,p,true);}for(const p of g.ancestors)paintLabel(c,p,p,true);
  g.cache={image,k,min,count};return g.cache;
 }
-let mode='radial',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
+let mode='packed',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
 const byOrder=new Map();for(const t of tips)byOrder.set(t.order,(byOrder.get(t.order)||0)+1);
 for(const [name,count] of [...byOrder].sort((a,b)=>a[0].localeCompare(b[0],'ja'))){let o=document.createElement('option');o.value=name;o.textContent=name+'（'+count+'）';el('order').append(o);}
 let flightFrame=0;
@@ -104,8 +180,8 @@ function reset(){cancelFlight();scale=1;computeBase();x=w/2;y=h/2;schedule();}
 function resize(){cancelFlight();let ow=w,oh=h;w=stage.clientWidth;h=stage.clientHeight;ratio=Math.min(2,devicePixelRatio||1);canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);if(!ow)reset();else{let k=base*scale;computeBase();scale=k/base;x+=(w-ow)/2;y+=(h-oh)/2;schedule();}}
 function coords(t){return geometries[mode].leaves[t.id];}
 function screen(t){let k=base*scale,p=coords(t);return [x+(p.x-ox)*k,y+(p.y-oy)*k];}
-function zoom(f,px=w/2,py=h/2){cancelFlight();let ns=Math.max(.65,Math.min(Math.max(150,32/base),scale*f));let q=ns/scale;x=px+(x-px)*q;y=py+(y-py)*q;scale=ns;schedule();}
-function switchMode(m){mode=m;el('mode-tree').setAttribute('aria-pressed',String(m==='radial'));el('mode-circle').setAttribute('aria-pressed',String(m==='circle'));el('mode-hint').textContent=m==='radial'?'親 → 子（中心から外側）':'末端を円周に配置';el('tree').setAttribute('aria-label',m==='radial'?'魚類の放射状樹形図':'魚類の円周型系統樹');reset();}
+function zoom(f,px=w/2,py=h/2){cancelFlight();let ns=Math.max(.65,Math.min(Math.max(150,(geometries[mode].maxK||32)/base),scale*f));let q=ns/scale;x=px+(x-px)*q;y=py+(y-py)*q;scale=ns;schedule();}
+function switchMode(m){mode=m;el('mode-packed')?.setAttribute('aria-pressed',String(m==='packed'));el('mode-tree').setAttribute('aria-pressed',String(m==='radial'));el('mode-circle').setAttribute('aria-pressed',String(m==='circle'));el('mode-hint').textContent=m==='packed'?'部分木を面積に応じて配置':m==='radial'?'親 → 子（中心から外側）':'末端を円周に配置';el('tree').setAttribute('aria-label',m==='packed'?'魚類の密集系統樹':m==='radial'?'魚類の放射状樹形図':'魚類の円周型系統樹');reset();}
 function draw(){
  frame=0;const start=performance.now(),k=base*scale,g=geometries[mode];ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(x,y);ctx.scale(k,k);ctx.translate(-ox,-oy);
  const left=ox-x/k,right=ox+(w-x)/k,top=oy-y/k,bottom=oy+(h-y)/k,filtered=matched.size<N;
@@ -147,7 +223,7 @@ function cameraPath(x0,y0,d0,x1,y1,d1){
 }
 function focus(t){
  if(!t)return;cancelFlight();
- const p=coords(t),font=mode==='radial'?p.font:radialFont,goalScale=Math.max(13.5/font/base,scale);
+ const p=coords(t),font=p.font,goalScale=Math.max(13.5/font/base,scale);
  const span=Math.max(w,h),oldK=base*scale,newK=base*goalScale;
  const startX=ox+(w/2-x)/oldK,startY=oy+(h/2-y)/oldK;
  const goalX=p.x+.09*w/newK,goalY=p.y;
@@ -179,6 +255,6 @@ function up(e){let p=local(e);if(!dragged&&e.type==='pointerup'){let t=nearest(.
 canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',up);canvas.addEventListener('pointerleave',()=>el('tip').hidden=true);
 canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),...local(e));},{passive:false});
 canvas.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='=')zoom(1.3);else if(e.key==='-')zoom(1/1.3);else if(e.key==='Home')reset();else return;e.preventDefault();});
-el('mode-tree').onclick=()=>switchMode('radial');el('mode-circle').onclick=()=>switchMode('circle');el('plus').onclick=()=>zoom(1.5);el('minus').onclick=()=>zoom(1/1.5);el('reset').onclick=reset;el('focus').onclick=()=>focus(selected);el('prev').onclick=()=>{page--;renderList();el('results').scrollTop=0;};el('next').onclick=()=>{page++;renderList();el('results').scrollTop=0;};el('search').oninput=filter;el('order').onchange=filter;el('status').onchange=filter;
-new ResizeObserver(resize).observe(stage);renderList();resize();switchMode('radial');el('loading').hidden=true;
+if(el('mode-packed'))el('mode-packed').onclick=()=>switchMode('packed');el('mode-tree').onclick=()=>switchMode('radial');el('mode-circle').onclick=()=>switchMode('circle');el('plus').onclick=()=>zoom(1.5);el('minus').onclick=()=>zoom(1/1.5);el('reset').onclick=reset;el('focus').onclick=()=>focus(selected);el('prev').onclick=()=>{page--;renderList();el('results').scrollTop=0;};el('next').onclick=()=>{page++;renderList();el('results').scrollTop=0;};el('search').oninput=filter;el('order').onchange=filter;el('status').onchange=filter;
+new ResizeObserver(resize).observe(stage);renderList();resize();switchMode(el('mode-packed')?'packed':'radial');el('loading').hidden=true;
 })().catch(err=>{console.error(err);document.getElementById('loading').textContent='系統図の読み込みに失敗しました。ページを再読み込みしてください。';});
