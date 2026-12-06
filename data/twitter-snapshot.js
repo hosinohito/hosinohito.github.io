@@ -1,6 +1,6 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-06T11:28+09:00",
+  "fetchedAt": "2026-12-06T11:44+09:00",
   "posts": [
     {
       "id": "2129397026421133720",
