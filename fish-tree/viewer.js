@@ -135,7 +135,81 @@ function buildPackedGeometry(){
  walk(nodes[0],{l:-half,t:-half,r:half,b:half},{x:0,y:-half,side:'top'});
  return {bound:half+25,segments,leaves,ancestors,cache:null,maxK:Math.max(32,18/Math.min(...leaves.map(p=>p.font)))};
 }
-const geometries={packed:buildPackedGeometry(),radial:buildGeometry(true),circle:buildGeometry(false)};
+// Allocate angular sectors to labels according to the radial space each needs.
+// Terminal radii follow an area distribution, ordered by topological depth,
+// rather than compressing almost all terminal branches into one outer band.
+function buildBalancedRadial(){
+ const rr=new Float64Array(nodes.length),angles=new Float64Array(nodes.length),
+  widths=new Float64Array(nodes.length),left=new Float64Array(nodes.length),right=new Float64Array(nodes.length);
+ const hash=i=>Math.imul(i+1,2654435761)>>>0;
+ // Divide the angular traversal into local clades; distribute radii in
+ // each independently so dense regions do not all peak at the same radius.
+ const count=new Int32Array(nodes.length);
+ for(let i=nodes.length-1;i>=0;i--)count[i]=nodes[i].tip>=0?1:nodes[i].kids.reduce((s,c)=>s+count[c.id],0);
+ const groups=[];
+ function gather(n){if(count[n.id]<=240){groups.push(n);return;}for(const c of n.kids)gather(c);}
+ gather(nodes[0]);
+ const inner=R*.17,outer=R*.96;
+ function descend(n,out){if(n.tip>=0)out.push(n);else for(const c of n.kids)descend(c,out);}
+ for(const root of groups){
+  const ends=[];descend(root,ends);
+  ends.sort((a,b)=>a.depth-b.depth||hash(a.parent)-hash(b.parent)||a.tip-b.tip);
+  for(let i=0;i<ends.length;i++){
+   const n=ends[i],u=(i+.5)/ends.length;
+   rr[n.id]=Math.sqrt(inner*inner+(outer*outer-inner*inner)*u);
+   widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
+  }
+ }
+ // Each subtree owns an exclusive, contiguous angular wedge.
+ for(let i=nodes.length-1;i>=0;i--){const n=nodes[i];if(n.tip<0){
+  widths[i]=n.kids.reduce((s,c)=>s+widths[c.id],0);
+  rr[i]=Math.min(...n.kids.map(c=>rr[c.id]))-24;
+ }}
+ rr[0]=0;
+ for(const n of nodes){if(n.tip<0&&n.parent>=0){
+  // Spread the trunk out from the origin; keep deeper forks near their children.
+  const target=rr[n.id]*Math.min(1,n.depth/5);
+  rr[n.id]=Math.max(rr[n.parent]+1,target);
+ }}
+ // Bound terminal branch length; the available sector follows the adjusted radius.
+ for(const n of nodes)if(n.tip>=0){
+  rr[n.id]=Math.min(rr[n.id],rr[n.parent]+240);
+  widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
+ }
+ for(let i=nodes.length-1;i>=0;i--)if(nodes[i].tip<0)widths[i]=nodes[i].kids.reduce((s,c)=>s+widths[c.id],0);
+ function sectors(n,a,b){
+  left[n.id]=a;right[n.id]=b;angles[n.id]=(a+b)/2;
+  let off=a;
+  for(let i=0;i<n.kids.length;i++){const c=n.kids[i],end=i===n.kids.length-1?b:off+(b-a)*widths[c.id]/widths[n.id];sectors(c,off,end);off=end;}
+ }
+ sectors(nodes[0],-Math.PI/2,Math.PI*1.5);
+ const leaves=new Array(N),segments=[],ancestors=[];let bound=0;
+ for(const n of nodes){
+  const r=rr[n.id],a=angles[n.id];
+  if(n.tip>=0){
+   const label=labels[n.tip],span=right[n.id]-left[n.id],font=Math.min(F,r*Math.tan(span/2)*1.25);
+   const tw=label.width*font/F,gap=3+font*.3,mid=r+gap+tw/2,rotation=a+(Math.cos(a)<0?Math.PI:0);
+   const [x,y]=coordinate(mid,a),[endX,endY]=coordinate(r,a),pad=font*.8;
+   const hx=Math.abs(Math.cos(rotation))*(tw/2+pad)+Math.abs(Math.sin(rotation))*pad;
+   const hy=Math.abs(Math.sin(rotation))*(tw/2+pad)+Math.abs(Math.cos(rotation))*pad;
+   const box=[x-hx,y-hy,x+hx,y+hy];
+   leaves[n.tip]={x,y,endX,endY,r,pr:rr[n.parent],angle:a,font,rotation,text:label.text,box,hitBox:[Math.min(box[0],endX),Math.min(box[1],endY),Math.max(box[2],endX),Math.max(box[3],endY)]};
+   bound=Math.max(bound,r+gap+tw+pad);
+  }else if(n.parent>=0&&n.ancestorSpecies){
+   const pr=rr[n.parent],tw0=ctx.measureText(n.ancestorSpecies).width,span=right[n.id]-left[n.id];
+   const font=Math.min(F,Math.max(0,pr*Math.tan(Math.min(span/2,1))*1.1),F*(r-pr)*.8/Math.max(1,tw0));
+   if(font>0){const tw=tw0*font/F,mid=r-font*.4-tw/2,[x,y]=coordinate(mid,a),rotation=a+(Math.cos(a)<0?Math.PI:0),pad=font*1.5,hx=Math.abs(Math.cos(rotation))*(tw/2+pad)+pad,hy=Math.abs(Math.sin(rotation))*(tw/2+pad)+pad;
+    ancestors.push({x,y,font,rotation,text:n.ancestorSpecies,ancestor:true,status:n.status,box:[x-hx,y-hy,x+hx,y+hy]});}
+  }
+  if(n.kids.length){
+   const a0=angles[n.kids[0].id],b0=angles[n.kids.at(-1).id];
+   if(r>0&&b0>a0)segments.push({type:1,r,a:a0,b:b0,status:n.status,box:arcBounds(r,a0,b0)});
+   for(const c of n.kids){const [x1,y1]=coordinate(r,angles[c.id]),[x2,y2]=coordinate(rr[c.id],angles[c.id]);segments.push({type:0,x1,y1,x2,y2,status:c.status,box:boundsOf(x1,y1,x2,y2)});}
+  }
+ }
+ return {bound:bound+30,segments,leaves,ancestors,cache:null,maxK:Math.max(32,18/Math.min(...leaves.map(p=>p.font)))};
+}
+const geometries={packed:buildPackedGeometry(),radial:buildBalancedRadial(),circle:buildGeometry(false)};
 function intersects(box,l,t,r,b){return box[2]>=l&&box[0]<=r&&box[3]>=t&&box[1]<=b;}
 function makePaths(g,l,t,r,b){
  const ps=[new Path2D(),new Path2D()];let count=0;
@@ -169,7 +243,7 @@ function ensureCache(g){
  for(const t of tips){let p=g.leaves[t.id];paintTip(c,t,p,k,true,false);paintLabel(c,t,p,true);}for(const p of g.ancestors)paintLabel(c,p,p,true);
  g.cache={image,k,min,count};return g.cache;
 }
-let mode='packed',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
+let mode='radial',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
 const byOrder=new Map();for(const t of tips)byOrder.set(t.order,(byOrder.get(t.order)||0)+1);
 for(const [name,count] of [...byOrder].sort((a,b)=>a[0].localeCompare(b[0],'ja'))){let o=document.createElement('option');o.value=name;o.textContent=name+'（'+count+'）';el('order').append(o);}
 let flightFrame=0;
@@ -181,7 +255,7 @@ function resize(){cancelFlight();let ow=w,oh=h;w=stage.clientWidth;h=stage.clien
 function coords(t){return geometries[mode].leaves[t.id];}
 function screen(t){let k=base*scale,p=coords(t);return [x+(p.x-ox)*k,y+(p.y-oy)*k];}
 function zoom(f,px=w/2,py=h/2){cancelFlight();let ns=Math.max(.65,Math.min(Math.max(150,(geometries[mode].maxK||32)/base),scale*f));let q=ns/scale;x=px+(x-px)*q;y=py+(y-py)*q;scale=ns;schedule();}
-function switchMode(m){mode=m;el('mode-packed')?.setAttribute('aria-pressed',String(m==='packed'));el('mode-tree').setAttribute('aria-pressed',String(m==='radial'));el('mode-circle').setAttribute('aria-pressed',String(m==='circle'));el('mode-hint').textContent=m==='packed'?'部分木を面積に応じて配置':m==='radial'?'親 → 子（中心から外側）':'末端を円周に配置';el('tree').setAttribute('aria-label',m==='packed'?'魚類の密集系統樹':m==='radial'?'魚類の放射状樹形図':'魚類の円周型系統樹');reset();}
+function switchMode(m){mode=m;el('mode-packed')?.setAttribute('aria-pressed',String(m==='packed'));el('mode-tree').setAttribute('aria-pressed',String(m==='radial'));el('mode-circle').setAttribute('aria-pressed',String(m==='circle'));el('mode-hint').textContent=m==='packed'?'部分木を面積に応じて配置':m==='radial'?'親 → 子（扇形・分岐位置を最適化）':'末端を円周に配置';el('tree').setAttribute('aria-label',m==='packed'?'魚類の密集系統樹':m==='radial'?'魚類の放射状樹形図':'魚類の円周型系統樹');reset();}
 function draw(){
  frame=0;const start=performance.now(),k=base*scale,g=geometries[mode];ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(x,y);ctx.scale(k,k);ctx.translate(-ox,-oy);
  const left=ox-x/k,right=ox+(w-x)/k,top=oy-y/k,bottom=oy+(h-y)/k,filtered=matched.size<N;
@@ -256,5 +330,6 @@ canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',
 canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),...local(e));},{passive:false});
 canvas.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='=')zoom(1.3);else if(e.key==='-')zoom(1/1.3);else if(e.key==='Home')reset();else return;e.preventDefault();});
 if(el('mode-packed'))el('mode-packed').onclick=()=>switchMode('packed');el('mode-tree').onclick=()=>switchMode('radial');el('mode-circle').onclick=()=>switchMode('circle');el('plus').onclick=()=>zoom(1.5);el('minus').onclick=()=>zoom(1/1.5);el('reset').onclick=reset;el('focus').onclick=()=>focus(selected);el('prev').onclick=()=>{page--;renderList();el('results').scrollTop=0;};el('next').onclick=()=>{page++;renderList();el('results').scrollTop=0;};el('search').oninput=filter;el('order').onchange=filter;el('status').onchange=filter;
-new ResizeObserver(resize).observe(stage);renderList();resize();switchMode(el('mode-packed')?'packed':'radial');el('loading').hidden=true;
+new ResizeObserver(resize).observe(stage);renderList();resize();switchMode('radial');el('loading').hidden=true;
 })().catch(err=>{console.error(err);document.getElementById('loading').textContent='系統図の読み込みに失敗しました。ページを再読み込みしてください。';});
+
