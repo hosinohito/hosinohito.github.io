@@ -6,34 +6,75 @@ async function decode(b64){const raw=Uint8Array.from(atob(b64),c=>c.charCodeAt(0
 const [data,topology]=await Promise.all([decode(window.FISH_DATA),decode(window.FISH_TOPOLOGY)]);
 const tips=data.tips.map((a,i)=>{let angle=TAU*(i+.5)/N-Math.PI/2;return {id:i,name:a[0],sci:a[1],order:a[2],family:a[3],status:a[4],color:a[5],angle,x:C+R*Math.cos(angle),y:C+R*Math.sin(angle),search:a.slice(0,4).join(' ').normalize('NFKC').toLowerCase()};});
 if(tips.length!==N)throw new Error('Invalid data');
-const paths=data.paths.map(x=>new Path2D(x));
-const F=10,DEPTH_STEP=420,radialFont=10;
+const F=10,DEPTH_STEP=420,ALIGNED_R=11500,CACHE_SIZE=3072;
 const nodes=topology.map(([parent,tip,status,label],id)=>({id,parent,tip,status,kids:[]}));
 for(let n of nodes)if(n.parent>=0)nodes[n.parent].kids.push(n);
-const leafNodes=new Array(N);let radialBound=0;
 ctx.font=F+'px sans-serif';
-function labelWidth(s){return ctx.measureText(s).width;}
-// Each edge increases radial distance; leaves end at their actual graph depth,
-// not on a common circumference. Angles reserve consecutive sectors for clades.
+const labels=tips.map(t=>{const text=t.name==='和名なし'?t.sci:t.name;return {text,width:ctx.measureText(text).width};});
+// Same graph, two radius rules. Actual ancestry is retained in both.
 function layout(n,depth){
- n.r=depth*DEPTH_STEP;
- if(n.tip>=0){const t=tips[n.tip];n.angle=n.lo=n.hi=t.angle;leafNodes[n.tip]=n;
-  // Reserve room within neighboring rays. This world-space font is unchanged by zoom.
-  n.font=Math.min(F,.68*n.r*TAU/N);
-  radialBound=Math.max(radialBound,n.r+labelWidth(t.name==='和名なし'?t.sci:t.name)*n.font/F+30);
- }else{
-  for(const child of n.kids)layout(child,depth+1);
-  n.lo=n.kids[0].lo;n.hi=n.kids[n.kids.length-1].hi;n.angle=(n.lo+n.hi)/2;
- }
- n.x=C+n.r*Math.cos(n.angle);n.y=C+n.r*Math.sin(n.angle);
+ n.depth=depth;
+ if(n.tip>=0){const t=tips[n.tip];n.angle=n.lo=n.hi=t.angle;n.height=0;}
+ else{for(const child of n.kids)layout(child,depth+1);n.lo=n.kids[0].lo;n.hi=n.kids[n.kids.length-1].hi;n.angle=(n.lo+n.hi)/2;n.height=1+Math.max(...n.kids.map(c=>c.height));}
 }
 layout(nodes[0],0);
-const pathsRadial=[new Path2D(),new Path2D()];
-for(const n of nodes){
- if(!n.kids.length)continue;
- const p=pathsRadial[n.status],a=n.kids[0].angle,b=n.kids[n.kids.length-1].angle;
- if(n.r>0&&b>a){p.moveTo(C+n.r*Math.cos(a),C+n.r*Math.sin(a));p.arc(C,C,n.r,a,b);}
- for(const child of n.kids){const q=pathsRadial[child.status];q.moveTo(C+n.r*Math.cos(child.angle),C+n.r*Math.sin(child.angle));q.lineTo(child.x,child.y);}
+const rootHeight=nodes[0].height;
+function coordinate(r,a){return [C+r*Math.cos(a),C+r*Math.sin(a)];}
+function boundsOf(x1,y1,x2,y2){return [Math.min(x1,x2),Math.min(y1,y2),Math.max(x1,x2),Math.max(y1,y2)];}
+function arcBounds(r,a,b){const pts=[coordinate(r,a),coordinate(r,b)];for(let z=-Math.PI/2;z<=Math.PI*1.5+1e-7;z+=Math.PI/2)if(z>a&&z<b)pts.push(coordinate(r,z));return [Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];}
+function buildGeometry(radial){
+ const rr=nodes.map(n=>radial?n.depth*DEPTH_STEP:ALIGNED_R*(1-n.height/rootHeight));
+ const segments=[],leaves=new Array(N);let bound=0;
+ for(const n of nodes){
+  const r=rr[n.id],a=n.angle;bound=Math.max(bound,r);
+  if(n.tip>=0){
+   const pr=rr[n.parent],mid=(r+pr)/2,[x,y]=coordinate(mid,a),[endX,endY]=coordinate(r,a),label=labels[n.tip];
+   const available=Math.max(1,r-pr),inner=pr+available*.07;const font=Math.min(F,.62*Math.max(1,inner)*TAU/N,F*available*.86/Math.max(1,label.width));
+   const tw=label.width*font/F,flip=Math.cos(a)<0,rotation=a+(flip?Math.PI:0),pad=Math.max(font*1.4,2);
+   const half=tw/2+pad,px=Math.cos(rotation)*half,py=Math.sin(rotation)*half;
+   const bbox=[x-Math.abs(px)-pad,y-Math.abs(py)-pad,x+Math.abs(px)+pad,y+Math.abs(py)+pad];
+   leaves[n.tip]={x,y,endX,endY,pr,r,angle:a,font,rotation,text:label.text,box:bbox,hitBox:[Math.min(bbox[0],endX),Math.min(bbox[1],endY),Math.max(bbox[2],endX),Math.max(bbox[3],endY)]};
+  }
+  if(n.kids.length){
+   const a0=n.kids[0].angle,b0=n.kids[n.kids.length-1].angle;
+   if(r>0&&b0>a0){segments.push({type:1,r,a:a0,b:b0,status:n.status,box:arcBounds(r,a0,b0)});}
+   for(const child of n.kids){const [x1,y1]=coordinate(r,child.angle),[x2,y2]=coordinate(rr[child.id],child.angle);segments.push({type:0,x1,y1,x2,y2,status:child.status,box:boundsOf(x1,y1,x2,y2)});}
+  }
+ }
+ return {bound:bound+30,segments,leaves,cache:null};
+}
+const geometries={radial:buildGeometry(true),circle:buildGeometry(false)};
+function intersects(box,l,t,r,b){return box[2]>=l&&box[0]<=r&&box[3]>=t&&box[1]<=b;}
+function makePaths(g,l,t,r,b){
+ const ps=[new Path2D(),new Path2D()];let count=0;
+ for(const e of g.segments){
+  if(!intersects(e.box,l,t,r,b))continue;count++;let p=ps[e.status];
+  if(e.type===1){let [x,y]=coordinate(e.r,e.a);p.moveTo(x,y);p.arc(C,C,e.r,e.a,e.b);}
+  else{p.moveTo(e.x1,e.y1);p.lineTo(e.x2,e.y2);}
+ }
+ return {ps,count};
+}
+function paintLines(c,ps,k,cache=false){
+ c.lineWidth=Math.max(.9,(cache?2.4:.65)/k);c.strokeStyle='#617b90';c.setLineDash([]);c.stroke(ps[0]);c.strokeStyle='#b97b42';
+ c.setLineDash([Math.max(6,2/k),Math.max(4,1.5/k)]);c.stroke(ps[1]);c.setLineDash([]);
+}
+function paintLabel(c,t,p,hit){
+ c.save();c.translate(p.x,p.y);c.rotate(p.rotation);c.font=p.font+'px sans-serif';c.textAlign='center';c.textBaseline='bottom';
+ c.fillStyle=!hit?'#808793':t.status?'#a75f1e':'#244d64';c.fillText(p.text,0,-Math.max(.35,p.font*.12));c.restore();
+}
+function paintTip(c,t,p,k,hit,filtered){
+ c.strokeStyle=filtered?(hit?'#6e459d':'#dce1e5'):t.color;c.lineWidth=hit&&filtered?Math.max(1.3/k,1.3):Math.max(.7/k,.7);
+ const dx=Math.cos(p.angle),dy=Math.sin(p.angle);c.beginPath();c.moveTo(p.endX-dx*5,p.endY-dy*5);c.lineTo(p.endX,p.endY);c.stroke();
+}
+// A reusable overview texture retains all 4,881 actual text labels at low zoom.
+// It is rendered only once per layout; detail stays vector-based and viewport-culled.
+function ensureCache(g){
+ if(g.cache)return g.cache;
+ const image=document.createElement('canvas');image.width=image.height=CACHE_SIZE;const c=image.getContext('2d'),k=CACHE_SIZE/(2*g.bound),min=C-g.bound;
+ c.setTransform(k,0,0,k,-min*k,-min*k);
+ const {ps,count}=makePaths(g,-Infinity,-Infinity,Infinity,Infinity);paintLines(c,ps,k,true);
+ for(const t of tips){let p=g.leaves[t.id];paintTip(c,t,p,k,true,false);paintLabel(c,t,p,true);}
+ g.cache={image,k,min,count};return g.cache;
 }
 let mode='radial',matched=new Set(tips.map(v=>v.id)),results=tips,selected=null,page=0,scale=1,x=0,y=0,w=0,h=0,base=1,frame=0,ratio=1,ox=0,oy=0;
 const byOrder=new Map();for(const t of tips)byOrder.set(t.order,(byOrder.get(t.order)||0)+1);
@@ -41,37 +82,34 @@ for(const [name,count] of [...byOrder].sort((a,b)=>a[0].localeCompare(b[0],'ja')
 let flightFrame=0;
 function cancelFlight(){if(flightFrame){cancelAnimationFrame(flightFrame);flightFrame=0;}}
 function schedule(){if(!frame)frame=requestAnimationFrame(draw);}
-function computeBase(){ox=oy=C;base=Math.min(w,h)/(mode==='radial'?radialBound*2.12:R*2.26);}
+function computeBase(){ox=oy=C;base=Math.min(w,h)/(geometries[mode].bound*2.12);}
 function reset(){cancelFlight();scale=1;computeBase();x=w/2;y=h/2;schedule();}
 function resize(){cancelFlight();let ow=w,oh=h;w=stage.clientWidth;h=stage.clientHeight;ratio=Math.min(2,devicePixelRatio||1);canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);if(!ow)reset();else{let k=base*scale;computeBase();scale=k/base;x+=(w-ow)/2;y+=(h-oh)/2;schedule();}}
-function coords(t){return mode==='radial'?leafNodes[t.id]:t;}
+function coords(t){return geometries[mode].leaves[t.id];}
 function screen(t){let k=base*scale,p=coords(t);return [x+(p.x-ox)*k,y+(p.y-oy)*k];}
 function zoom(f,px=w/2,py=h/2){cancelFlight();let ns=Math.max(.65,Math.min(Math.max(150,32/base),scale*f));let q=ns/scale;x=px+(x-px)*q;y=py+(y-py)*q;scale=ns;schedule();}
 function switchMode(m){mode=m;el('mode-tree').setAttribute('aria-pressed',String(m==='radial'));el('mode-circle').setAttribute('aria-pressed',String(m==='circle'));el('mode-hint').textContent=m==='radial'?'親 → 子（中心から外側）':'末端を円周に配置';el('tree').setAttribute('aria-label',m==='radial'?'魚類の放射状樹形図':'魚類の円周型系統樹');reset();}
 function draw(){
- frame=0;let k=base*scale;ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(x,y);ctx.scale(k,k);ctx.translate(-ox,-oy);
- let branchPaths=mode==='radial'?pathsRadial:paths;
- ctx.lineWidth=Math.max(.65/k,.9);ctx.strokeStyle='#617b90';ctx.setLineDash([]);ctx.stroke(branchPaths[0]);ctx.strokeStyle='#b97b42';
- ctx.setLineDash(mode==='radial'?[Math.max(6,2/k),Math.max(4,1.5/k)]:[Math.max(12,2/k),Math.max(9,1.5/k)]);ctx.stroke(branchPaths[1]);ctx.setLineDash([]);
- // Labels use fixed world-space font sizes, including at the full-tree scale.
- // Only cull outside the visible world bounds (never by zoom).
- const left=ox-x/k,right=ox+(w-x)/k,top=oy-y/k,bottom=oy+(h-y)/k;
- ctx.font=F+'px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
- const filtered=matched.size<N;
- for(const t of tips){
-   let p=coords(t),hit=matched.has(t.id),label=t.name==='和名なし'?t.sci:t.name;
-   let font=mode==='radial'?p.font:radialFont;ctx.font=font+'px sans-serif';let margin=labelWidth(label)+30;
-   if(p.x<left-margin||p.x>right+margin||p.y<top-margin||p.y>bottom+margin)continue;
-   let dx=Math.cos(t.angle),dy=Math.sin(t.angle);
-   ctx.strokeStyle=filtered?(hit?'#6e459d':'#dce1e5'):t.color;ctx.lineWidth=hit&&filtered?Math.max(1.3/k,1.3):Math.max(.7/k,.7);ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x+dx*5,p.y+dy*5);ctx.stroke();
-   ctx.fillStyle=!hit?'#808793':t.status?'#a75f1e':'#244d64';ctx.font=font+'px sans-serif';ctx.save();ctx.translate(p.x+dx*8,p.y+dy*8);
-   let flip=dx<0;ctx.rotate(t.angle+(flip?Math.PI:0));ctx.textAlign=flip?'right':'left';
-   ctx.textBaseline='middle';ctx.fillText(label,0,0);ctx.restore();
+ frame=0;const start=performance.now(),k=base*scale,g=geometries[mode];ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);ctx.save();ctx.translate(x,y);ctx.scale(k,k);ctx.translate(-ox,-oy);
+ const left=ox-x/k,right=ox+(w-x)/k,top=oy-y/k,bottom=oy+(h-y)/k,filtered=matched.size<N;
+ let branchCount=0,labelCount=0,cached=false;
+ // Avoid reconstructing/dashing thousands of offscreen segments on each wheel or animation frame.
+ const cacheK=CACHE_SIZE/(2*g.bound);
+ if(k*ratio<=cacheK*.65){
+  const cache=ensureCache(g);ctx.drawImage(cache.image,cache.min,cache.min,2*g.bound,2*g.bound);cached=true;
+  if(filtered){for(const t of results){const p=g.leaves[t.id];if(p.endX>=left&&p.endX<=right&&p.endY>=top&&p.endY<=bottom){ctx.fillStyle='#6e459d';ctx.beginPath();ctx.arc(p.endX,p.endY,1.6/k,0,TAU);ctx.fill();}}}
+ }else{
+  const pad=3/k;const {ps,count}=makePaths(g,left-pad,top-pad,right+pad,bottom+pad);branchCount=count;paintLines(ctx,ps,k);
+  for(const t of tips){
+   const p=g.leaves[t.id],hit=matched.has(t.id);
+   if(p.endX>=left-pad&&p.endX<=right+pad&&p.endY>=top-pad&&p.endY<=bottom+pad)paintTip(ctx,t,p,k,hit,filtered);
+   if(intersects(p.box,left,top,right,bottom)){paintLabel(ctx,t,p,hit);labelCount++;}
+  }
  }
  ctx.restore();
- // Selection marker is screen-space, never adds a floating label that obscures the tree.
- if(selected){let [sx,sy]=screen(selected);if(sx>=0&&sx<=w&&sy>=0&&sy<=h){ctx.strokeStyle='#6d458f';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(sx,sy,Math.max(2,Math.min(6,3*k)),0,TAU);ctx.stroke();}}
- el('zoom').textContent=Math.round(scale*100)+'%';
+ if(selected){const [sx,sy]=screen(selected);if(sx>=0&&sx<=w&&sy>=0&&sy<=h){ctx.strokeStyle='#6d458f';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(sx,sy,Math.max(2,Math.min(6,3*k)),0,TAU);ctx.stroke();}}
+ const z=Math.round(scale*100)+'%';if(el('zoom').textContent!==z)el('zoom').textContent=z;
+ canvas.dataset.renderMode=cached?'cache':'vector';canvas.dataset.renderMs=(performance.now()-start).toFixed(2);canvas.dataset.segments=String(branchCount);canvas.dataset.labels=String(labelCount);
 }
 // Smooth camera path. World-space centers and logarithmic field-of-view
 // are interpolated together; distant jumps zoom out temporarily to keep the
@@ -107,7 +145,14 @@ function focus(t){
 function setDetail(t){selected=t;const d=el('detail');d.replaceChildren();const title=document.createElement('h3');title.textContent=t.name;d.append(title);for(const s of [t.sci,t.order+' ／ '+t.family,t.status?'分類による暫定配置':'分子系統樹との学名一致']){let p=document.createElement('p');p.textContent=s;d.append(p);}renderList();schedule();}
 function filter(){let q=el('search').value.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean),o=el('order').value,s=el('status').value;results=tips.filter(t=>(!o||t.order===o)&&(s===''||String(t.status)===s)&&q.every(word=>t.search.includes(word)));matched=new Set(results.map(t=>t.id));page=0;renderList();schedule();}
 function renderList(){let out=el('results');out.replaceChildren();const LIMIT=80,max=Math.max(1,Math.ceil(results.length/LIMIT));page=Math.min(max-1,Math.max(0,page));el('page').textContent=(page+1)+' / '+max;el('count').textContent=results.length.toLocaleString()+' 件';el('prev').disabled=page===0;el('next').disabled=page>=max-1;for(let t of results.slice(page*LIMIT,(page+1)*LIMIT)){let b=document.createElement('button');b.type='button';b.className='result'+(selected?.id===t.id?' selected':'');b.setAttribute('aria-pressed',selected?.id===t.id?'true':'false');let h=document.createElement('strong');h.textContent=t.name;let badge=document.createElement('span');badge.className='badge';badge.textContent=t.status?'分類補足':'学名一致';h.append(badge);let s=document.createElement('small');s.textContent=t.sci+' ｜ '+t.family;b.append(h,s);b.addEventListener('click',()=>{setDetail(t);focus(t);});out.append(b);}if(!results.length){let p=document.createElement('p');p.style.padding='10px';p.textContent='該当する魚がありません。';out.append(p);}}
-function nearest(px,py,radius=12){let best=null,dist=radius;for(const t of tips){let [sx,sy]=screen(t),d=Math.hypot(sx-px,sy-py);if(d<dist){dist=d;best=t;}}return best;}
+function nearest(px,py,radius=12){
+ const k=base*scale,g=geometries[mode],wx=ox+(px-x)/k,wy=oy+(py-y)/k,rad=radius/k;let best=null,dist=rad*rad;
+ for(const t of tips){const p=g.leaves[t.id];if(!intersects(p.hitBox,wx-rad,wy-rad,wx+rad,wy+rad))continue;
+  const dx=p.endX-p.x,dy=p.endY-p.y,len=dx*dx+dy*dy,q=len?Math.max(0,Math.min(1,((wx-p.x)*dx+(wy-p.y)*dy)/len)):0;
+  const xx=p.x+q*dx-wx,yy=p.y+q*dy-wy,d=xx*xx+yy*yy;if(d<dist){dist=d;best=t;}
+ }
+ return best;
+}
 let pointers=new Map(),dragged=false,down=null;const local=e=>{let r=canvas.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];};
 canvas.addEventListener('pointerdown',e=>{cancelFlight();canvas.setPointerCapture(e.pointerId);let p=local(e);pointers.set(e.pointerId,p);if(pointers.size===1){dragged=false;down=p;}else dragged=true;el('tip').hidden=true;});
 canvas.addEventListener('pointermove',e=>{let p=local(e);if(!pointers.has(e.pointerId)){let t=nearest(...p);let ttip=el('tip');ttip.hidden=!t;if(t){ttip.textContent=t.name+' ｜ '+t.sci;ttip.style.left=Math.min(w-270,p[0]+12)+'px';ttip.style.top=Math.min(h-45,p[1]+12)+'px';}return;}
