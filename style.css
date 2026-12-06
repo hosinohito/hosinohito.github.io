@@ -238,7 +238,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .activity-item p {font-size:10px;margin:0;color:#868095;line-height:1.65;}
 .activity-item a {font-size:10px;font-weight:700;color:var(--accent-dark);}
 .activity-links{display:flex;gap:13px;flex-wrap:wrap;}
-.notes-list {border-top:1px solid var(--line);padding-top:10px;}
+.notes-list,.reference-list {border-top:1px solid var(--line);padding-top:10px;}
 .note-entry {display:grid;grid-template-columns:21px 116px minmax(0,1fr) 15px;gap:10px;align-items:center;padding:8px 9px;min-height:50px;border-bottom:1px dotted #e6e0eb;background:rgba(255,255,255,.45);transition:background .15s,padding-left .15s;}
 .note-entry:nth-child(2n){background:rgba(245,243,250,.5)}
 .note-entry:hover {background:#f2eef8;padding-left:13px;}
