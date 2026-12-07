@@ -24,7 +24,7 @@ layout(nodes[0],0);
 const rootHeight=nodes[0].height;
 function coordinate(r,a){return [C+r*Math.cos(a),C+r*Math.sin(a)];}
 function boundsOf(x1,y1,x2,y2){return [Math.min(x1,x2),Math.min(y1,y2),Math.max(x1,x2),Math.max(y1,y2)];}
-function arcBounds(r,a,b){const pts=[coordinate(r,a),coordinate(r,b)];for(let z=-Math.PI/2;z<=Math.PI*1.5+1e-7;z+=Math.PI/2)if(z>a&&z<b)pts.push(coordinate(r,z));return [Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];}
+function arcBounds(r,a,b){const pts=[coordinate(r,a),coordinate(r,b)];for(let z=Math.ceil(a/(Math.PI/2))*Math.PI/2;z<=b+1e-7;z+=Math.PI/2)if(z>a&&z<b)pts.push(coordinate(r,z));return [Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];}
 function buildGeometry(radial){
  const rr=nodes.map(n=>compactRadius(radial?n.depth:rootHeight-n.height));
  if(radial){for(const n of nodes)if(n.tip>=0){
@@ -60,64 +60,91 @@ function buildGeometry(radial){
  }
  return {bound:bound+30,segments,leaves,ancestors,cache:null};
 }
-// Allocate angular sectors to labels according to the radial space each needs.
-// Terminal radii follow an area distribution, ordered by topological depth,
-// rather than compressing almost all terminal branches into one outer band.
+// Pack the actual occupied intervals of each radial subtree. Empty radial
+// distances are not chosen to fill a circle; labels may reuse angular lanes
+// at different distances from the center.
 function buildBalancedRadial(){
- const rr=new Float64Array(nodes.length),angles=new Float64Array(nodes.length),
-  widths=new Float64Array(nodes.length),left=new Float64Array(nodes.length),right=new Float64Array(nodes.length);
- const hash=i=>Math.imul(i+1,2654435761)>>>0;
- // Divide the angular traversal into local clades; distribute radii in
- // each independently so dense regions do not all peak at the same radius.
- const count=new Int32Array(nodes.length);
- for(let i=nodes.length-1;i>=0;i--)count[i]=nodes[i].tip>=0?1:nodes[i].kids.reduce((s,c)=>s+count[c.id],0);
- const groups=[];
- function gather(n){if(count[n.id]<=240){groups.push(n);return;}for(const c of n.kids)gather(c);}
- gather(nodes[0]);
- const inner=R*.17,outer=R*.96;
- function descend(n,out){if(n.tip>=0)out.push(n);else for(const c of n.kids)descend(c,out);}
- for(const root of groups){
-  const ends=[];descend(root,ends);
-  ends.sort((a,b)=>a.depth-b.depth||hash(a.parent)-hash(b.parent)||a.tip-b.tip);
-  for(let i=0;i<ends.length;i++){
-   const n=ends[i],u=(i+.5)/ends.length;
-   rr[n.id]=Math.sqrt(inner*inner+(outer*outer-inner*inner)*u);
-   widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
+ const rr=new Float64Array(nodes.length),angles=new Float64Array(nodes.length);
+ // Pack actual occupied angular profiles (branches and text), not a reserved
+ // sector for every terminal over the entire radius.
+ const font=F,stub=font*1.6,step=font*2.6,bin=font;
+ const minimum=n=>n.tip>=0?stub:Math.max(step,n.ancestorSpecies?ctx.measureText(n.ancestorSpecies).width+F*1.5:0);
+ // Measure the amount of foreground at each radial interval of a compact
+ // subtree. Leaves reserve the real measured text width; narrow chains
+ // do not receive the same growth allowance as a crowded fan.
+ const intrinsic=new Float64Array(nodes.length), demand=new Array(nodes.length),compactR=new Float64Array(nodes.length);
+ for(const n of nodes)if(n.parent>=0)compactR[n.id]=compactR[n.parent]+minimum(n);
+ for(let i=nodes.length-1;i>=0;i--){
+  const n=nodes[i],profile=new Map(),r=compactR[i];
+  function accumulate(j,w){profile.set(j,(profile.get(j)||0)+w);}
+  if(n.tip>=0){const length=labels[n.tip].width+font*.6;
+   for(let j=Math.floor((r+3)/bin);j<=Math.floor((r+3+length)/bin);j++)accumulate(j,1.5);
+  }else{
+   for(const c of n.kids){for(const [k,w] of demand[c.id])accumulate(k,w);demand[c.id]=null;}
   }
+  if(n.parent>=0){const pr=compactR[n.parent];for(let j=Math.floor(pr/bin);j<=Math.floor(r/bin);j++)accumulate(j,.4);}
+  intrinsic[i]=Math.max(1,...profile.values());
+  demand[i]=profile;
  }
- // Each subtree owns an exclusive, contiguous angular wedge.
- for(let i=nodes.length-1;i>=0;i--){const n=nodes[i];if(n.tip<0){
-  widths[i]=n.kids.reduce((s,c)=>s+widths[c.id],0);
-  rr[i]=Math.min(...n.kids.map(c=>rr[c.id]))-24;
- }}
- // Start from distributed leaf targets, then move fork positions toward their
- // descendants. A long empty radial span is not a calibrated evolutionary length.
- const target=rr.slice(),cap=n=>n.tip>=0?100:Math.min(1100,200+30*Math.sqrt(count[n.id]));
- rr[0]=0;
- for(let i=nodes.length-1;i>0;i--){
-  const n=nodes[i];if(n.tip>=0)continue;
-  const desired=n.kids.reduce((s,c)=>s+count[c.id]*(target[c.id]-cap(c)*.6),0)/count[i];
-  target[i]=Math.max(target[i],desired);
+ function pack(scale){
+  const offsets=new Float64Array(nodes.length), profiles=new Array(nodes.length);
+  rr[0]=0;
+  for(const n of nodes)if(n.parent>=0){
+   const weight=Math.max(0,Math.log2(intrinsic[n.id]/8));
+   rr[n.id]=rr[n.parent]+(minimum(n)+(n.tip>=0?0:font*scale*weight));
+  }
+  function add(profile,lo,hi,l,r){
+   const a=Math.floor(lo/bin),b=Math.floor(hi/bin);
+   for(let i=a;i<=b;i++){const v=profile.get(i);if(v){v[0]=Math.min(v[0],l);v[1]=Math.max(v[1],r);}else profile.set(i,[l,r]);}
+  }
+  function merge(p,q,shift){
+   for(const [i,v] of q){const a=p.get(i),l=v[0]+shift,r=v[1]+shift;if(a){a[0]=Math.min(a[0],l);a[1]=Math.max(a[1],r);}else p.set(i,[l,r]);}
+  }
+  for(let i=nodes.length-1;i>=0;i--){
+   const n=nodes[i],r=rr[i],pr=n.parent>=0?rr[n.parent]:0,profile=new Map();
+   if(n.tip>=0){
+    const label=labels[n.tip],gap=3+font*.3,half=font*.65;
+    const a=Math.atan2(half,Math.max(1,r+gap-font*.2));
+    add(profile,r+gap-font*.2,r+gap+label.width+font*.2,-a,a);
+   }else{
+    let last=0;
+    for(let k=0;k<n.kids.length;k++){
+     const c=n.kids[k],cp=profiles[c.id];let shift=k?last+1e-8:0;
+     if(k)for(const [j,v] of cp){const a=profile.get(j);if(a)shift=Math.max(shift,a[1]-v[0]+Math.atan2(font*.25,Math.max(bin,j*bin)));}
+     offsets[c.id]=shift;last=shift;merge(profile,cp,shift);profiles[c.id]=null;
+    }
+    const center=(offsets[n.kids[0].id]+last)/2;
+    for(const c of n.kids)offsets[c.id]-=center;
+    for(const v of profile.values()){v[0]-=center;v[1]-=center;}
+    if(r>0){const a=Math.atan2(font*.15,r);add(profile,r-font*.15,r+font*.15,offsets[n.kids[0].id]-a,offsets[n.kids.at(-1).id]+a);}
+    if(n.ancestorSpecies){const text=ctx.measureText(n.ancestorSpecies).width,a=Math.atan2(font*.7,Math.max(1,r-text-font));add(profile,Math.max(pr,r-text-font),r,-a,a);}
+   }
+   if(n.parent>=0){
+    // Child edges meet at the parent fork; allow their common root at radius zero.
+    const lo=Math.max(pr,font*2);
+    if(r>=lo){for(let j=Math.floor(lo/bin);j<=Math.floor(r/bin);j++){
+     const a=Math.atan2(font*.12,Math.max(font*2,j*bin));const v=profile.get(j);
+     if(v){v[0]=Math.min(v[0],-a);v[1]=Math.max(v[1],a);}else profile.set(j,[-a,a]);
+    }}
+   }
+   profiles[i]=profile;
+  }
+  let lo=0,hi=0;for(const v of profiles[0].values()){lo=Math.min(lo,v[0]);hi=Math.max(hi,v[1]);}
+  return {offsets,span:hi-lo};
  }
- // Final top-down constraints guarantee a distinct outward step at every fork.
- // Small subtrees receive shorter edges; major trunks may retain more space.
- for(const n of nodes){
-  if(n.parent<0)continue;
-  rr[n.id]=rr[n.parent]+Math.min(cap(n),Math.max(24,target[n.id]-rr[n.parent]));
-  if(n.tip>=0)widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
- }
- for(let i=nodes.length-1;i>=0;i--)if(nodes[i].tip<0)widths[i]=nodes[i].kids.reduce((s,c)=>s+widths[c.id],0);
- function sectors(n,a,b){
-  left[n.id]=a;right[n.id]=b;angles[n.id]=(a+b)/2;
-  let off=a;
-  for(let i=0;i<n.kids.length;i++){const c=n.kids[i],end=i===n.kids.length-1?b:off+(b-a)*widths[c.id]/widths[n.id];sectors(c,off,end);off=end;}
- }
- sectors(nodes[0],-Math.PI/2,Math.PI*1.5);
+ // Find a compact scale whose measured contours fit in one revolution.
+ let low=0,high=4,packed=pack(high);
+ while(packed.span>TAU*.99&&high<32){low=high;high*=2;packed=pack(high);}
+ if(packed.span>TAU*.99)throw new Error('Radial packing exceeded available angle');
+ for(let i=0;i<7;i++){const mid=(low+high)/2,z=pack(mid);if(z.span>TAU*.99)low=mid;else high=mid;}
+ packed=pack(high);
+ angles[0]=-Math.PI/2;
+ for(const n of nodes)if(n.parent>=0)angles[n.id]=angles[n.parent]+packed.offsets[n.id];
  const leaves=new Array(N),segments=[],ancestors=[];let bound=0;
  for(const n of nodes){
   const r=rr[n.id],a=angles[n.id];
   if(n.tip>=0){
-   const label=labels[n.tip],span=right[n.id]-left[n.id],font=Math.min(F,r*Math.tan(span/2)*1.25);
+   const label=labels[n.tip],font=F;
    const tw=label.width*font/F,gap=3+font*.3,mid=r+gap+tw/2,rotation=a+(Math.cos(a)<0?Math.PI:0);
    const [x,y]=coordinate(mid,a),[endX,endY]=coordinate(r,a),pad=font*.8;
    const hx=Math.abs(Math.cos(rotation))*(tw/2+pad)+Math.abs(Math.sin(rotation))*pad;
@@ -126,8 +153,8 @@ function buildBalancedRadial(){
    leaves[n.tip]={x,y,endX,endY,r,pr:rr[n.parent],angle:a,font,rotation,text:label.text,box,hitBox:[Math.min(box[0],endX),Math.min(box[1],endY),Math.max(box[2],endX),Math.max(box[3],endY)]};
    bound=Math.max(bound,r+gap+tw+pad);
   }else if(n.parent>=0&&n.ancestorSpecies){
-   const pr=rr[n.parent],tw0=ctx.measureText(n.ancestorSpecies).width,span=right[n.id]-left[n.id];
-   const font=Math.min(F,Math.max(0,pr*Math.tan(Math.min(span/2,1))*1.1),F*(r-pr)*.8/Math.max(1,tw0));
+   const pr=rr[n.parent],tw0=ctx.measureText(n.ancestorSpecies).width;
+   const font=Math.min(F,F*(r-pr)*.8/Math.max(1,tw0));
    if(font>0){const tw=tw0*font/F,mid=r-font*.4-tw/2,[x,y]=coordinate(mid,a),rotation=a+(Math.cos(a)<0?Math.PI:0),pad=font*1.5,hx=Math.abs(Math.cos(rotation))*(tw/2+pad)+pad,hy=Math.abs(Math.sin(rotation))*(tw/2+pad)+pad;
     ancestors.push({x,y,font,rotation,text:n.ancestorSpecies,ancestor:true,status:n.status,box:[x-hx,y-hy,x+hx,y+hy]});}
   }
@@ -261,4 +288,5 @@ canvas.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='=')zoom(1.3);else
 el('mode-tree').onclick=()=>switchMode('radial');el('mode-circle').onclick=()=>switchMode('circle');el('plus').onclick=()=>zoom(1.5);el('minus').onclick=()=>zoom(1/1.5);el('reset').onclick=reset;el('focus').onclick=()=>focus(selected);el('prev').onclick=()=>{page--;renderList();el('results').scrollTop=0;};el('next').onclick=()=>{page++;renderList();el('results').scrollTop=0;};el('search').oninput=filter;el('order').onchange=filter;el('status').onchange=filter;
 new ResizeObserver(resize).observe(stage);renderList();resize();switchMode('radial');el('loading').hidden=true;
 })().catch(err=>{console.error(err);document.getElementById('loading').textContent='系統図の読み込みに失敗しました。ページを再読み込みしてください。';});
+
 
