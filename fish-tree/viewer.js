@@ -90,16 +90,21 @@ function buildBalancedRadial(){
   widths[i]=n.kids.reduce((s,c)=>s+widths[c.id],0);
   rr[i]=Math.min(...n.kids.map(c=>rr[c.id]))-24;
  }}
+ // Start from distributed leaf targets, then move fork positions toward their
+ // descendants. A long empty radial span is not a calibrated evolutionary length.
+ const target=rr.slice(),cap=n=>n.tip>=0?100:Math.min(1100,200+30*Math.sqrt(count[n.id]));
  rr[0]=0;
- for(const n of nodes){if(n.tip<0&&n.parent>=0){
-  // Spread the trunk out from the origin; keep deeper forks near their children.
-  const target=rr[n.id]*Math.min(1,n.depth/5);
-  rr[n.id]=Math.max(rr[n.parent]+1,target);
- }}
- // Bound terminal branch length; the available sector follows the adjusted radius.
- for(const n of nodes)if(n.tip>=0){
-  rr[n.id]=Math.min(rr[n.id],rr[n.parent]+240);
-  widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
+ for(let i=nodes.length-1;i>0;i--){
+  const n=nodes[i];if(n.tip>=0)continue;
+  const desired=n.kids.reduce((s,c)=>s+count[c.id]*(target[c.id]-cap(c)*.6),0)/count[i];
+  target[i]=Math.max(target[i],desired);
+ }
+ // Final top-down constraints guarantee a distinct outward step at every fork.
+ // Small subtrees receive shorter edges; major trunks may retain more space.
+ for(const n of nodes){
+  if(n.parent<0)continue;
+  rr[n.id]=rr[n.parent]+Math.min(cap(n),Math.max(24,target[n.id]-rr[n.parent]));
+  if(n.tip>=0)widths[n.id]=(1+.07*Math.min(4,labels[n.tip].width/60))/rr[n.id];
  }
  for(let i=nodes.length-1;i>=0;i--)if(nodes[i].tip<0)widths[i]=nodes[i].kids.reduce((s,c)=>s+widths[c.id],0);
  function sectors(n,a,b){
