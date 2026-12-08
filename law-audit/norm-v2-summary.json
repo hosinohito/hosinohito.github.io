@@ -1,0 +1,540 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "permission": 39819,
+    "explicit-actor": 153460,
+    "explicit-conditions": 83460,
+    "duty": 126517,
+    "proviso": 10526,
+    "inability": 4051,
+    "exemption": 1295,
+    "prohibition": 7281,
+    "mixed-modal": 1868,
+    "effort": 1948
+  },
+  "samples": {
+    "permission": [
+      {
+        "type": "permission",
+        "actor": "現に存するこの省令による改正前の書式による用紙",
+        "conditions": [
+          "この省令施行の際"
+        ],
+        "action": "当分の間、これを取りつくろい使用する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "SupplProvision",
+        "scopeIndex": 4,
+        "path": [
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "この省令施行の際、現に存するこの省令による改正前の書式による用紙は、当分の間、これを取りつくろい使用することができる。",
+        "hasProviso": false,
+        "law": "127M10000040002",
+        "revision": "20190701_501M60000040005",
+        "title": "明治二十七年大蔵省令第二号（政府カ第三債務者トシテ差押ヘラレタル債務額ノ仕払停止仕払執行及供託ニ関スル手続）"
+      },
+      {
+        "type": "permission",
+        "actor": "現に存するこの省令による改正前の書式による用紙",
+        "conditions": [
+          "この省令施行の際"
+        ],
+        "action": "当分の間、これを取りつくろい使用する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "SupplProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "この省令施行の際、現に存するこの省令による改正前の書式による用紙は、当分の間、これを取りつくろい使用することができる。",
+        "hasProviso": false,
+        "law": "127M10000040002",
+        "revision": "20190701_501M60000040005",
+        "title": "明治二十七年大蔵省令第二号（政府カ第三債務者トシテ差押ヘラレタル債務額ノ仕払停止仕払執行及供託ニ関スル手続）"
+      },
+      {
+        "type": "permission",
+        "actor": "現に存する改正前の様式又は書式による用紙",
+        "conditions": [
+          "この省令の施行の際"
+        ],
+        "action": "当分の間、これを取り繕い使用する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "SupplProvision",
+        "scopeIndex": 7,
+        "path": [
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "この省令の施行の際、現に存する改正前の様式又は書式による用紙は、当分の間、これを取り繕い使用することができる。",
+        "hasProviso": false,
+        "law": "127M10000040002",
+        "revision": "20190701_501M60000040005",
+        "title": "明治二十七年大蔵省令第二号（政府カ第三債務者トシテ差押ヘラレタル債務額ノ仕払停止仕払執行及供託ニ関スル手続）"
+      }
+    ],
+    "duty": [
+      {
+        "type": "duty",
+        "actor": "私権",
+        "conditions": [],
+        "action": "公共の福祉に適合する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "1"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "私権は、公共の福祉に適合しなければならない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "duty",
+        "actor": "この法律",
+        "conditions": [],
+        "action": "個人の尊厳と両性の本質的平等を旨として、解釈する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "この法律は、個人の尊厳と両性の本質的平等を旨として、解釈しなければならない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "duty",
+        "actor": "補助開始の審判",
+        "conditions": [],
+        "action": "第十七条第一項の審判又は第八百七十六条の九第一項の審判とともにする",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "15"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "補助開始の審判は、第十七条第一項の審判又は第八百七十六条の九第一項の審判とともにしなければならない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "inability": [
+      {
+        "type": "inability",
+        "actor": null,
+        "conditions": [
+          "この場合において",
+          "登記前にあっては"
+        ],
+        "action": "その変更をもって第三者に対抗する",
+        "deictic": false,
+        "parseMode": "subject-unresolved",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "37"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "2",
+        "quote": "この場合において、登記前にあっては、その変更をもって第三者に対抗することができない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "inability",
+        "actor": "前項ただし書の規定による意思表示の無効",
+        "conditions": [],
+        "action": "善意の第三者に対抗する",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "93"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項ただし書の規定による意思表示の無効は、善意の第三者に対抗することができない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "inability",
+        "actor": "前項の規定による意思表示の無効",
+        "conditions": [],
+        "action": "善意の第三者に対抗する",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "94"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項の規定による意思表示の無効は、善意の第三者に対抗することができない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "exemption": [
+      {
+        "type": "exemption",
+        "actor": "前項の追認",
+        "conditions": [
+          "次に掲げる場合には"
+        ],
+        "action": "取消しの原因となっていた状況が消滅した後にする",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "124"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次に掲げる場合には、前項の追認は、取消しの原因となっていた状況が消滅した後にすることを要しない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "exemption",
+        "actor": "債権者",
+        "conditions": [],
+        "action": "前項の損害賠償については、損害の証明をする",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "419"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項の損害賠償については、債権者は、損害の証明をすることを要しない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "exemption",
+        "actor": "受益者又は転得者",
+        "conditions": [
+          "この場合において",
+          "債権者に対してその支払又は引渡しをしたときは"
+        ],
+        "action": "債務者に対してその支払又は引渡しをする",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "424_9"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "quote": "この場合において、受益者又は転得者は、債権者に対してその支払又は引渡しをしたときは、債務者に対してその支払又は引渡しをすることを要しない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "prohibition": [
+      {
+        "type": "prohibition",
+        "actor": "堀その他の水流地の所有者",
+        "conditions": [
+          "対岸の土地が他人の所有に属するときは"
+        ],
+        "action": "溝、その水路又は幅員を変更する",
+        "deictic": false,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "219"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "溝、堀その他の水流地の所有者は、対岸の土地が他人の所有に属するときは、その水路又は幅員を変更してはならない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "prohibition",
+        "actor": "親権を行う者",
+        "conditions": [],
+        "action": "前条の規定による監護及び教育をするに当たっては、子の人格を尊重するとともに、その年齢及び発達の程度に配慮しなければならず、かつ、体罰その他の子の心身の健全な発達に有害な影響を及ぼす言動をする",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": true,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "821"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "親権を行う者は、前条の規定による監護及び教育をするに当たっては、子の人格を尊重するとともに、その年齢及び発達の程度に配慮しなければならず、かつ、体罰その他の子の心身の健全な発達に有害な影響を及ぼす言動をしてはならない。",
+        "hasProviso": false,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "type": "prohibition",
+        "actor": null,
+        "conditions": [],
+        "action": "何人も、不正の目的をもって、他の商人であると誤認されるおそれのある名称又は商号を使用する",
+        "deictic": false,
+        "parseMode": "subject-unresolved",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "12"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "何人も、不正の目的をもって、他の商人であると誤認されるおそれのある名称又は商号を使用してはならない。",
+        "hasProviso": false,
+        "law": "132AC0000000048",
+        "revision": "20261202_508AC0000000090",
+        "title": "商法"
+      }
+    ],
+    "effort": [
+      {
+        "type": "effort",
+        "actor": "第二十四条又は前条の規定により仮勘定を設けなければならない特別経理株式会社（以下仮勘定を有する特別経理株式会社という。）",
+        "conditions": [],
+        "action": "第二十四条の規定によりその処分益又は処分損を当該仮勘定として経理しなければならない資産（決定整備計画の定めるところにより解散した仮勘定を有する特別経理株式会社（以下解散会社という。）については、その他の資産で命令で定める資産以外のものを含む。）の処分及び旧勘定に所属していた債権（解散会社については、その他の債権で指定時に有していた在外資産に該当する債権以外のものを含む。）の回収を、昭和三十年九月三十日までに完了する",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": true,
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "25_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "第二十四条又は前条の規定により仮勘定を設けなければならない特別経理株式会社（以下仮勘定を有する特別経理株式会社という。）は、第二十四条の規定によりその処分益又は処分損を当該仮勘定として経理しなければならない資産（決定整備計画の定めるところにより解散した仮勘定を有する特別経理株式会社（以下解散会社という。）については、その他の資産で命令で定める資産以外のものを含む。）の処分及び旧勘定に所属していた債権（解散会社については、その他の債権で指定時に有していた在外資産に該当する債権以外のものを含む。）の回収を、昭和三十年九月三十日までに完了するように努めなければならない。",
+        "hasProviso": true,
+        "law": "321AC0000000040",
+        "revision": "20250601_504AC0000000068",
+        "title": "企業再建整備法"
+      },
+      {
+        "type": "effort",
+        "actor": "専門課程を置く専修学校",
+        "conditions": [],
+        "action": "前項に規定する状況について、当該専修学校の職員以外の者で専修学校に関し広くかつ高い識見を有するものによる評価を受け、その結果を公表する",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "132_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "専門課程を置く専修学校は、前項に規定する状況について、当該専修学校の職員以外の者で専修学校に関し広くかつ高い識見を有するものによる評価を受け、その結果を公表するよう努めるものとする。",
+        "hasProviso": false,
+        "law": "322AC0000000026",
+        "revision": "20260617_508AC0000000037",
+        "title": "学校教育法"
+      },
+      {
+        "type": "effort",
+        "actor": "前項の規定により読み替えられた前条の規定によりなお従前の例によることとされた協定をする使用者及び労働組合又は労働者の過半数を代表する者",
+        "conditions": [],
+        "action": "当該協定をするに当たり、新労基法第三十六条第一項から第五項までの規定により当該協定に定める労働時間を延長して労働させ、又は休日において労働させることができる時間数を勘案して協定をする",
+        "deictic": true,
+        "parseMode": "explicit-subject",
+        "otherModal": false,
+        "scope": "SupplProvision",
+        "scopeIndex": 55,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項の規定により読み替えられた前条の規定によりなお従前の例によることとされた協定をする使用者及び労働組合又は労働者の過半数を代表する者は、当該協定をするに当たり、新労基法第三十六条第一項から第五項までの規定により当該協定に定める労働時間を延長して労働させ、又は休日において労働させることができる時間数を勘案して協定をするように努めなければならない。",
+        "hasProviso": false,
+        "law": "322AC0000000049",
+        "revision": "20260717_508AC0000000060",
+        "title": "労働基準法"
+      }
+    ]
+  },
+  "candidates": [],
+  "formalModel": {
+    "source": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045",
+    "articles": [
+      "5",
+      "9",
+      "13"
+    ],
+    "model": "proofs/CivilCapacity.lean",
+    "theorems": 7,
+    "concreteExamples": 4,
+    "leanVersion": "4.19.0",
+    "scope": "手動の意味対応。列挙項目・個別事実・他の取消事由は扱わない"
+  },
+  "genericLogic": {
+    "file": "proofs/NormLogic.lean",
+    "theorems": 3,
+    "passed": 3
+  },
+  "testsPassed": 8
+}
