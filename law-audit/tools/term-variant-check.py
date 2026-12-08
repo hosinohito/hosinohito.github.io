@@ -16,13 +16,17 @@ def review(rows):
  for a,q in rows:
   for m in DEF.finditer(q):defs[m[1]].add(a)
  prefixes=collections.defaultdict(list)
- for t in defs:prefixes[t[:-1]].append(t)
- if not prefixes:return {'definitions':0,'candidates':[]}
+ for t in defs:
+  if not t.endswith('等'):prefixes[t[:-1]].append(t)
+ if not prefixes:return {'definitions':len(defs),'candidates':[]}
  rx=re.compile(r'('+'|'.join(map(re.escape,sorted(prefixes,key=len,reverse=True)))+')('+KANJI+r')')
  found=collections.defaultdict(list)
  for a,q in rows:
   for m in rx.finditer(q):
    variant=m[1]+m[2]
+   rest=q[m.end():]
+   # Avoid consuming the start of a conjunction or a longer compound.
+   if m[2] in '及又若並以' or (rest and rest[0] not in 'をがのにはとでへも、。）」）・又及若並'):continue
    if variant in defs:continue
    for term in prefixes[m[1]]:
     if variant!=term:found[(term,variant)].append([a,q])
