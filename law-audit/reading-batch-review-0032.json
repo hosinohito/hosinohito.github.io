@@ -1,0 +1,245 @@
+{
+  "batchFile": "reading-batch-0032.json",
+  "rows": [
+    {
+      "unitId": "00ea192ec833ca3cd184dcac41ec808bdf5b2107cd49f4a4a9c30289c812fa8d",
+      "unitType": "article-text-group",
+      "sourceHash": "00ea192ec833ca3cd184dcac41ec808bdf5b2107cd49f4a4a9c30289c812fa8d",
+      "representative": {
+        "articleId": "396cd4c874e85ff6390cb99f578fa04554b7dd39e83e5a7f9697e7e9463834e3",
+        "law": "332CO0000000043",
+        "revision": "20261201_508CO0000000098",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[19]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 13553,
+      "status": "context-needed",
+      "reason": "関連法人の連鎖定義と直接間接保有、独立企業間価格の算式群・適用順位・取引時判定、各割合の分母及び法の委任範囲を照合"
+    },
+    {
+      "unitId": "00ea2f4c0ddeca7b5d3955c33b6fad10d27108c27ceb2162adb3c36e2cb40128",
+      "unitType": "article-text-group",
+      "sourceHash": "00ea2f4c0ddeca7b5d3955c33b6fad10d27108c27ceb2162adb3c36e2cb40128",
+      "representative": {
+        "articleId": "0fc06dc553b3a68d7e24c27262bf8432d8a6fd6c6d0e0e2bb6bc0c80537b274f",
+        "law": "504M60000008039",
+        "revision": "20260527_508M60000008070",
+        "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 78,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし"
+    },
+    {
+      "unitId": "00ea429afb6a6038bbbb24837e8d332a1c1db6d1ed2d1041d651eb4cc4be92c5",
+      "unitType": "article-text-group",
+      "sourceHash": "00ea429afb6a6038bbbb24837e8d332a1c1db6d1ed2d1041d651eb4cc4be92c5",
+      "representative": {
+        "articleId": "d4ac58c9511d9526589c6ac5c19226214e113c74ca9eabccd5b216f2cf015b54",
+        "law": "349AC0000000116",
+        "revision": "20260513_507AC0000000032",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Subsection[1]/Article[21]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 230,
+      "status": "context-needed",
+      "reason": "未支給基本手当請求と死亡時認定及び収入届出の参照要件確認"
+    },
+    {
+      "unitId": "00ea894ed489f3b437e71abc284e6d0eb29e7371efea637a0240e28886c8ab17",
+      "unitType": "article-text-group",
+      "sourceHash": "00ea894ed489f3b437e71abc284e6d0eb29e7371efea637a0240e28886c8ab17",
+      "representative": {
+        "articleId": "88566daf299bc37a87fd213c826dc04e28ffbead7d0c299cea41ed0b5db5f410",
+        "law": "405M50000400069",
+        "revision": "20260324_508M60000400018",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[1]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 133,
+      "status": "context-needed",
+      "reason": "計量士区分別の教習課程と第百十九条・法委任を照合"
+    },
+    {
+      "unitId": "00eae133e09fb2142319305d09759820d2177b3636278f11dadc2ea04a0f504a",
+      "unitType": "article-text-group",
+      "sourceHash": "00eae133e09fb2142319305d09759820d2177b3636278f11dadc2ea04a0f504a",
+      "representative": {
+        "articleId": "9477bc58e35f2752ba294f384b3440ebfd9f99de56c89d73ca9ccaea5a1a3825",
+        "law": "351M50010000036",
+        "revision": "20260803_508M60000200055",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 60,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし"
+    },
+    {
+      "unitId": "00eb44f543897096ae131e9fbe8a0713547e78c1b9958e11ae2a02e417f7f6da",
+      "unitType": "article-text-group",
+      "sourceHash": "00eb44f543897096ae131e9fbe8a0713547e78c1b9958e11ae2a02e417f7f6da",
+      "representative": {
+        "articleId": "b21f026f8ec70a8b27c2ce99cfb0cf26751427c72385723f910f139f04958b76",
+        "law": "410M50000400054",
+        "revision": "20230929_505M60000400046",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[22]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 1525,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし"
+    },
+    {
+      "unitId": "00eb4f5d3a86682f742916cbcd5e6c0fc1bfae1f3c107fced0b0b37e2f518b92",
+      "unitType": "article-text-group",
+      "sourceHash": "00eb4f5d3a86682f742916cbcd5e6c0fc1bfae1f3c107fced0b0b37e2f518b92",
+      "representative": {
+        "articleId": "dabba76c45c38763efd80c05e30b2bf8c33053ccb131f0dc14b742bbc8c6cce6",
+        "law": "356AC0000000059",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[15]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 125,
+      "status": "no-local-candidate",
+      "reason": "認可等の条件付加変更権限と必要最小限の制約は両立"
+    },
+    {
+      "unitId": "00eb920e614b3b366517fbf59d2efec4ed645ee3d58ad5d4ae6a0e1a85a3fe03",
+      "unitType": "article-text-group",
+      "sourceHash": "00eb920e614b3b366517fbf59d2efec4ed645ee3d58ad5d4ae6a0e1a85a3fe03",
+      "representative": {
+        "articleId": "d8f0604bcf2469d94934b8b5b49aca5d11c16d88904c92b711aa99667636492b",
+        "law": "417CO0000000055",
+        "revision": "20260924_507CO0000000237",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[27]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 708,
+      "status": "context-needed",
+      "reason": "代表者証明書の申請・確認・報告通知と変更届出の段階、根拠条確認"
+    },
+    {
+      "unitId": "00ebaee72229af966dc1f0897c159d5628d5d43ac81ad84d7f534567441dcc9a",
+      "unitType": "article-text-group",
+      "sourceHash": "00ebaee72229af966dc1f0897c159d5628d5d43ac81ad84d7f534567441dcc9a",
+      "representative": {
+        "articleId": "e23fc550b6036f9e72e1b90c2d7edecf477c058cadfce9d1a9631d560b0a1846",
+        "law": "322AC0000000073",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[4]/Article[4]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 65,
+      "status": "no-local-candidate",
+      "reason": "事務総長統理署名と次長補佐・欠缺時代理に局所疑義なし"
+    },
+    {
+      "unitId": "00ec24f90ad8150393b169f9f4118f5b9d4a54461468c2e4f885872319949ee8",
+      "unitType": "article-text-group",
+      "sourceHash": "00ec24f90ad8150393b169f9f4118f5b9d4a54461468c2e4f885872319949ee8",
+      "representative": {
+        "articleId": "3532b966b7e874777b86fc37d3728b7c299665fdb0eba8f5671157dfa3683ae2",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[3]/Chapter[1]/Section[3]/Subsection[5]/Division[2]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 635,
+      "status": "context-needed",
+      "reason": "元本確定期日の上限・既定値・変更例外と方式準用範囲を照合"
+    },
+    {
+      "unitId": "00ecdb73012961f7a630e347bb0828e5e4a82837bb7f88d512b869bc84d12be0",
+      "unitType": "article-text-group",
+      "sourceHash": "00ecdb73012961f7a630e347bb0828e5e4a82837bb7f88d512b869bc84d12be0",
+      "representative": {
+        "articleId": "f160a591a4da43007554ce63c645dc32407ea7f68c99c0d5d4c581a2989817d2",
+        "law": "417AC0000000086",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[9]/Section[2]/Subsection[9]/Article[4]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 106,
+      "status": "context-needed",
+      "reason": "協定案作成時の参加対象二類型と担保権参照"
+    },
+    {
+      "unitId": "00ecedf64af356ef48884e56b88f537a5a5a8241589f5b50b707929692ae5ad3",
+      "unitType": "article-text-group",
+      "sourceHash": "00ecedf64af356ef48884e56b88f537a5a5a8241589f5b50b707929692ae5ad3",
+      "representative": {
+        "articleId": "e429208b97941d4caa5cb85d2894e1d4436eed24e2f2084c808babd2cb551266",
+        "law": "402RJNJ09089000",
+        "revision": "20250401_507RJNJ09089007",
+        "xmlPath": "/Law/LawBody/SupplProvision[9]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 114,
+      "status": "context-needed",
+      "reason": "旧職員から引続く俸給表適用職員のみなしと改正規則の対応確認"
+    },
+    {
+      "unitId": "00edc24a2fe559457ff3cecbfd75a84bce61547a3f4dd50f53c7ecd611fa78d5",
+      "unitType": "article-text-group",
+      "sourceHash": "00edc24a2fe559457ff3cecbfd75a84bce61547a3f4dd50f53c7ecd611fa78d5",
+      "representative": {
+        "articleId": "b6b99e43e1f9e780d3faacbb3d354eb9fe9a0523a4deeae45052ba7f40e87998",
+        "law": "329M50000100037",
+        "revision": "20261001_508M60000100138",
+        "xmlPath": "/Law/LawBody/SupplProvision[76]/Article[41]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 156,
+      "status": "context-needed",
+      "reason": "障害状態の非該当と再該当の届出準用、旧法別表確認"
+    }
+  ],
+  "counts": {
+    "context-needed": 8,
+    "scope-needed": 3,
+    "no-local-candidate": 2
+  },
+  "note": "局所一次処理。範囲保留は局所全文読解・意味確定と異なる。個別文脈と第二読解は別。"
+}
