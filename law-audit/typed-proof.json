@@ -1,0 +1,13 @@
+{
+  "checked": 43848,
+  "occurrences": {
+    "exists": 116734,
+    "absent": 813
+  },
+  "targetLaws": 4491,
+  "batches": 180,
+  "failed": 0,
+  "lean": "4.19.0",
+  "method": "by decide: 64-bit blocks for membership of extracted provision keys; scope/extraction correctness not proved",
+  "repro": "python tools/structure.py all_xml.zip 20261208 output; python tools/resolve.py all_xml.zip 20261208 output; python tools/proofgen.py output proofs; for f in proofs/Batch*.lean; do lean \"$f\" || exit 1; done"
+}
