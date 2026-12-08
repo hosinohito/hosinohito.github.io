@@ -1,0 +1,37 @@
+{
+  "sourceLaw": "325AC0000000226",
+  "sourceRevision": "20261124_508AC0000000002",
+  "sourcePath": [
+    "757",
+    "1",
+    "4"
+  ],
+  "targetLaw": "422AC0000000008",
+  "targetRevision": "20260401_507AC0000000013",
+  "targetPath": [
+    "2",
+    "1",
+    "9"
+  ],
+  "actualDefinition": [
+    "2",
+    "1",
+    "8"
+  ],
+  "targetItemNumbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "originalEnactedSource": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100331004.htm",
+  "originalEnactedTarget": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100331008.htm",
+  "renumberingAct": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200331008.htm",
+  "renumberingProvision": "附則第141条",
+  "renumberingEffective": "2022-04-01",
+  "note": "2010 enacted texts agree on item 9; 2020 law renumbers it to item 8, effective in 2022. The specified source archive retains item 9. Subsequent source revision not downloaded."
+}
