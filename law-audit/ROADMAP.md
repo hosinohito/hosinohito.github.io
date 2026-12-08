@@ -180,3 +180,6 @@
 
 ## 明示個数・表合計・換算表記
 - 8,999法令の種類・算式個数を直接指定する4箇所を照合（全一致）。明示合計行のある表は結合セルの構造を復元し、同一単位・連続する独立数値・小計なしの厳格条件を満たす46列で全一致。16,014表を走査したうちの狭い範囲であり、全表の意味検査ではない。個数3形式・合計46のLean49定理成功。異単位の隣接同値表記は本則・附則・別表の定義した厳密形式で0。12試験成功。`tools/enumerated-counts.py`、`tools/table-totals.py`、`tools/quantity-equivalence.py`、`tools/numerical-claims-proof.py`、`proofs/NumericalClaims.lean`。単位省略、複雑な計算、個別項目の意味と丸めを扱う検査は残る。
+
+## 一項建て条文の引用と実際の訂正回帰
+- e-Gov XMLは一項建ての条にも Paragraph Num=1 を持つため、存在検査だけでは冗長・不適切な第一項引用を検出できない。液化石油ガス法第100条第6号の「第四十一条第一項」が令和6年法律67号の公布日2024-06-26に「第四十一条」へ変更されたことを、直前・直後のe-Gov全文で確認。回帰試験は旧版1件・新版0件。8,999法令の文頭同法参照に適用し35出現・26法令を候補化。読替えや他法令文脈を含む可能性があり、確定誤りには加えない。`tools/single-paragraph-refs.py`、`tools/test-single-paragraph-refs.py`、`single-paragraph-refs.json`。[改正法官報](https://www.meti.go.jp/policy/consumer/seian/shouan/contents/kanpou_jyoubunn.pdf)、[国会質疑](https://kokkai.ndl.go.jp/simple/detail?minId=121304080X00320240315&spkNum=76)、[e-Gov構造解説](https://laws.e-gov.go.jp/docs/law-data-basic/8ebd8bc-law-structure-and-xml/)。
