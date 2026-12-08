@@ -1,0 +1,99 @@
+{
+  "rules": [
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "article": "847",
+      "paragraph": "4",
+      "modality": "duty",
+      "actor": "company",
+      "condition": [
+        "all",
+        [
+          "atom",
+          "no_action_within_60_days"
+        ],
+        [
+          "atom",
+          "request_from_eligible_person"
+        ]
+      ],
+      "action": [
+        "atom",
+        "notify_reasons"
+      ],
+      "anchors": [
+        "六十日以内",
+        "請求を受けたとき",
+        "通知しなければならない"
+      ],
+      "sourceVerified": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "article": "627",
+      "paragraph": "5",
+      "modality": "duty",
+      "actor": "company",
+      "condition": [
+        "atom",
+        "creditor_timely_objection"
+      ],
+      "action": [
+        "any",
+        [
+          "atom",
+          "pay"
+        ],
+        [
+          "atom",
+          "provide_security"
+        ],
+        [
+          "atom",
+          "trust_assets"
+        ]
+      ],
+      "anchors": [
+        "異議を述べたとき",
+        "弁済し",
+        "若しくは",
+        "又は",
+        "信託しなければならない"
+      ],
+      "sourceVerified": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "article": "399_3",
+      "paragraph": "2",
+      "modality": "permission",
+      "actor": "selected_audit_member",
+      "condition": [
+        "atom",
+        "necessary_to_audit"
+      ],
+      "action": [
+        "any",
+        [
+          "atom",
+          "request_report"
+        ],
+        [
+          "atom",
+          "inspect_assets"
+        ]
+      ],
+      "anchors": [
+        "必要があるとき",
+        "報告を求め",
+        "又は",
+        "調査をすることができる"
+      ],
+      "sourceVerified": true
+    }
+  ],
+  "note": "Hand-transcribed partial rules; additional governing law not modeled. Alternative actions are not independent cumulative duties."
+}
