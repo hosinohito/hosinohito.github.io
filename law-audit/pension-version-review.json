@@ -1,0 +1,52 @@
+{
+  "sourceRevision": "20261001_507AC0000000074",
+  "external": "https://dspace.jaist.ac.jp/dspace/bitstream/10119/16096/1/fulltext6.pdf",
+  "reviews": [
+    {
+      "article": "8",
+      "comparison": "different-item3-exclusion",
+      "note": "Current source has expanded exclusion category; book excerpt does not. Heading, introductory qualification and three selectors are comparable."
+    },
+    {
+      "article": "9",
+      "comparison": "different-item4-and-timing-exception",
+      "note": "Current source has additional exclusion and conditional same-day exception."
+    },
+    {
+      "article": "90",
+      "comparison": "different-list-structure",
+      "note": "Current source four numbered conditions, book five. Only abstract person/household gate compared."
+    },
+    {
+      "article": "28",
+      "comparison": "historical-threshold-and-added-paragraph",
+      "note": "Book excerpt has age 70 cap and four paragraphs; current source age 75 with paragraph 5. Do not interpret divergence as extraction error.",
+      "officialAmendment": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200605040.htm",
+      "officialGuidance": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7770&dataType=1&pageNo=1"
+    },
+    {
+      "article": "11/11_2",
+      "comparison": "same-relevant-clause-text"
+    },
+    {
+      "article": "18",
+      "comparison": "same-relevant-clause-text"
+    },
+    {
+      "article": "20",
+      "comparison": "same-relevant-clause-text"
+    },
+    {
+      "article": "26",
+      "comparison": "same-relevant-clause-text"
+    },
+    {
+      "article": "27",
+      "comparison": "same-relevant-clause-text"
+    },
+    {
+      "article": "94",
+      "comparison": "same-relevant-clause-text"
+    }
+  ]
+}
