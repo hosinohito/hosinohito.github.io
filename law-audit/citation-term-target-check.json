@@ -1,0 +1,7 @@
+{
+  "counts": {
+    "verified-target-nodes": 225,
+    "verified-citation-targets": 750
+  },
+  "note": "Every selected term matches the first XML column and the second-column definition source hash within the cited target path. This is source evidence, not an all-context legal interpretation."
+}
