@@ -176,3 +176,20 @@ lean proofs/CivilEffects.lean
 python tools/absent-explicit-review.py output "$ZIP" law-audit.json
 ```
 `absent-reference-review.json` の源条・対象版IDをe-Gov APIから取得する。現在の源条と旧版だけが取得できた源条を区別する。
+
+## 統合改め文・実体移動・削除参照・複合指示語
+
+```sh
+# 参議院法制局原文 https://houseikyoku.sangiin.go.jp/bill/pdf/R03-051.pdf
+pdftotext -layout election-correction.pdf election-correction.txt
+python tools/amendment-unified.py --single-document election-pre2021.json election-fixed.json election-correction.txt '令和三年六月二日法律第五一号' '公職選挙法' output/election-full-amendment.json
+python tools/context-compound-refs.py "$ZIP" "$DAY" output
+python tools/context-compound-proof.py output proof-compound-context
+python tools/check-lean.py proof-compound-context
+python tools/deleted-provisions.py "$ZIP" "$DAY" output
+python tools/deleted-reference-review.py "$ZIP" output law-audit.json
+lean proofs/DeletedReference.lean
+lean proofs/RuleUncertainty.lean
+(cd tools && python test-deleted-provisions.py && python test-deleted-reference-review.py && python test-context-compound.py && python test-amendment-renumber.py && python test-amendment-impact.py && python test-rule-model.py)
+```
+統合改め文の回帰試験は、上記の公職選挙法・JAS法の取得版と公式改め文をテスト実行時の作業ディレクトリに配置して `test-amendment-unified.py` を実行する。版情報は `election-full-amendment.json` と `jas-amendment-compound.json` を参照。投資税制の沿革は `python tools/trace-investment.py` で取得。最終版への取得不能は明記する。
