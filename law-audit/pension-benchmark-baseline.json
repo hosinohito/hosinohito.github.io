@@ -1,0 +1,1155 @@
+{
+  "law": "334AC0000000141",
+  "revision": "20261001_507AC0000000074",
+  "selectedArticles": [
+    "5",
+    "7",
+    "8",
+    "9",
+    "18",
+    "90",
+    "94"
+  ],
+  "records": [
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料納付済期間」とは、第七条第一項第一号に規定する被保険者としての被保険者期間のうち納付された保険料（第九十六条の規定により徴収された保険料を含み、第九十条の二第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料につきその残余の額が納付又は徴収されたものを除く。以下同じ。）に係るもの及び第八十八条の二又は第八十八条の三第一項若しくは第二項の規定により納付することを要しないものとされた保険料に係るもの、第七条第一項第二号に規定する被保険者としての被保険者期間並びに同項第三号に規定する被保険者としての被保険者期間を合算した期間をいう。",
+      "sha256": "a6f0e865a2a03f15c0de6d2737b559d32df864db12aab426513c20bf68de47f2",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 294,
+        "terminalEnd": 297,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料免除期間」とは、保険料全額免除期間、保険料四分の三免除期間、保険料半額免除期間及び保険料四分の一免除期間を合算した期間をいう。",
+      "sha256": "048970d1c70626f96b1e3d038f7960f2d28c27d0fe9b35fcf8234ecd48fb65b8",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 72,
+        "terminalEnd": 75,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料全額免除期間」とは、第七条第一項第一号に規定する被保険者としての被保険者期間であつて第八十九条第一項、第九十条第一項又は第九十条の三第一項の規定により納付することを要しないものとされた保険料に係るもののうち、第九十四条第四項の規定により納付されたものとみなされる保険料に係る被保険者期間を除いたものを合算した期間をいう。",
+      "sha256": "cd57da998e103060525ada4402ba79f33aea3925ecc7ba38909a6da2fe14ee36",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 169,
+        "terminalEnd": 172,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料四分の三免除期間」とは、第七条第一項第一号に規定する被保険者としての被保険者期間であつて第九十条の二第一項の規定によりその四分の三の額につき納付することを要しないものとされた保険料（納付することを要しないものとされた四分の三の額以外の四分の一の額につき納付されたものに限る。）に係るもののうち、第九十四条第四項の規定により納付されたものとみなされる保険料に係る被保険者期間を除いたものを合算した期間をいう。",
+      "sha256": "d8f9dd5dfc91b34d7640b80333a500631462d734a190a9fca8bf564f23db4c2b",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 212,
+        "terminalEnd": 215,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料半額免除期間」とは、第七条第一項第一号に規定する被保険者としての被保険者期間であつて第九十条の二第二項の規定によりその半額につき納付することを要しないものとされた保険料（納付することを要しないものとされた半額以外の半額につき納付されたものに限る。）に係るもののうち、第九十四条第四項の規定により納付されたものとみなされる保険料に係る被保険者期間を除いたものを合算した期間をいう。",
+      "sha256": "2d7eda421c98224660193af72c67ff9582f32efe362de97faaf0d041a26cb726",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 198,
+        "terminalEnd": 201,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「保険料四分の一免除期間」とは、第七条第一項第一号に規定する被保険者としての被保険者期間であつて第九十条の二第三項の規定によりその四分の一の額につき納付することを要しないものとされた保険料（納付することを要しないものとされた四分の一の額以外の四分の三の額につき納付されたものに限る。）に係るもののうち、第九十四条第四項の規定により納付されたものとみなされる保険料に係る被保険者期間を除いたものを合算した期間をいう。",
+      "sha256": "37f2e028e49111f70226a6a8bb7ca2e2a79008986bda97d892e5a40ff85802c1",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 212,
+        "terminalEnd": 215,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "7"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「配偶者」、「夫」及び「妻」には、婚姻の届出をしていないが、事実上婚姻関係と同様の事情にある者を含むものとする。",
+      "sha256": "d22ed90132f83da69977980e27d0164635681e89559cd81f26b417c6c3cd1eec",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "8"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「政府及び実施機関」とは、厚生年金保険の実施者たる政府及び実施機関たる共済組合等をいう。",
+      "sha256": "42ce1869e39b1186da7f7425d72171cdc22d69424275f0a19b9d1fa1873b2d87",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 49,
+        "terminalEnd": 52,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "5",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "9"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "この法律において、「実施機関たる共済組合等」とは、厚生年金保険の実施機関たる国家公務員共済組合連合会、地方公務員共済組合連合会又は日本私立学校振興・共済事業団をいう。",
+      "sha256": "ddc859ef1726f93806acae0c01db07bd857a72cb1e3ff3a433d3ccc66845bf0d",
+      "terminal": {
+        "type": "definition",
+        "terminalStart": 79,
+        "terminalEnd": 82,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "次の各号のいずれかに該当する者は、国民年金の被保険者とする。",
+      "sha256": "21ab6b26ba6db3d93a2689b6806e779396effd051dadbc7fae91bbec7af67aa6",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "日本国内に住所を有する二十歳以上六十歳未満の者であつて次号及び第三号のいずれにも該当しないもの（厚生年金保険法（昭和二十九年法律第百十五号）に基づく老齢を支給事由とする年金たる保険給付その他の老齢又は退職を支給事由とする給付であつて政令で定めるもの（以下「厚生年金保険法に基づく老齢給付等」という。）を受けることができる者その他この法律の適用を除外すべき特別の理由がある者として厚生労働省令で定める者を除く。以下「第一号被保険者」という。）",
+      "sha256": "58a4abe5a301db5efb2b0ff26c151e5e2543d37a7f7f6ad00bde965cd8116cb2",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "厚生年金保険の被保険者（以下「第二号被保険者」という。）",
+      "sha256": "456fa5a0490ab74db9acad59ce138967237d1eebda7059e32d83b959b03327d1",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第二号被保険者の配偶者（日本国内に住所を有する者又は外国において留学をする学生その他の日本国内に住所を有しないが渡航目的その他の事情を考慮して日本国内に生活の基礎があると認められる者として厚生労働省令で定める者に限る。）であつて主として第二号被保険者の収入により生計を維持するもの（第二号被保険者である者その他この法律の適用を除外すべき特別の理由がある者として厚生労働省令で定める者を除く。以下「被扶養配偶者」という。）のうち二十歳以上六十歳未満のもの（以下「第三号被保険者」という。）",
+      "sha256": "98d1c3784c37ec9e60b4c0731cc2b667f35be85e9984d7406f8c458a87cddd9a",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前項第三号の規定の適用上、主として第二号被保険者の収入により生計を維持することの認定に関し必要な事項は、政令で定める。",
+      "sha256": "9112442989b90ea67ed698673f202c4f5c4cd424e2bec52897be1e8940435501",
+      "terminal": null,
+      "outerFallback": "delegation",
+      "rankedConditions": null
+    },
+    {
+      "article": "7",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前項の認定については、行政手続法（平成五年法律第八十八号）第三章（第十二条及び第十四条を除く。）の規定は、適用しない。",
+      "sha256": "7b7ded8ebc59f659733d7140091bc0bac995fe9b4adcbab5af6496ef1a8e92da",
+      "terminal": {
+        "type": "exemption",
+        "terminalStart": 53,
+        "terminalEnd": 58,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          0,
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前条の規定による被保険者は、同条第一項第二号及び第三号のいずれにも該当しない者については第一号から第三号までのいずれかに該当するに至つた日に、二十歳未満の者又は六十歳以上の者については第四号に該当するに至つた日に、その他の者については同号又は第五号のいずれかに該当するに至つた日に、それぞれ被保険者の資格を取得する。",
+      "sha256": "c5f96198d3c2f9bb788864eb487d87c87f5452d364e165d3c99b6f368ddb880b",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "二十歳に達したとき。",
+      "sha256": "14ab01753852c8c3ae3cfce04c4a6365b45b17d245ac3714a17e2f5f20250445",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "日本国内に住所を有するに至つたとき。",
+      "sha256": "b050f5c2c31ed193370f87b68e8a9f3f3484a11660f3da3255c3ef24343790a2",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "厚生年金保険法に基づく老齢給付等を受けることができる者その他この法律の適用を除外すべき特別の理由がある者として厚生労働省令で定める者でなくなつたとき。",
+      "sha256": "3817b5ef75d817758fde934c50c7d9e26cdddb3ab08aefbcb09ad8d60fcf7c45",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "厚生年金保険の被保険者の資格を取得したとき。",
+      "sha256": "fd6abe22e70edbc85655990fda3122ea155f42b1671a01f3274a67d3688a86fc",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "8",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被扶養配偶者となつたとき。",
+      "sha256": "995c4b9775f6d2e538210d46fb4c548e24fcb13b924e2406154e8ffce0527fce",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第七条の規定による被保険者は、次の各号のいずれかに該当するに至つた日の翌日（第二号に該当するに至つた日に更に第七条第一項第二号若しくは第三号に該当するに至つたとき又は第三号から第五号までのいずれかに該当するに至つたとき（第四号については、厚生年金保険法に基づく老齢給付等を受けることができる者となつたときに限る。）は、その日）に、被保険者の資格を喪失する。",
+      "sha256": "df5667ea77756e5ba54860ee6601ee0295d62c87bae4c872a87816f910034802",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "死亡したとき。",
+      "sha256": "9a67d18cad9c65910abc2687e484b34bef45c55944ddedc3410cac86dcf7a9b2",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "日本国内に住所を有しなくなつたとき（第七条第一項第二号又は第三号に該当するときを除く。）。",
+      "sha256": "f51f34c3d3bba0086c9b67d0fe385f6129b132519030c5b4e2367e2038051447",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "六十歳に達したとき（第七条第一項第二号に該当するときを除く。）。",
+      "sha256": "1be6c800081ba77441717e07556a72a99d765b8412c8e0be5c373ce4d49d02b1",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "厚生年金保険法に基づく老齢給付等を受けることができる者その他この法律の適用を除外すべき特別の理由がある者として厚生労働省令で定める者となつたとき（第七条第一項第二号又は第三号に該当するときを除く。）。",
+      "sha256": "f07a651f49ce991d3b4d48c05eee99f879778b06525f121fcf845894be00ebe8",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "厚生年金保険の被保険者の資格を喪失したとき（第七条第一項各号のいずれかに該当するときを除く。）。",
+      "sha256": "1e701cd53e9d1ff21d0860c6ca8edaa1a2f0eea2b960a08d49e929d79d011a5d",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "9",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "6"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被扶養配偶者でなくなつたとき（第七条第一項第一号又は第二号に該当するときを除く。）。",
+      "sha256": "53c6048504919aee9558176f70142058b3fe8482a679daad4f23a95b209a5ee9",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "18",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "年金給付の支給は、これを支給すべき事由が生じた日の属する月の翌月から始め、権利が消滅した日の属する月で終るものとする。",
+      "sha256": "3d9ce8ee52395c3a9028e8b68a958e5daa50aeab6fc766a8871aae9524a51977",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "18",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "年金給付は、その支給を停止すべき事由が生じたときは、その事由が生じた日の属する月の翌月からその事由が消滅した日の属する月までの分の支給を停止する。",
+      "sha256": "606832ca332896ea6289a6620855f9bd346a3396caff7b47cb84da863a9cc690",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "18",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、これらの日が同じ月に属する場合は、支給を停止しない。",
+      "sha256": "f39d29d0394566edf5aa44cefa859ded95175175f910c229d7fc4c5d3cbee639",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "18",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "年金給付は、毎年二月、四月、六月、八月、十月及び十二月の六期に、それぞれの前月までの分を支払う。",
+      "sha256": "02716b556a67d942a7b3e7a666cfb5ed8aa158ab8b409cc3cbbc7c43844da2af",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "18",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、前支払期月に支払うべきであつた年金又は権利が消滅した場合若しくは年金の支給を停止した場合におけるその期の年金は、その支払期月でない月であつても、支払うものとする。",
+      "sha256": "ad7d46ee44d13448728fd0df71efd12062f83b8af3257dadd4ab53127a97224d",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "次の各号のいずれかに該当する被保険者等から申請があつたときは、厚生労働大臣は、その指定する期間（次条第一項から第三項までの規定の適用を受ける期間又は学校教育法（昭和二十二年法律第二十六号）第五十条に規定する高等学校の生徒、同法第八十三条に規定する大学の学生その他の生徒若しくは学生であつて政令で定めるもの（以下「学生等」という。）である期間若しくは学生等であつた期間を除く。）に係る保険料につき、既に納付されたものを除き、これを納付することを要しないものとし、申請のあつた日以後、当該保険料に係る期間を第五条第三項に規定する保険料全額免除期間（第九十四条第一項の規定により追納が行われた場合にあつては、当該追納に係る期間を除く。）に算入することができる。",
+      "sha256": "779043626626085681605ab993a37aa427562b45950bd86108b6b75e9186d4ad",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 320,
+        "terminalEnd": 326,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0,
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、世帯主又は配偶者のいずれかが次の各号のいずれにも該当しないときは、この限りでない。",
+      "sha256": "aaa4ad7c78bd2fc7b49aec9e7c15b8b475a3f4232b438aef7e345f8abb099ebd",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "当該保険料を納付することを要しないものとすべき月の属する年の前年の所得（一月から厚生労働省令で定める月までの月分の保険料については、前々年の所得とする。以下この章において同じ。）が、その者の扶養親族等の有無及び数に応じて、政令で定める額以下であるとき。",
+      "sha256": "75a19170f1d4eafceaa309bbbf8d7899c86ada28a5805cfbea1bbb801f9ba0cb",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被保険者又は被保険者の属する世帯の他の世帯員が生活保護法による生活扶助以外の扶助その他の援助であつて厚生労働省令で定めるものを受けるとき。",
+      "sha256": "e62cfc431c779ad4c5351a242fa3df7a0c99dfadb8a17a89e030e5e034cf3860",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "地方税法（昭和二十五年法律第二百二十六号）に定める障害者、寡婦その他の同法の規定による市町村民税が課されない者として政令で定める者であつて、当該保険料を納付することを要しないものとすべき月の属する年の前年の所得が政令で定める額以下であるとき。",
+      "sha256": "ad2784d49a0a06904df09bf8ea817a5a5a908004c8cef4ea58427d65dad554ad",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料を納付することが著しく困難である場合として天災その他の厚生労働省令で定める事由があるとき。",
+      "sha256": "4bf9b66b0907f8969e82062354361b9d83ed627e3b928b92c1f1776c58054dc4",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前項の規定による処分があつたときは、年金給付の支給要件及び額に関する規定の適用については、その処分は、当該申請のあつた日にされたものとみなす。",
+      "sha256": "276dad5623f7bfc3684a6b710d8c06e5eafd1afc4dcb332f3be681b0e5741bec",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 66,
+        "terminalEnd": 70,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0,
+          1,
+          2
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の規定による処分を受けた被保険者から当該処分の取消しの申請があつたときは、厚生労働大臣は、当該申請があつた日の属する月の前月以後の各月の保険料について、当該処分を取り消すことができる。",
+      "sha256": "fda030317923f8978736e96c4a586c7aeefdb59a6aa252ecf3a98109ac79cda6",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 88,
+        "terminalEnd": 94,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0,
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "90",
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項第一号及び第三号に規定する所得の範囲及びその額の計算方法は、政令で定める。",
+      "sha256": "0131f17711e8f58bf2333653aaba85bbeb6f9f05f2f4b339e6523910ab1e0b61",
+      "terminal": null,
+      "outerFallback": "delegation",
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被保険者又は被保険者であつた者（老齢基礎年金の受給権者を除く。）は、厚生労働大臣の承認を受け、第八十九条第一項、第九十条第一項又は第九十条の三第一項の規定により納付することを要しないものとされた保険料及び第九十条の二第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料（承認の日の属する月前十年以内の期間に係るものに限る。）の全部又は一部につき追納をすることができる。",
+      "sha256": "51d6c20367a0f9feaaecdc5000721d12769cff85774aa9eb152ddd18fc875ac0",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 196,
+        "terminalEnd": 202,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": []
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、同条第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料については、その残余の額につき納付されたときに限る。",
+      "sha256": "fa9a83365c2036e88561a9e81ade349100752001d90eb22b9c6f1d83abfd369e",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前項の場合において、その一部につき追納をするときは、追納は、第九十条の三第一項の規定により納付することを要しないものとされた保険料につき行い、次いで第八十九条第一項若しくは第九十条第一項の規定により納付することを要しないものとされた保険料又は第九十条の二第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料につき行うものとし、これらの保険料のうちにあつては、先に経過した月の分から順次に行うものとする。",
+      "sha256": "de351de7d31be8c12a4a47a0bfc6c7f036d0e8543025ffd3d0757a28826937c2",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、第九十条の三第一項の規定により納付することを要しないものとされた保険料より前に納付義務が生じ、第八十九条第一項若しくは第九十条第一項の規定により納付することを要しないものとされた保険料又は第九十条の二第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料があるときは、当該保険料について、先に経過した月の分の保険料から追納をすることができるものとする。",
+      "sha256": "b8ea045adabfec70150c4ab6cba58bccc34fcb032c7bc6c8c1dc11f77ca59855",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の場合において追納すべき額は、当該追納に係る期間の各月の保険料の額に政令で定める額を加算した額とする。",
+      "sha256": "9899dcd1e4d9dabf3cf89dc2e81af9183f0960e5712edf5700c02ca88a6bc81a",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の規定により追納が行われたときは、追納が行われた日に、追納に係る月の保険料が納付されたものとみなす。",
+      "sha256": "33a52af2df896fa553556ce75c40a141309b6805bc2887677cef7cacb146a35b",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 48,
+        "terminalEnd": 52,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "94",
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前各項に定めるもののほか、保険料の追納手続その他保険料の追納について必要な事項は、政令で定める。",
+      "sha256": "067d515f16cf488f2570857056c2e1f5f46ff2d9aaab9044ab7b1552f2c1e8bb",
+      "terminal": null,
+      "outerFallback": "delegation",
+      "rankedConditions": null
+    }
+  ],
+  "note": "Frozen before consulting detailed external model; surface classifications, not semantic formulas."
+}
