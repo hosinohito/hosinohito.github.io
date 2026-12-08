@@ -1,11 +1,11 @@
 {
   "counts": {
-    "batch-source-identity-exact": 407,
+    "batch-source-identity-exact": 447,
     "pilot-source-identity-and-length": 100,
     "partial-chunks-linked": 15,
     "partial-chunk-characters": 124739,
     "partial-context-review-linked": 9,
-    "separate-context-reviews-linked": 4
+    "separate-context-reviews-linked": 5
   },
   "note": "Identity and coverage verification; not a semantic adjudication or independent re-reading."
 }
