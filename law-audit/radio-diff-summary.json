@@ -1,0 +1,147 @@
+{
+  "beforeRevision": "325M50080000018_20260724_508M60000008091",
+  "afterRevision": "325M50080000018_20260730_508M60000008095",
+  "counts": {
+    "beforePaths": 5441,
+    "afterPaths": 5494,
+    "added": 53,
+    "removed": 0,
+    "modified": 17,
+    "newDuplicate": 6,
+    "movedSameTextCandidate": 0
+  },
+  "inbound": {
+    "counts": {},
+    "samples": {},
+    "scope": "Reference hypotheses extracted from a later corpus; not a historical inbound-reference reconstruction."
+  },
+  "newDuplicatePaths": [
+    {
+      "scope": [
+        "AppdxTable",
+        "別表第一号",
+        1
+      ],
+      "path": [
+        [
+          "TableStruct",
+          "1"
+        ],
+        [
+          "Remarks",
+          "1"
+        ],
+        [
+          "Item",
+          "31"
+        ],
+        [
+          "Subitem1",
+          "5"
+        ]
+      ],
+      "beforeCount": 1,
+      "afterCount": 2
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        "別表第一号",
+        1
+      ],
+      "path": [
+        [
+          "TableStruct",
+          "1"
+        ],
+        [
+          "Remarks",
+          "1"
+        ],
+        [
+          "Item",
+          "6"
+        ]
+      ],
+      "beforeCount": 1,
+      "afterCount": 2
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        "別表第二号",
+        1
+      ],
+      "path": [
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "beforeCount": 1,
+      "afterCount": 2
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        "別表第二号",
+        1
+      ],
+      "path": [
+        [
+          "Item",
+          "30"
+        ],
+        [
+          "Subitem1",
+          "1"
+        ]
+      ],
+      "beforeCount": 1,
+      "afterCount": 5
+    },
+    {
+      "scope": [
+        "MainProvision",
+        "",
+        1
+      ],
+      "path": [
+        [
+          "Article",
+          "24"
+        ],
+        [
+          "Paragraph",
+          "36"
+        ]
+      ],
+      "beforeCount": 1,
+      "afterCount": 2
+    },
+    {
+      "scope": [
+        "SupplProvision",
+        "令和八年七月三〇日総務省令第九五号",
+        1
+      ],
+      "path": [
+        [
+          "Article",
+          "4"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "beforeCount": 0,
+      "afterCount": 9
+    }
+  ],
+  "scope": "Num属性とスコープの機械的な差分。表示番号の重複は別検査。"
+}
