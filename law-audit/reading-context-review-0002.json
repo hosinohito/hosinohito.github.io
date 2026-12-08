@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "batch": 4,
+      "rowIndex": 11,
+      "unitId": "001816d78127958394cf867ffbb28645c4f29d398d23de057b98be7b3f11d0c2",
+      "sourceHash": "001816d78127958394cf867ffbb28645c4f29d398d23de057b98be7b3f11d0c2",
+      "representative": {
+        "articleId": "16531eb28e681e3962b2e4fd85c1ef91c679ef1d834bb2a5dca2cef0d707aaf7",
+        "law": "336M50000100001",
+        "revision": "20261116_508M60000100156",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[82]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "status": "confirmed-current-xml",
+      "reason": "固定XMLの第68条の7第3項で引用番号の「条」が脱落。対象法第14条の7の2第8項が存在し、機構に確認を委任する規定。厚労省法令DBにも同文。令和3年厚労省令第15号の厚労省公布資料42-43頁では第十四条の七の二第二項の表記であり、現行誤表記の発生経路は未確定。官報正本未照合。",
+      "sources": [
+        "https://www.mhlw.go.jp/web/t_doc?dataId=81006000&dataType=0&pageNo=3",
+        "https://www.mhlw.go.jp/content/11120000/000731159.pdf#page=43",
+        "https://laws.e-gov.go.jp/law/335AC0000000145/20260521_505AC0000000063"
+      ]
+    },
+    {
+      "batch": 4,
+      "rowIndex": 33,
+      "unitId": "001c8f6c0f3f2c4780d9bff9ae2fd5bfe02e25abf852633bc073f238193ff536",
+      "sourceHash": "001c8f6c0f3f2c4780d9bff9ae2fd5bfe02e25abf852633bc073f238193ff536",
+      "representative": {
+        "articleId": "69eb9b8780deb7da0c76bb7f1e89e1a9db5bafd3610290591557deb780681788",
+        "law": "326M50000800071",
+        "revision": "20250708_507M60000800082",
+        "xmlPath": "/Law/LawBody/SupplProvision[47]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "status": "explained-table-structure",
+      "reason": "原XMLの二列表は右欄の上下罫線noneとrowspanで複数の旧資格を対応新資格へ関連付けている。平文化した空セルはこの構造によるものであり、欠落の証拠ではない。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/326M50000800071/20250708_507M60000800082"
+      ]
+    }
+  ],
+  "note": "局所一次読解とは別の原文・構造照合。"
+}
