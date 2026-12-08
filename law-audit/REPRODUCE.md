@@ -242,7 +242,7 @@ lean NumericalClaims.lean
 
 ## 統合台帳と段階実行（2026-12-09）
 
-固定入力を保存し、生成先は入力・サイト公開ディレクトリとは別の空ディレクトリにする。一括入口は次の2本。途中で停止した場合は統合段階の `--resume` で成功済み同一コマンドを再利用し、失敗した工程から再実行する。入力を変更した場合は新しい出力先を使う。
+固定入力を保存し、生成先は入力・サイト公開ディレクトリとは別の空ディレクトリにする。段階別入口は次の2本。途中で停止した場合は基礎・統合段階の `--resume` で成功済み同一コマンドを再利用し、失敗した工程から再実行する。入力を変更した場合は新しい出力先を使う。
 
 ```sh
 # law-audit をカレントにする
@@ -250,7 +250,7 @@ python tools/reproduce-baseline.py "$ZIP" "$REFS" "$PWD" /absolute/path/generate
 python tools/reproduce-integrated.py "$ZIP" /absolute/path/generated-baseline "$PWD" /absolute/path/fixtures /absolute/path/generated-integrated --lean /absolute/path/lean
 ```
 
-- `records`（上例の公開ディレクトリ）には pension-typed-ir.json、reading-pilot-manifest.json、reading-pilot-result.json、reading-batch-NNNN.json と reading-batch-review-NNNN.json、reading-context-review-NNNN.json が必要。局所読解と文脈確認は手動記録として入力する。未実施部分を生成処理で読解済みにしない。
+- `records`（上例では公開ディレクトリを指すが、読解記録再構成後の別作業ディレクトリが必要）には pension-typed-ir.json、reading-pilot-manifest.json、reading-pilot-result.json、reading-batch-NNNN.json と reading-batch-review-NNNN.json、reading-context-review-NNNN.json が必要。局所読解と文脈確認は手動記録として入力する。公開バッチは原文を含まないため、固定XMLから `restore-reading-batches.py` で再生成する。未実施部分を生成処理で読解済みにしない。
 - `fixtures` には historical-regressions.json に示す公職選挙法の before/introduced/preCorrection/corrected 版を上記の4ファイル名へ取得し、公式訂正原文 election-correction.txt と公開の election-correction-commands.json、finance-stage-expanded-manifest.json を配置。後者は改正命令の手動構造化記録で、同名の実行結果と区別する。
 - `--stages citations proofs types mechanical amendment reading` から必要な工程だけ選択可能。選択外の依存は baseline ディレクトリ内に既に生成されているものを使用する。（全段階を初めから実行する場合は指定不要。）
 - `--plan-only` はコマンドを表示するだけで検査を実行しない。実行結果は baseline-execution.json / execution.json、エラー及び各Lean実行結果は対応するログ。終了コードが0でも、集計・個別証拠との一致は別途比較する。
@@ -262,7 +262,11 @@ python tools/reproduce-integrated.py "$ZIP" /absolute/path/generated-baseline "$
 条文くん同一スナップショットの委任データ `delegations.jsonl.gz`（SHA-256 `751263756ea72ab80e349d097dcb75746f2e009e256d362ce92f547802366bc2`、[加工データセット](https://huggingface.co/datasets/souzou-office/joubun-kun-law-data) CC BY 4.0）も入力する。
 
 ```sh
-python tools/reproduce-all.py "$ZIP" "$REFS" /absolute/path/delegations.jsonl.gz "$PWD" /absolute/path/fixtures /absolute/path/generated-all --lean /absolute/path/lean
+RECORDS=/absolute/path/reading-records
+mkdir -p "$RECORDS"
+cp pension-typed-ir.json reading-pilot-*.json reading-batch-review-*.json reading-context-review-*.json reading-batch-*-chunk-*.json reading-batch-*-context-review.json "$RECORDS"/
+python tools/restore-reading-batches.py "$ZIP" "$PWD" "$RECORDS"
+python tools/reproduce-all.py "$ZIP" "$REFS" /absolute/path/delegations.jsonl.gz "$RECORDS" /absolute/path/fixtures /absolute/path/generated-all --lean /absolute/path/lean
 ```
 
-基礎生成、統合台帳・改正例・実読記録の検証、残りの機械検査、参照形式別証明・変異試験の4段階を実行する。各段階の実行記録は別フォルダに保持。現在はC6の実行検証中で、全段階成功済みとは扱わない。12万字を超える条では文単位の連続区間を用いる。画像数式はXML単体から復元できず、範囲保留を記録する。
+基礎生成、統合台帳・改正例・実読記録の検証、残りの機械検査、参照形式別証明・変異試験の4段階を実行する。各段階の実行記録は別フォルダに保持。中断時は同じ引数で `--resume` を付ける。変更した入力を混在させない。公開用バッチのメタデータから元XMLの照合により20バッチ711源群の原文を再構成し、既存作業用JSONとの完全一致を確認した。現在はC6の最終証明群の実行検証中。12万字を超える条では文単位の連続区間を用いる。画像数式はXML単体から復元できず、範囲保留を記録する。
