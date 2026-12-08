@@ -158,3 +158,14 @@ python tools/condition-lists.py "$ZIP" "$DAY" output
 python tools/condition-list-proofgen.py output proof-conditions
 python tools/check-lean.py proof-conditions
 ```
+
+## 明示罰則参照と効果モデル
+
+```sh
+python tools/penalty-links.py output
+python tools/penalty-list-links.py "$ZIP" "$DAY" output
+python tools/penalty-proofpack.py output
+python tools/relative-proofgen.py output proof-penalty penalty-targets.jsonl.gz
+python tools/check-lean.py proof-penalty
+lean proofs/CivilEffects.lean
+```
