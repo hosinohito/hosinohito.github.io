@@ -1,0 +1,646 @@
+{
+  "results": [
+    {
+      "law": "423AC0000000051",
+      "revision": "20260624_508AC0000000046",
+      "title": "非訟事件手続法",
+      "article": "12",
+      "source": "https://laws.e-gov.go.jp/law/423AC0000000051/20260624_508AC0000000046",
+      "cases": 16,
+      "predicateScope": {
+        "fairness_ground": "fairness ground specific to procedure",
+        "qualifying_statement": "prior statement as specified in paragraph 2",
+        "known_at_statement": "knowledge when statement was made",
+        "later_ground": "ground arose after statement"
+      },
+      "outcomes": [
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        }
+      ]
+    },
+    {
+      "law": "423AC0000000052",
+      "revision": "20260624_508AC0000000045",
+      "title": "家事事件手続法",
+      "article": "11",
+      "source": "https://laws.e-gov.go.jp/law/423AC0000000052/20260624_508AC0000000045",
+      "cases": 16,
+      "predicateScope": {
+        "fairness_ground": "fairness ground specific to procedure",
+        "qualifying_statement": "prior statement as specified in paragraph 2",
+        "known_at_statement": "knowledge when statement was made",
+        "later_ground": "ground arose after statement"
+      },
+      "outcomes": [
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        }
+      ]
+    },
+    {
+      "law": "425AC0000000048",
+      "revision": "20260624_508AC0000000046",
+      "title": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律",
+      "article": "39",
+      "source": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046",
+      "cases": 16,
+      "predicateScope": {
+        "fairness_ground": "fairness ground specific to procedure",
+        "qualifying_statement": "prior statement as specified in paragraph 2",
+        "known_at_statement": "knowledge when statement was made",
+        "later_ground": "ground arose after statement"
+      },
+      "outcomes": [
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        }
+      ]
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "title": "民事訴訟法",
+      "article": "24",
+      "source": "https://laws.e-gov.go.jp/law/408AC0000000109/20260624_508AC0000000046",
+      "cases": 16,
+      "predicateScope": {
+        "fairness_ground": "fairness ground specific to procedure",
+        "qualifying_statement": "prior statement as specified in paragraph 2",
+        "known_at_statement": "knowledge when statement was made",
+        "later_ground": "ground arose after statement"
+      },
+      "outcomes": [
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": false,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "no-ground"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": false,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": false
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": false,
+            "later_ground": true
+          },
+          "effect": "available"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": false
+          },
+          "effect": "barred"
+        },
+        {
+          "facts": {
+            "fairness_ground": true,
+            "qualifying_statement": true,
+            "known_at_statement": true,
+            "later_ground": true
+          },
+          "effect": "available"
+        }
+      ]
+    }
+  ],
+  "worlds": 64,
+  "note": "Two independently structured manual models, same human/agent reading; no independent legal reviewer. Unrelated grounds and procedural conditions excluded."
+}
