@@ -12,4 +12,7 @@ class Test(unittest.TestCase):
   self.assertNotEqual(a[0],b[0])
  def test_quoted(self): self.assertIsNone(f.signature('「申請手数料は千円とする。」とするものとする。'))
  def test_multiple(self): self.assertIsNone(f.signature('申請に必要な手数料は千円又は二千円とする。'))
+ def test_not_duration(self):
+  self.assertIsNone(f.signature('図面に使用する縮尺は、原則として二千分の一とすること。'))
+  self.assertIsNone(f.signature('物品のエネルギー消費効率が令和四年度基準以上であること。'))
 if __name__=='__main__':unittest.main()
