@@ -1,0 +1,4506 @@
+{
+  "counts": {
+    "pairs": 6659,
+    "different-definition-groups": 114,
+    "same-structural-scope": 69,
+    "different-structural-scope": 45
+  },
+  "civilExamples": [],
+  "candidateMetadata": [
+    {
+      "law": "325AC0000000073",
+      "title": "相続税法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "1_3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "1_4"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "72"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "13"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "292"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "13"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "73"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "341"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "74"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "464"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "24"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "6_2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "25"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "29"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "12"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "13"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_4_2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5_4"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "37_14"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "37_14_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_4"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_9_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_4"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_4"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_9_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_9_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_9_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "41_4_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "67_12"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "41_4_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "67_12"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "41_5"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_5_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "41_12_2"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "41_13_3"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "42"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_2"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "42_4"
+          ],
+          [
+            "Paragraph",
+            "19"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "42_12_5"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "59_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "66_5_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "62_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "63"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_2_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_2_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_6_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_6_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_6_10"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_4"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_6_8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_6_10"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_6_8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_6_10"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_6_8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_6_10"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_4"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332AC0000000026",
+      "title": "租税特別措置法",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "70_7_5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "70_7_6"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "25_19"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "39_14"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "25_19"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "25_23"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "39_14"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "39_19"
+          ],
+          [
+            "Paragraph",
+            "12"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "25_20"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "39_15"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "25_25"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "39_20_2"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "27_12_6"
+          ],
+          [
+            "Paragraph",
+            "12"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "27_12_7"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "27_13"
+          ],
+          [
+            "Paragraph",
+            "13"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_4_3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40_4_4"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "40_4_3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40_4_4"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332M50000040015",
+      "title": "租税特別措置法施行規則",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "3_16_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "19_14"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332M50000040015",
+      "title": "租税特別措置法施行規則",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "3_16_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "19_14"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "332M50000800030",
+      "title": "危険物船舶運送及び貯蔵規則",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "143"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "258"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340AC0000000101",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340AC0000000101",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340AC0000000101",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340AC0000000101",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340AC0000000101",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000096",
+      "title": "所得税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "61"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "83_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000096",
+      "title": "所得税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "61"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "83_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000096",
+      "title": "所得税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "61"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "83_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000096",
+      "title": "所得税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "61"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "13"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "83_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "23"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "48"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "48_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "48"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "48_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "48"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "48_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_41"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_44"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_65"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_41"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_44"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_65"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_62"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_71"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_62"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_71"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_62"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_71"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_66"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_74"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000097",
+      "title": "法人税法施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "155_66"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "155_74"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000317",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "340CO0000000317",
+      "title": "昭和四十年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律施行令",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "9"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "342AC0000000104",
+      "title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "9"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "10"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "344AC0000000046",
+      "title": "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "10_9"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "344AC0000000046",
+      "title": "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "10_5"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "10_9"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "407AC0000000011",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "407AC0000000011",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "407AC0000000011",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "9"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "407AC0000000011",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "13"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "419M60000002052",
+      "title": "金融商品取引業等に関する内閣府令",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "1"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "295"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000029",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000029",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000029",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000029",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": true,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000029",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000117",
+      "title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000117",
+      "title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000117",
+      "title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ]
+      ]
+    },
+    {
+      "law": "423AC0000000117",
+      "title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+      "sameStructuralScope": false,
+      "positions": [
+        [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "17"
+          ]
+        ],
+        [
+          [
+            "Article",
+            "40"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "19"
+          ]
+        ]
+      ]
+    }
+  ],
+  "note": "Candidates only; chapter location is not the scope of a definition."
+}
