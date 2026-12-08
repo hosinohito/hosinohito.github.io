@@ -1,0 +1,27 @@
+{
+  "batchFile": "reading-batch-0008.json",
+  "rows": [
+    {
+      "unitId": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+      "unitType": "article-text-group",
+      "sourceHash": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+      "representative": {
+        "articleId": "2053553200c3c644c4ab5dccea179f143c693cb47cdcb5ea802235c2c97fd688",
+        "law": "337M50000008017",
+        "revision": "20260724_508M60000008092",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 124739,
+      "status": "candidate",
+      "reason": "第9条の可視本文124,739字・2,608源文を全15区間に分けて局所一次読解。現行XML確認6群（引用法令名、算定項目の参照、助詞、通知番号、年字、未定義符号）と未解決候補を個別記録。固定XMLの71図形に含まれる数式は画像未収録のため範囲保留。全条文の法的意味・外部適用は確定していない。"
+    }
+  ],
+  "counts": {
+    "candidate": 1
+  },
+  "note": "一次局所テキスト読解。図形・外部資料・第二読解は別。"
+}
