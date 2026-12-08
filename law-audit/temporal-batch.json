@@ -1,0 +1,1380 @@
+{
+  "asOf": "2026-12-08",
+  "cases": [
+    {
+      "name": "道路法",
+      "sourceLaw": "502M60000800091",
+      "targetLaw": "327AC1000000180",
+      "sourcePath": [
+        [
+          "Article",
+          "12"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "targetPath": [
+        [
+          "Article",
+          "47_8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "literal": "第四十七条の八",
+      "counts": {
+        "unknown/present": 1,
+        "unknown/missing-xml": 5,
+        "cites/present": 3,
+        "cites/missing-xml": 7,
+        "cites/absent": 3
+      },
+      "dates": [
+        {
+          "date": "2017-04-01",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "present",
+          "targetRevision": [
+            "327AC1000000180_20170401_427AC0000000047"
+          ]
+        },
+        {
+          "date": "2017-06-02",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20170602_429AC0000000045"
+          ]
+        },
+        {
+          "date": "2018-09-30",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20180930_430AC0000000006"
+          ]
+        },
+        {
+          "date": "2020-04-01",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20200401_429AC0000000045"
+          ]
+        },
+        {
+          "date": "2020-05-27",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20200527_502AC0000000031"
+          ]
+        },
+        {
+          "date": "2020-06-12",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20200612_502AC0000000049"
+          ]
+        },
+        {
+          "date": "2020-11-25",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201125_000000000000000"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "327AC1000000180_20201125_502AC0000000031"
+          ]
+        },
+        {
+          "date": "2020-12-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "327AC1000000180_20201125_502AC0000000031"
+          ]
+        },
+        {
+          "date": "2021-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20210401_503AC0000000009"
+          ]
+        },
+        {
+          "date": "2021-06-20",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20210620_503AC0000000009"
+          ]
+        },
+        {
+          "date": "2021-09-25",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "327AC1000000180_20210925_503AC0000000009"
+          ]
+        },
+        {
+          "date": "2022-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20220401_502AC0000000049",
+            "327AC1000000180_20220401_502AC0000000031"
+          ]
+        },
+        {
+          "date": "2022-06-17",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20220617_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2024-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20240401_505AC0000000034"
+          ]
+        },
+        {
+          "date": "2025-04-16",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20250416_507AC0000000022"
+          ]
+        },
+        {
+          "date": "2025-06-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "327AC1000000180_20250601_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2025-10-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20201201_000000000000000"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "327AC1000000180_20251001_507AC0000000022"
+          ]
+        },
+        {
+          "date": "2026-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20260401_508M60000800038"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "327AC1000000180_20251001_507AC0000000022"
+          ]
+        },
+        {
+          "date": "2026-07-23",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "502M60000800091_20260401_508M60000800038"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "327AC1000000180_20260723_508AC0000000065"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "雇用保険法",
+      "sourceLaw": "341M50002000023",
+      "targetLaw": "349AC0000000116",
+      "sourcePath": [
+        [
+          "Article",
+          "6_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "targetPath": [
+        [
+          "Article",
+          "23"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "literal": "雇用保険法第二十三条第三項",
+      "counts": {
+        "cites/missing-xml": 2,
+        "missing-xml/missing-xml": 51,
+        "missing-xml/absent": 2,
+        "cites/absent": 1
+      },
+      "dates": [
+        {
+          "date": "2017-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "341M50002000023_20170401_429M60000100042"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20170401_429AC0000000014",
+            "349AC0000000116_20170401_428AC0000000063"
+          ]
+        },
+        {
+          "date": "2017-06-02",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "341M50002000023_20170401_429M60000100042"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20170602_429AC0000000045"
+          ]
+        },
+        {
+          "date": "2017-08-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20170801_429M60000100087",
+            "341M50002000023_20170801_429M60000100054"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20170801_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2017-10-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20170801_429M60000100087",
+            "341M50002000023_20170801_429M60000100054"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20171001_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-01-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180101_429M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180101_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-02-02",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180202_430M60000100011"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180101_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180401_430M60000100052",
+            "341M50002000023_20180401_429M60000100093"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180101_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-06-14",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180614_430M60000100073"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180101_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-07-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180701_430M60000100063"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180101_429AC0000000014"
+          ]
+        },
+        {
+          "date": "2018-07-06",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180706_430M60000100083"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180706_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2018-07-09",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20180709_430M60000100084"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20180706_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2019-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20190401_431M60000100063",
+            "341M50002000023_20190401_431M60000100057",
+            "341M50002000023_20190401_431M60000100051"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2019-05-07",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20190507_501M60000100001"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2019-07-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20190701_501M60000100020"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2019-07-31",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20190731_501M60000100029"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-02-03",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200203_502M60000100013"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-02-14",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200214_502M60000100018"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-03-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200301_501M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20190401_430AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-03-31",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200301_501M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200331_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2020-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200401_502M60000100065"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200401_502AC0000000014",
+            "349AC0000000116_20200401_429AC0000000045",
+            "349AC0000000116_20200401_428AC0000000017"
+          ]
+        },
+        {
+          "date": "2020-06-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200601_501M60000100086"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200401_502AC0000000014",
+            "349AC0000000116_20200401_429AC0000000045",
+            "349AC0000000116_20200401_428AC0000000017"
+          ]
+        },
+        {
+          "date": "2020-06-12",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200601_501M60000100086"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200612_502AC0000000054"
+          ]
+        },
+        {
+          "date": "2020-07-31",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200731_502M60000100146"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200612_502AC0000000054"
+          ]
+        },
+        {
+          "date": "2020-08-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200731_502M60000100146"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200801_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2020-09-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20200731_502M60000100146"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200901_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2020-12-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20201201_502M60000100188"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200901_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2020-12-25",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20201225_502M60000100208"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20200901_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2021-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210401_503M60000100081",
+            "341M50002000023_20210401_502M60000100210"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20210401_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2021-06-09",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210401_503M60000100081",
+            "341M50002000023_20210401_502M60000100210"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20210609_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2021-07-30",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210730_503M60000100131"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20210609_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2021-09-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210730_503M60000100131"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20210901_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2021-09-03",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210903_503M60000100151"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20210901_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2022-01-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210903_503M60000100151"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20220101_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2022-03-31",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20210903_503M60000100151"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20220331_504AC0000000012"
+          ]
+        },
+        {
+          "date": "2022-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20220401_504M60000100074",
+            "341M50002000023_20220401_504M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20220401_504AC0000000012"
+          ]
+        },
+        {
+          "date": "2022-06-17",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20220401_504M60000100074",
+            "341M50002000023_20220401_504M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20220617_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2022-07-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20220401_504M60000100074",
+            "341M50002000023_20220401_504M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20220701_504AC0000000012"
+          ]
+        },
+        {
+          "date": "2022-10-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20221001_504M60000100093"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20221001_504AC0000000012",
+            "349AC0000000116_20221001_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2022-11-25",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20221125_504M60000100157"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20221001_504AC0000000012",
+            "349AC0000000116_20221001_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2023-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20230401_505M60000100062",
+            "341M50002000023_20230401_505M60000100024"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20221001_504AC0000000012",
+            "349AC0000000116_20221001_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2023-06-26",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20230626_505M60000100088"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20221001_504AC0000000012",
+            "349AC0000000116_20221001_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2024-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240401_506M60000100075",
+            "341M50002000023_20240401_506M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20221001_504AC0000000012",
+            "349AC0000000116_20221001_503AC0000000058"
+          ]
+        },
+        {
+          "date": "2024-05-17",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240401_506M60000100075",
+            "341M50002000023_20240401_506M60000100066"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20240517_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2024-06-10",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240610_506M60000100096"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20240517_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2024-06-12",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240610_506M60000100096"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20240612_506AC0000000047"
+          ]
+        },
+        {
+          "date": "2024-09-02",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240902_506M60000100120"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20240612_506AC0000000047"
+          ]
+        },
+        {
+          "date": "2024-10-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20240902_506M60000100120"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20241001_506AC0000000047",
+            "349AC0000000116_20241001_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2025-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20250401_507M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20250401_506AC0000000047",
+            "349AC0000000116_20250401_506AC0000000026",
+            "349AC0000000116_20250401_502AC0000000014"
+          ]
+        },
+        {
+          "date": "2025-05-14",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20250401_507M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20250514_507AC0000000032"
+          ]
+        },
+        {
+          "date": "2025-06-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20250401_507M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20250601_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2025-10-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20250401_507M60000100047"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20251001_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2025-12-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20251201_507M60000100116"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20251001_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2026-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20260401_508M60000100070",
+            "341M50002000023_20260401_508M60000100051",
+            "341M50002000023_20260401_508M60000100013"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "349AC0000000116_20251001_506AC0000000026"
+          ]
+        },
+        {
+          "date": "2026-05-13",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20260401_508M60000100070",
+            "341M50002000023_20260401_508M60000100051",
+            "341M50002000023_20260401_508M60000100013"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "349AC0000000116_20260513_507AC0000000032"
+          ]
+        },
+        {
+          "date": "2026-06-14",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "341M50002000023_20260614_508M60000100095"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "349AC0000000116_20260513_507AC0000000032"
+          ]
+        },
+        {
+          "date": "2026-10-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "341M50002000023_20261001_508M60000100018"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "349AC0000000116_20260513_507AC0000000032"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中小企業等経営強化法",
+      "sourceLaw": "421M60000400022",
+      "targetLaw": "411AC0000000018",
+      "sourcePath": [
+        [
+          "Article",
+          "3"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "2"
+        ],
+        [
+          "Subitem1",
+          "5"
+        ]
+      ],
+      "targetPath": [
+        [
+          "Article",
+          "32"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "literal": "第三十二条第二項",
+      "counts": {
+        "unknown/missing-xml": 1,
+        "absent/missing-xml": 2,
+        "absent/present": 2,
+        "absent/absent": 5,
+        "cites/present": 6,
+        "cites/absent": 9,
+        "cites/missing-xml": 8,
+        "missing-xml/missing-xml": 4
+      },
+      "dates": [
+        {
+          "date": "2016-10-21",
+          "sourceStatus": "unknown",
+          "sourceRevision": [],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20161021_428AC0000000031"
+          ]
+        },
+        {
+          "date": "2017-04-01",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20170401_429M60000400038"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20161021_428AC0000000031"
+          ]
+        },
+        {
+          "date": "2018-04-01",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20180401_430M60000400021",
+            "421M60000400022_20180401_429M60000400079"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20161021_428AC0000000031"
+          ]
+        },
+        {
+          "date": "2018-05-23",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20180401_430M60000400021",
+            "421M60000400022_20180401_429M60000400079"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20180523_430AC0000000026"
+          ]
+        },
+        {
+          "date": "2018-06-22",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20180401_430M60000400021",
+            "421M60000400022_20180401_429M60000400079"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20180622_430AC0000000062"
+          ]
+        },
+        {
+          "date": "2018-07-09",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20180709_430M60000400040"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20180709_430AC0000000026"
+          ]
+        },
+        {
+          "date": "2018-10-22",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20180709_430M60000400040"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20181022_430AC0000000062"
+          ]
+        },
+        {
+          "date": "2019-04-01",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20190401_431M60000400040"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20181022_430AC0000000062"
+          ]
+        },
+        {
+          "date": "2019-06-05",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20190401_431M60000400040"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20190605_501AC0000000021"
+          ]
+        },
+        {
+          "date": "2019-07-01",
+          "sourceStatus": "absent",
+          "sourceRevision": [
+            "421M60000400022_20190701_501M60000400017"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20190605_501AC0000000021"
+          ]
+        },
+        {
+          "date": "2019-07-16",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20190716_501M60000400020"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20190716_501AC0000000021"
+          ]
+        },
+        {
+          "date": "2019-09-14",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20190914_501M60000400036"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20190716_501AC0000000021"
+          ]
+        },
+        {
+          "date": "2019-12-11",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20190914_501M60000400036"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20191211_501AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20200401_502M60000400030"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20191211_501AC0000000071"
+          ]
+        },
+        {
+          "date": "2020-05-15",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20200401_502M60000400030"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20200515_501AC0000000067"
+          ]
+        },
+        {
+          "date": "2020-06-24",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20200401_502M60000400030"
+          ],
+          "targetStatus": "present",
+          "targetRevision": [
+            "411AC0000000018_20200624_502AC0000000063"
+          ]
+        },
+        {
+          "date": "2020-10-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20201001_502M60000400075"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20201001_502AC0000000058"
+          ]
+        },
+        {
+          "date": "2020-12-28",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20201228_502M60000400092"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20201001_502AC0000000058"
+          ]
+        },
+        {
+          "date": "2021-03-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20201228_502M60000400092"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20210301_501AC0000000071"
+          ]
+        },
+        {
+          "date": "2021-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20210401_503M60000400030"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20210401_502AC0000000063"
+          ]
+        },
+        {
+          "date": "2021-06-16",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20210401_503M60000400030"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20210616_503AC0000000070"
+          ]
+        },
+        {
+          "date": "2021-08-02",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20210802_503M60000400065"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20210802_503AC0000000070"
+          ]
+        },
+        {
+          "date": "2022-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20220401_504M60000400041"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20220401_503AC0000000070"
+          ]
+        },
+        {
+          "date": "2022-06-17",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20220401_504M60000400041"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20220617_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2022-06-22",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20220401_504M60000400041"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20220622_504AC0000000076"
+          ]
+        },
+        {
+          "date": "2022-08-31",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "421M60000400022_20220831_504M60000400068"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20220622_504AC0000000076"
+          ]
+        },
+        {
+          "date": "2022-09-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "421M60000400022_20220901_504M60000400071"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20220622_504AC0000000076"
+          ]
+        },
+        {
+          "date": "2022-12-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20221201_504M60000400090"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20220622_504AC0000000076"
+          ]
+        },
+        {
+          "date": "2023-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20221201_504M60000400090"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20230401_504AC0000000076"
+          ]
+        },
+        {
+          "date": "2024-03-15",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20221201_504M60000400090"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20240315_505AC0000000061"
+          ]
+        },
+        {
+          "date": "2024-04-01",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "421M60000400022_20240401_506M60000400027"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20240315_505AC0000000061"
+          ]
+        },
+        {
+          "date": "2024-09-02",
+          "sourceStatus": "missing-xml",
+          "sourceRevision": [
+            "421M60000400022_20240902_506M60000400052"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20240315_505AC0000000061"
+          ]
+        },
+        {
+          "date": "2025-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20250401_507M60000400027"
+          ],
+          "targetStatus": "missing-xml",
+          "targetRevision": [
+            "411AC0000000018_20240315_505AC0000000061"
+          ]
+        },
+        {
+          "date": "2025-06-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20250401_507M60000400027"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20250601_504AC0000000068"
+          ]
+        },
+        {
+          "date": "2025-10-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20250401_507M60000400027"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20251001_507AC0000000069"
+          ]
+        },
+        {
+          "date": "2026-01-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20250401_507M60000400027"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20260101_507AC0000000041"
+          ]
+        },
+        {
+          "date": "2026-04-01",
+          "sourceStatus": "cites",
+          "sourceRevision": [
+            "421M60000400022_20260401_508M60000400033"
+          ],
+          "targetStatus": "absent",
+          "targetRevision": [
+            "411AC0000000018_20260101_507AC0000000041"
+          ]
+        }
+      ]
+    }
+  ]
+}
