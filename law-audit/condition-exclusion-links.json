@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "candidateOccurrences": 58,
+    "target-linked": 57,
+    "non-main": 1
+  },
+  "verifiedExamples": [
+    {
+      "law": "331M50000800044",
+      "revision": "20261001_508M60000800083",
+      "sourcePath": [
+        [
+          "Article",
+          "50"
+        ],
+        [
+          "Paragraph",
+          "7"
+        ]
+      ],
+      "targetParagraph": "6",
+      "relation": "complement",
+      "sourceVerified": true
+    }
+  ]
+}
