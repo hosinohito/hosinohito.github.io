@@ -1,0 +1,12 @@
+{
+  "election-pre2021": {
+    "beforeRevision": "325AC1000000100_20201212_502AC1000000045",
+    "operations": 2,
+    "candidates": []
+  },
+  "jas-post2022": {
+    "beforeRevision": "325AC0000000175_20220525_504AC0000000049",
+    "operations": 9,
+    "candidates": []
+  }
+}
