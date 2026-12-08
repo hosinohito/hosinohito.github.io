@@ -1,0 +1,133 @@
+{
+  "laws": 8999,
+  "asOf": "20261208",
+  "counts": {
+    "match": 4
+  },
+  "forms": [
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      9,
+      9,
+      1
+    ]
+  ],
+  "examples": [
+    {
+      "scope": "MainProvision",
+      "scopeIndex": 3,
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "claim": "次の三種類",
+      "expected": 3,
+      "actual": 3,
+      "quote": "自衛隊の表彰は、次の三種類とする。",
+      "numberedChildren": [
+        "1",
+        "2",
+        "3"
+      ],
+      "law": "329CO0000000179",
+      "revision": "20261102_508CO0000000305",
+      "title": "自衛隊法施行令"
+    },
+    {
+      "scope": "MainProvision",
+      "scopeIndex": 3,
+      "path": [
+        [
+          "Article",
+          "102"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "claim": "次の三つの算式",
+      "expected": 3,
+      "actual": 3,
+      "quote": "前条に規定する船舶以外の小型船舶であつて沿海区域を航行区域とするものの復原性は、その最大搭載人員が次の三つの算式のいずれをも満足するものでなければならない。",
+      "basis": "leading formula-list entries",
+      "law": "349M50000800036",
+      "revision": "20261001_508M60000800037",
+      "title": "小型船舶安全規則"
+    },
+    {
+      "scope": "MainProvision",
+      "scopeIndex": 3,
+      "path": [
+        [
+          "Article",
+          "103"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "claim": "次の二つの算式",
+      "expected": 2,
+      "actual": 2,
+      "quote": "第百一条に規定する船舶以外の小型船舶であつて平水区域を航行区域とするものの復原性は、その最大搭載人員が次の二つの算式のいずれをも満足するものでなければならない。",
+      "basis": "leading formula-list entries",
+      "law": "349M50000800036",
+      "revision": "20261001_508M60000800037",
+      "title": "小型船舶安全規則"
+    },
+    {
+      "scope": "MainProvision",
+      "scopeIndex": 3,
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "claim": "次の九種類",
+      "expected": 9,
+      "actual": 9,
+      "quote": "法第四十七条に規定する防衛省令で定める用具は、次の九種類とする。",
+      "numberedChildren": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "law": "417M60000002010",
+      "revision": "20160329_428M60002000007",
+      "title": "捕虜収容所処遇規則"
+    }
+  ],
+  "mismatches": [],
+  "proof": {
+    "forms": 3,
+    "passed": true
+  }
+}
