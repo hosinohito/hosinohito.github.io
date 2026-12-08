@@ -1,0 +1,180 @@
+{
+  "counts": {
+    "equal": 34,
+    "different": 0,
+    "missing": 0
+  },
+  "rows": [
+    {
+      "file": "alias-refs-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "alias-refs-verified.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "annex-refs-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "annex-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "canonical-typed-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "canonical-typed-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "context-compound-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "context-compound-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "context-refs-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "context-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "integrated-rule-inventory.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "integrated-rule-inventory.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "joubun-comparison.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "joubun-local-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "joubun-local-verified.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "joubun-verified-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "norm-span-lattice-v2-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "norm-span-lattice-v2.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "norm-v2-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "norm-v2.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "norms-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "norms.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "provisions.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "range-refs-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "range-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "references.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-refs-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "relative-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "rule-context-edges.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "rule-context-edges.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "structure.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "typed-ir-provenance.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "typed-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "typed-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    }
+  ],
+  "note": "File equality is bytewise after gzip decompression or parsed JSON equality. This is not independent legal adjudication."
+}
