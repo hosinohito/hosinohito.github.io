@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-08",
   "counts": {
-    "confirmed-current-xml": 16,
+    "confirmed-current-xml": 18,
     "snapshot-limited": 3
   },
   "rows": [
@@ -397,6 +397,42 @@
         "reading-context-review-0002.json"
       ],
       "officialPublication": "https://www.mhlw.go.jp/web/t_doc?dataId=81006000&dataType=0&pageNo=3"
+    },
+    {
+      "id": "grant-density-law-title",
+      "law": "337M50000008017",
+      "title": "普通交付税に関する省令",
+      "site": "第9条第1項 表・都道府県中学校費（ｃ１）",
+      "kind": "instrument-title-mismatch",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-24",
+      "previousClean": null,
+      "causalAmendment": null,
+      "causeStatus": "origin-unresolved",
+      "note": "同一源文の後半の引用法名で「教職員定数」を「教職員数」、施行令名で「学級編制」を「学級編成」と記載。固定XMLでそれぞれ正式名を確認。発生時期・官報正本は未確定。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "reading-batch-0008-context-review.json"
+      ],
+      "officialPublication": "https://laws.e-gov.go.jp/law/337M50000008017"
+    },
+    {
+      "id": "grant-density-student-source",
+      "law": "337M50000008017",
+      "title": "普通交付税に関する省令",
+      "site": "第9条第1項 表・都道府県その他の教育費（算式ア・ＡＤ）",
+      "kind": "definition-source-mismatch",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-24",
+      "previousClean": null,
+      "causalAmendment": null,
+      "causeStatus": "origin-unresolved",
+      "note": "符号ＡＤの調査項目が授業料減免対象学生数なのに定義名と後続の入学金算式は入学金を対象とする。Ｚにも同一授業料項目が存在。2024年12月24日版の対応定義は入学金。実際の交付額影響及び発生改正は未確定。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "reading-batch-0008-context-review.json"
+      ],
+      "officialPublication": "https://laws.e-gov.go.jp/law/337M50000008017"
     }
   ],
   "note": "現行XMLの不一致確認と官報原本における法律本文誤記を区別。取得不可能な版は無期限の作業待ちとせず、原因確度と調査範囲を記録。",
@@ -408,6 +444,6 @@
     "target-renumbering": 2,
     "bounded-introduction": 1,
     "official-amendment-target-move": 1,
-    "origin-unresolved": 1
+    "origin-unresolved": 3
   }
 }
