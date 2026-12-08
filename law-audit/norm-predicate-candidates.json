@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "visible-sentences": 2218148,
+    "candidate-sentences": 921599
+  },
+  "candidateTypes": {
+    "effect": 472628,
+    "permission": 82689,
+    "definition": 116810,
+    "power": 176831,
+    "duty": 244163,
+    "exemption": 32123,
+    "penalty": 7727,
+    "right": 220,
+    "prohibition": 11846,
+    "effort": 6672
+  },
+  "articlesWithCandidates": 360386,
+  "note": "Entire fixed corpus screened using general terminal predicates and explicit definition/delegation markers; a candidate type is neither an independent reading nor a resolved rule."
+}
