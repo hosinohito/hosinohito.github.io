@@ -1,0 +1,432 @@
+{
+  "sampleSeed": 81,
+  "sampleSize": 16,
+  "goldSpans": 20,
+  "v2ExactHits": 17,
+  "latticeCoverage": 19,
+  "choices": 33,
+  "results": [
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "325_5"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "847"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldHits": 2,
+      "latticeHits": 2,
+      "latticeChoices": 3,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "252"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 1,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "118"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 1,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "399_3"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "369"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          3,
+          3
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 4,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "179_4"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "294"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 1,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "844_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "gold": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 2,
+      "latticeHits": 2,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "132AC0000000048",
+      "revision": "20261202_508AC0000000090",
+      "path": [
+        [
+          "Article",
+          "516"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 1,
+      "missing": []
+    },
+    {
+      "law": "354AC0000000004",
+      "revision": "20260521_505AC0000000053",
+      "path": [
+        [
+          "Article",
+          "78"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "354AC0000000004",
+      "revision": "20260521_505AC0000000053",
+      "path": [
+        [
+          "Article",
+          "63"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "246"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 2,
+      "latticeChoices": 4,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "627"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          0
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 1,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "786"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          0,
+          1
+        ]
+      ],
+      "oldHits": 0,
+      "latticeHits": 1,
+      "latticeChoices": 2,
+      "missing": []
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "847_2"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "gold": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldHits": 1,
+      "latticeHits": 1,
+      "latticeChoices": 3,
+      "missing": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "note": "Small seeded sample of four civil/commercial laws among v2 condition records. Coverage is not exact semantic accuracy."
+}
