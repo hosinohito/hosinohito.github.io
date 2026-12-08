@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "unitId": "005f859b907e1f42f6f799286709b1139b85057de2275d2dd0f9a9e5d48f3942",
+      "sourceHash": "005f859b907e1f42f6f799286709b1139b85057de2275d2dd0f9a9e5d48f3942",
+      "representative": {
+        "articleId": "2148ebbb017d1200a0c5a1b18a3eb46716a2c4ff3264302ba76a033c21d5aa0b",
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126",
+        "xmlPath": "/Law/LawBody/SupplProvision[358]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "batch": 13,
+      "rowIndex": 37,
+      "status": "unresolved-interpretation",
+      "reason": "固定2026-11-02版とe-Gov 2026-07-30版の経過措置で同じ二つの包含関係の区間に異なる指定値があると確認。許容値の上限なら厳しい値が両方を満たす余地があり、規則の矛盾とは断定せず、原改正省令及び対象表の用語を照合する。",
+      "sources": [
+        "https://laws.e-gov.go.jp/document?lawid=325M50080000018_20260730_508M60000008095"
+      ]
+    }
+  ],
+  "note": "局所一次読解とは別の原文・構造照合。"
+}
