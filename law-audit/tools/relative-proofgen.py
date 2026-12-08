@@ -7,7 +7,7 @@ from pathlib import Path
 p=Path(sys.argv[1]);out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
 def key(path):return '/'.join(t+':'+v for t,v in path)
 refs=collections.defaultdict(set);count=0
-with gzip.open(p/'relative-refs.jsonl.gz','rt') as f:
+with gzip.open(p/(sys.argv[3] if len(sys.argv)>3 else 'relative-refs.jsonl.gz'),'rt') as f:
  for l in f:
   r=json.loads(l)
   if r['status']!='resolved':continue
