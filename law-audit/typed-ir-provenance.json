@@ -1,0 +1,525 @@
+{
+  "sourceOccurrences": 22,
+  "uniqueSourceNodes": 22,
+  "matchedSurfaceInventory": 6,
+  "sourceOnly": 16,
+  "rows": [
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "f0b53d7ad566d00a38465b3164f300230bdda417172d7c90ad451e48f87d0270",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "21ab6b26ba6db3d93a2689b6806e779396effd051dadbc7fae91bbec7af67aa6"
+      },
+      "surfaceInventoryCategory": "event"
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "2767b66a69ec036497361e4afc8d293e27555031cfdd4879255757ecfb1326bb",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[1]/Item[1]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "58a4abe5a301db5efb2b0ff26c151e5e2543d37a7f7f6ad00bde965cd8116cb2"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "160831b4f47281f140a67619d33bfdfd42d8f64b74f4e6d6bbdf8237eb001205",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[1]/Item[2]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "456fa5a0490ab74db9acad59ce138967237d1eebda7059e32d83b959b03327d1"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "a35b7aca43ee2792d86ce3a95ae53744c2ff0cec0e44182a632d2117f5b9ddad",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[1]/Item[3]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "98d1c3784c37ec9e60b4c0731cc2b667f35be85e9984d7406f8c458a87cddd9a"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/ParagraphSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "c5f96198d3c2f9bb788864eb487d87c87f5452d364e165d3c99b6f368ddb880b"
+      },
+      "surfaceInventoryCategory": "event"
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "d4972c82225ac5a0218ad4603e878b71f167d7c86c8b1a56dc38433fd5421881",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/Item[1]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "14ab01753852c8c3ae3cfce04c4a6365b45b17d245ac3714a17e2f5f20250445"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "450acce01113d872424bfc3cec4f4c87518221196dce38e215fa8f44e5b9fee7",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/Item[2]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "b050f5c2c31ed193370f87b68e8a9f3f3484a11660f3da3255c3ef24343790a2"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "501ba43fe14dccf242fcc05522132b943405394eab1f28bc16109e4e1df3489e",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/Item[3]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "3817b5ef75d817758fde934c50c7d9e26cdddb3ab08aefbcb09ad8d60fcf7c45"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "86a1f7cffdbf47f8c23e8e5275b259452b998a1dde4980c984107115904a0eae",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/Item[4]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "fd6abe22e70edbc85655990fda3122ea155f42b1671a01f3274a67d3688a86fc"
+      }
+    },
+    {
+      "ruleId": "pension-acquisition-I",
+      "sourceId": "21fdb74a062263e0eab9c6b7ffb011b7f3a9749d96bf317f9a100f0a707e3b60",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/Item[5]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "8"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "995c4b9775f6d2e538210d46fb4c548e24fcb13b924e2406154e8ffce0527fce"
+      }
+    },
+    {
+      "ruleId": "pension-month-due",
+      "sourceId": "fad689016a13b8aae2825421f1455c8855367785d681d53b22fc866244a6cea1",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[1]/ParagraphSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "18"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "3d9ce8ee52395c3a9028e8b68a958e5daa50aeab6fc766a8871aae9524a51977"
+      },
+      "surfaceInventoryCategory": "event"
+    },
+    {
+      "ruleId": "pension-month-due",
+      "sourceId": "a559d23865da153b5efa4488bf30dd9b663f28a1ddb323fec9f5294eb19ce663",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "18"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "606832ca332896ea6289a6620855f9bd346a3396caff7b47cb84da863a9cc690"
+      },
+      "surfaceInventoryCategory": "event"
+    },
+    {
+      "ruleId": "pension-month-due",
+      "sourceId": "b63e52da746661d931de50ae81d906359c6e1edbafcf2d9af6d61fccbb5355b8",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence[2]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "18"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "2",
+        "textHash": "f39d29d0394566edf5aa44cefa859ded95175175f910c229d7fc4c5d3cbee639"
+      }
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "779043626626085681605ab993a37aa427562b45950bd86108b6b75e9186d4ad"
+      },
+      "surfaceInventoryCategory": "terminal"
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "8a814ceafd9e250cd23a67b1e57ba509dd0be515f80328d8b858447d2edf47c8",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/ParagraphSentence/Sentence[2]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "textHash": "aaa4ad7c78bd2fc7b49aec9e7c15b8b475a3f4232b438aef7e345f8abb099ebd"
+      }
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "3b088e57ace9709397a8dd5b3fd696dcd3627b3b57b41c2e866e782fd4070382",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/Item[1]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "75a19170f1d4eafceaa309bbbf8d7899c86ada28a5805cfbea1bbb801f9ba0cb"
+      }
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "70e98586b1cd81f402c6d7601c85a6753067dd8e8e6ae4fa5266170b46a67fb8",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/Item[2]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "e62cfc431c779ad4c5351a242fa3df7a0c99dfadb8a17a89e030e5e034cf3860"
+      }
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "130fb504814cc585058c33d3b21ec2618c6284a477a330d7f9adf9ebb1fcd1de",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/Item[3]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "ad2784d49a0a06904df09bf8ea817a5a5a908004c8cef4ea58427d65dad554ad"
+      }
+    },
+    {
+      "ruleId": "pension-application-permission",
+      "sourceId": "7a14c7f2688945d76653df157e8fb20349dd68c69f737f2a705f158c4b013331",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/Item[4]/ItemSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "90"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "4bf9b66b0907f8969e82062354361b9d83ed627e3b928b92c1f1776c58054dc4"
+      }
+    },
+    {
+      "ruleId": "pension-rounded-amount",
+      "sourceId": "63fa93b137a9fc8642ef18245d5c854c1bbfaf24c3fc4d30e612e69e7c67baea",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Article[2]/Paragraph/ParagraphSentence/Sentence[1]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "27"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "6f7afe153c457d54d6bb54810be739c8871a9a433ebc227353d82d281415350e"
+      },
+      "surfaceInventoryCategory": "fallback"
+    },
+    {
+      "ruleId": "pension-rounded-amount",
+      "sourceId": "6856b6b19ca5c5567b3cf8ed66b270a81ef5462493accfb5db6732d386089bb5",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Article[2]/Paragraph/ParagraphSentence/Sentence[2]",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "27"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "textHash": "4e06727143bca931fb047c1c9eb3b02895e82ed2716e152bf169c93f075b04a6"
+      }
+    },
+    {
+      "ruleId": "pension-rounded-amount",
+      "sourceId": "b71cd3ef0babf7e982f072edcb45255f73ff94d6021826e390b8799fed535a25",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[4]/Paragraph[1]/ParagraphSentence/Sentence",
+      "source": {
+        "law": "334AC0000000141",
+        "revision": "20261001_507AC0000000074",
+        "path": [
+          [
+            "Article",
+            "17"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "textHash": "94ce228520041086c4b42de87fcb9bdae94e54ad4fd7eaf2f89cf254b6a8565c"
+      }
+    }
+  ],
+  "note": "All provenance nodes checked directly; surface inventory omission does not invalidate reviewed source."
+}
