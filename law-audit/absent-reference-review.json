@@ -188,6 +188,163 @@
           ]
         }
       ]
+    },
+    {
+      "sourceLaw": "341M50002000023",
+      "title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則",
+      "sourceArticle": "6_2",
+      "targetLaw": "349AC0000000116",
+      "targetTitle": "雇用保険法",
+      "targetPath": [
+        "23",
+        "3"
+      ],
+      "reference": "第二十三条第三項",
+      "sourceRevision": "20261001_508M60000100018",
+      "targetRevision": "20260513_507AC0000000032",
+      "status": "confirmed-xml",
+      "reason": "現行源条は特定受給資格者を第3項で引用するが、対象第23条は第1・2項のみ。定義は第2項。取得最古2017-04-01版も同じ。官報原本未確認。",
+      "sourceVersions": [
+        {
+          "revision": "341M50002000023_20170401_429M60000100042",
+          "referenceFound": true
+        },
+        {
+          "revision": "341M50002000023_20261001_508M60000100018",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "349AC0000000116_20170401_428AC0000000063",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ],
+          "definitionPath": [
+            "23",
+            "2"
+          ]
+        },
+        {
+          "revision": "349AC0000000116_20260513_507AC0000000032",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ],
+          "definitionPath": [
+            "23",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "sourceLaw": "502M60000800091",
+      "title": "特定車両停留施設の構造及び設備の基準を定める省令",
+      "sourceArticle": "12",
+      "targetLaw": "327AC1000000180",
+      "targetTitle": "道路法",
+      "targetPath": [
+        "47_8",
+        "1",
+        "1"
+      ],
+      "reference": "第四十七条の八第一項第一号",
+      "sourceRevision": "20260401_508M60000800038",
+      "targetRevision": "20260723_508AC0000000065",
+      "status": "confirmed-xml",
+      "reason": "道路一体建物の定義は2022-04-01施行改正で第47条の8第1項第1号から第47条の18第1項第1号に移動。省令の取得した全3版の引用は旧番号のまま。現行第47条の8は廃止の届出で第1号はない。官報原本未確認。",
+      "sourceVersions": [
+        {
+          "revision": "502M60000800091_20201125_000000000000000",
+          "referenceFound": true
+        },
+        {
+          "revision": "502M60000800091_20201201_000000000000000",
+          "referenceFound": true
+        },
+        {
+          "revision": "502M60000800091_20260401_508M60000800038",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "327AC1000000180_20170401_427AC0000000047",
+          "definitionPath": [
+            "47_8",
+            "1",
+            "1"
+          ],
+          "referenceExists": true
+        },
+        {
+          "revision": "327AC1000000180_20201125_502AC0000000031",
+          "definitionPath": [
+            "47_8",
+            "1",
+            "1"
+          ],
+          "referenceExists": true
+        },
+        {
+          "revision": "327AC1000000180_20210925_503AC0000000009",
+          "definitionPath": [
+            "47_8",
+            "1",
+            "1"
+          ],
+          "referenceExists": true
+        },
+        {
+          "revision": "327AC1000000180_20220401_502AC0000000031",
+          "definitionPath": [
+            "47_18",
+            "1",
+            "1"
+          ],
+          "referenceExists": false
+        },
+        {
+          "revision": "327AC1000000180_20251001_507AC0000000022",
+          "definitionPath": [
+            "47_18",
+            "1",
+            "1"
+          ],
+          "referenceExists": false
+        },
+        {
+          "revision": "327AC1000000180_20260723_508AC0000000065",
+          "definitionPath": [
+            "47_18",
+            "1",
+            "1"
+          ],
+          "referenceExists": false
+        }
+      ],
+      "firstBrokenRevision": "327AC1000000180_20220401_502AC0000000031"
     }
-  ]
+  ],
+  "screenScope": {
+    "allScopesAbsent": 908,
+    "otherScope": 110,
+    "historicalContext": 75,
+    "numeralInsideFollowingWord": 27,
+    "distinctAllScopesAbsent": 560
+  }
 }
