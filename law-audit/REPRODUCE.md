@@ -255,7 +255,7 @@ python tools/reproduce-integrated.py "$ZIP" /absolute/path/generated-baseline "$
 - `--stages citations proofs types mechanical amendment reading` から必要な工程だけ選択可能。選択外の依存は baseline ディレクトリ内に既に生成されているものを使用する。（全段階を初めから実行する場合は指定不要。）
 - `--plan-only` はコマンドを表示するだけで検査を実行しない。実行結果は baseline-execution.json / execution.json、エラー及び各Lean実行結果は対応するログ。終了コードが0でも、集計・個別証拠との一致は別途比較する。
 - `verify-reading-records.py` は読解記録の版、位置、文ハッシュ、範囲、二次読解との連結を検査する。判断の正しさを自動的に証明するものではない。
-- C6は全体再現作業中。改正案2出力、局所読解の3集計（170群時点）は既存結果と完全一致したが、全段階の再現を完了したとは扱わない。
+- C6は全4段階の実行検証を完了（下記）。読解記録は実行時点のスナップショットで再現し、B4の更新後に再計算できる。
 
 ### 全機械検査の一括入口
 
@@ -269,4 +269,8 @@ python tools/restore-reading-batches.py "$ZIP" "$PWD" "$RECORDS"
 python tools/reproduce-all.py "$ZIP" "$REFS" /absolute/path/delegations.jsonl.gz "$RECORDS" /absolute/path/fixtures /absolute/path/generated-all --lean /absolute/path/lean
 ```
 
-基礎生成、統合台帳・改正例・実読記録の検証、残りの機械検査、参照形式別証明・変異試験の4段階を実行する。各段階の実行記録は別フォルダに保持。中断時は同じ引数で `--resume` を付ける。変更した入力を混在させない。公開用バッチのメタデータから元XMLの照合により20バッチ711源群の原文を再構成し、既存作業用JSONとの完全一致を確認した。現在はC6の最終証明群の実行検証中。12万字を超える条では文単位の連続区間を用いる。画像数式はXML単体から復元できず、範囲保留を記録する。
+基礎生成、統合台帳・改正例・実読記録の検証、残りの機械検査、参照形式別証明・変異試験の4段階を実行する。各段階の実行記録は別フォルダに保持。中断時は同じ引数で `--resume` を付ける。変更した入力を混在させない。公開用バッチのメタデータから元XMLの照合により20バッチ711源群の原文を再構成し、既存作業用JSONとの完全一致を確認した。C6の実行検証は全4段階105工程成功し完了。[実行報告](reproduce-all-final-report.json)に比較結果と訂正した差分を収録。12万字を超える条では文単位の連続区間を用いる。画像数式はXML単体から復元できず、範囲保留を記録する。
+
+### 結果比較
+
+`tools/compare-reproduction.py` に既存作業用結果ディレクトリ・再生成先・比較出力JSONを順に指定し、段階別に実行する。元ファイルが公開用に縮約・手動注釈された場合は全ファイル一致とせず、比較可能な機械項目と差分理由を示す。追加検査の比較例は [reproduce-extra-final-comparison.json](reproduce-extra-final-comparison.json)。B4記録の更新後は読解段階だけ再実行し、その時点の集計との比較を行う。
