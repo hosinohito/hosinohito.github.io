@@ -1,0 +1,19 @@
+{
+  "applied": [],
+  "operationIssues": [
+    {
+      "kind": "add-target-already-exists",
+      "operation": 1,
+      "at": [
+        "325M50080000018",
+        [
+          "24",
+          "36"
+        ]
+      ]
+    }
+  ],
+  "newStructuralIssues": [],
+  "preexistingIssues": [],
+  "afterCount": 2
+}
