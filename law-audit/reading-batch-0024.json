@@ -1,0 +1,691 @@
+{
+  "unitCount": 38,
+  "characters": 17411,
+  "rows": [
+    {
+      "unitId": "00ac919a3eaa887146cdc72b3f7cdb4e6639d9a7f2e1af78700f3a2bf327e4ed",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "3b3a99132f6dc6aa06b7dee40b46bbf9a83520c9df27b68b3f409de5da6a48d0",
+        "law": "361CO0000000054",
+        "revision": "20261001_508CO0000000276",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[5]/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 136,
+      "sourceHash": "00ac919a3eaa887146cdc72b3f7cdb4e6639d9a7f2e1af78700f3a2bf327e4ed",
+      "title": "国民年金法等の一部を改正する法律の施行に伴う経過措置に関する政令"
+    },
+    {
+      "unitId": "00ac9a723dff1f58d19f145b15ac812cc985f9351b0a1d9205cbe20fc4b2e70a",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "76cfa0deee606b227da125bf3009f93ed154d23d003275324098417e431dc9ca",
+        "law": "414CO0000000367",
+        "revision": "20260521_508CO0000000149",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[1]/Subsection[1]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 102,
+      "sourceHash": "00ac9a723dff1f58d19f145b15ac812cc985f9351b0a1d9205cbe20fc4b2e70a",
+      "title": "マンションの再生等の円滑化に関する法律施行令"
+    },
+    {
+      "unitId": "00acb5867cc010570e5dae925ab8955797f09e53ffb19f6d7a51fd60c2f2dded",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b85dcd77bc4daf51fcf0f8871a9f63922c4c954689316a64ca1d2301ceb81b22",
+        "law": "426M60000200015",
+        "revision": "20261001_508M60000200069",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 132,
+      "sourceHash": "00acb5867cc010570e5dae925ab8955797f09e53ffb19f6d7a51fd60c2f2dded",
+      "title": "農地中間管理事業の推進に関する法律施行規則"
+    },
+    {
+      "unitId": "00acc23746538065d606be0718b210b6511d8905ecc2401edc9c27f28a1578aa",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "15b3d9319fd0148353c4bbe2263b21e2950141ac07d79f555113193b58f3276f",
+        "law": "346M50000002010",
+        "revision": "20261201_508M60080000008",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[19]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 559,
+      "sourceHash": "00acc23746538065d606be0718b210b6511d8905ecc2401edc9c27f28a1578aa",
+      "title": "使用済燃料の再処理の事業に関する規則"
+    },
+    {
+      "unitId": "00ad0ce04ff5a38b3b41a571e0ae0500c5f9a6465bd986f4ec078cbea887ee59",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "dd0f8fea7684cfcd1c2f5186c48f115d74c32414cd91a125d6c410ef725d9df7",
+        "law": "417AC0000000024",
+        "revision": "20261120_508AC0000000029",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Section[9]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 3174,
+      "sourceHash": "00ad0ce04ff5a38b3b41a571e0ae0500c5f9a6465bd986f4ec078cbea887ee59",
+      "title": "地域再生法"
+    },
+    {
+      "unitId": "00ad1695dd2582bea445236ef8fc012d690790f84fd43beb0eb6d450a7343039",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "44b96df6a93760b852918fadfe77857154fb625280293f83c9c0c488a444c8c4",
+        "law": "325AC0000000131",
+        "revision": "20260903_508AC0000000027",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[10]/Article[29]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 614,
+      "sourceHash": "00ad1695dd2582bea445236ef8fc012d690790f84fd43beb0eb6d450a7343039",
+      "title": "電波法"
+    },
+    {
+      "unitId": "00ad29688c3296749be95e58ea4c81968c1fb9bc415ead223c8b10ff44db6cb1",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "c4bd212ae738d8e8ffe4ec7890bb37df9296a1a8f91ccf1dc43f40a305f4d8a7",
+        "law": "325M50000100031",
+        "revision": "20260331_508M60000100067",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[44]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 651,
+      "sourceHash": "00ad29688c3296749be95e58ea4c81968c1fb9bc415ead223c8b10ff44db6cb1",
+      "title": "精神保健及び精神障害者福祉に関する法律施行規則"
+    },
+    {
+      "unitId": "00ad4398e7a3b5bd81c2769553cda9f71b599a779f2e23e228b06c4a0997e4e8",
+      "unitType": "article-text-group",
+      "memberCount": 2,
+      "representative": {
+        "articleId": "eec4c511f5354882a59f57ff58f0bafebf2a7912de60363dfb6e6e31c2babbcb",
+        "law": "356AC0000000059",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[14]/Section[2]/Article[13]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 2,
+      "characters": 118,
+      "sourceHash": "00ad4398e7a3b5bd81c2769553cda9f71b599a779f2e23e228b06c4a0997e4e8",
+      "title": "銀行法"
+    },
+    {
+      "unitId": "00ad48504474aa8b951aeda83b2be47de9e4ede8f334ba08c5eb36b2385d1cf4",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "d7e3262dcc3b7baf15af6ed34134946a3b87f6b216eabc8fa300347b87ae069d",
+        "law": "505AC0000000054",
+        "revision": "20250516_506AC0000000027",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[3]/Article[4]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 968,
+      "sourceHash": "00ad48504474aa8b951aeda83b2be47de9e4ede8f334ba08c5eb36b2385d1cf4",
+      "title": "防衛省が調達する装備品等の開発及び生産のための基盤の強化に関する法律"
+    },
+    {
+      "unitId": "00adc146d8e6fc9fe58165d6a3c2f1d847416a43c3f9bf0cfb295fcfa2211d4c",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "cad039746da6a4701f646848d6b91fa661f21aee17a6add3c5a6e72a5956b6d3",
+        "law": "333CO0000000341",
+        "revision": "20240401_505CO0000000163",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 255,
+      "sourceHash": "00adc146d8e6fc9fe58165d6a3c2f1d847416a43c3f9bf0cfb295fcfa2211d4c",
+      "title": "国家公務員宿舎法施行令"
+    },
+    {
+      "unitId": "00adc238652b80e6ccb0c7d4c6e9013248ae1398ee1453c05acd2f797816d789",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "7249c87cc78fb439ae088f39f0784fa8ce0b3918f5a26f048c6118b3022b48ba",
+        "law": "419AC0000000104",
+        "revision": "20261001_507AC0000000074",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[2]/Subsection[1]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 587,
+      "sourceHash": "00adc238652b80e6ccb0c7d4c6e9013248ae1398ee1453c05acd2f797816d789",
+      "title": "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律"
+    },
+    {
+      "unitId": "00add0063f093676059ad382b6b52a0cc5fc07b4e9d9a471d2884b9bec6eea57",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "9ea80c41b8ae32e73c5a43d59f6f094f9eb78454a41b6afac700a140596ac98f",
+        "law": "425AC0000000098",
+        "revision": "20261120_508AC0000000029",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[5]/Article",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 1790,
+      "sourceHash": "00add0063f093676059ad382b6b52a0cc5fc07b4e9d9a471d2884b9bec6eea57",
+      "title": "産業競争力強化法"
+    },
+    {
+      "unitId": "00add1e9a27477dcec7e000db9c960b1f0b5b66726e928ae8be9f5563e7d0efc",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "8ac80bbbcf7421557928272ea6912dccb25f916fa33349a4cfe725ce62aa55bd",
+        "law": "337AC0000000144",
+        "revision": "20260401_508AC0000000002",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[14]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 340,
+      "sourceHash": "00add1e9a27477dcec7e000db9c960b1f0b5b66726e928ae8be9f5563e7d0efc",
+      "title": "外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律"
+    },
+    {
+      "unitId": "00ae13ddad2a1b7bd8bcda9a9252de1a60b11350821a7e809da6a508ac79d695",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b397c21294c547d6b50fb0d9f8f8bae83eed56641f5a3b7561531334fd408723",
+        "law": "421CO0000000030",
+        "revision": "20261102_508CO0000000305",
+        "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 246,
+      "sourceHash": "00ae13ddad2a1b7bd8bcda9a9252de1a60b11350821a7e809da6a508ac79d695",
+      "title": "標準的な官職を定める政令"
+    },
+    {
+      "unitId": "00ae34cabab9d9ed52b2eaa7a683154ae718508c974a66681506544970fe89cc",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "d68a4f9b8077cf5d233e067d0b2b033dd1fcc50de9485f9bb87b4b9cfa4a86f2",
+        "law": "335M50000002060",
+        "revision": "20260901_506M60000002067",
+        "xmlPath": "/Law/LawBody/SupplProvision[121]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 59,
+      "sourceHash": "00ae34cabab9d9ed52b2eaa7a683154ae718508c974a66681506544970fe89cc",
+      "title": "道路交通法施行規則"
+    },
+    {
+      "unitId": "00aec9d7a13d0ed3633b0862ab9e7737ecf70294a78471595ca393d38407f014",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "4b1226d6580ae0fa44f6997c9f568a8494a5dead392c9221fa3c6e3855e9b977",
+        "law": "413M60000100001",
+        "revision": "20261001_508M60000100144",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[2]/Subsection[1]/Article[39]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 0,
+      "characters": 123,
+      "sourceHash": "00aec9d7a13d0ed3633b0862ab9e7737ecf70294a78471595ca393d38407f014",
+      "title": "厚生労働省組織規則"
+    },
+    {
+      "unitId": "00af044eb5d4de4aaa454fe0cee6c1ee95e83819488e07abbca101de21033541",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "a59809794dfdd519be9853971e8dc8a3db2d9500b8bcde3aa12c8b992afc87f9",
+        "law": "429M60000800065",
+        "revision": "20251201_507M60000800117",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 243,
+      "sourceHash": "00af044eb5d4de4aaa454fe0cee6c1ee95e83819488e07abbca101de21033541",
+      "title": "国土交通省関係住宅宿泊事業法施行規則"
+    },
+    {
+      "unitId": "00af42523da7f353e972bb9b193d9c9e5b7ee1bfa15d8b13c355628fad177233",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "2430b7fd313376089a24c2e97f57b4173cc34dd4bed397dd50a2d35a50243a44",
+        "law": "344M50004000054",
+        "revision": "20240401_506M60000800006",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[65]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 160,
+      "sourceHash": "00af42523da7f353e972bb9b193d9c9e5b7ee1bfa15d8b13c355628fad177233",
+      "title": "都市再開発法施行規則"
+    },
+    {
+      "unitId": "00af4ca9bc9c5f1884edf823a3445158e2b2381a16cec91a17a0f6744e4177d6",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "5eb53470d64b9c99c4cacae0e1d9ac5d4c714a57451f5900f7d6075b63e42174",
+        "law": "327AC0000000231",
+        "revision": "20251201_507AC0000000055",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[13]/Article[37]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 152,
+      "sourceHash": "00af4ca9bc9c5f1884edf823a3445158e2b2381a16cec91a17a0f6744e4177d6",
+      "title": "航空法"
+    },
+    {
+      "unitId": "00af5eadec7024d7f24603d3890c8f142ea26410c61db44961b97b3444f7300e",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "ef315ce207893623eb2914f016a5cdc8d89407922090db7037a7d6f53747d83b",
+        "law": "347CO0000000150",
+        "revision": "20251231_507CO0000000426",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[18]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 211,
+      "sourceHash": "00af5eadec7024d7f24603d3890c8f142ea26410c61db44961b97b3444f7300e",
+      "title": "沖縄の復帰に伴う国税関係以外の大蔵省関係法令の適用の特別措置等に関する政令"
+    },
+    {
+      "unitId": "00af6109aff1f2dfd3e528c49bbb5ce77f1407d29d276aa0baa5d08fb894dc5b",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "93fc9fb64f6a2657036a700973c6c88b48e6a544be1ef543eec2e91b943f0a25",
+        "law": "132AC0000000048",
+        "revision": "20261202_508AC0000000090",
+        "xmlPath": "/Law/LawBody/SupplProvision[2]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 62,
+      "sourceHash": "00af6109aff1f2dfd3e528c49bbb5ce77f1407d29d276aa0baa5d08fb894dc5b",
+      "title": "商法"
+    },
+    {
+      "unitId": "00b056c2c80ed71a7869401e4c07ec6350a1322ce0937367c122465b25faa8b9",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b5823172309a2069f051731d201f30176b8d7e921082c2c27d915cdbfbcfca1f",
+        "law": "424AC0000000025",
+        "revision": "20261102_508AC0000000062",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Section[1]/Article[11]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 234,
+      "sourceHash": "00b056c2c80ed71a7869401e4c07ec6350a1322ce0937367c122465b25faa8b9",
+      "title": "福島復興再生特別措置法"
+    },
+    {
+      "unitId": "00b09d86d706e9507e0d01305bcaadffcf22563320f4386e6babab2e66ec7cd7",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "5b29f764d707c5e93fb853eac16f159847abb5ffb8b5c3644942217a84b84cce",
+        "law": "402M50000400041",
+        "revision": "20260521_508M60000400043",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[20]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 49,
+      "sourceHash": "00b09d86d706e9507e0d01305bcaadffcf22563320f4386e6babab2e66ec7cd7",
+      "title": "工業所有権に関する手続等の特例に関する法律施行規則"
+    },
+    {
+      "unitId": "00b0b4801fecea2be51f9cb6239935939eee393754d994aae80dbaf05bc14735",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "e48047c5e4ea448ed3e63307b085395f885242b77719880ad1adf1ae8377dda6",
+        "law": "332AC0000000026",
+        "revision": "20261201_508AC0000000012",
+        "xmlPath": "/Law/LawBody/SupplProvision[393]/Article[13]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 227,
+      "sourceHash": "00b0b4801fecea2be51f9cb6239935939eee393754d994aae80dbaf05bc14735",
+      "title": "租税特別措置法"
+    },
+    {
+      "unitId": "00b0ccb9a260c586693fcf5b1e84cb50af3b8221230a9237e0929650be7f7323",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "13a7b9ec6673a2becbeb013e1bad6e20609e0a7f20a5937b5b4f1f0364b0a630",
+        "law": "329M50000002023",
+        "revision": "20261124_508M60000008046",
+        "xmlPath": "/Law/LawBody/SupplProvision[99]/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 72,
+      "sourceHash": "00b0ccb9a260c586693fcf5b1e84cb50af3b8221230a9237e0929650be7f7323",
+      "title": "地方税法施行規則"
+    },
+    {
+      "unitId": "00b113f3222d72c6508bb4985258afdc5d01f740fe8f2ef05749996638d3f4fc",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "60448185d82d4b99a180544ccf9199a70e8452e07242da3a39c0c1fe08228798",
+        "law": "332AC0000000026",
+        "revision": "20261201_508AC0000000012",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[1]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 614,
+      "sourceHash": "00b113f3222d72c6508bb4985258afdc5d01f740fe8f2ef05749996638d3f4fc",
+      "title": "租税特別措置法"
+    },
+    {
+      "unitId": "00b123e5405fa2326481a98eac7f722a8ff8719cabbaa8b9a1d1996694c54448",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "57113aff5dd43dbad764c47b4835d3d2ee88ce3e52e668698bd580de622b88f5",
+        "law": "407AC0000000105",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 264,
+      "sourceHash": "00b123e5405fa2326481a98eac7f722a8ff8719cabbaa8b9a1d1996694c54448",
+      "title": "保険業法"
+    },
+    {
+      "unitId": "00b12f176a7d60048f9011a810ce9b93fdf7089559e0deb91a44ad930df18911",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "c796aab95a56a35b7e46ad4f5692e61726dc5604cb47e8885870e41bb99a7601",
+        "law": "329AC1000000189",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 135,
+      "sourceHash": "00b12f176a7d60048f9011a810ce9b93fdf7089559e0deb91a44ad930df18911",
+      "title": "奄美群島振興開発特別措置法"
+    },
+    {
+      "unitId": "00b13c562d41587ca4aee38df4070679ca4a8f825d855efa2c5f2257f96cf1b6",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "a5b68f3a3d86797c206f7a07e31af1d328c120a027995e26e75650dafae996f2",
+        "law": "325AC0000000131",
+        "revision": "20260903_508AC0000000027",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[1]/Article[56]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 1517,
+      "sourceHash": "00b13c562d41587ca4aee38df4070679ca4a8f825d855efa2c5f2257f96cf1b6",
+      "title": "電波法"
+    },
+    {
+      "unitId": "00b1715135985ad82b445decf153c37a2bd66c60e8fe0e24736dbfbd0c4bc044",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "2d08117d310afe6326f4fc43a0c24086b3658ac9d51c0802bbff5bc8375a3ed0",
+        "law": "420AC1000000043",
+        "revision": "20260617_508AC0000000039",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[8]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 0,
+      "characters": 94,
+      "sourceHash": "00b1715135985ad82b445decf153c37a2bd66c60e8fe0e24736dbfbd0c4bc044",
+      "title": "宇宙基本法"
+    },
+    {
+      "unitId": "00b1734c079aca611e8281f9080355e61fd91bf4e408f45f63bbaab3dceae2f0",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "ed20a65eb218a3f38b144340f93bc40b31aee7d9acddbaa6ca7381957f88e842",
+        "law": "323AC0000000131",
+        "revision": "20261020_508AC0000000067",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[7]/Chapter[1]/Article[56]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 81,
+      "sourceHash": "00b1734c079aca611e8281f9080355e61fd91bf4e408f45f63bbaab3dceae2f0",
+      "title": "刑事訴訟法"
+    },
+    {
+      "unitId": "00b17361a7a684a048a5564abf973d22d7ad40f6cf780054309be85076171c84",
+      "unitType": "article-text-group",
+      "memberCount": 2,
+      "representative": {
+        "articleId": "0dce0ec644b157301c11adf5cfad1bf348c7994b628517d4b2c62ba3baea3b29",
+        "law": "415M60000400119",
+        "revision": "20260807_508M60000400068",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 2,
+      "characters": 627,
+      "sourceHash": "00b17361a7a684a048a5564abf973d22d7ad40f6cf780054309be85076171c84",
+      "title": "独立行政法人日本貿易振興機構の業務運営、財務及び会計並びに人事管理に関する省令"
+    },
+    {
+      "unitId": "00b185e266533289e1314395fab67d7d93557ad73426ea920d91fff63c7dbc39",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "cf8c12083af63c092b2bc1810fd65a0a1e7b6b60349b788e40725d217f1d7c83",
+        "law": "323AC0000000135",
+        "revision": "20260401_507AC0000000089",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 1237,
+      "sourceHash": "00b185e266533289e1314395fab67d7d93557ad73426ea920d91fff63c7dbc39",
+      "title": "市町村立学校職員給与負担法"
+    },
+    {
+      "unitId": "00b1b5469ce40ba81eaaf43f57dbf6aa1c5a0a7461acb4b2ad1a97e614e5754a",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "a7b03b5231d342a038e6a1c9f59a5f68203caaf2e716b0d664c6a15e31b62d77",
+        "law": "404AC0000000051",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[1]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 445,
+      "sourceHash": "00b1b5469ce40ba81eaaf43f57dbf6aa1c5a0a7461acb4b2ad1a97e614e5754a",
+      "title": "計量法"
+    },
+    {
+      "unitId": "00b22fb084999705de46c254c72253ccec6337a144c05c1fa8622c0f17b39d71",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "91d7acb340956dcb63f1b81862a4a0840f414a401410ad5a330ab1a24235c930",
+        "law": "132AC0000000048",
+        "revision": "20261202_508AC0000000090",
+        "xmlPath": "/Law/LawBody/SupplProvision[26]/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 261,
+      "sourceHash": "00b22fb084999705de46c254c72253ccec6337a144c05c1fa8622c0f17b39d71",
+      "title": "商法"
+    },
+    {
+      "unitId": "00b25f7824fc28cc9335534993599c05ce777a120549e391ae269c43e4f42b22",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "1689bf7523e20ecfd95ad0beba1c9dac9ac4ae420eed59a69f5581238e3bf315",
+        "law": "348AC1000000105",
+        "revision": "20260605_508AC0000000030",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Article[10]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 517,
+      "sourceHash": "00b25f7824fc28cc9335534993599c05ce777a120549e391ae269c43e4f42b22",
+      "title": "動物の愛護及び管理に関する法律"
+    },
+    {
+      "unitId": "00b3689366822b10ce7a0411ad27a48c8a3e87c7fb10871da7d52a0d395d3fd3",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "3e9f7df6902028801ac315c36a80049497635d9ed6961b9c63d9b6a9197cf07f",
+        "law": "502M60000340001",
+        "revision": "20260529_508M60000340001",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[36]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 146,
+      "sourceHash": "00b3689366822b10ce7a0411ad27a48c8a3e87c7fb10871da7d52a0d395d3fd3",
+      "title": "農林水産物及び食品の輸出の促進に関する法律施行規則"
+    },
+    {
+      "unitId": "00b40a64861918ed53fb27c9fb9951f42d39bb9edc1030b471cc36e33a3c7526",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "66091fb2ef60591cd3d6fc17d6584a8efabde67886b44ade64d31deeec569df7",
+        "law": "428AC1000000101",
+        "revision": "20260521_504AC0000000048",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 209,
+      "sourceHash": "00b40a64861918ed53fb27c9fb9951f42d39bb9edc1030b471cc36e33a3c7526",
+      "title": "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律"
+    }
+  ],
+  "note": "Prepared sources are not reviewed. Read the complete source text; write individual reason and status in a separate reading-batch-review file."
+}
