@@ -1,0 +1,834 @@
+{
+  "counts": {
+    "literal-target-absent-all-scopes": 908,
+    "target-exists-in-other-scope": 110,
+    "historical-context": 75,
+    "numeral-inside-following-word": 27
+  },
+  "distinctKeys": {
+    "literal-target-absent-all-scopes": 560,
+    "target-exists-in-other-scope": 76,
+    "historical-context": 65,
+    "numeral-inside-following-word": 16
+  },
+  "examples": {
+    "literal-target-absent-all-scopes": [
+      {
+        "sourceLaw": "322IO0000000074",
+        "title": "閉鎖機関令",
+        "sourceArticle": "20_8",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "343"
+        ],
+        "reference": "第三百四十三条",
+        "sourceRevision": "20250601_504AC0000000068",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324AC0000000148",
+        "title": "教育職員免許法施行法",
+        "sourceArticle": "2",
+        "targetLaw": "322M40000080011",
+        "targetTitle": "学校教育法施行規則",
+        "targetPath": [
+          "103_6"
+        ],
+        "reference": "第百三条の六",
+        "sourceRevision": "20220701_504AC0000000040",
+        "targetRevision": "20260401_508M60000080007"
+      },
+      {
+        "sourceLaw": "323M40000341001",
+        "title": "消費生活協同組合法施行規則",
+        "sourceArticle": "35",
+        "targetLaw": "324AC0000000181",
+        "targetTitle": "中小企業等協同組合法",
+        "targetPath": [
+          "9_7_5",
+          "3"
+        ],
+        "reference": "第九条の七の五第三項",
+        "sourceRevision": "20260601_508M60000100096",
+        "targetRevision": "20260812_508AC0000000064"
+      },
+      {
+        "sourceLaw": "324AC0000000182",
+        "title": "中小企業等協同組合法施行法",
+        "sourceArticle": "36",
+        "targetLaw": "338AC0000000125",
+        "targetTitle": "商業登記法",
+        "targetPath": [
+          "91_2"
+        ],
+        "reference": "第九十一条の二",
+        "sourceRevision": "19800609_355AC0000000079",
+        "targetRevision": "20260624_508AC0000000046"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "2",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_2",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ二第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "12",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "12",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "2"
+        ],
+        "reference": "第二百九十三条ノ三第二項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "12_2",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "12_2",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "2"
+        ],
+        "reference": "第二百九十三条ノ三第二項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "324CO0000000310",
+        "title": "連合国財産である株式の回復に関する政令",
+        "sourceArticle": "16",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "293_3",
+          "1"
+        ],
+        "reference": "第二百九十三条ノ三第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      }
+    ],
+    "target-exists-in-other-scope": [
+      {
+        "sourceLaw": "323AC0000000144",
+        "title": "当せん金付証票法",
+        "sourceArticle": "4",
+        "targetLaw": "323AC0000000109",
+        "targetTitle": "地方財政法",
+        "targetPath": [
+          "32"
+        ],
+        "reference": "第三十二条",
+        "sourceRevision": "20250601_504AC0000000068",
+        "targetRevision": "20260603_508AC0000000027"
+      },
+      {
+        "sourceLaw": "325AC0000000211",
+        "title": "地方交付税法",
+        "sourceArticle": "12",
+        "targetLaw": "323AC0000000109",
+        "targetTitle": "地方財政法",
+        "targetPath": [
+          "33_5_4"
+        ],
+        "reference": "第三十三条の五の四",
+        "sourceRevision": "20261102_508AC0000000062",
+        "targetRevision": "20260603_508AC0000000027"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "16_8",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "16_20",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "16_25",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "30",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "37",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "39",
+        "targetLaw": "129AC0000000089",
+        "targetTitle": "民法",
+        "targetPath": [
+          "72"
+        ],
+        "reference": "第七十二条",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20260624_508AC0000000045"
+      },
+      {
+        "sourceLaw": "328CO0000000407",
+        "title": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+        "sourceArticle": "32_2",
+        "targetLaw": "328AC0000000006",
+        "targetTitle": "酒税法",
+        "targetPath": [
+          "4",
+          "3"
+        ],
+        "reference": "第四条第三項",
+        "sourceRevision": "19660331_341CO0000000078",
+        "targetRevision": "20260525_506AC0000000052"
+      },
+      {
+        "sourceLaw": "328CO0000000407",
+        "title": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+        "sourceArticle": "35_2",
+        "targetLaw": "328AC0000000006",
+        "targetTitle": "酒税法",
+        "targetPath": [
+          "4",
+          "3"
+        ],
+        "reference": "第四条第三項",
+        "sourceRevision": "19660331_341CO0000000078",
+        "targetRevision": "20260525_506AC0000000052"
+      },
+      {
+        "sourceLaw": "328CO0000000407",
+        "title": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+        "sourceArticle": "36",
+        "targetLaw": "328AC0000000006",
+        "targetTitle": "酒税法",
+        "targetPath": [
+          "4",
+          "3"
+        ],
+        "reference": "第四条第三項",
+        "sourceRevision": "19660331_341CO0000000078",
+        "targetRevision": "20260525_506AC0000000052"
+      },
+      {
+        "sourceLaw": "328CO0000000407",
+        "title": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+        "sourceArticle": "36_2",
+        "targetLaw": "328AC0000000006",
+        "targetTitle": "酒税法",
+        "targetPath": [
+          "4",
+          "3"
+        ],
+        "reference": "第四条第三項",
+        "sourceRevision": "19660331_341CO0000000078",
+        "targetRevision": "20260525_506AC0000000052"
+      },
+      {
+        "sourceLaw": "328M50000080028",
+        "title": "私立学校教職員共済法施行規則",
+        "sourceArticle": "42",
+        "targetLaw": "427CO0000000348",
+        "targetTitle": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律及び私立学校教職員共済法等の一部を改正する法律の施行に伴う文部科学省関係政令等の整備及び私立学校教職員共済法による長期給付等に関する経過措置に関する政令",
+        "targetPath": [
+          "1"
+        ],
+        "reference": "第一条",
+        "sourceRevision": "20261001_508M60000080031",
+        "targetRevision": "20221001_504CO0000000267"
+      },
+      {
+        "sourceLaw": "330M50002000022",
+        "title": "労働者災害補償保険法施行規則",
+        "sourceArticle": "39",
+        "targetLaw": "322AC0000000049",
+        "targetTitle": "労働基準法",
+        "targetPath": [
+          "141",
+          "1"
+        ],
+        "reference": "第百四十一条第一項",
+        "sourceRevision": "20260521_508M60000100088",
+        "targetRevision": "20260717_508AC0000000060"
+      },
+      {
+        "sourceLaw": "333AC0000000129",
+        "title": "国家公務員共済組合法の長期給付に関する施行法",
+        "sourceArticle": "2",
+        "targetLaw": "212AC0000000048",
+        "targetTitle": "恩給法",
+        "targetPath": [
+          "84"
+        ],
+        "reference": "第八十四条",
+        "sourceRevision": "20220401_502AC0000000040",
+        "targetRevision": "20260624_508AC0000000046"
+      }
+    ],
+    "historical-context": [
+      {
+        "sourceLaw": "323M40000100063",
+        "title": "児童福祉施設の設備及び運営に関する基準",
+        "sourceArticle": "21",
+        "targetLaw": "425AC0000000107",
+        "targetTitle": "国家戦略特別区域法",
+        "targetPath": [
+          "12_5",
+          "2"
+        ],
+        "reference": "第十二条の五第二項",
+        "sourceRevision": "20261001_508M60000002090",
+        "targetRevision": "20261120_508AC0000000029"
+      },
+      {
+        "sourceLaw": "323M40000100011",
+        "title": "児童福祉法施行規則",
+        "sourceArticle": "1_32",
+        "targetLaw": "425AC0000000107",
+        "targetTitle": "国家戦略特別区域法",
+        "targetPath": [
+          "12_5",
+          "2"
+        ],
+        "reference": "第十二条の五第二項",
+        "sourceRevision": "20261001_508M60000100144",
+        "targetRevision": "20261120_508AC0000000029"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "16_19",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "80",
+          "1"
+        ],
+        "reference": "第八十条第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "325CO0000000252",
+        "title": "ドイツ財産管理令",
+        "sourceArticle": "16_19",
+        "targetLaw": "132AC0000000048",
+        "targetTitle": "商法",
+        "targetPath": [
+          "80",
+          "1"
+        ],
+        "reference": "第八十条第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "20261202_508AC0000000090"
+      },
+      {
+        "sourceLaw": "326CO0000000006",
+        "title": "連合国財産の返還等に関する政令",
+        "sourceArticle": "28",
+        "targetLaw": "324AC0000000196",
+        "targetTitle": "土地改良法施行法",
+        "targetPath": [
+          "2",
+          "1"
+        ],
+        "reference": "第二条第一項",
+        "sourceRevision": "20010106_411AC0000000160",
+        "targetRevision": "19490804_000000000000000"
+      },
+      {
+        "sourceLaw": "328CO0000000407",
+        "title": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+        "sourceArticle": "35",
+        "targetLaw": "328AC0000000006",
+        "targetTitle": "酒税法",
+        "targetPath": [
+          "29",
+          "5"
+        ],
+        "reference": "第二十九条第五項",
+        "sourceRevision": "19660331_341CO0000000078",
+        "targetRevision": "20260525_506AC0000000052"
+      },
+      {
+        "sourceLaw": "332AC0000000026",
+        "title": "租税特別措置法",
+        "sourceArticle": "37_12_2",
+        "targetLaw": "417AC0000000087",
+        "targetTitle": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "targetPath": [
+          "64"
+        ],
+        "reference": "第六十四条",
+        "sourceRevision": "20261201_508AC0000000012",
+        "targetRevision": "20220901_501AC0000000071"
+      },
+      {
+        "sourceLaw": "332CO0000000043",
+        "title": "租税特別措置法施行令",
+        "sourceArticle": "46_7",
+        "targetLaw": "417AC0000000087",
+        "targetTitle": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "targetPath": [
+          "64"
+        ],
+        "reference": "第六十四条",
+        "sourceRevision": "20261201_508CO0000000098",
+        "targetRevision": "20220901_501AC0000000071"
+      },
+      {
+        "sourceLaw": "333M50000100053",
+        "title": "国民健康保険法施行規則",
+        "sourceArticle": "32_14",
+        "targetLaw": "333AC0000000128",
+        "targetTitle": "国家公務員共済組合法",
+        "targetPath": [
+          "74_3"
+        ],
+        "reference": "第七十四条の三",
+        "sourceRevision": "20261112_508M60000100153",
+        "targetRevision": "20261118_508AC0000000082"
+      },
+      {
+        "sourceLaw": "339CO0000000383",
+        "title": "宅地建物取引業法施行令",
+        "sourceArticle": "3",
+        "targetLaw": "343AC0000000101",
+        "targetTitle": "都市計画法施行法",
+        "targetPath": [
+          "38",
+          "3"
+        ],
+        "reference": "第三十八条第三項",
+        "sourceRevision": "20260401_507CO0000000388",
+        "targetRevision": "20010518_412AC0000000073"
+      },
+      {
+        "sourceLaw": "339CO0000000383",
+        "title": "宅地建物取引業法施行令",
+        "sourceArticle": "3_2",
+        "targetLaw": "343AC0000000101",
+        "targetTitle": "都市計画法施行法",
+        "targetPath": [
+          "38",
+          "3"
+        ],
+        "reference": "第三十八条第三項",
+        "sourceRevision": "20260401_507CO0000000388",
+        "targetRevision": "20010518_412AC0000000073"
+      },
+      {
+        "sourceLaw": "340AC0000000033",
+        "title": "所得税法",
+        "sourceArticle": "228_2",
+        "targetLaw": "417AC0000000087",
+        "targetTitle": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "targetPath": [
+          "64"
+        ],
+        "reference": "第六十四条",
+        "sourceRevision": "20261201_508AC0000000012",
+        "targetRevision": "20220901_501AC0000000071"
+      },
+      {
+        "sourceLaw": "340M50000040011",
+        "title": "所得税法施行規則",
+        "sourceArticle": "97_2",
+        "targetLaw": "417AC0000000087",
+        "targetTitle": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "targetPath": [
+          "64"
+        ],
+        "reference": "第六十四条",
+        "sourceRevision": "20261201_508M60000040017",
+        "targetRevision": "20220901_501AC0000000071"
+      },
+      {
+        "sourceLaw": "340CO0000000096",
+        "title": "所得税法施行令",
+        "sourceArticle": "84",
+        "targetLaw": "417AC0000000087",
+        "targetTitle": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "targetPath": [
+          "64"
+        ],
+        "reference": "第六十四条",
+        "sourceRevision": "20261201_508CO0000000093",
+        "targetRevision": "20220901_501AC0000000071"
+      },
+      {
+        "sourceLaw": "340CO0000000096",
+        "title": "所得税法施行令",
+        "sourceArticle": "208",
+        "targetLaw": "329AC0000000115",
+        "targetTitle": "厚生年金保険法",
+        "targetPath": [
+          "140",
+          "4"
+        ],
+        "reference": "第百四十条第四項",
+        "sourceRevision": "20261201_508CO0000000093",
+        "targetRevision": "20261201_507AC0000000074"
+      }
+    ],
+    "numeral-inside-following-word": [
+      {
+        "sourceLaw": "338M50000800041",
+        "title": "船舶安全法施行規則",
+        "sourceArticle": "60_6",
+        "targetLaw": "309M10001000006",
+        "targetTitle": "船舶設備規程",
+        "targetPath": [
+          "311_22",
+          "1",
+          "3_1"
+        ],
+        "reference": "第三百十一条の二十二第一項第三号の一",
+        "sourceRevision": "20260701_508M60000800061",
+        "targetRevision": "20261001_508M60000800037"
+      },
+      {
+        "sourceLaw": "344CO0000000158",
+        "title": "都市計画法施行令",
+        "sourceArticle": "9",
+        "targetLaw": "327AC1000000180",
+        "targetTitle": "道路法",
+        "targetPath": [
+          "3_1"
+        ],
+        "reference": "第三条の一",
+        "sourceRevision": "20260401_508CO0000000066",
+        "targetRevision": "20260723_508AC0000000065"
+      },
+      {
+        "sourceLaw": "344CO0000000232",
+        "title": "都市再開発法施行令",
+        "sourceArticle": "1_4",
+        "targetLaw": "327AC1000000180",
+        "targetTitle": "道路法",
+        "targetPath": [
+          "3_1"
+        ],
+        "reference": "第三条の一",
+        "sourceRevision": "20260521_506CO0000000150",
+        "targetRevision": "20260723_508AC0000000065"
+      },
+      {
+        "sourceLaw": "345AC0000000082",
+        "title": "地方道路公社法",
+        "sourceArticle": "5",
+        "targetLaw": "327AC1000000180",
+        "targetTitle": "道路法",
+        "targetPath": [
+          "3_1"
+        ],
+        "reference": "第三条の一",
+        "sourceRevision": "20260903_508AC0000000027",
+        "targetRevision": "20260723_508AC0000000065"
+      },
+      {
+        "sourceLaw": "347CO0000000431",
+        "title": "新都市基盤整備法施行令",
+        "sourceArticle": "1",
+        "targetLaw": "327AC1000000180",
+        "targetTitle": "道路法",
+        "targetPath": [
+          "3_1"
+        ],
+        "reference": "第三条の一",
+        "sourceRevision": "20240401_505CO0000000350",
+        "targetRevision": "20260723_508AC0000000065"
+      },
+      {
+        "sourceLaw": "362M50000800028",
+        "title": "日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令",
+        "sourceArticle": "8",
+        "targetLaw": "326AC0000000183",
+        "targetTitle": "道路運送法",
+        "targetPath": [
+          "3",
+          "2",
+          "1_1"
+        ],
+        "reference": "第三条第二項第一号の一",
+        "sourceRevision": "19981022_410M50000800070",
+        "targetRevision": "20250601_504AC0000000068"
+      },
+      {
+        "sourceLaw": "412M50000100020",
+        "title": "介護給付費及び公費負担医療等に関する費用等の請求に関する命令",
+        "sourceArticle": "1",
+        "targetLaw": "406AC0000000117",
+        "targetTitle": "原子爆弾被爆者に対する援護に関する法律",
+        "targetPath": [
+          "18_1"
+        ],
+        "reference": "第十八条の一",
+        "sourceRevision": "20260401_508M60000100054",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "357AC0000000080",
+        "targetTitle": "高齢者の医療の確保に関する法律",
+        "targetPath": [
+          "92_1"
+        ],
+        "reference": "第九十二条の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "357AC0000000080",
+        "targetTitle": "高齢者の医療の確保に関する法律",
+        "targetPath": [
+          "92_1"
+        ],
+        "reference": "第九十二条の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      },
+      {
+        "sourceLaw": "414M60000008013",
+        "title": "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令",
+        "sourceArticle": "1",
+        "targetLaw": "333AC0000000192",
+        "targetTitle": "国民健康保険法",
+        "targetPath": [
+          "63_2_1"
+        ],
+        "reference": "第六十三条の二の一",
+        "sourceRevision": "20260614_508M60000008075",
+        "targetRevision": "20261001_507AC0000000087"
+      }
+    ]
+  }
+}
