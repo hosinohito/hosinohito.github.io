@@ -1,0 +1,193 @@
+{
+  "asOf": "20261208",
+  "screen": {
+    "external-absent-hypotheses": 13314,
+    "reference-form-not-independent": 6321,
+    "historic-or-replacement-excluded": 1661,
+    "longer-title-excluded": 17,
+    "literal-title-and-target": 1120,
+    "quoted-excluded": 6
+  },
+  "distinctHypothesisKeys": 714,
+  "reviewed": [
+    {
+      "sourceLaw": "323M40000341001",
+      "title": "消費生活協同組合法施行規則",
+      "sourceArticle": "35",
+      "targetLaw": "324AC0000000181",
+      "targetTitle": "中小企業等協同組合法",
+      "targetPath": [
+        "9_7_5",
+        "3"
+      ],
+      "reference": "第九条の七の五第三項",
+      "sourceRevision": "20260601_508M60000100096",
+      "targetRevision": "20260812_508AC0000000064",
+      "status": "confirmed-xml",
+      "reason": "現行源条が第3項を引用するが現行参照先の第9条の7の5は第1項・第2項のみ。第2項で特定共済契約を定義。官報原本の誤記かXMLの統合誤りかは未確定。",
+      "sourceVersions": [
+        {
+          "revision": "323M40000341001_20170401_429M60000100023",
+          "referenceFound": true
+        },
+        {
+          "revision": "323M40000341001_20260331_507M60000100076",
+          "referenceFound": true
+        },
+        {
+          "revision": "323M40000341001_20260401_508M60000100046",
+          "referenceFound": true
+        },
+        {
+          "revision": "323M40000341001_20260601_508M60000100096",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "324AC0000000181_20160529_426AC0000000045",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "324AC0000000181_20260101_506AC0000000056",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "324AC0000000181_20260601_507AC0000000054",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "324AC0000000181_20260723_508AC0000000064",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "324AC0000000181_20260812_508AC0000000064",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ],
+            [
+              "2",
+              []
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sourceLaw": "339CO0000000383",
+      "title": "宅地建物取引業法施行令",
+      "sourceArticle": "8",
+      "targetLaw": "326AC1000000238",
+      "targetTitle": "信用金庫法",
+      "targetPath": [
+        "54_17",
+        "1",
+        "5"
+      ],
+      "reference": "第五十四条の十七第一項第五号",
+      "sourceRevision": "20260401_507CO0000000388",
+      "targetRevision": "20260812_508AC0000000064",
+      "status": "historical-snapshot-checked",
+      "reason": "取得できた2026-04-01版では参照先の号は存在しない。最新源条2026-11-24版はAPI 404のため現行の誤りとは認定しない。",
+      "sourceVersions": [
+        {
+          "revision": "339CO0000000383_20160901_428CO0000000288",
+          "referenceFound": true
+        },
+        {
+          "revision": "339CO0000000383_20260401_507CO0000000367",
+          "referenceFound": true
+        },
+        {
+          "revision": "339CO0000000383_20260401_507CO0000000388",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "326AC1000000238_20170401_428AC0000000062",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "326AC1000000238_20260101_506AC0000000056",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "326AC1000000238_20260501_506AC0000000032",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "326AC1000000238_20260723_508AC0000000064",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "326AC1000000238_20260812_508AC0000000064",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
