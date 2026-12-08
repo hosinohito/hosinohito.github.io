@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "article-members": 383841,
+    "article-characters": 127406671,
+    "nonarticle-sentences": 368183,
+    "article-local-text-groups": 289249,
+    "article-context-members": 341506,
+    "nonarticle-source-groups": 136754,
+    "nonarticle-characters": 11446903,
+    "unique-article-characters": 116925331
+  },
+  "note": "Queue is not a reading result. Exact article text groups allow local wording reuse only. Each member keeps a separate context and version; nonarticle units must also be read. First and second readings are marked only when actually performed.",
+  "pilotCharacterExtrapolationDays": 4.904841258859524,
+  "estimateScope": "文字数比による一次局所読解の連続稼働相当値。実時間・非条文の単位ごとの記録負担・個別文脈・二次読解・使用枠待ちは別。"
+}
