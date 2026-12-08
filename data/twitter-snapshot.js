@@ -1,7 +1,17 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-08T15:39+09:00",
+  "fetchedAt": "2026-12-08T15:43+09:00",
   "posts": [
+    {
+      "id": "2130190488745701586",
+      "text": "あったかすぎる",
+      "date": "Tue Dec 08 06:39",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HY_08rsb0AAH9ot.jpg?name=orig"
+        }
+      ]
+    },
     {
       "id": "2130157036293988731",
       "text": "核融合を楽しむゲームできました。完全な運ゲーです。",
@@ -21,11 +31,6 @@ window.TWITTER_SNAPSHOT = {
       "id": "2130108947503968677",
       "text": "gmoの個人情報漏洩もやばいけどそれとは規模が違うやばい案件",
       "date": "Tue Dec 08 01:15"
-    },
-    {
-      "id": "2129868185973518715",
-      "text": "海外のなんかいろんなスパイスが入った料理、みんなおいしそうに食べてるからおいしいのかなと思ってたまに挑戦するんだけどだいたい日本食でいいなってなる。",
-      "date": "Mon Dec 07 09:18"
     }
   ]
 };
