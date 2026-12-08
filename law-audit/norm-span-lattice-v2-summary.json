@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "input": 180911,
+    "parsed": 180911,
+    "conditionAnchors": 107073,
+    "ambiguousConditionAnchors": 73030,
+    "candidateStarts": 213930,
+    "topicCandidates": 180305,
+    "rulesWithConditionAnchor": 89104,
+    "rulesWithLinkedAnchor": 5650
+  },
+  "note": "Candidate boundaries, not resolved logical formulas."
+}
