@@ -49,3 +49,6 @@ for lid,(d,v,n) in sorted(chosen.items()):
      past.append([lid,title,d+'_'+v,sc.tag,si,path,m[0],'past-deadline',s])
 counts['calendar_candidates']=len(bad);counts['past_deadline_candidates']=len(past)
 (out/'date-check.json').write_text(json.dumps({'date':today,'counts':counts,'calendar':bad,'past':past},ensure_ascii=False,separators=(',',':')),encoding='utf8');print(dict(counts))
+
+summary={'date':today,'counts':dict(counts),'past':past,'calendarExamples':bad[:5],'calendarInvalid':sum(r[7]=='invalid-calendar' for r in bad)}
+(out/'date-summary.json').write_text(json.dumps(summary,ensure_ascii=False,separators=(',',':')),encoding='utf8')
