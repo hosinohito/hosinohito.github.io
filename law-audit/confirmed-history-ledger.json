@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-08",
   "counts": {
-    "confirmed-current-xml": 20,
+    "confirmed-current-xml": 22,
     "snapshot-limited": 3
   },
   "rows": [
@@ -447,9 +447,9 @@
         "reading-batch-0008-context-review.json"
       ],
       "id": "grant-density-particle-omission",
-      "site": "第9条第1項 表・都道府県衛生費（Ｘｎ・Ｘ’ｎ）",
+      "site": "第9条第1項 表・都道府県衛生費（Ｘｎ・Ｘ’ｎ）及び市町村保健衛生費（ＡＱｎ・ＡＱ’ｎ）",
       "kind": "particle-omission",
-      "note": "二つの限定表現で「係るもの限る」となり、助詞「に」が脱落。同一括弧の表現とも不一致。対象範囲は判別可能。",
+      "note": "四つの限定表現で「係るもの限る」となり、助詞「に」が脱落。同一括弧の表現とも不一致。対象範囲は判別可能。",
       "officialPublication": "https://laws.e-gov.go.jp/law/337M50000008017"
     },
     {
@@ -469,6 +469,42 @@
       "kind": "official-notice-reference-mismatch",
       "note": "同一題名・日付の通知番号を34では元少発・元保発・元子発、41では子小発と記載。原通知の子少発・子保発・子子発と照合。",
       "officialPublication": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/3d0f6299-369c-4de8-8393-edbcf1d731b4/f5baa93a/20230929_policies_kokoseido_mushouka_tsuuchi_07.pdf#page=1"
+    },
+    {
+      "law": "337M50000008017",
+      "title": "普通交付税に関する省令",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-24",
+      "causalAmendment": null,
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "reading-batch-0008-context-review.json"
+      ],
+      "officialPublication": "https://laws.e-gov.go.jp/law/337M50000008017",
+      "id": "grant-density-year-omission",
+      "site": "第9条第1項 表・市町村保健衛生費（Ｑ’令元イ）",
+      "kind": "year-character-omission",
+      "previousClean": null,
+      "causeStatus": "origin-unresolved",
+      "note": "令和元年度の区分のイで「令和元度」と表記、同じ符号のア及び他年度の形式と相違。適用年は符号で判別可能。"
+    },
+    {
+      "law": "337M50000008017",
+      "title": "普通交付税に関する省令",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-24",
+      "causalAmendment": null,
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "reading-batch-0008-context-review.json"
+      ],
+      "officialPublication": "https://laws.e-gov.go.jp/law/337M50000008017",
+      "id": "grant-density-undefined-symbol",
+      "site": "第9条第1項 表・市町村保健衛生費（ＡＭｎ）",
+      "kind": "undefined-calculation-symbol",
+      "previousClean": "2024-12-24",
+      "causeStatus": "change-interval",
+      "note": "ＡＭｎの除外がＡＯ’ｎを参照するが現行定義はＡＯｎ。旧2024年12月24日版ではＡＯ’ｎが広域化事業として定義されていた。発生改正、画像式、計算影響は未確定。"
     }
   ],
   "note": "現行XMLの不一致確認と官報原本における法律本文誤記を区別。取得不可能な版は無期限の作業待ちとせず、原因確度と調査範囲を記録。",
@@ -480,6 +516,7 @@
     "target-renumbering": 2,
     "bounded-introduction": 1,
     "official-amendment-target-move": 1,
-    "origin-unresolved": 5
+    "origin-unresolved": 6,
+    "change-interval": 1
   }
 }
