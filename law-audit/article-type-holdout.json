@@ -1,0 +1,463 @@
+{
+  "counts": {
+    "main": {
+      "articles": 10,
+      "requiredTypes": 14,
+      "foundTypes": 6,
+      "allPrimaryTypesPresent": 4
+    },
+    "supplementary": {
+      "articles": 10,
+      "requiredTypes": 12,
+      "foundTypes": 3,
+      "allPrimaryTypesPresent": 1
+    },
+    "long": {
+      "articles": 10,
+      "requiredTypes": 16,
+      "foundTypes": 4,
+      "allPrimaryTypesPresent": 1
+    }
+  },
+  "byType": {
+    "duty": {
+      "required": 11,
+      "found": 8
+    },
+    "effect": {
+      "required": 16,
+      "found": 1
+    },
+    "permission": {
+      "required": 3,
+      "found": 1
+    },
+    "prohibition": {
+      "required": 1,
+      "found": 1
+    },
+    "power": {
+      "required": 4,
+      "found": 0
+    },
+    "exemption": {
+      "required": 4,
+      "found": 1
+    },
+    "definition": {
+      "required": 2,
+      "found": 0
+    },
+    "penalty": {
+      "required": 1,
+      "found": 1
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "group": "main",
+      "articleId": "643a68165dbff194725d9e136bb3b063d91a8bc1e148bf8486ffd6209e513e90",
+      "required": [
+        "duty"
+      ],
+      "observed": [],
+      "missing": [
+        "duty"
+      ]
+    },
+    {
+      "index": 1,
+      "group": "main",
+      "articleId": "66f1b0abe1f9a8e963ed59338894e9811255925e00d0bc9f38814475e78aed93",
+      "required": [
+        "effect",
+        "permission"
+      ],
+      "observed": [],
+      "missing": [
+        "effect",
+        "permission"
+      ]
+    },
+    {
+      "index": 3,
+      "group": "main",
+      "articleId": "38a918ac575a547d54c5d04911434b33af68e203d728393a3c56536c725319d8",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": []
+    },
+    {
+      "index": 6,
+      "group": "main",
+      "articleId": "308dcef4559f83e619497bc8780086673cbd1a6620d9a9c3c6e0bf2b189997ea",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": []
+    },
+    {
+      "index": 9,
+      "group": "main",
+      "articleId": "233f0b41a66d3a60e07a5b478c14618ffe1d7d6ca177bb372714b804db9eb4a8",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": []
+    },
+    {
+      "index": 10,
+      "group": "main",
+      "articleId": "bf77cf254f246eec70ff983e92ae16c04e246c270546fa4e618cd091785e4b8b",
+      "required": [
+        "duty",
+        "power",
+        "prohibition"
+      ],
+      "observed": [
+        "duty",
+        "prohibition"
+      ],
+      "missing": [
+        "power"
+      ]
+    },
+    {
+      "index": 12,
+      "group": "main",
+      "articleId": "02951032ad7a1da3ee831311bc9c45476e36cc139f9242f33b9954ca221cefde",
+      "required": [
+        "power"
+      ],
+      "observed": [],
+      "missing": [
+        "power"
+      ]
+    },
+    {
+      "index": 13,
+      "group": "main",
+      "articleId": "579ed90d71c4f865df201dcbcd286334535156f13f056128ba2bc545950936dc",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": []
+    },
+    {
+      "index": 16,
+      "group": "main",
+      "articleId": "ee5044eb683f314ccfc2b46a5cd887a7484aacaab8a517e60f23eb3c3deb2ec1",
+      "required": [
+        "permission",
+        "power"
+      ],
+      "observed": [],
+      "missing": [
+        "permission",
+        "power"
+      ]
+    },
+    {
+      "index": 18,
+      "group": "main",
+      "articleId": "732f75427d4eeb30bb29b793e8a4f7dc6e7bbf66e6078b3521bf9828dc3643fe",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 2,
+      "group": "supplementary",
+      "articleId": "31dae92596d2e0cf0db41014bef1261f411c1ea5da3392a40f977dd6443a7bc9",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 4,
+      "group": "supplementary",
+      "articleId": "d3383e0419510e1814a75450dc3a0a8bbc2e5530d59c5747287acd2a17b69057",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 5,
+      "group": "supplementary",
+      "articleId": "61be0248d8dc7f233dca803774bed7ec057d51d03d55d8937bd859b149b28335",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 7,
+      "group": "supplementary",
+      "articleId": "2289ecf004fcee8c4b5a1ac00d6d2144395542e373697c334cff92f609c3a713",
+      "required": [
+        "effect",
+        "exemption"
+      ],
+      "observed": [
+        "exemption"
+      ],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 8,
+      "group": "supplementary",
+      "articleId": "043fc6b2f1c7733e4805af4d472110b12702031a4dae4da1fdae2f8ec697d002",
+      "required": [
+        "effect",
+        "permission"
+      ],
+      "observed": [
+        "definition",
+        "effect",
+        "permission"
+      ],
+      "missing": []
+    },
+    {
+      "index": 11,
+      "group": "supplementary",
+      "articleId": "cc5360607decd99f6e6072a9c11dbebd768c25b7dadacd40cf5b182182ed139e",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 14,
+      "group": "supplementary",
+      "articleId": "14f058314e6ef942ddee9cb7712b7843bf1811124d8e458276abc1a82209aaf1",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 15,
+      "group": "supplementary",
+      "articleId": "0d2659be8e6a6585f04c4e324ff12e8044f200a2687e5a2924d93c376fd8a5a7",
+      "required": [
+        "power"
+      ],
+      "observed": [],
+      "missing": [
+        "power"
+      ]
+    },
+    {
+      "index": 17,
+      "group": "supplementary",
+      "articleId": "4dcc3ca3994b6e0beba577dc855dcf34789c8004052c2f5f587e4ad4689725c5",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 22,
+      "group": "supplementary",
+      "articleId": "68fa722b0b2144666f682796ac4c174ab24d1fa400f82c5f210a8931f48b0b3c",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 90,
+      "group": "long",
+      "articleId": "e5803000b0e536f611e1c798d8966f7ed4dceea180b549b39f449531d9f73b52",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "definition"
+      ],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 93,
+      "group": "long",
+      "articleId": "5fb451018011abdf95f24e6baf3b7eaeeb86ea0fdde4a6a2afc8128b07f2b3f6",
+      "required": [
+        "definition",
+        "duty"
+      ],
+      "observed": [
+        "duty",
+        "effect",
+        "exemption"
+      ],
+      "missing": [
+        "definition"
+      ]
+    },
+    {
+      "index": 34,
+      "group": "long",
+      "articleId": "643fe923449b3b44a1eefc026604a8a60ae29e819b048c2841b523571dff79f2",
+      "required": [
+        "duty",
+        "exemption"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": [
+        "exemption"
+      ]
+    },
+    {
+      "index": 47,
+      "group": "long",
+      "articleId": "4ff00a04435eceed77f46386a5c203986278abe74fbbd7a947842aa37275b99c",
+      "required": [
+        "duty",
+        "exemption"
+      ],
+      "observed": [
+        "definition"
+      ],
+      "missing": [
+        "duty",
+        "exemption"
+      ]
+    },
+    {
+      "index": 97,
+      "group": "long",
+      "articleId": "2a02d9942784208a3057ef28c9ba8d5fcd866fad3b90a97ee6e06fdadbf0e7c2",
+      "required": [
+        "effect"
+      ],
+      "observed": [],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 25,
+      "group": "long",
+      "articleId": "e31e9a0ea517719f41c0cb50ba6d1da306ae157d349234db06f501876043b50c",
+      "required": [
+        "duty",
+        "effect"
+      ],
+      "observed": [
+        "definition"
+      ],
+      "missing": [
+        "duty",
+        "effect"
+      ]
+    },
+    {
+      "index": 37,
+      "group": "long",
+      "articleId": "4731779c3fc3e474d09c818e5481d07fb3f5fe1500f7f64bc107dea33fec49bb",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "definition"
+      ],
+      "missing": [
+        "effect"
+      ]
+    },
+    {
+      "index": 70,
+      "group": "long",
+      "articleId": "aeb724c2c9b45a74a41d3b7ec8ee6142451deef54638e6d11d729440f100e246",
+      "required": [
+        "penalty"
+      ],
+      "observed": [
+        "effect",
+        "penalty",
+        "permission"
+      ],
+      "missing": []
+    },
+    {
+      "index": 91,
+      "group": "long",
+      "articleId": "cd49ac7d21a8d5c8a2c8c77de3a4fcd432f90b5716f8057d78bff2dc2510ee9f",
+      "required": [
+        "definition",
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": [
+        "definition"
+      ]
+    },
+    {
+      "index": 65,
+      "group": "long",
+      "articleId": "f2d7f05d406fb46946401bb8fcdbe73f54063ce582f47e5bfb30fd815bbc368e",
+      "required": [
+        "effect",
+        "exemption"
+      ],
+      "observed": [
+        "inability"
+      ],
+      "missing": [
+        "effect",
+        "exemption"
+      ]
+    }
+  ],
+  "note": "Recall of pre-annotated primary article types only. Extra observed types may be valid secondary rules; precision requires source-level review. Sample is stratified, not corpus prevalence estimate."
+}
