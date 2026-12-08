@@ -65,6 +65,22 @@
       "mainPaths": 4788,
       "unmatchedMainPaths": 0,
       "sampleDifferences": []
+    },
+    {
+      "lawId": "326AC0100000198",
+      "operations": 6,
+      "matches": 6,
+      "mainPaths": 1835,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "412AC0000000101",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 1029,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
     }
   ],
   "unmatchedMainPaths": 0
