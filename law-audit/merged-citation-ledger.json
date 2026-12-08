@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "independent-evidence": 764844,
+    "new-span-evidence": 698456,
+    "overlapping-independent-evidence": 111207,
+    "overlapping-target-agreement": 96715,
+    "existing-span-evidence": 66388,
+    "overlapping-target-different": 12786,
+    "overlapping-target-not-comparable": 1706,
+    "unique-reference-spans": 908460,
+    "evidence-records": 987318,
+    "multiple-evidence-spans": 76280
+  },
+  "note": "Same span merges evidence. Overlap target agreement compares structural unit only; scope/semantics may still differ. Overlapping different spans are not presumed duplicates."
+}
