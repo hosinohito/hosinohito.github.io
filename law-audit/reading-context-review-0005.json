@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "unitId": "0121986a30778852e66e133db0de548d21bbd7700effcc4d786e75a04aeb38c4",
+      "sourceHash": "0121986a30778852e66e133db0de548d21bbd7700effcc4d786e75a04aeb38c4",
+      "representative": {
+        "articleId": "acf21245ddc5026159278fb5e2ad16890720811057b0dea903a6c6d598d9d5ec",
+        "law": "340CO0000000321",
+        "revision": "20260812_508CO0000000238",
+        "xmlPath": "/Law/LawBody/SupplProvision[100]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "batch": 38,
+      "rowIndex": 37,
+      "status": "candidate-rejected",
+      "reason": "国立国会図書館の法令沿革に平成21年法律58号附則8条による消費生活協同組合法改正と明記。本文の改正根拠の違いは正しい。この引用箇所の疑義を棄却し、他の参照の意味確定は別扱い。",
+      "sources": [
+        "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000040336",
+        "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000117810"
+      ]
+    }
+  ],
+  "note": "局所一次読解とは別の原文・構造照合。"
+}
