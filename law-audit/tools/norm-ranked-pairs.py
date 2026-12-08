@@ -16,11 +16,11 @@ def candidate(row):
  if not stem:return None
  action='、'.join([p['text'] for i,p in enumerate(parts[:-1]) if i not in consumed]+[stem+'する'])
  return dict(topic=topic,action=action,type=l['modality']['type'],conditions=['、'.join(parts[i]['text'] for i in range(a,b+1)) for a,b in spans])
-def run(src):
+def run(src,law_filter=SAFE):
  g=collections.defaultdict(list);c=collections.Counter()
  for line in gzip.open(src,'rt'):
   x=json.loads(line)
-  if x['law'] not in SAFE:continue
+  if law_filter is not None and x['law'] not in law_filter:continue
   a=candidate(x);c['input']+=1
   if a is None:continue
   c['with-topic-and-action']+=1
@@ -30,6 +30,6 @@ def run(src):
   types={r['type'] for r in rs}
   if any(t<=types for t in CONTRADICT):
    groups.append({'law':k[0],'scopeIndex':k[1],'topic':k[2],'action':k[3],'rules':rs})
- return {'counts':c,'candidateGroups':groups,'note':'Civil/commercial sample only. Surface matches require independent source interpretation.'}
+ return {'counts':c,'candidateGroups':groups,'note':'Civil/commercial sample only. Surface matches require independent source interpretation.' if law_filter is not None else 'All extracted lattice rows. Surface matching is candidate-only; legal subjects/actions/conditions require review.'}
 if __name__=='__main__':
- result=run(sys.argv[1]);Path(sys.argv[2]).write_text(json.dumps(result,ensure_ascii=False,indent=2));print(result['counts'],len(result['candidateGroups']))
+ result=run(sys.argv[1],None if '--all' in sys.argv[3:] else SAFE);Path(sys.argv[2]).write_text(json.dumps(result,ensure_ascii=False,indent=2));print(result['counts'],len(result['candidateGroups']))
