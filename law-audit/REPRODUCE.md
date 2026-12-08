@@ -231,3 +231,6 @@ python tools/numerical-claims-proof.py output NumericalClaims.lean
 lean NumericalClaims.lean
 (cd tools && python test-enumerated-counts.py && python test-table-totals.py && python test-quantity-equivalence.py)
 ```
+
+### 一項建て条文への第一項引用
+`python tools/single-paragraph-refs.py laws.zip 20261208 single-paragraph-refs.json`。回帰試験は e-Gov API v2 law_data の `342AC0000000149_20240524_506AC0000000037` と `342AC0000000149_20240626_506AC0000000067` を同名JSONとして一時ディレクトリへ保存し `python tools/test-single-paragraph-refs.py <directory>`。35出現は候補であり、法的解釈済みの誤り件数ではない。
