@@ -1,0 +1,45 @@
+{
+  "unitId": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+  "sourceHash": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+  "representative": {
+    "articleId": "2053553200c3c644c4ab5dccea179f143c693cb47cdcb5ea802235c2c97fd688",
+    "law": "337M50000008017",
+    "revision": "20260724_508M60000008092",
+    "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+    "contextMarked": true,
+    "reviewStatus": "unreviewed",
+    "classification": "machine-candidate"
+  },
+  "rows": [
+    {
+      "sentenceIndex": 27,
+      "status": "confirmed-current-xml",
+      "kind": "instrument-title-mismatch",
+      "reason": "同一源文の後半の法令名「教職員数」と施行令名「学級編成」が、固定XMLの正式名の「教職員定数」「学級編制」とそれぞれ不一致。正式法令ID 333AC0000000116、333CO0000000202。対象条の参照実体は確認できる。官報正本・発生時期未確定。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/333AC0000000116",
+        "https://laws.e-gov.go.jp/law/333CO0000000202"
+      ]
+    },
+    {
+      "sentenceIndex": 82,
+      "status": "confirmed-current-xml",
+      "kind": "definition-source-mismatch",
+      "reason": "符号ＺとＡＤが同一の授業料減免対象学生数・満額区分を入力とするが、ＡＤは入学金減免対象学生数と定義し、後続δでは入学金減免額を使う。2024-12-24版の対応定義は入学金対象学生数。固定XMLとe-Gov現行表示で不一致を確認。実際の配分額の影響、原改正省令での発生時期は未確定。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017",
+        "https://laws.e-gov.go.jp/law/337M50000008017/20241224_506M60000008115"
+      ]
+    },
+    {
+      "sentenceIndex": 107,
+      "status": "unresolved-punctuation",
+      "kind": "quoted-label-mismatch",
+      "reason": "引用された報告項目名の末尾に閉括弧が二重。対になる入学金及び都道府県立専門学校の項目名と異なる。調査様式現物の照合まで保留。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
+    }
+  ],
+  "note": "12万字を超える条の第1区間の独立原文照合。条全体の読解済み判定とは別。"
+}
