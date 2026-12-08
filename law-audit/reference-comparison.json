@@ -444,5 +444,16 @@
         "basis": "同条第2項は文頭の法第18条の参照であり、施行令第8条ではない。"
       }
     ]
+  },
+  "supplementaryProof": {
+    "occurrences": 4122,
+    "laws": 288,
+    "uniqueCounts": {
+      "one": 714,
+      "multiple": 450,
+      "none": 273
+    },
+    "leanVersion": "4.19.0",
+    "passed": 12
   }
 }
