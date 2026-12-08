@@ -238,3 +238,21 @@ lean NumericalClaims.lean
 一項建て候補の原文読解結果は `single-paragraph-review.json`。実体不一致2件の再試験は e-Gov API v2 `law_data` から `351M50000008031_20071001_419M60000008126`、`420M60000440001_20250401_507M60000440001`、`420M60000440001_20250613_507M60000440002` を取得して同名JSONとして保存し、`python tools/test-single-paragraph-discrepancies.py <directory>`。書面の下位項目が旧4条に存在し新4条に存在しないこと、新2条に存在することを独立した条項一覧で確認する。
 
 施行順序・調整規定：`python tools/test-amendment-schedule.py`、`lean proofs/AmendmentOrder.lean`。実例の対象部分の手動転記と両方の仮想施行順序の結果は `amendment-schedule.json`。全法文適用ではない。
+
+
+## 統合台帳と段階実行（2026-12-09）
+
+固定入力を保存し、生成先は入力・サイト公開ディレクトリとは別の空ディレクトリにする。一括入口は次の2本。途中で停止した場合は統合段階の `--resume` で成功済み同一コマンドを再利用し、失敗した工程から再実行する。入力を変更した場合は新しい出力先を使う。
+
+```sh
+# law-audit をカレントにする
+python tools/reproduce-baseline.py "$ZIP" "$REFS" "$PWD" /absolute/path/generated-baseline
+python tools/reproduce-integrated.py "$ZIP" /absolute/path/generated-baseline "$PWD" /absolute/path/fixtures /absolute/path/generated-integrated --lean /absolute/path/lean
+```
+
+- `records`（上例の公開ディレクトリ）には pension-typed-ir.json、reading-pilot-manifest.json、reading-pilot-result.json、reading-batch-NNNN.json と reading-batch-review-NNNN.json、reading-context-review-NNNN.json が必要。局所読解と文脈確認は手動記録として入力する。未実施部分を生成処理で読解済みにしない。
+- `fixtures` には historical-regressions.json に示す公職選挙法の before/introduced/preCorrection/corrected 版を上記の4ファイル名へ取得し、公式訂正原文 election-correction.txt と公開の election-correction-commands.json、finance-stage-expanded-manifest.json を配置。後者は改正命令の手動構造化記録で、同名の実行結果と区別する。
+- `--stages citations proofs types mechanical amendment reading` から必要な工程だけ選択可能。選択外の依存は baseline ディレクトリ内に既に生成されているものを使用する。（全段階を初めから実行する場合は指定不要。）
+- `--plan-only` はコマンドを表示するだけで検査を実行しない。実行結果は baseline-execution.json / execution.json、エラー及び各Lean実行結果は対応するログ。終了コードが0でも、集計・個別証拠との一致は別途比較する。
+- `verify-reading-records.py` は読解記録の版、位置、文ハッシュ、範囲、二次読解との連結を検査する。判断の正しさを自動的に証明するものではない。
+- C6は全体再現作業中。改正案2出力、局所読解の3集計（170群時点）は既存結果と完全一致したが、全段階の再現を完了したとは扱わない。
