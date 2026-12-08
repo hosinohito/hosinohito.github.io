@@ -16,6 +16,14 @@ class T(unittest.TestCase):
  def test_ambiguous(self):
   state={'a':{K:['甲','甲']}}
   with self.assertRaises(ValueError):m.batch(state,[cmd('a')],'day')
+ def test_leaf(self):
+  state={'a':{K:['甲']}};c={'lawId':'a','date':'day','rewriteLeaf':{'path':K[1],'text':'乙'}}
+  out,_=m.batch(state,[c],'day');self.assertEqual(out['a'][K],['乙']);self.assertEqual(state['a'][K],['甲'])
+  state['a'][(K[0],K[1]+(('Item','1'),))]=['子']
+  with self.assertRaises(ValueError):m.batch(state,[c],'day')
+ def test_expanded(self):
+  q=m.compare(zipfile.ZipFile('laws.zip'),json.load(open('finance-stage-expanded.json')))
+  self.assertEqual(q['unmatchedMainPaths'],0);self.assertEqual(len(q['results']),9);self.assertEqual(sum(x['mainPaths'] for x in q['results']),13747)
  def test_actual(self):
   q=m.compare(zipfile.ZipFile('laws.zip'),json.load(open('finance-stage-manifest.json')))
   self.assertEqual(q['unmatchedMainPaths'],0);self.assertEqual(sum(x['matches'] for x in q['results']),6);self.assertEqual(sum(x['mainPaths'] for x in q['results']),2785)
