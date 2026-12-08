@@ -1,12 +1,7 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-08T21:54+09:00",
+  "fetchedAt": "2026-12-08T23:43+09:00",
   "posts": [
-    {
-      "id": "2130284679626621181",
-      "text": "ツイッターでの何かの解説で、何度も同じシンプルな注意を書く構文は割と嫌いだけどそんなに気にならない。でも、\n←いった　これはなんか異様に引っかかる。両方情報を強調してるだけなのになんでだろ。リズム感か。",
-      "date": "Tue Dec 08 12:53"
-    },
     {
       "id": "2130281411592761573",
       "text": "きれいだなあ。",
@@ -31,6 +26,11 @@ window.TWITTER_SNAPSHOT = {
       "id": "2130157036293988731",
       "text": "核融合を楽しむゲームできました。完全な運ゲーです。",
       "date": "Tue Dec 08 04:26"
+    },
+    {
+      "id": "2130157251210125517",
+      "text": "https://hosinohito.github.io/fake-suiso/",
+      "date": "Tue Dec 08 04:27"
     }
   ]
 };
