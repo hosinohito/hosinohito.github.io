@@ -26,10 +26,11 @@ def run(z,day,dir,out):
   for row in lines(dir/(f+'.jsonl.gz')):
    groups[row[0]].append((f,row));c[f]['input']+=1
  chosen=i.choose(z,day)
- with gzip.open(out,'wt') as o:
+ with gzip.open(out,'wt') as o, gzip.open(out+'.unresolved.gz','wt') as u:
   for lid,records in sorted(groups.items()):
    if lid not in chosen:
-    for f,r in records:c[f]['law-unavailable']+=1
+    for f,r in records:
+     c[f]['law-unavailable']+=1;u.write(json.dumps(dict(family=f,reason='law-unavailable',raw=r),ensure_ascii=False)+'\n')
     continue
    d,v,n=chosen[lid];rev=d+'_'+v;root=E.fromstring(z.read(n),parser=E.XMLParser(resolve_entities=False,no_network=True,huge_tree=True));main=root.find('LawBody/MainProvision');arts=collections.defaultdict(list)
    if main is not None:
@@ -44,10 +45,12 @@ def run(z,day,dir,out):
      _,art,pk,ik,target,q,status=r;path=None;kind='alias-law';q=compact(q)
     else:
      _,art,target,path,status,q,kind=r;pk=ik=None;q=compact(q)
-    if not q:c[f]['empty-quote']+=1;continue
+    if not q:
+     c[f]['empty-quote']+=1;u.write(json.dumps(dict(family=f,reason='empty-quote',raw=r),ensure_ascii=False)+'\n');continue
     hit,result=source_match(arts.get(art,[]),q,pk,ik)
     c[f][result]+=1
-    if hit is None:continue
+    if hit is None:
+     u.write(json.dumps(dict(family=f,reason=result,raw=r),ensure_ascii=False)+'\n');continue
     e,t,p=hit;xp=e.getroottree().getpath(e);sid=sha(lid+'|'+rev+'|'+xp)
     row=dict(sourceId=sid,sourceLaw=lid,sourceRevision=rev,sourceXmlPath=xp,offset=p,end=p+len(q),reference=q,textHash=sha(t),evidence=dict(family=f,kind=kind,status=status,targetLaw=target,target=path))
     o.write(json.dumps(row,ensure_ascii=False,separators=(',',':'))+'\n')
