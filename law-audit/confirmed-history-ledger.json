@@ -1,0 +1,394 @@
+{
+  "asOf": "2026-12-08",
+  "counts": {
+    "confirmed-current-xml": 15,
+    "snapshot-limited": 3
+  },
+  "rows": [
+    {
+      "id": "radio-para36",
+      "law": "325M50080000018",
+      "title": "無線設備規則",
+      "site": "第24条第36項",
+      "kind": "duplicate-designation",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-30",
+      "previousClean": "2026-07-24",
+      "causalAmendment": "令和8年総務省令第95号",
+      "causeStatus": "strong-consolidation-discrepancy",
+      "note": "総務省の最終改正本文は新規第37項を指定、e-Gov統合版で36が重複。官報正本未照合。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "radio-trace.json",
+        "radio-official-comparison.json"
+      ],
+      "officialPublication": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319108#page=9"
+    },
+    {
+      "id": "radio-table-85",
+      "law": "325M50080000018",
+      "title": "無線設備規則",
+      "site": "別表第二号 第85",
+      "kind": "duplicate-display",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-30",
+      "previousClean": "2026-07-24",
+      "causalAmendment": "令和8年総務省令第95号",
+      "causeStatus": "strong-consolidation-discrepancy",
+      "note": "総務省最終改正本文と統合XMLの表示番号の不一致。官報正本未照合。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "displayed-label-review.json",
+        "radio-official-comparison.json"
+      ],
+      "officialPublication": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319108"
+    },
+    {
+      "id": "radio-table-73",
+      "law": "325M50080000018",
+      "title": "無線設備規則",
+      "site": "別表第三号 73",
+      "kind": "duplicate-display",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-30",
+      "previousClean": "2026-07-24",
+      "causalAmendment": "令和8年総務省令第95号",
+      "causeStatus": "strong-consolidation-discrepancy",
+      "note": "総務省最終改正本文と統合XMLの表示番号の不一致。官報正本未照合。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "displayed-label-review.json",
+        "radio-official-comparison.json"
+      ],
+      "officialPublication": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319108"
+    },
+    {
+      "id": "local-admin-17",
+      "law": "429M60000008079",
+      "title": "地方独立行政法人法別表及び地方独立行政法人法施行令第五条第一項の総務省令で定める事務を定める省令",
+      "site": "第18条第1項第17号",
+      "kind": "duplicate-designation",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-06-14",
+      "previousClean": "2026-05-26",
+      "causalAmendment": "令和8年総務省令第76号",
+      "causeStatus": "edition-transition",
+      "note": "前版では17号1件、当該版で2件。改正本文・官報の番号指示は未照合。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "displayed-label-review.json"
+      ]
+    },
+    {
+      "id": "local-grant-law-number",
+      "law": "411M50000008015",
+      "title": "地方特例交付金に関する省令",
+      "site": "第4条の5",
+      "kind": "law-number-mismatch",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-07-24",
+      "previousClean": "取得済み11旧版",
+      "causalAmendment": "令和8年総務省令第93号",
+      "causeStatus": "edition-transition",
+      "note": "12版の比較。最新法令番号の不一致初出。改正省令原本のAPI取得不可。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "local-grant-trace.json"
+      ]
+    },
+    {
+      "id": "teacher-law-number",
+      "law": "348M50000080017",
+      "title": "教員資格認定試験規程",
+      "site": "第3条",
+      "kind": "law-number-mismatch",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2010-04-14",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "取得7版、最古取得版にも同表記。これ以前の導入は不明。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "teacher-trace.json"
+      ]
+    },
+    {
+      "id": "sailors-law-number",
+      "law": "315M10000100005",
+      "title": "船員保険法施行規則",
+      "site": "第100条",
+      "kind": "law-number-mismatch",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2017-04-01",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "2009年追加を省資料で確認するも改正本文取得不可。最古取得版から同表記。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "sailors-trace.json"
+      ],
+      "officialPublication": "https://www.mhlw.go.jp/web/t_doc?dataId=85058000&dataType=0"
+    },
+    {
+      "id": "single-351M50000008031",
+      "law": "351M50000008031",
+      "title": "危険物保安技術協会の財務及び会計に関する省令",
+      "site": "Article:13/Paragraph:1",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2007-10-01",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "同版は現行で、これ以前の取得版は一覧になし。制定時からの誤りとは未確定。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "single-paragraph-review.json"
+      ],
+      "currentRevision": "20071001_419M60000008126"
+    },
+    {
+      "id": "single-420M60000440001",
+      "law": "420M60000440001",
+      "title": "経済産業省・財務省関係株式会社商工組合中央金庫法施行規則",
+      "site": "Article:3/Paragraph:1/Item:2",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2025-06-13",
+      "previousClean": "2025-04-01",
+      "causalAmendment": "令和7年経済産業省・財務省令第2号",
+      "causeStatus": "edition-transition",
+      "note": "6旧版は第5条→第4条が整合。6月13日施行版は第5条→第3条・第4条→第2条へ移動したが引用が第4条のまま。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "single-paragraph-review.json",
+        "shokochukin-trace.json"
+      ],
+      "currentRevision": "20250613_507M60000440002"
+    },
+    {
+      "id": "missing-323M40000341001",
+      "law": "323M40000341001",
+      "title": "消費生活協同組合法施行規則",
+      "site": "第35条",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2017-04-01",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "現行源条が第3項を引用するが現行参照先の第9条の7の5は第1項・第2項のみ。第2項で特定共済契約を定義。官報原本の誤記かXMLの統合誤りかは未確定。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20260601_508M60000100096",
+      "targetRevision": "20260812_508AC0000000064",
+      "sourceVersions": [
+        "323M40000341001_20170401_429M60000100023",
+        "323M40000341001_20260331_507M60000100076",
+        "323M40000341001_20260401_508M60000100046",
+        "323M40000341001_20260601_508M60000100096"
+      ],
+      "targetVersions": [
+        "324AC0000000181_20160529_426AC0000000045",
+        "324AC0000000181_20260101_506AC0000000056",
+        "324AC0000000181_20260601_507AC0000000054",
+        "324AC0000000181_20260723_508AC0000000064",
+        "324AC0000000181_20260812_508AC0000000064"
+      ]
+    },
+    {
+      "id": "missing-339CO0000000383",
+      "law": "339CO0000000383",
+      "title": "宅地建物取引業法施行令",
+      "site": "第8条",
+      "kind": "wrong-reference",
+      "classification": "snapshot-limited",
+      "oldestObserved": "2016-09-01",
+      "causeStatus": "snapshot-only",
+      "note": "取得できた2026-04-01版では参照先の号は存在しない。最新源条2026-11-24版はAPI 404のため現行の誤りとは認定しない。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20260401_507CO0000000388",
+      "targetRevision": "20260812_508AC0000000064",
+      "sourceVersions": [
+        "339CO0000000383_20160901_428CO0000000288",
+        "339CO0000000383_20260401_507CO0000000367",
+        "339CO0000000383_20260401_507CO0000000388"
+      ],
+      "targetVersions": [
+        "326AC1000000238_20170401_428AC0000000062",
+        "326AC1000000238_20260101_506AC0000000056",
+        "326AC1000000238_20260501_506AC0000000032",
+        "326AC1000000238_20260723_508AC0000000064",
+        "326AC1000000238_20260812_508AC0000000064"
+      ]
+    },
+    {
+      "id": "missing-341M50002000023",
+      "law": "341M50002000023",
+      "title": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則",
+      "site": "第6_2条",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2017-04-01",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "現行源条は特定受給資格者を第3項で引用するが、対象第23条は第1・2項のみ。定義は第2項。取得最古2017-04-01版も同じ。官報原本未確認。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20261001_508M60000100018",
+      "targetRevision": "20260513_507AC0000000032",
+      "sourceVersions": [
+        "341M50002000023_20170401_429M60000100042",
+        "341M50002000023_20261001_508M60000100018"
+      ],
+      "targetVersions": [
+        "349AC0000000116_20170401_428AC0000000063",
+        "349AC0000000116_20260513_507AC0000000032"
+      ]
+    },
+    {
+      "id": "missing-502M60000800091",
+      "law": "502M60000800091",
+      "title": "特定車両停留施設の構造及び設備の基準を定める省令",
+      "site": "第12条",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2022-04-01",
+      "causalAmendment": "502AC0000000031",
+      "causeStatus": "target-renumbering",
+      "note": "道路一体建物の定義は2022-04-01施行改正で第47条の8第1項第1号から第47条の18第1項第1号に移動。省令の取得した全3版の引用は旧番号のまま。現行第47条の8は廃止の届出で第1号はない。官報原本未確認。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20260401_508M60000800038",
+      "targetRevision": "20260723_508AC0000000065",
+      "sourceVersions": [
+        "502M60000800091_20201125_000000000000000",
+        "502M60000800091_20201201_000000000000000",
+        "502M60000800091_20260401_508M60000800038"
+      ],
+      "targetVersions": [
+        "327AC1000000180_20170401_427AC0000000047",
+        "327AC1000000180_20201125_502AC0000000031",
+        "327AC1000000180_20210925_503AC0000000009",
+        "327AC1000000180_20220401_502AC0000000031",
+        "327AC1000000180_20251001_507AC0000000022",
+        "327AC1000000180_20260723_508AC0000000065"
+      ]
+    },
+    {
+      "id": "missing-413M60000042002",
+      "law": "413M60000042002",
+      "title": "信託会社が信託財産として所有する登録国債の登録方法等に関する命令",
+      "site": "第2条",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "oldestObserved": "2007-09-30",
+      "causeStatus": "oldest-acquired-edition",
+      "note": "現行かつ取得可能な唯一の源条版は信託業法30条2項を引用するが、現行30条は第1項のみで登録国債の信託財産である旨の明示を規定。対象法の最古取得2017-04-01版でも同じ。官報原本未確認。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20070930_419M60000042004",
+      "targetRevision": "20260812_508AC0000000064",
+      "sourceVersions": [
+        "413M60000042002_20070930_419M60000042004"
+      ],
+      "targetVersions": [
+        "416AC0000000154_20170401_428AC0000000062",
+        "416AC0000000154_20260812_508AC0000000064"
+      ]
+    },
+    {
+      "id": "missing-421M60000400022",
+      "law": "421M60000400022",
+      "title": "中小企業における経営の承継の円滑化に関する法律施行規則",
+      "site": "第3条",
+      "kind": "wrong-reference",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2020-10-01",
+      "causalAmendment": "502AC0000000058",
+      "causeStatus": "target-renumbering",
+      "note": "認定経営革新等支援機関の定義は2019-07-16版から2020-06-24版までは32条2項。2020-10-01施行の令和2年法律58号で31条2項に移動し、現行32条に第2項は存在しない。源条2020-10-01版と現行版も旧番号のまま。官報原本未確認。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "absent-reference-review.json"
+      ],
+      "currentRevision": "20260401_508M60000400033",
+      "targetRevision": "20260101_507AC0000000041",
+      "sourceVersions": [
+        "421M60000400022_20190716_501M60000400020",
+        "421M60000400022_20200401_502M60000400030",
+        "421M60000400022_20201001_502M60000400075",
+        "421M60000400022_20260401_508M60000400033"
+      ],
+      "targetVersions": [
+        "411AC0000000018_20190716_501AC0000000021",
+        "411AC0000000018_20200624_502AC0000000063",
+        "411AC0000000018_20201001_502AC0000000058",
+        "411AC0000000018_20260101_507AC0000000041"
+      ]
+    },
+    {
+      "id": "redundant-term",
+      "law": "426M60000100089",
+      "title": "再生医療等製品の臨床試験の実施の基準に関する省令",
+      "site": "第22条第1項",
+      "kind": "repeated-word",
+      "classification": "confirmed-current-xml",
+      "previousClean": "2014-07-30",
+      "firstObservedBy": "2021-07-30",
+      "causeStatus": "bounded-introduction",
+      "note": "制定本文では反復なし、ガイダンスで反復あり、最新XMLと厚労省DBに残る。導入改正本文を未特定。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "redundant-alias.json"
+      ],
+      "officialPublication": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/dl/140825_4-2.pdf#page=31"
+    },
+    {
+      "id": "investment-deleted",
+      "law": "426M60000400001",
+      "title": "経済産業省関係産業競争力強化法施行規則・関連省令",
+      "site": "第6条への参照",
+      "kind": "deleted-target",
+      "classification": "snapshot-limited",
+      "firstObserved": "2026-07-31",
+      "causeStatus": "snapshot-only",
+      "note": "取得版の参照初出。対象の最新API 404。官報原本未照合。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "investment-trace.json"
+      ]
+    },
+    {
+      "id": "transparency-reference",
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "site": "第757条第4号",
+      "kind": "wrong-reference",
+      "classification": "snapshot-limited",
+      "firstObserved": "2022-04-01",
+      "causalAmendment": "令和2年法律第8号附則第141条",
+      "causeStatus": "official-amendment-target-move",
+      "note": "2010公布両法の番号は一致。2020公布改正で対象定義を9号から8号へ移動。2026-11-24源版に旧番号残留、最新11月26日版は未取得。",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "transparency-reference.json"
+      ],
+      "officialPublication": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200331008.htm"
+    }
+  ],
+  "note": "現行XMLの不一致確認と官報原本における法律本文誤記を区別。取得不可能な版は無期限の作業待ちとせず、原因確度と調査範囲を記録。",
+  "causeStatusCounts": {
+    "strong-consolidation-discrepancy": 3,
+    "edition-transition": 3,
+    "oldest-acquired-edition": 6,
+    "snapshot-only": 2,
+    "target-renumbering": 2,
+    "bounded-introduction": 1,
+    "official-amendment-target-move": 1
+  }
+}
