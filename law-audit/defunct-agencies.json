@@ -1,0 +1,348 @@
+{
+  "counts": {
+    "sentences": 2218148,
+    "current-main-candidate": 981,
+    "legal-instrument-name": 4075,
+    "supplementary": 7459,
+    "historical-context": 523
+  },
+  "mentionsByName": {
+    "大蔵大臣": 885,
+    "大蔵省": 1897,
+    "建設省": 310,
+    "運輸省": 1345,
+    "運輸大臣": 485,
+    "厚生大臣": 465,
+    "厚生省": 1384,
+    "労働省": 1068,
+    "総理府": 1539,
+    "総務庁": 59,
+    "経済企画庁": 13,
+    "科学技術庁": 16,
+    "通商産業省": 892,
+    "建設大臣": 223,
+    "通商産業大臣": 225,
+    "自治大臣": 217,
+    "文部大臣": 183,
+    "文部省": 571,
+    "郵政省": 287,
+    "労働大臣": 241,
+    "沖縄開発庁": 14,
+    "自治省": 421,
+    "郵政大臣": 166,
+    "国土庁": 38,
+    "環境庁長官": 44,
+    "科学技術庁長官": 25,
+    "国土庁長官": 7,
+    "環境庁": 11,
+    "総務庁長官": 4,
+    "経済企画庁長官": 1,
+    "沖縄開発庁長官": 1,
+    "工業技術院長": 1
+  },
+  "examples": [
+    {
+      "law": "122M10000001012",
+      "revision": "18931111_126M10000001002",
+      "title": "歳入歳出予算概定順序",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[1]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 35,
+      "status": "current-main-candidate",
+      "quote": "歳入ノ事務管理庁ハ毎年度歳入概算書ヲ調製シ前年度五月三十一日マテニ之ヲ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "122M10000001012",
+      "revision": "18931111_126M10000001002",
+      "title": "歳入歳出予算概定順序",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 31,
+      "status": "current-main-candidate",
+      "quote": "各省大臣ハ毎年度歳出概算書ヲ調製シ前年度五月三十一日マテニ之ヲ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "122M10000001012",
+      "revision": "18931111_126M10000001002",
+      "title": "歳入歳出予算概定順序",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[5]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "大蔵大臣ハ各庁ノ歳入概算書及歳出概算書ヲ検案シ歳入出ヲ対照調理シ歳入出総概算書ヲ調製シ前年度六月三十日マテニ之ヲ閣議ニ提出スヘシ"
+    },
+    {
+      "law": "122M10000001012",
+      "revision": "18931111_126M10000001002",
+      "title": "歳入歳出予算概定順序",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 69,
+      "status": "current-main-candidate",
+      "quote": "各省大臣ハ内閣ニ於テ決定シタル各省所管経費毎項ノ概算額以内ニ於テ節約ヲ旨トシ毎年度ノ各省予定経費要求書ヲ調製シ前年度八月三十一日マテニ之ヲ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "122M10000001012",
+      "revision": "18931111_126M10000001002",
+      "title": "歳入歳出予算概定順序",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[9]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 15,
+      "status": "current-main-candidate",
+      "quote": "歳入概算書及歳出概算書ノ様式ハ大蔵大臣之ヲ定ムヘシ"
+    },
+    {
+      "law": "205IO0000000256",
+      "revision": "20071001_419CO0000000235",
+      "title": "大正五年勅令第二百五十六号（歳入納付ニ使用スル証券ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[4]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 30,
+      "status": "current-main-candidate",
+      "quote": "出納官吏、日本銀行又ハ市町村ノ受領シタル証券ノ取扱ニ関シテハ大蔵大臣ノ定ムル所ニ依ル"
+    },
+    {
+      "law": "205IO0000000256",
+      "revision": "20071001_419CO0000000235",
+      "title": "大正五年勅令第二百五十六号（歳入納付ニ使用スル証券ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[1]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "大蔵大臣ハ証券ノ金額、種類又ハ納付場所ニ依リ其ノ納付ニ関シ制限ヲ加フルコトヲ得"
+    },
+    {
+      "law": "205IO0000000256",
+      "revision": "20071001_419CO0000000235",
+      "title": "大正五年勅令第二百五十六号（歳入納付ニ使用スル証券ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 13,
+      "status": "current-main-candidate",
+      "quote": "主管大臣ハ前項ノ規定ニ依リ大蔵大臣ノ定メタルモノノ外主管歳入ノ納付ニ付更ニ制限ヲ加フルノ必要アリト認ムルトキハ大蔵大臣ト協議シテ之ヲ定ムルコトヲ得"
+    },
+    {
+      "law": "205IO0000000256",
+      "revision": "20071001_419CO0000000235",
+      "title": "大正五年勅令第二百五十六号（歳入納付ニ使用スル証券ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 55,
+      "status": "current-main-candidate",
+      "quote": "主管大臣ハ前項ノ規定ニ依リ大蔵大臣ノ定メタルモノノ外主管歳入ノ納付ニ付更ニ制限ヲ加フルノ必要アリト認ムルトキハ大蔵大臣ト協議シテ之ヲ定ムルコトヲ得"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[1]/Paragraph/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長ハ国庫ヨリ府県其ノ他国庫以外ノ経済ニ対シ請求スヘキ各経済別恩給金額分担額ヲ前年四月一日ヨリ其ノ年三月三十一日迄ノ間ニ於ケル恩給支給義務額ニ依リ調査シ各経済毎ニ仕訳書二通ヲ作成シ毎年七月三十一日迄ニ分担金額ノ請求ヲ為スヘキ当該経済ニ対シ仕訳書一通ヲ添附シタル恩給金額分担請求通知書ヲ発シ同時ニ仕訳書一通ヲ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[1]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 158,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長ハ国庫ヨリ府県其ノ他国庫以外ノ経済ニ対シ請求スヘキ各経済別恩給金額分担額ヲ前年四月一日ヨリ其ノ年三月三十一日迄ノ間ニ於ケル恩給支給義務額ニ依リ調査シ各経済毎ニ仕訳書二通ヲ作成シ毎年七月三十一日迄ニ分担金額ノ請求ヲ為スヘキ当該経済ニ対シ仕訳書一通ヲ添附シタル恩給金額分担請求通知書ヲ発シ同時ニ仕訳書一通ヲ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph[1]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 100,
+      "status": "current-main-candidate",
+      "quote": "府県其ノ他国庫以外ノ経済ハ国庫ニ対シ請求スヘキ恩給金額分担額ヲ前年四月一日ヨリ其ノ年三月三十一日迄ノ間ニ於ケル恩給支給義務額ニ依リ調査シ仕訳書ヲ作成シ之ヲ恩給金額分担請求書ニ添附シ毎年七月三十一日迄ニ総理府恩給局長ニ送付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長前項ノ分担請求書ヲ受ケタルトキハ之ヲ調査シ同年九月三十日迄ニ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 37,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長前項ノ分担請求書ヲ受ケタルトキハ之ヲ調査シ同年九月三十日迄ニ大蔵大臣ニ送付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[4]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "大蔵大臣前条ノ恩給金額分担請求書ノ送付ヲ受ケタルトキハ翌年三月三十一日迄ニ其ノ分担額ヲ当該経済ニ交付スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[7]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 17,
+      "status": "current-main-candidate",
+      "quote": "前項ノ場合ニ於テ国庫ニ対スル通知ハ総理府恩給局長ニ宛テ之ヲ為スモノトス"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長以外ノ官庁カ国庫ヨリ支給スヘキ恩給ノ裁定ヲ為シタルトキハ当該公務員ノ履歴書ヲ添附シ直ニ其ノ要項ヲ総理府恩給局長ニ通知スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 55,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長以外ノ官庁カ国庫ヨリ支給スヘキ恩給ノ裁定ヲ為シタルトキハ当該公務員ノ履歴書ヲ添附シ直ニ其ノ要項ヲ総理府恩給局長ニ通知スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "総理府",
+      "offset": 0,
+      "status": "current-main-candidate",
+      "quote": "総理府恩給局長カ国庫以外ノ経済ヨリ支給スヘキ普通恩給、扶助料、一時恩給又ハ一時扶助料ノ裁定ヲ為シタルトキハ当該公務員ノ履歴書ヲ添附シ直ニ其ノ要項ヲ当該経済ニ通知スヘシ"
+    },
+    {
+      "law": "212IO0000000439",
+      "revision": "19520331_327CO0000000076",
+      "title": "恩給金額分担及国庫納金収入等取扱規則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[17]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 30,
+      "status": "current-main-candidate",
+      "quote": "本令施行ニ関シ必要ナル規定ハ其ノ収入支出ニ関スルモノニ付テハ大蔵大臣、其ノ他ノ事項ニ関スルモノニ付テハ内閣総理大臣之ヲ定ム"
+    },
+    {
+      "law": "212M10000040030",
+      "revision": "19890406_401M50000040043",
+      "title": "恩給金額分担及国庫納金収入等事務取扱細則",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[9]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵省",
+      "offset": 37,
+      "status": "current-main-candidate",
+      "quote": "恩給金額分担及国庫納金収入等取扱規則第十一条及第十四条ノ規定ニ依ル収入金ハ大蔵省主管トシ諸収入収納取扱規程ニ依リ之カ整理ヲ為スヘシ"
+    },
+    {
+      "law": "213IO0000000017",
+      "revision": "19240213_000000000000000",
+      "title": "大正十三年勅令第十七号（米貨公債及英貨公債ノ発行ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 33,
+      "status": "current-main-candidate",
+      "quote": "第一条ノ公債ノ発行ニ付テハ本令ニ定ムルモノヲ除クノ外必要ナル事項ハ大蔵大臣之ヲ定ム"
+    },
+    {
+      "law": "214M10001000087",
+      "revision": "19450519_320M20004800001",
+      "title": "大正十四年逓信省令第八十七号（仏蘭西国船舶ノ検査ニ関スル件）",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[2]/Paragraph/ParagraphSentence/Sentence",
+      "name": "運輸大臣",
+      "offset": 50,
+      "status": "current-main-candidate",
+      "quote": "日本ノ港ニ於テ移住民若ハ三等旅客五十人以上又ハ移住民及三等旅客五十人以上ヲ搭載シテ近海航路外ノ港又ハ運輸大臣ノ定ムル地方ニ運送セムトスル仏蘭西国船舶ニ対シテハ前条ノ規定ニ拘ラス糧食、飲料水及衛生状態ニ関スル検査ハ之ヲ行フ"
+    },
+    {
+      "law": "302AC0000000055",
+      "revision": "20010106_411AC0000000160",
+      "title": "日本銀行特別融通及損失補償法",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[1]/Paragraph[1]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 96,
+      "status": "current-main-candidate",
+      "quote": "日本銀行ハ現ニ預金ノ払戻停止中ニ非ザル銀行ヨリ其ノ預金（定期積金ヲ含ム）ノ支払準備ニ充ツル為資金融通ノ請求アリタル場合ニ於テ財界ノ安定ヲ図ル為必要アリト認ムルトキハ之ニ対シ手形割引ノ方法ニ依リ大蔵大臣ノ定ムル特別融通ヲ為スコトヲ得"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 18,
+      "status": "current-main-candidate",
+      "quote": "特別ノ必要アル場合ニ於テハ日本銀行ハ大蔵大臣ノ承認ヲ受ケ前項ニ定ムル以外ノモノヲ見返ト為シ手形割引ヲ為スコトヲ得"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[3]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 18,
+      "status": "current-main-candidate",
+      "quote": "特別ノ必要アル場合ニ於テハ日本銀行ハ大蔵大臣ノ承認ヲ受ケ前項ノ利率ニ依ラス特別融通ヲ為スコトヲ得"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[4]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 30,
+      "status": "current-main-candidate",
+      "quote": "日本銀行ハ特別融通ノ為割引ヲ為シタル手形ニ関シ必要ナル事項ヲ大蔵大臣ニ報告スベシ"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[5]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 28,
+      "status": "current-main-candidate",
+      "quote": "日本銀行カ前項ノ契約ニ依リ調査ヲ為シタルトキハ其ノ結果ヲ大蔵大臣ニ報告スヘシ"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 23,
+      "status": "current-main-candidate",
+      "quote": "日本銀行ノ前項ノ契約ニ依リ徴シタル書類各一通ヲ大蔵大臣ニ提出スベシ"
+    },
+    {
+      "law": "302M10000040012",
+      "revision": "19450724_320M20000040064",
+      "title": "日本銀行特別融通及損失補償法第一条ニ依ル特別融通ニ関スル規程",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph/ParagraphSentence/Sentence",
+      "name": "大蔵大臣",
+      "offset": 18,
+      "status": "current-main-candidate",
+      "quote": "特別融通ニ関シテハ本令ニ依ルモノノ外大蔵大臣之ヲ定ム"
+    }
+  ],
+  "source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145102.htm",
+  "effectiveSource": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146160.htm",
+  "note": "Surface screen; supplementary and historical/instrument titles separated, not necessarily errors. Current names are not included."
+}
