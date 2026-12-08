@@ -11,6 +11,8 @@ def signature(q):
     hits=list(rx.finditer(q))
     if len(hits)!=1:return
     m=hits[0]
+    tail=q[m.end():]
+    if (m[2]=='分' and tail.startswith('の')) or (m[2]=='年' and tail.startswith('度')):return
     try:val=n.rational(m[1])*n.units[m[2]][1]
     except (ValueError,TypeError):return
     return q[:m.start()]+'<'+n.units[m[2]][0]+'>'+q[m.end():],str(val)
