@@ -1,0 +1,244 @@
+{
+  "multilawStage": {
+    "amendment": "令和8年法律64号",
+    "stage": "2027-04-01",
+    "rows": [
+      {
+        "lawId": "324AC0000000183",
+        "mainPaths": 489,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 12,
+          "afterReferences": 12
+        }
+      },
+      {
+        "lawId": "326AC1000000238",
+        "mainPaths": 1325,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 21,
+          "afterReferences": 21,
+          "retained-reference": 2,
+          "text-changed": 2
+        }
+      },
+      {
+        "lawId": "416AC0000000154",
+        "mainPaths": 971,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 10,
+          "afterReferences": 10
+        }
+      },
+      {
+        "lawId": "327AC0000000187",
+        "mainPaths": 448,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 16,
+          "afterReferences": 16
+        }
+      },
+      {
+        "lawId": "328AC0100000227",
+        "mainPaths": 1216,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 20,
+          "afterReferences": 20,
+          "retained-reference": 1,
+          "text-changed": 1
+        }
+      },
+      {
+        "lawId": "356AC0000000059",
+        "mainPaths": 1646,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 21,
+          "afterReferences": 21,
+          "retained-reference": 3,
+          "text-changed": 3
+        }
+      },
+      {
+        "lawId": "407AC0000000105",
+        "mainPaths": 4788,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 26,
+          "afterReferences": 26,
+          "retained-reference": 5,
+          "text-changed": 5
+        }
+      },
+      {
+        "lawId": "326AC0100000198",
+        "mainPaths": 1835,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 43,
+          "afterReferences": 43,
+          "retained-reference": 7,
+          "text-changed": 8,
+          "removed-reference": 1,
+          "same-own-text": 1,
+          "new-reference": 1
+        }
+      },
+      {
+        "lawId": "412AC0000000101",
+        "mainPaths": 1029,
+        "unmatched": 0,
+        "referenceCounts": {
+          "beforeReferences": 37,
+          "afterReferences": 37,
+          "retained-reference": 2,
+          "text-changed": 2
+        }
+      }
+    ],
+    "operations": 17,
+    "matches": 28,
+    "referenceCounts": {
+      "beforeReferences": 206,
+      "afterReferences": 206,
+      "retained-reference": 20,
+      "text-changed": 21,
+      "removed-reference": 1,
+      "same-own-text": 1,
+      "new-reference": 1
+    },
+    "limitations": "Central target after-state is the official published unimplemented version; 9 source laws are reconstructed by the amendment interpreter."
+  },
+  "fullElectionAmendment": {
+    "operations": [
+      [
+        "replace",
+        [
+          [
+            "Article",
+            "244"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2_2"
+          ]
+        ],
+        "第百四十二条の四第六項",
+        "第百四十二条の四第七項",
+        false
+      ],
+      [
+        "replace",
+        [
+          [
+            "Article",
+            "273"
+          ]
+        ],
+        "当該参議院合同選挙区選挙管理委員会又は都道府県若しくは",
+        "当該都道府県又は",
+        false
+      ]
+    ],
+    "supplementaryProvision": "令和三年六月二日法律第五一号",
+    "unmatchedAllPaths": 0,
+    "inventoryPaths": 5339,
+    "differences": []
+  },
+  "effectiveOrderControl": {
+    "actualDates": {
+      "A": "2012-10-01",
+      "B1": "2012-10-30",
+      "B2": "2013-01-30"
+    },
+    "dateEvidence": [
+      {
+        "event": "A",
+        "law": "361CO0000000095",
+        "revision": "361CO0000000095_20260401_508CO0000000066",
+        "amendLawNum": "平成二四年八月一〇日政令第二一一号",
+        "date": "2012-10-01"
+      },
+      {
+        "event": "B1",
+        "law": "403CO0000000335",
+        "revision": "403CO0000000335_20130130_424CO0000000261",
+        "amendLawNum": "平成二四年一〇月一七日政令第二五八号",
+        "date": "2012-10-30"
+      },
+      {
+        "event": "B2",
+        "law": "403CO0000000335",
+        "revision": "403CO0000000335_20130130_424CO0000000261",
+        "amendLawNum": "平成二四年一〇月一九日政令第二六一号",
+        "date": "2013-01-30"
+      }
+    ],
+    "actualOrder": {
+      "conditions": [
+        true,
+        false
+      ],
+      "adjustedTargets": [
+        "B1",
+        "B2"
+      ],
+      "result": "all-pass",
+      "withoutCoordination": "all-fail",
+      "endStates": 1,
+      "orders": [
+        [
+          "A",
+          "B1",
+          "B2"
+        ]
+      ]
+    },
+    "counterfactualMiddle": {
+      "conditions": [
+        false,
+        true
+      ],
+      "adjustedTargets": [
+        "B2"
+      ],
+      "result": "all-pass",
+      "withoutCoordination": "all-fail",
+      "endStates": 1,
+      "orders": [
+        [
+          "B1",
+          "A",
+          "B2"
+        ]
+      ]
+    },
+    "counterfactualLate": {
+      "conditions": [
+        false,
+        false
+      ],
+      "adjustedTargets": [],
+      "result": "all-pass",
+      "withoutCoordination": "all-pass",
+      "endStates": 1,
+      "orders": [
+        [
+          "B1",
+          "B2",
+          "A"
+        ]
+      ]
+    },
+    "scope": "題名参照の条件枝のみ。甲乙→丙丁は異なる改正箇所を示す合成アンカーであり、改正法全文の再現ではない。"
+  },
+  "note": "Separate official fixtures establish different grammar and staged cases; not a complete arbitrary bill parser."
+}
