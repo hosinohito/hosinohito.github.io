@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "unitId": "009ad53580786b46b2c8342d57bd1b121f0b0ec3fbef0abec335b00f5b32b7ce",
+      "sourceHash": "009ad53580786b46b2c8342d57bd1b121f0b0ec3fbef0abec335b00f5b32b7ce",
+      "representative": {
+        "articleId": "6072c88a71a449113432bf99e1a94a19a30575001fea720d20009db0574f6c3f",
+        "law": "346M50002000024",
+        "revision": "20260401_507M60000100030",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "batch": 21,
+      "rowIndex": 19,
+      "status": "confirmed-current-xml",
+      "reason": "固定版第6条第3項は第1号から第6号までのみ（XML Item番号を独立確認）。第1項第4号と第5号の参照には不存在の第7号が残る。労働政策研究・研修機構掲載の令和7年厚労省令30号新旧対照は旧第4号削除、旧第5〜7号を第4〜6号へ繰上げ、2025-04-01施行と示す。第1・2項は改正表で略（変更なし）とされており、参照側が更新されていない。官報正本未照合。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/346M50002000024/20260401_507M60000100030",
+        "https://www.jil.go.jp/kokunai/mm/hourei/syourei/20250328.html",
+        "https://laws.e-gov.go.jp/law/346M50002000024/20240401_505M60000100068/"
+      ]
+    }
+  ],
+  "note": "独立XML位置・改正新旧対照による検証。"
+}
