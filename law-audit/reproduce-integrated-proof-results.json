@@ -1,0 +1,24 @@
+{
+  "citationSteps": 7,
+  "proofGenerationSteps": 4,
+  "proofChecks": [
+    {
+      "family": "unified",
+      "files": 389,
+      "passed": 389
+    },
+    {
+      "family": "explicit-deletion",
+      "files": 94,
+      "passed": 94
+    },
+    {
+      "family": "relative-group",
+      "files": 5,
+      "passed": 5
+    }
+  ],
+  "all14CompletedStepsSucceeded": true,
+  "citationComparison": "reproduce-integrated-partial-comparison.json",
+  "note": "Generated from regenerated frozen baseline. Proofs concern structural claims, not legal meaning."
+}
