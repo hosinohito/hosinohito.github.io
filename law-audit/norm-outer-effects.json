@@ -1,0 +1,160 @@
+{
+  "counts": {
+    "prior-unresolved": 45276,
+    "fallback-classified": 15733
+  },
+  "fallbackTypes": {
+    "exception-reference": 338,
+    "list-condition": 2404,
+    "application": 773,
+    "normative-declaration": 9072,
+    "release": 67,
+    "preserved-effect": 205,
+    "transition-preserved": 1915,
+    "reading-replacement": 728,
+    "delegation": 231
+  },
+  "examples": [
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "5"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "ただし、単に権利を得、又は義務を免れる法律行為については、この限りでない。",
+      "outerCandidate": "exception-reference"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "13"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "5"
+        ]
+      ],
+      "quote": "贈与、和解又は仲裁合意（仲裁法（平成十五年法律第百三十八号）第二条第一項に規定する仲裁合意をいう。）をすること。",
+      "outerCandidate": "list-condition"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "13"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "10"
+        ]
+      ],
+      "quote": "前各号に掲げる行為を制限行為能力者（未成年者、成年被後見人、被保佐人及び第十七条第一項の審判を受けた被補助人をいう。以下同じ。）の法定代理人としてすること。",
+      "outerCandidate": "list-condition"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "151"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "quote": "第一項の合意がその内容を記録した電磁的記録（電子的方式、磁気的方式その他人の知覚によっては認識することができない方式で作られる記録であって、電子計算機による情報処理の用に供されるものをいう。以下同じ。）によってされたときは、その合意は、書面によってされたものとみなして、前三項の規定を適用する。",
+      "outerCandidate": "application"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "281"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "地役権は、要役地（地役権者の土地であって、他人の土地から便益を受けるものをいう。以下同じ。）の所有権に従たるものとして、その所有権とともに移転し、又は要役地について存する他の権利の目的となるものとする。",
+      "outerCandidate": "normative-declaration"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "424_3"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "quote": "その行為が、債務者が支払不能（債務者が、支払能力を欠くために、その債務のうち弁済期にあるものにつき、一般的かつ継続的に弁済することができない状態をいう。次項第一号において同じ。）の時に行われたものであること。",
+      "outerCandidate": "list-condition"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "455"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "第四百五十二条又は第四百五十三条の規定により保証人の請求又は証明があったにもかかわらず、債権者が催告又は執行をすることを怠ったために主たる債務者から全部の弁済を得られなかったときは、保証人は、債権者が直ちに催告又は執行をすれば弁済を得ることができた限度において、その義務を免れる。",
+      "outerCandidate": "release"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "478"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "受領権者（債権者及び法令の規定又は当事者の意思表示によって弁済を受領する権限を付与された第三者をいう。以下同じ。）以外の者であって取引上の社会通念に照らして受領権者としての外観を有するものに対してした弁済は、その弁済をした者が善意であり、かつ、過失がなかったときに限り、その効力を有する。",
+      "outerCandidate": "preserved-effect"
+    }
+  ],
+  "note": "Fallback terminal forms for previously unresolved records; some are list fragments, not independent rules."
+}
