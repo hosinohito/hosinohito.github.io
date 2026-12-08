@@ -1,0 +1,140 @@
+{
+  "reviews": [
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "3_9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "status": "partial",
+      "note": "別の条件（においても）が未抽出"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "17"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "status": "unresolved",
+      "note": "接続端の避けを未認識"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "24"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "status": "regression",
+      "note": "既知の行為抽出修正"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "75"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "status": "improved",
+      "note": "選択条件の範囲が原文と一致するが意味全体は未確定"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "92"
+        ],
+        [
+          "Paragraph",
+          "10"
+        ]
+      ],
+      "sentence": "1",
+      "status": "improved",
+      "note": "選択条件の範囲が原文と一致するが意味全体は未確定"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "103"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "status": "improved",
+      "note": "選択条件の範囲が原文と一致するが意味全体は未確定"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "133_2"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      "sentence": "1",
+      "status": "improved",
+      "note": "選択条件の範囲が原文と一致するが意味全体は未確定"
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "166"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "status": "improved",
+      "note": "選択条件の範囲が原文と一致するが意味全体は未確定"
+    }
+  ]
+}
