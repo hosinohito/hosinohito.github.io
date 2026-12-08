@@ -1,0 +1,1013 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "resolved": 18748,
+    "boundary": 647
+  },
+  "edges": 76767,
+  "examples": {
+    "resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "13"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "10"
+          ]
+        ],
+        "reference": "前各号",
+        "status": "resolved",
+        "quote": "前各号に掲げる行為を制限行為能力者（未成年者、成年被後見人、被保佐人及び第十七条第一項の審判を受けた被補助人をいう。以下同じ。）の法定代理人としてすること。",
+        "targets": [
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "4"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "5"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "6"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "7"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "8"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "9"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "27"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "resolved",
+        "quote": "前二条の規定により家庭裁判所が選任した管理人は、その管理すべき財産の目録を作成しなければならない。",
+        "targets": [
+          [
+            [
+              "Article",
+              "25"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "26"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "27"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項に定めるもののほか、家庭裁判所は、管理人に対し、不在者の財産の保存に必要と認める処分を命ずることができる。",
+        "targets": [
+          [
+            [
+              "Article",
+              "27"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "27"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "37"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定により登記すべき事項が外国において生じたときは、登記の期間は、その通知が到達した日から起算する。",
+        "targets": [
+          [
+            [
+              "Article",
+              "37"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "37"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "96"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定による詐欺による意思表示の取消しは、善意でかつ過失がない第三者に対抗することができない。",
+        "targets": [
+          [
+            [
+              "Article",
+              "96"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "96"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "131"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項に規定する場合において、当事者が条件が成就したこと又は成就しなかったことを知らない間は、第百二十八条及び第百二十九条の規定を準用する。",
+        "targets": [
+          [
+            [
+              "Article",
+              "131"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "131"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "166"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定は、始期付権利又は停止条件付権利の目的物を占有する第三者のために、その占有の開始の時から取得時効が進行することを妨げない。",
+        "targets": [
+          [
+            [
+              "Article",
+              "166"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "166"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "179"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定は、占有権については、適用しない。",
+        "targets": [
+          [
+            [
+              "Article",
+              "179"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "179"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "217"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "resolved",
+        "quote": "前二条の場合において、費用の負担について別段の慣習があるときは、その慣習に従う。",
+        "targets": [
+          [
+            [
+              "Article",
+              "215"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "216"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "219"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定と異なる慣習があるときは、その慣習に従う。",
+        "targets": [
+          [
+            [
+              "Article",
+              "219"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "219"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "228"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "resolved",
+        "quote": "前三条の規定と異なる慣習があるときは、その慣習に従う。",
+        "targets": [
+          [
+            [
+              "Article",
+              "225"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "226"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "227"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "236"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "resolved",
+        "quote": "前二条の規定と異なる慣習があるときは、その慣習に従う。",
+        "targets": [
+          [
+            [
+              "Article",
+              "234"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "235"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "245"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "resolved",
+        "quote": "前二条の規定は、所有者を異にする物が混和して識別することができなくなった場合について準用する。",
+        "targets": [
+          [
+            [
+              "Article",
+              "243"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "244"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "252"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "reference": "前二項",
+        "status": "resolved",
+        "quote": "前二項の規定による決定が、共有者間の決定に基づいて共有物を使用する共有者に特別の影響を及ぼすべきときは、その承諾を得なければならない。",
+        "targets": [
+          [
+            [
+              "Article",
+              "252"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "252"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "262_2"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ]
+        ],
+        "reference": "前各項",
+        "status": "resolved",
+        "quote": "前各項の規定は、不動産の使用又は収益をする権利（所有権を除く。）が数人の共有に属する場合について準用する。",
+        "targets": [
+          [
+            [
+              "Article",
+              "262_2"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "262_2"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "262_2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          [
+            [
+              "Article",
+              "262_2"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ]
+        ],
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      }
+    ],
+    "boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 8,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "130AC0000000029",
+        "revision": "20250601_504AC0000000068"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 19,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "131AC0000000014",
+        "revision": "20230401_503AC0000000061"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 7,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "132AC0000000015",
+        "revision": "20160401_426AC0000000069"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 7,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "132AC0000000046",
+        "revision": "20250601_504AC0000000068"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 72,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "boundary",
+        "quote": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "132AC0000000048",
+        "revision": "20261202_508AC0000000090"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 73,
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "boundary",
+        "quote": "前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "132AC0000000048",
+        "revision": "20261202_508AC0000000090"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 24,
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "boundary",
+        "quote": "前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "138AC0000000053",
+        "revision": "20260521_505AC0000000053"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 9,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "141AC0000000050",
+        "revision": "20160401_426AC0000000069"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 32,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "boundary",
+        "quote": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "141AC0000000053",
+        "revision": "20260624_508AC0000000046"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 13,
+        "path": [
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "reference": "前八項",
+        "status": "boundary",
+        "quote": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 79,
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "boundary",
+        "quote": "前二条に規定するもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 80,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "boundary",
+        "quote": "前三条に規定するもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 81,
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前二条",
+        "status": "boundary",
+        "quote": "前二条に規定するもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 84,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "boundary",
+        "quote": "前三条に規定するもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 86,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "reference": "前三条",
+        "status": "boundary",
+        "quote": "前三条に規定するもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+        "targets": [],
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005"
+      }
+    ]
+  },
+  "proof": {
+    "existsTargets": 71829,
+    "existsBatches": 100,
+    "existsPassed": 100,
+    "independentOrderGroups": 18747,
+    "ambiguousOrderGroups": 1,
+    "uniqueOrderShapes": 479,
+    "orderBatches": 5,
+    "orderPassed": 5
+  },
+  "limitations": "前各条は章・節範囲が曖昧なため除外。境界647は附則や削除・省略を含む候補であり、法的誤りの数ではない。"
+}
