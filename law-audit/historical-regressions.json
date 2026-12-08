@@ -1,0 +1,87 @@
+{
+  "election": {
+    "before": "325AC1000000100_20180620_430AC0000000059",
+    "introduced": "325AC1000000100_20181025_430AC0100000075",
+    "preCorrection": "325AC1000000100_20201212_502AC1000000045",
+    "corrected": "325AC1000000100_20210602_503AC0000000051",
+    "candidate": {
+      "source": [
+        [
+          "Article",
+          "244"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2_2"
+        ]
+      ],
+      "reference": "第百四十二条の四第六項",
+      "oldTarget": [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      "movedTarget": [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "7"
+        ]
+      ],
+      "sourceText": "第百四十二条の四第六項の規定に違反して同項に規定する事項を表示しなかつた者",
+      "oldTargetText": "選挙運動用電子メール送信者は、選挙運動用電子メールの送信に当たつては、当該選挙運動用電子メールを利用する方法により頒布される文書図画に次に掲げる事項を正しく表示しなければならない。",
+      "newAtOldTargetText": "選挙運動用電子メール送信者は、第二項各号に掲げる者から、選挙運動用電子メールの送信をしないように求める電子メールアドレスを明らかにして電子メールの送信その他の方法により当該電子メールアドレスに選挙運動用電子メールの送信をしないように求める旨の通知を受けたときは、当該電子メールアドレスに選挙運動用電子メールの送信をしてはならない。",
+      "basis": "same-text-move-and-unchanged-literal"
+    },
+    "movedAndReused": 9,
+    "referenceBeforeCorrection": "第百四十二条の四第六項の規定に違反して同項に規定する事項を表示しなかつた者",
+    "referenceAfterCorrection": "第百四十二条の四第七項の規定に違反して同項に規定する事項を表示しなかつた者",
+    "sources": [
+      "https://houseikyoku.sangiin.go.jp/bill/pdf/R03-051.pdf",
+      "https://houseikyoku.sangiin.go.jp/bill/outline03051.htm"
+    ]
+  },
+  "jas": {
+    "before": "325AC0000000175_20180401_429AC0000000070",
+    "corrected": "325AC0000000175_20221001_504AC0000000049",
+    "beforeCandidates": [
+      {
+        "defined": "指定農林物資",
+        "variant": "指定農林物質",
+        "definitionArticles": [
+          "63"
+        ],
+        "occurrences": 1,
+        "quotes": [
+          [
+            "69",
+            "指定農林物質に係る名称の表示が適正でないため一般消費者の利益が害されていると認めるとき。"
+          ]
+        ]
+      }
+    ],
+    "afterCandidates": [],
+    "sources": [
+      "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/208/pdf/s0802080532080.pdf#page=17",
+      "https://kokkai.ndl.go.jp/simple/detail?minId=120815007X00720220407"
+    ]
+  },
+  "lean": {
+    "file": "proofs/HistoricalRegressions.lean",
+    "theoremsPassed": 5,
+    "version": "4.19.0"
+  },
+  "status": "2 known historical errors reproduced; corrected cases pass. Not current-law findings."
+}
