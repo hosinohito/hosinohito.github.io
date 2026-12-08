@@ -1,0 +1,122 @@
+{
+  "submittedBill": "第196回国会 参第17号",
+  "submittedSource": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g19606017.htm",
+  "correctionSource": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210602051.htm",
+  "beforeRevision": "325AC1000000100_20180620_430AC0000000059",
+  "official2018Revision": "325AC1000000100_20181025_430AC0100000075",
+  "correctedRevision": "325AC1000000100_20210602_503AC0000000051",
+  "reconstructedMoves": [
+    [
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "7"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ]
+    ]
+  ],
+  "officialEqualityMovedPaths": 9,
+  "officialEqualityCitation": true,
+  "oldTargetStillExists": true,
+  "evidenceType": "structural target exists; same-text movement identifies the semantic-reference discrepancy subsequently corrected by the legislature",
+  "targetedBeforeFindings": [
+    {
+      "sourcePath": [
+        [
+          "Article",
+          "244"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2_2"
+        ]
+      ],
+      "reference": "第百四十二条の四第六項",
+      "oldTarget": [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "6"
+        ]
+      ],
+      "actualMovedTarget": [
+        [
+          "Article",
+          "142_4"
+        ],
+        [
+          "Paragraph",
+          "7"
+        ]
+      ]
+    }
+  ],
+  "targetedCorrectedFindings": [],
+  "otherPartialPlanCandidates": 0,
+  "scope": "手動符号化した移動3操作と公式訂正命令1操作。2018法案全文の適用ではない。別の改正操作を省略しているため、部分計画中の他候補は確定指摘として扱わない。"
+}
