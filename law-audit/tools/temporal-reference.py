@@ -1,6 +1,6 @@
 """Evaluate an explicit path against contemporaneous official revision inventories.
 Never silently substitute a downloaded older revision for a missing effective one.
-Same-day competing revisions remain ambiguous unless only one is identified.
+Same-day revisions can establish a path-level result only if all are available and agree.
 """
 import json,importlib.util,sys
 from pathlib import Path
@@ -13,18 +13,27 @@ def effective(rows,day):
     return [r['law_revision_id'] for r in eligible if r['amendment_enforcement_date']==last]
 def inspect(rows,day,available,path):
     ids=effective(rows,day)
-    if len(ids)!=1:return {'status':'unknown' if not ids else 'ambiguous','revisionIds':ids}
-    rid=ids[0]
-    if rid not in available:return {'status':'missing-xml','revisionIds':ids}
-    idx=d.inventory(available[rid]);hits=[v for (scope,p),v in idx.items() if scope[0]=='MainProvision' and p==path]
-    return {'status':'present' if len(hits)==1 and len(hits[0])==1 else 'absent' if not hits else 'ambiguous','revisionIds':ids,'text':hits}
+    if not ids:return {'status':'unknown','revisionIds':ids}
+    missing=[rid for rid in ids if rid not in available]
+    if missing:return {'status':'missing-xml','revisionIds':ids,'missingRevisionIds':missing}
+    observations=[]
+    for rid in ids:
+        idx=d.inventory(available[rid])
+        hits=[v for (scope,p),v in idx.items() if scope[0]=='MainProvision' and p==path]
+        status='present' if len(hits)==1 and len(hits[0])==1 else 'absent' if not hits else 'ambiguous'
+        observations.append((status,hits))
+    if any(x!=observations[0] for x in observations[1:]):
+        return {'status':'ambiguous','revisionIds':ids}
+    status,hits=observations[0]
+    return {'status':status,'revisionIds':ids,'text':hits,'sameDayConsensus':len(ids)>1}
 def timeline(source_rows,target_rows,source_files,target_files,source_path,target_path,literal,as_of):
     days=sorted({r['amendment_enforcement_date'] for r in source_rows+target_rows if r.get('amendment_enforcement_date') and r['amendment_enforcement_date']<=as_of})
     out=[]
     for day in days:
         a=inspect(source_rows,day,source_files,source_path); b=inspect(target_rows,day,target_files,target_path)
-        if a['status']=='present' and literal in a['text'][0][0]:
-            out.append({'day':day,'source':a,'target':b})
+        if a['status']=='present': source='cites' if literal in a['text'][0][0] else 'no-literal'
+        else: source=a['status']
+        out.append({'day':day,'sourceStatus':source,'source':a,'target':b})
     return out
 if __name__=='__main__':
     def load(lid):
