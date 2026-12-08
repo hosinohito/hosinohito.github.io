@@ -1,0 +1,241 @@
+{
+  "unitCount": 13,
+  "characters": 17488,
+  "rows": [
+    {
+      "unitId": "00ea192ec833ca3cd184dcac41ec808bdf5b2107cd49f4a4a9c30289c812fa8d",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "396cd4c874e85ff6390cb99f578fa04554b7dd39e83e5a7f9697e7e9463834e3",
+        "law": "332CO0000000043",
+        "revision": "20261201_508CO0000000098",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[19]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 13553,
+      "sourceHash": "00ea192ec833ca3cd184dcac41ec808bdf5b2107cd49f4a4a9c30289c812fa8d",
+      "title": "租税特別措置法施行令"
+    },
+    {
+      "unitId": "00ea2f4c0ddeca7b5d3955c33b6fad10d27108c27ceb2162adb3c36e2cb40128",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "0fc06dc553b3a68d7e24c27262bf8432d8a6fd6c6d0e0e2bb6bc0c80537b274f",
+        "law": "504M60000008039",
+        "revision": "20260527_508M60000008070",
+        "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 78,
+      "sourceHash": "00ea2f4c0ddeca7b5d3955c33b6fad10d27108c27ceb2162adb3c36e2cb40128",
+      "title": "特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律施行規則"
+    },
+    {
+      "unitId": "00ea429afb6a6038bbbb24837e8d332a1c1db6d1ed2d1041d651eb4cc4be92c5",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "d4ac58c9511d9526589c6ac5c19226214e113c74ca9eabccd5b216f2cf015b54",
+        "law": "349AC0000000116",
+        "revision": "20260513_507AC0000000032",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Subsection[1]/Article[21]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 230,
+      "sourceHash": "00ea429afb6a6038bbbb24837e8d332a1c1db6d1ed2d1041d651eb4cc4be92c5",
+      "title": "雇用保険法"
+    },
+    {
+      "unitId": "00ea894ed489f3b437e71abc284e6d0eb29e7371efea637a0240e28886c8ab17",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "88566daf299bc37a87fd213c826dc04e28ffbead7d0c299cea41ed0b5db5f410",
+        "law": "405M50000400069",
+        "revision": "20260324_508M60000400018",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[1]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 133,
+      "sourceHash": "00ea894ed489f3b437e71abc284e6d0eb29e7371efea637a0240e28886c8ab17",
+      "title": "計量法施行規則"
+    },
+    {
+      "unitId": "00eae133e09fb2142319305d09759820d2177b3636278f11dadc2ea04a0f504a",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "9477bc58e35f2752ba294f384b3440ebfd9f99de56c89d73ca9ccaea5a1a3825",
+        "law": "351M50010000036",
+        "revision": "20260803_508M60000200055",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 60,
+      "sourceHash": "00eae133e09fb2142319305d09759820d2177b3636278f11dadc2ea04a0f504a",
+      "title": "飼料の安全性の確保及び品質の改善に関する法律施行規則"
+    },
+    {
+      "unitId": "00eb44f543897096ae131e9fbe8a0713547e78c1b9958e11ae2a02e417f7f6da",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b21f026f8ec70a8b27c2ce99cfb0cf26751427c72385723f910f139f04958b76",
+        "law": "410M50000400054",
+        "revision": "20230929_505M60000400046",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[22]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 1525,
+      "sourceHash": "00eb44f543897096ae131e9fbe8a0713547e78c1b9958e11ae2a02e417f7f6da",
+      "title": "発電所の設置又は変更の工事の事業に係る計画段階配慮事項の選定並びに当該計画段階配慮事項に係る調査、予測及び評価の手法に関する指針、環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針並びに環境の保全のための措置に関する指針等を定める省令"
+    },
+    {
+      "unitId": "00eb4f5d3a86682f742916cbcd5e6c0fc1bfae1f3c107fced0b0b37e2f518b92",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "dabba76c45c38763efd80c05e30b2bf8c33053ccb131f0dc14b742bbc8c6cce6",
+        "law": "356AC0000000059",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[15]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 125,
+      "sourceHash": "00eb4f5d3a86682f742916cbcd5e6c0fc1bfae1f3c107fced0b0b37e2f518b92",
+      "title": "銀行法"
+    },
+    {
+      "unitId": "00eb920e614b3b366517fbf59d2efec4ed645ee3d58ad5d4ae6a0e1a85a3fe03",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "d8f0604bcf2469d94934b8b5b49aca5d11c16d88904c92b711aa99667636492b",
+        "law": "417CO0000000055",
+        "revision": "20260924_507CO0000000237",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[27]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 708,
+      "sourceHash": "00eb920e614b3b366517fbf59d2efec4ed645ee3d58ad5d4ae6a0e1a85a3fe03",
+      "title": "市町村の合併の特例に関する法律施行令"
+    },
+    {
+      "unitId": "00ebaee72229af966dc1f0897c159d5628d5d43ac81ad84d7f534567441dcc9a",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "e23fc550b6036f9e72e1b90c2d7edecf477c058cadfce9d1a9631d560b0a1846",
+        "law": "322AC0000000073",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[4]/Article[4]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 0,
+      "characters": 65,
+      "sourceHash": "00ebaee72229af966dc1f0897c159d5628d5d43ac81ad84d7f534567441dcc9a",
+      "title": "会計検査院法"
+    },
+    {
+      "unitId": "00ec24f90ad8150393b169f9f4118f5b9d4a54461468c2e4f885872319949ee8",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "3532b966b7e874777b86fc37d3728b7c299665fdb0eba8f5671157dfa3683ae2",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[3]/Chapter[1]/Section[3]/Subsection[5]/Division[2]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 635,
+      "sourceHash": "00ec24f90ad8150393b169f9f4118f5b9d4a54461468c2e4f885872319949ee8",
+      "title": "民法"
+    },
+    {
+      "unitId": "00ecdb73012961f7a630e347bb0828e5e4a82837bb7f88d512b869bc84d12be0",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "f160a591a4da43007554ce63c645dc32407ea7f68c99c0d5d4c581a2989817d2",
+        "law": "417AC0000000086",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[9]/Section[2]/Subsection[9]/Article[4]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 106,
+      "sourceHash": "00ecdb73012961f7a630e347bb0828e5e4a82837bb7f88d512b869bc84d12be0",
+      "title": "会社法"
+    },
+    {
+      "unitId": "00ecedf64af356ef48884e56b88f537a5a5a8241589f5b50b707929692ae5ad3",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "e429208b97941d4caa5cb85d2894e1d4436eed24e2f2084c808babd2cb551266",
+        "law": "402RJNJ09089000",
+        "revision": "20250401_507RJNJ09089007",
+        "xmlPath": "/Law/LawBody/SupplProvision[9]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 114,
+      "sourceHash": "00ecedf64af356ef48884e56b88f537a5a5a8241589f5b50b707929692ae5ad3",
+      "title": "人事院規則九―八九（単身赴任手当）"
+    },
+    {
+      "unitId": "00edc24a2fe559457ff3cecbfd75a84bce61547a3f4dd50f53c7ecd611fa78d5",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b6b99e43e1f9e780d3faacbb3d354eb9fe9a0523a4deeae45052ba7f40e87998",
+        "law": "329M50000100037",
+        "revision": "20261001_508M60000100138",
+        "xmlPath": "/Law/LawBody/SupplProvision[76]/Article[41]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 156,
+      "sourceHash": "00edc24a2fe559457ff3cecbfd75a84bce61547a3f4dd50f53c7ecd611fa78d5",
+      "title": "厚生年金保険法施行規則"
+    }
+  ],
+  "note": "Prepared sources are not reviewed. Read the complete source text; write individual reason and status in a separate reading-batch-review file."
+}
