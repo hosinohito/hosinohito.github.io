@@ -10,7 +10,7 @@ def main():
  p=argparse.ArgumentParser(description=__doc__)
  p.add_argument('archive',type=Path);p.add_argument('references',type=Path)
  p.add_argument('records',type=Path);p.add_argument('destination',type=Path)
- p.add_argument('--plan-only',action='store_true');a=p.parse_args()
+ p.add_argument('--plan-only',action='store_true');p.add_argument('--resume',action='store_true');a=p.parse_args()
  z,refs,r,o=[x.resolve() for x in [a.archive,a.references,a.records,a.destination]]
  src=Path(__file__).resolve().parent
  audit=src/'audit.py' if (src/'audit.py').exists() else src.parent/'audit.py'
@@ -35,11 +35,16 @@ def main():
  if o==r or r in o.parents:p.error('destination must be separate from input records')
  if digest(z)!='4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15':p.error('wrong archive')
  if digest(refs)!='b1a63a9144dc5d7d1149e5f3e894714831572e2f6f395b462b6b41068a08cddf':p.error('wrong reference snapshot')
- o.mkdir(parents=True,exist_ok=False)
+ o.mkdir(parents=True,exist_ok=a.resume)
  manifest={'status':'running','steps':[]}
+ if a.resume:
+  for prev,planned in zip(json.loads((o/'baseline-execution.json').read_text())['steps'],steps):
+   if prev['returncode']:break
+   if prev['command']!=planned:p.error('resume command mismatch')
+   manifest['steps'].append(prev)
  def save():(o/'baseline-execution.json').write_text(json.dumps(manifest,indent=2))
  save()
- for command in steps:
+ for command in steps[len(manifest['steps']):]:
   t=time.monotonic()
   with (o/'baseline-execution.log').open('a') as log:
    status=subprocess.run(command,cwd=o,stdout=log,stderr=subprocess.STDOUT).returncode
