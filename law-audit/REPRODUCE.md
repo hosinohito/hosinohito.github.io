@@ -203,3 +203,12 @@ python tools/check-lean.py proof-relative-group
 python tools/check-lean.py proof-relative-span
 (cd tools && python test-relative-group.py)
 ```
+
+## 準用・適用の循環検査
+```sh
+python tools/application-cycles.py "$ZIP" "$DAY" output
+python tools/application-cycle-proof.py output proof-application
+python tools/check-lean.py proof-application
+(cd tools && python test-application-cycles.py)
+```
+自己参照候補の独立読解は `application-cycles.json` の日本法令索引・改正番号を参照。機械上の循環と意味上の循環を区別する。
