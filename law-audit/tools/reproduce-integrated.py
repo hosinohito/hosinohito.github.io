@@ -51,7 +51,7 @@ def main():
   cmd('typed-rule-ledger-merge.py',gz('article-rule-ledger'),str(gz('article-rule-ledger'))+'.rule-nodes.gz',gz('nonarticle-rule-ledger'),gz('norm-predicate-candidates'),gz('typed-rule-ledger'),summary('typed-rule-ledger'))
   cmd('typed-rule-quote-fidelity.py',z,str(gz('typed-rule-ledger'))+'.typed-nodes.gz',summary('typed-rule-quote-fidelity'))
  if 'mechanical' in a.stages:
-  cmd('citation-graph-audit.py',z,day,dep('final-citation-ledger-extended','citations'),summary('citation-graph-audit'))
+  cmd('citation-graph-audit.py',z,dep('final-citation-ledger','citations'),b/'provisions.jsonl.gz',summary('citation-graph-audit'))
   cmd('numbering-gaps.py',z,day,summary('numbering-gaps'))
   cmd('defunct-agencies.py',z,day,gz('defunct-agencies'),summary('defunct-agencies'))
   cmd('norm-ranked-pairs.py',b/'norm-span-lattice-v2.jsonl.gz',summary('norm-ranked-pairs-all'),'--all')
