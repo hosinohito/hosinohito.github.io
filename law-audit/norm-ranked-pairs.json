@@ -1,0 +1,265 @@
+{
+  "counts": {
+    "input": 3753,
+    "with-topic-and-action": 3236
+  },
+  "candidateGroups": [
+    {
+      "law": "408AC0000000109",
+      "scopeIndex": 2,
+      "topic": "当事者",
+      "action": "その裁判官を忌避する",
+      "rules": [
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "permission",
+          "conditions": [
+            "裁判官について裁判の公正を妨げるべき事情があるときは"
+          ],
+          "law": "408AC0000000109",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        },
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "inability",
+          "conditions": [
+            "裁判官の面前において弁論をし、又は弁論準備手続において申述をしたときは"
+          ],
+          "law": "408AC0000000109",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "1"
+        }
+      ]
+    },
+    {
+      "law": "408AC0000000109",
+      "scopeIndex": 2,
+      "topic": "口頭弁論",
+      "action": "書面で準備する",
+      "rules": [
+        {
+          "topic": "口頭弁論",
+          "action": "書面で準備する",
+          "type": "duty",
+          "conditions": [],
+          "law": "408AC0000000109",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "161"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        },
+        {
+          "topic": "口頭弁論",
+          "action": "書面で準備する",
+          "type": "exemption",
+          "conditions": [],
+          "law": "408AC0000000109",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "276"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        }
+      ]
+    },
+    {
+      "law": "423AC0000000051",
+      "scopeIndex": 2,
+      "topic": "当事者",
+      "action": "その裁判官を忌避する",
+      "rules": [
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "permission",
+          "conditions": [
+            "裁判官について裁判の公正を妨げる事情があるときは"
+          ],
+          "law": "423AC0000000051",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "12"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        },
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "inability",
+          "conditions": [
+            "裁判官の面前において事件について陳述をしたときは"
+          ],
+          "law": "423AC0000000051",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "12"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "1"
+        }
+      ]
+    },
+    {
+      "law": "423AC0000000052",
+      "scopeIndex": 2,
+      "topic": "当事者",
+      "action": "その裁判官を忌避する",
+      "rules": [
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "permission",
+          "conditions": [
+            "裁判官について裁判又は調停の公正を妨げる事情があるときは"
+          ],
+          "law": "423AC0000000052",
+          "revision": "20260624_508AC0000000045",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "11"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        },
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "inability",
+          "conditions": [
+            "裁判官の面前において事件について陳述をしたときは"
+          ],
+          "law": "423AC0000000052",
+          "revision": "20260624_508AC0000000045",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "11"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "1"
+        }
+      ]
+    },
+    {
+      "law": "425AC0000000048",
+      "scopeIndex": 2,
+      "topic": "当事者",
+      "action": "その裁判官を忌避する",
+      "rules": [
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "permission",
+          "conditions": [
+            "裁判官について裁判の公正を妨げる事情があるときは"
+          ],
+          "law": "425AC0000000048",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "39"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1"
+        },
+        {
+          "topic": "当事者",
+          "action": "その裁判官を忌避する",
+          "type": "inability",
+          "conditions": [
+            "裁判官の面前において事件について陳述をしたときは"
+          ],
+          "law": "425AC0000000048",
+          "revision": "20260624_508AC0000000046",
+          "scopeIndex": 2,
+          "path": [
+            [
+              "Article",
+              "39"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "1"
+        }
+      ]
+    }
+  ],
+  "note": "Civil/commercial sample only. Surface matches require independent source interpretation."
+}
