@@ -1,10 +1,10 @@
 {
   "counts": {
-    "occurrences": 209628,
-    "evidence-records": 222098,
+    "occurrences": 210004,
+    "evidence-records": 222474,
     "multi-family-span": 12470,
     "duplicate-source-span": 12470,
-    "unresolved-source-or-offset": 376
+    "unresolved-source-or-offset": 0
   },
   "byFamily": {
     "relative-refs": {
@@ -25,8 +25,7 @@
     },
     "context-compound-refs": {
       "input": 3096,
-      "canonical": 2720,
-      "offset-ambiguous": 376
+      "canonical": 3096
     },
     "canonical-typed": {
       "input": 126039,
