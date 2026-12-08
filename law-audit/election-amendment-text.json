@@ -1,0 +1,60 @@
+{
+  "beforeRevision": "325AC1000000100_20201212_502AC1000000045",
+  "afterRevision": "325AC1000000100_20210602_503AC0000000051",
+  "commands": 2,
+  "applied": [
+    {
+      "command": 1,
+      "target": [
+        [
+          "Article",
+          "244"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2_2"
+        ]
+      ],
+      "old": "第百四十二条の四第六項",
+      "new": "第百四十二条の四第七項"
+    },
+    {
+      "command": 2,
+      "target": [
+        [
+          "Article",
+          "273"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "old": "当該参議院合同選挙区選挙管理委員会又は都道府県若しくは",
+      "new": "当該都道府県又は"
+    }
+  ],
+  "issues": [],
+  "unmatchedPaths": 1,
+  "unmatchedMainPaths": 0,
+  "unmatchedExamples": [
+    [
+      [
+        "SupplProvision",
+        "令和三年六月二日法律第五一号",
+        1
+      ],
+      [
+        [
+          "Paragraph",
+          "1"
+        ]
+      ]
+    ]
+  ],
+  "inventoryPaths": 5339
+}
