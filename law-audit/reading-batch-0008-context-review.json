@@ -39,6 +39,31 @@
       "sources": [
         "https://laws.e-gov.go.jp/law/337M50000008017"
       ]
+    },
+    {
+      "sentenceIndex": 500,
+      "relatedSentenceIndices": [
+        502
+      ],
+      "status": "confirmed-current-xml",
+      "kind": "particle-omission",
+      "reason": "Ｘｎ・Ｘ’ｎの両定義で「（事業に）係るもの限る」となり、同一括弧内の「上水道事業に係るものに限る」と文型が不一致。「ものに限る」の助詞にが脱落したと判断。対象そのものは判別可能。発生経路と官報正本は未確認。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
+    },
+    {
+      "sentenceIndex": 797,
+      "relatedSentenceIndices": [
+        773
+      ],
+      "status": "confirmed-current-xml",
+      "kind": "official-notice-reference-mismatch",
+      "reason": "同一題名・日付の令和元年11月22日通知につき、こども家庭庁掲載原本の通知番号は子少発1122第1号・子保発1122第1号・子子発1122第1号。省令第9条第1項都道府県こども子育て費34は三つを元少発・元保発・元子発と表記し、41は子少発を子小発と表記。現行XMLの二出現を原通知と照合。発生改正は未確定。",
+      "sources": [
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/3d0f6299-369c-4de8-8393-edbcf1d731b4/f5baa93a/20230929_policies_kokoseido_mushouka_tsuuchi_07.pdf#page=1",
+        "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
     }
   ],
   "note": "12万字を超える条の第1区間の独立原文照合。条全体の読解済み判定とは別。"
