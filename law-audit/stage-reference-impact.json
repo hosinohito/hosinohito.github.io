@@ -1,0 +1,725 @@
+{
+  "centralLaw": "323AC0000000025",
+  "centralBefore": "20270331_508AC0000000064",
+  "centralAfter": "20270401_508AC0000000064",
+  "results": [
+    {
+      "counts": {
+        "beforeReferences": 12,
+        "afterReferences": 12
+      },
+      "rows": [],
+      "lawId": "324AC0000000183",
+      "title": "協同組合による金融事業に関する法律"
+    },
+    {
+      "counts": {
+        "beforeReferences": 21,
+        "afterReferences": 21,
+        "retained-reference": 2,
+        "text-changed": 2
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "53"
+            ],
+            [
+              "Paragraph",
+              "5"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "54_9"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "10"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "326AC1000000238",
+      "title": "信用金庫法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 10,
+        "afterReferences": 10
+      },
+      "rows": [],
+      "lawId": "416AC0000000154",
+      "title": "信託業法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 16,
+        "afterReferences": 16
+      },
+      "rows": [],
+      "lawId": "327AC0000000187",
+      "title": "長期信用銀行法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 20,
+        "afterReferences": 20,
+        "retained-reference": 1,
+        "text-changed": 1
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "58"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "328AC0100000227",
+      "title": "労働金庫法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 21,
+        "afterReferences": 21,
+        "retained-reference": 3,
+        "text-changed": 3
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "10"
+            ],
+            [
+              "Paragraph",
+              "8"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "20"
+            ],
+            [
+              "Paragraph",
+              "7"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "52_28"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "356AC0000000059",
+      "title": "銀行法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 26,
+        "afterReferences": 26,
+        "retained-reference": 5,
+        "text-changed": 5
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "53_15"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "54_10"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "54_7"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "61_2"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "10"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "98"
+            ],
+            [
+              "Paragraph",
+              "7"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "407AC0000000105",
+      "title": "保険業法"
+    },
+    {
+      "counts": {
+        "beforeReferences": 43,
+        "afterReferences": 43,
+        "retained-reference": 7,
+        "text-changed": 8,
+        "removed-reference": 1,
+        "same-own-text": 1,
+        "new-reference": 1
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "4"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "139_4"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "10"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "196"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "9"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "9"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ],
+            [
+              "Item",
+              "2"
+            ],
+            [
+              "Subitem1",
+              "2"
+            ]
+          ],
+          "beforeCount": 0,
+          "afterCount": 1,
+          "sourceChange": "new-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "9"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "31"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 0,
+          "sourceChange": "removed-reference",
+          "targetChange": "same-own-text"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "26"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "8"
+            ],
+            [
+              "Item",
+              "9"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "5"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "10"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "83"
+            ],
+            [
+              "Paragraph",
+              "5"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "10"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "326AC0100000198",
+      "title": "投資信託及び投資法人に関する法律"
+    },
+    {
+      "counts": {
+        "beforeReferences": 37,
+        "afterReferences": 37,
+        "retained-reference": 2,
+        "text-changed": 2
+      },
+      "rows": [
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "11"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        },
+        {
+          "sourcePath": [
+            [
+              "Article",
+              "140"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "6"
+            ]
+          ],
+          "targetPath": [
+            [
+              "Article",
+              "66_14_2"
+            ]
+          ],
+          "beforeCount": 1,
+          "afterCount": 1,
+          "sourceChange": "retained-reference",
+          "targetChange": "text-changed"
+        }
+      ],
+      "lawId": "412AC0000000101",
+      "title": "金融サービスの提供及び利用環境の整備等に関する法律"
+    }
+  ]
+}
