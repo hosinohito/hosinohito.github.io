@@ -1,0 +1,219 @@
+{
+  "counts": {
+    "historical-or-replacement-context": 221,
+    "unresolved-context": 249,
+    "exact-literal-deleted-target": 12,
+    "source-not-found": 161
+  },
+  "exactCandidates": [
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "135",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "33"
+      ],
+      "deletedAncestor": [
+        "33"
+      ],
+      "literal": "第三十三条ノ",
+      "extraction": "internal",
+      "sourceTitle": "商法施行法",
+      "targetTitle": "商法施行法",
+      "quote": "第三十三条ノ規定ハ商法第六百八十四条第一項ノ規定ニ依リ為スヘキ公告ニ之ヲ準用ス"
+    },
+    {
+      "sourceLaw": "321AC0000000006",
+      "sourceArticle": "34",
+      "targetLaw": "321AC0000000006",
+      "target": [
+        "20"
+      ],
+      "deletedAncestor": [
+        "20"
+      ],
+      "literal": "第二十条",
+      "extraction": "internal",
+      "sourceTitle": "金融機関経理応急措置法",
+      "targetTitle": "金融機関経理応急措置法",
+      "quote": "第二十条の規定に違反したとき"
+    },
+    {
+      "sourceLaw": "324CO0000000291",
+      "sourceArticle": "5",
+      "targetLaw": "131AC0000000011",
+      "target": [
+        "57"
+      ],
+      "deletedAncestor": [
+        "57"
+      ],
+      "literal": "第五十七条",
+      "extraction": "external",
+      "sourceTitle": "旧日本占領地域に本店を有する会社の本邦内にある財産の整理に関する政令",
+      "targetTitle": "民法施行法",
+      "quote": "民法施行法（明治三十一年法律第十一号）第五十七条、商法（明治三十二年法律第四十八号）第二百三十条及び国債に関する法律（明治三十九年法律第三十四号）第五条の規定は、前六項の場合には、適用しない。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "5_9",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第十条の四第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "5_11",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第十条の五の三第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "5_12_2",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第十条の五の五第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "5_12_3",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "施行令第五条の六の六第二項第二号に規定する財務省令で定めるものは、経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "20_6_2",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第四十二条の十一の二第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "20_9",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第四十二条の十二の四第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "20_10_2",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "法第四十二条の十二の六第一項に規定する財務省令で定める期間は、同項に規定する確認に係る経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画の実施期間とする。"
+    },
+    {
+      "sourceLaw": "332M50000040015",
+      "sourceArticle": "20_10_3",
+      "targetLaw": "426M60000400001",
+      "target": [
+        "6",
+        "2",
+        "2"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条第二項第二号",
+      "extraction": "external",
+      "sourceTitle": "租税特別措置法施行規則",
+      "targetTitle": "経済産業省関係産業競争力強化法施行規則",
+      "quote": "施行令第二十七条の十二の七第二項第二号に規定する財務省令で定めるものは、経済産業省関係産業競争力強化法施行規則第六条第二項第二号に規定する特定生産性向上設備等投資計画とする。"
+    },
+    {
+      "sourceLaw": "347M50002000009",
+      "sourceArticle": "5",
+      "targetLaw": "344AC0000000084",
+      "target": [
+        "6"
+      ],
+      "deletedAncestor": [
+        "6"
+      ],
+      "literal": "第六条",
+      "extraction": "external",
+      "sourceTitle": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う労働省令の整備等に関する省令",
+      "targetTitle": "労働保険の保険料の徴収等に関する法律",
+      "quote": "徴収法施行規則第五条の規定は、整備法第十三条において準用する労働保険の保険料の徴収等に関する法律（昭和四十四年法律第八十四号。以下「徴収法」という。）第六条の規定による失業保険に係る保険関係の消滅について準用する。"
+    }
+  ],
+  "scope": "Literal/source-position screen. Candidate not confirmed legal error."
+}
