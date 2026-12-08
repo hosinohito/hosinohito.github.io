@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "all-citations": 126039,
+    "external-citations": 105687,
+    "source-not-rule-candidate": 69041,
+    "source-linked": 36646,
+    "target-rule-candidates": 35662,
+    "citations-with-target-rule-candidates": 24189,
+    "no-target-rule-candidate": 12457
+  },
+  "note": "Source ID is exact XML node plus selected law revision. Main-provision candidate target nodes are a set within the cited structural unit, not proven semantic dependencies. No candidate does not imply missing provision."
+}
