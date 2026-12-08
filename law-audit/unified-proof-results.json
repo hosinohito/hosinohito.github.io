@@ -1,0 +1,20 @@
+{
+  "unifiedMembership": {
+    "count": 389,
+    "passed": 389,
+    "failed": 0
+  },
+  "explicitDeletion": {
+    "count": 94,
+    "passed": 94,
+    "failed": 0
+  },
+  "leanVersion": "4.19.0",
+  "mutations": {
+    "structural": 36,
+    "deletion": 8,
+    "controls": 20,
+    "neutral": 20,
+    "allExpected": true
+  }
+}
