@@ -1,0 +1,77 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "edges": 967,
+  "cycleCount": 1,
+  "cycles": [
+    {
+      "nodes": [
+        [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ]
+      ],
+      "quotes": [
+        {
+          "source": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "target": [
+            [
+              "Article",
+              "2"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "text": "第二条の規定は、この省令の施行の日以後に終了する事業年度分の会計整理について適用する。"
+        }
+      ],
+      "law": "340M50000400057",
+      "revision": "20260529_508M60000400054",
+      "scope": "SupplProvision",
+      "scopeIndex": 47,
+      "title": "電気事業会計規則",
+      "review": "ambiguous-amendment-scope",
+      "reason": "平成20年経産省令68号附則2条の第二条は、国立国会図書館日本法令索引で同改正省令本則2条が当該規則を改正していると確認。元の改正省令本則2条を指す解釈があり、自己参照の誤りとは認定しない。公布原文本文は未取得。",
+      "source": "https://hourei.ndl.go.jp/simple/detail?current=18&lawId=0000056724",
+      "amendmentSource": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000114950"
+    }
+  ],
+  "independentProof": {
+    "scopes": 400,
+    "acyclicEdges": 966,
+    "cyclicScopes": [
+      {
+        "scope": [
+          "340M50000400057",
+          "20260529_508M60000400054",
+          47
+        ],
+        "unranked": 1
+      }
+    ],
+    "uniqueRankPairs": 306,
+    "files": [
+      "Rank0000.lean",
+      "Rank0001.lean"
+    ],
+    "passed": 2
+  },
+  "confirmedCycles": 0
+}
