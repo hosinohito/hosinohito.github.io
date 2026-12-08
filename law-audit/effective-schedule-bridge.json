@@ -1,0 +1,87 @@
+{
+  "actualDates": {
+    "A": "2012-10-01",
+    "B1": "2012-10-30",
+    "B2": "2013-01-30"
+  },
+  "dateEvidence": [
+    {
+      "event": "A",
+      "law": "361CO0000000095",
+      "revision": "361CO0000000095_20260401_508CO0000000066",
+      "amendLawNum": "平成二四年八月一〇日政令第二一一号",
+      "date": "2012-10-01"
+    },
+    {
+      "event": "B1",
+      "law": "403CO0000000335",
+      "revision": "403CO0000000335_20130130_424CO0000000261",
+      "amendLawNum": "平成二四年一〇月一七日政令第二五八号",
+      "date": "2012-10-30"
+    },
+    {
+      "event": "B2",
+      "law": "403CO0000000335",
+      "revision": "403CO0000000335_20130130_424CO0000000261",
+      "amendLawNum": "平成二四年一〇月一九日政令第二六一号",
+      "date": "2013-01-30"
+    }
+  ],
+  "actualOrder": {
+    "conditions": [
+      true,
+      false
+    ],
+    "adjustedTargets": [
+      "B1",
+      "B2"
+    ],
+    "result": "all-pass",
+    "withoutCoordination": "all-fail",
+    "endStates": 1,
+    "orders": [
+      [
+        "A",
+        "B1",
+        "B2"
+      ]
+    ]
+  },
+  "counterfactualMiddle": {
+    "conditions": [
+      false,
+      true
+    ],
+    "adjustedTargets": [
+      "B2"
+    ],
+    "result": "all-pass",
+    "withoutCoordination": "all-fail",
+    "endStates": 1,
+    "orders": [
+      [
+        "B1",
+        "A",
+        "B2"
+      ]
+    ]
+  },
+  "counterfactualLate": {
+    "conditions": [
+      false,
+      false
+    ],
+    "adjustedTargets": [],
+    "result": "all-pass",
+    "withoutCoordination": "all-pass",
+    "endStates": 1,
+    "orders": [
+      [
+        "B1",
+        "B2",
+        "A"
+      ]
+    ]
+  },
+  "scope": "題名参照の条件枝のみ。甲乙→丙丁は異なる改正箇所を示す合成アンカーであり、改正法全文の再現ではない。"
+}
