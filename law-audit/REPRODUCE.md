@@ -193,3 +193,13 @@ lean proofs/RuleUncertainty.lean
 (cd tools && python test-deleted-provisions.py && python test-deleted-reference-review.py && python test-context-compound.py && python test-amendment-renumber.py && python test-amendment-impact.py && python test-rule-model.py)
 ```
 統合改め文の回帰試験は、上記の公職選挙法・JAS法の取得版と公式改め文をテスト実行時の作業ディレクトリに配置して `test-amendment-unified.py` を実行する。版情報は `election-full-amendment.json` と `jas-amendment-compound.json` を参照。投資税制の沿革は `python tools/trace-investment.py` で取得。最終版への取得不能は明記する。
+
+## 複数相対参照
+```sh
+python tools/relative-group-refs.py "$ZIP" "$DAY" output
+python tools/relative-proofgen.py output proof-relative-group relative-group-refs.jsonl.gz
+python tools/relative-group-proof.py output proof-relative-span
+python tools/check-lean.py proof-relative-group
+python tools/check-lean.py proof-relative-span
+(cd tools && python test-relative-group.py)
+```
