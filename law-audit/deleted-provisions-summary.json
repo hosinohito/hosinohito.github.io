@@ -1,0 +1,215 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "deletedMainProvisionCounts": {
+    "Article": 3561,
+    "Paragraph": 3563,
+    "Item": 561
+  },
+  "candidateCount": 643,
+  "byExtraction": {
+    "internal": 393,
+    "external": 250
+  },
+  "attribution": "e-Gov法令検索（デジタル庁）、条文くん（司法書士法人そうぞう）加工・CC BY 4.0、2026-12-07版を当サイトで独立照合",
+  "scope": "本則の削除表示を含む参照仮説の候補。過去版、読替、同名法令の誤解決等は独立読解が必要。",
+  "proof": "番号の存在と有効な内容の存在を区別する一般3定理成功",
+  "examples": [
+    {
+      "sourceLaw": "131AC0000000011",
+      "sourceArticle": "40",
+      "targetLaw": "131AC0000000011",
+      "target": [
+        "2"
+      ],
+      "deletedAncestor": [
+        "2"
+      ],
+      "literal": "第二条ニ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "6",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "7"
+      ],
+      "deletedAncestor": [
+        "7"
+      ],
+      "literal": "第七条第二項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "28",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "60"
+      ],
+      "deletedAncestor": [
+        "60"
+      ],
+      "literal": "第六十条第二項",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "47",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "130"
+      ],
+      "deletedAncestor": [
+        "130"
+      ],
+      "literal": "第百三十条ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "84",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "130"
+      ],
+      "deletedAncestor": [
+        "130"
+      ],
+      "literal": "第百三十条ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "90",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "33"
+      ],
+      "deletedAncestor": [
+        "33"
+      ],
+      "literal": "第三十三条ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "135",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "33"
+      ],
+      "deletedAncestor": [
+        "33"
+      ],
+      "literal": "第三十三条ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132AC0000000049",
+      "sourceArticle": "137",
+      "targetLaw": "132AC0000000049",
+      "target": [
+        "33"
+      ],
+      "deletedAncestor": [
+        "33"
+      ],
+      "literal": "第三十三条",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "132M10001000024",
+      "sourceArticle": "37",
+      "targetLaw": "132M10001000024",
+      "target": [
+        "15"
+      ],
+      "deletedAncestor": [
+        "15"
+      ],
+      "literal": "第十五条",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211IO0000000194",
+      "sourceArticle": "17",
+      "targetLaw": "211IO0000000194",
+      "target": [
+        "22"
+      ],
+      "deletedAncestor": [
+        "22"
+      ],
+      "literal": "第二十二条第二項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211IO0000000194",
+      "sourceArticle": "28",
+      "targetLaw": "211IO0000000194",
+      "target": [
+        "22"
+      ],
+      "deletedAncestor": [
+        "22"
+      ],
+      "literal": "第二十二条第二項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211M10000040011",
+      "sourceArticle": "10",
+      "targetLaw": "211M10000040011",
+      "target": [
+        "7",
+        "1"
+      ],
+      "deletedAncestor": [
+        "7"
+      ],
+      "literal": "第七条第一項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211M10000040011",
+      "sourceArticle": "10",
+      "targetLaw": "211M10000040011",
+      "target": [
+        "7"
+      ],
+      "deletedAncestor": [
+        "7"
+      ],
+      "literal": "第七条第二項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211M10000040011",
+      "sourceArticle": "16_2",
+      "targetLaw": "211M10000040011",
+      "target": [
+        "7"
+      ],
+      "deletedAncestor": [
+        "7"
+      ],
+      "literal": "第七条第二項ノ",
+      "extraction": "internal"
+    },
+    {
+      "sourceLaw": "211M10000040011",
+      "sourceArticle": "43",
+      "targetLaw": "211M10000040011",
+      "target": [
+        "7"
+      ],
+      "deletedAncestor": [
+        "7"
+      ],
+      "literal": "第七条",
+      "extraction": "internal"
+    }
+  ]
+}
