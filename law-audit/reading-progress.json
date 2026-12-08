@@ -2,17 +2,17 @@
   "counts": {
     "total-local-groups": 426003,
     "total-source-members": 752024,
-    "local-groups-read": 330,
-    "source-members-with-identical-local-text-read": 8888,
-    "context-marked-member-count-in-read-groups": 5100
+    "local-groups-read": 346,
+    "source-members-with-identical-local-text-read": 8905,
+    "context-marked-member-count-in-read-groups": 5116
   },
   "actualRepresentativeReadings": {
     "article-representatives-read": 100,
-    "article-text-group-representatives-read": 230
+    "article-text-group-representatives-read": 246
   },
   "firstReadingOutcomes": {
-    "no-local-candidate": 96,
-    "context-needed": 223,
+    "no-local-candidate": 101,
+    "context-needed": 234,
     "candidate": 4,
     "no-rule": 5,
     "scope-needed": 2
