@@ -1,0 +1,71 @@
+{
+  "stage": "2027-04-01",
+  "amendment": "令和8年法律64号",
+  "source": {
+    "url": "https://www.fsa.go.jp/common/diet/221/02/01.pdf",
+    "stagePages": [
+      442,
+      443
+    ],
+    "stageSelector": "附則第一条第四号"
+  },
+  "results": [
+    {
+      "lawId": "324AC0000000183",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 489,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "326AC1000000238",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 1325,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "416AC0000000154",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 971,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "327AC0000000187",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 448,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "328AC0100000227",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 1216,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "356AC0000000059",
+      "operations": 4,
+      "matches": 8,
+      "mainPaths": 1646,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    },
+    {
+      "lawId": "407AC0000000105",
+      "operations": 1,
+      "matches": 2,
+      "mainPaths": 4788,
+      "unmatchedMainPaths": 0,
+      "sampleDifferences": []
+    }
+  ],
+  "unmatchedMainPaths": 0
+}
