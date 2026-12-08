@@ -1,0 +1,44 @@
+{
+  "sourceLaw": "403AC0000000077",
+  "integratedXML": "403AC0000000077_20260521_505AC0000000063/403AC0000000077_20260521_505AC0000000063.xml",
+  "amendLaw": "平成24年法律53号",
+  "officialSource": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120801053.htm",
+  "branches": [
+    {
+      "branch": "default",
+      "dateExpression": "公布の日から起算して三月を超えない範囲内において政令で定める日",
+      "kind": "delegated",
+      "paragraph": "1"
+    },
+    {
+      "branch": "exception",
+      "paragraph": "1",
+      "item": "1",
+      "selector": "第二条の規定並びに附則第五条、第七条、第十条、第十二条、第十四条、第十六条、第十八条、第二十条、第二十三条、第二十八条及び第三十一条第二項の規定",
+      "dateExpression": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+      "kind": "delegated"
+    },
+    {
+      "branch": "exception",
+      "paragraph": "1",
+      "item": "2",
+      "selector": "附則第三十条の規定",
+      "dateExpression": "労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十四年法律第二十七号）の公布の日又はこの法律の施行の日のいずれか遅い日",
+      "kind": "other-event"
+    }
+  ],
+  "integratedArticle31Conditions": 1,
+  "originalParagraph2Parsed": true,
+  "paragraph2": {
+    "condition": "strict-before",
+    "priorEventText": "労働者派遣法等一部改正法の施行の日",
+    "laterEventText": "附則第一条第一号に掲げる規定の施行の日",
+    "conditionExclusion": "前項に規定する場合を除く。",
+    "replacement": {
+      "selector": "附則第五条第四号",
+      "old": "労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律",
+      "new": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律"
+    }
+  },
+  "note": "統合された元法令の附則は改正法全体を含まない。原改正法の第31条第2項を別途照合。"
+}
