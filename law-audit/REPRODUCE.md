@@ -107,3 +107,13 @@ python tools/cycles.py . output
 GitHub Pages は index.html の単一ダッシュボード。
 原文確認済み、機械候補、未解決は別の表示分類にする。改版時は ROADMAP.md と集計を更新し、
 現在の法文・過去の修正済み記録・XML統合上の異常を混同しない。
+
+## 委任関係の種別照合
+
+条文くん同版の `data/delegations.jsonl.gz` を取得し、SHA-256 を `delegation-summary.json` と照合。
+```sh
+python tools/delegation-check.py "$ZIP" /absolute/path/delegations.jsonl.gz "$DAY" output
+python tools/delegation-proofgen.py "$ZIP" output proof-delegation
+python tools/check-lean.py proof-delegation
+```
+の順に各コマンドを実行する。出力は委任仮説の存在・種別に限る。
