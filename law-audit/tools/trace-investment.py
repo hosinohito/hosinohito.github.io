@@ -18,9 +18,12 @@ def check(r):
      if literal in q:result.append([n,q[:400]])
   return {'revision':id,'date':r['amendment_enforcement_date'],'data':result}
  except Exception as e:return {'revision':id,'date':r['amendment_enforcement_date'],'error':str(e)}
+Path('output').mkdir(exist_ok=True)
 rs=[]
 for lid in [T,S]:
- r=json.loads(Path('candidate-'+lid+'-revisions.json').read_text())
+ p=Path('candidate-'+lid+'-revisions.json')
+ if not p.exists():p.write_text(json.dumps(trace.get('law_revisions/'+lid)['revisions'],ensure_ascii=False,indent=2))
+ r=json.loads(p.read_text())
  if lid==T:rs.extend(x for x in r if '2025-04-01'<=x['amendment_enforcement_date']<='2026-12-08')
  else:
   rs.extend(x for x in r if x['amendment_enforcement_date'] in ('2025-04-01','2026-03-31','2026-04-01','2026-05-21','2026-06-25','2026-07-31','2026-09-01','2026-12-03'))
