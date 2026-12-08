@@ -256,3 +256,13 @@ python tools/reproduce-integrated.py "$ZIP" /absolute/path/generated-baseline "$
 - `--plan-only` はコマンドを表示するだけで検査を実行しない。実行結果は baseline-execution.json / execution.json、エラー及び各Lean実行結果は対応するログ。終了コードが0でも、集計・個別証拠との一致は別途比較する。
 - `verify-reading-records.py` は読解記録の版、位置、文ハッシュ、範囲、二次読解との連結を検査する。判断の正しさを自動的に証明するものではない。
 - C6は全体再現作業中。改正案2出力、局所読解の3集計（170群時点）は既存結果と完全一致したが、全段階の再現を完了したとは扱わない。
+
+### 全機械検査の一括入口
+
+条文くん同一スナップショットの委任データ `delegations.jsonl.gz`（SHA-256 `751263756ea72ab80e349d097dcb75746f2e009e256d362ce92f547802366bc2`、[加工データセット](https://huggingface.co/datasets/souzou-office/joubun-kun-law-data) CC BY 4.0）も入力する。
+
+```sh
+python tools/reproduce-all.py "$ZIP" "$REFS" /absolute/path/delegations.jsonl.gz "$PWD" /absolute/path/fixtures /absolute/path/generated-all --lean /absolute/path/lean
+```
+
+基礎生成、統合台帳・改正例・実読記録の検証、残りの機械検査、参照形式別証明・変異試験の4段階を実行する。各段階の実行記録は別フォルダに保持。現在はC6の実行検証中で、全段階成功済みとは扱わない。12万字を超える条では文単位の連続区間を用いる。画像数式はXML単体から復元できず、範囲保留を記録する。
