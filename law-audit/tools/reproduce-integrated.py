@@ -62,6 +62,7 @@ def main():
   cmd('update-reading-context.py',dep('article-rule-ledger','types'),dep('final-citation-ledger-extended','citations'),gz('article-rule-ledger-context'),summary('reading-context-update'))
   cmd('reading-unit-plan.py',gz('article-rule-ledger-context'),dep('nonarticle-rule-ledger','types'),gz('reading-unit-plan'),summary('reading-unit-plan'))
   cmd('reading-progress.py',gz('reading-unit-plan'),gz('article-rule-ledger-context'),r/'reading-pilot-result.json',r,summary('reading-progress'))
+  cmd('verify-reading-records.py',z,gz('reading-unit-plan'),r,summary('reading-record-integrity'))
  if a.plan_only:
   print(json.dumps(steps,ensure_ascii=False,indent=2));return
  manifest={'stages':a.stages,'steps':[],'status':'running'}
