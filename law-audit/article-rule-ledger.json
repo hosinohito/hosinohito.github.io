@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "article-sentence-nodes": 1849965,
+    "articles": 383841,
+    "candidate-nodes-in-articles": 364642,
+    "dependency-only-in-articles": 232598,
+    "context-marked-articles": 341506,
+    "candidate-nodes-outside-articles": 12366,
+    "article-text-unique": 289249,
+    "article-text-duplicate-excess": 94592,
+    "context-unmarked-articles": 42335,
+    "context-unmarked-text-unique": 34239,
+    "context-unmarked-duplicate-excess": 8096
+  },
+  "articleClassifications": {
+    "unclassified": 203119,
+    "explicit-deletion": 3758,
+    "machine-candidate": 176964
+  },
+  "pilotReview": {
+    "local-first-reading-context-needed": 49,
+    "local-first-reading-no-local-candidate": 48,
+    "local-first-reading-candidate": 2,
+    "local-first-reading-no-rule": 1
+  },
+  "note": "Every visible Article is represented; typed nodes have exact original quotes. Machine candidates are not interpreted rules. Unclassified is not no-rule. Exact duplicate text may reuse local reading only; current applicability and external context require separate checks."
+}
