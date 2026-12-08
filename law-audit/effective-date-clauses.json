@@ -1,0 +1,441 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "effectiveArticles": 16745,
+    "effectiveWithBranches": 16508,
+    "default-unknown": 462,
+    "default-relative": 240,
+    "exception-unknown": 2691,
+    "default-absolute": 7718,
+    "default-other-event": 2540,
+    "exception-promulgation": 1217,
+    "multipleDateExpressions": 3485,
+    "default-delegated": 2527,
+    "default-promulgation": 2938,
+    "exception-delegated": 1199,
+    "exception-absolute": 3628,
+    "exception-relative": 202,
+    "exception-other-event": 1669,
+    "unparsedArticles": 237,
+    "coordinationArticles": 252,
+    "strictBeforeConditions": 79,
+    "strictBeforeWithReplacement": 44
+  },
+  "examples": [
+    {
+      "sourceLaw": "129AC0000000005",
+      "revision": "20051021_417AC0000000102",
+      "amendLawNum": "平成一一年一二月二二日法律第一六〇号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "absolute",
+          "dateExpression": "平成十三年一月六日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "平成三年五月二一日法律第七九号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "1:4",
+          "kind": "unknown",
+          "dateExpression": null
+        },
+        {
+          "branch": "exception",
+          "item": "5",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において政令で定める日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "平成一一年七月一六日法律第八七号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "absolute",
+          "dateExpression": "平成十二年四月一日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "平成一八年一二月二〇日法律第一一四号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して二年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "absolute",
+          "dateExpression": "平成十九年四月一日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "平成二九年六月二日法律第四四号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して三年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "2",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "3",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して二年九月を超えない範囲内において政令で定める日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "平成三〇年七月一三日法律第七二号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "2",
+          "kind": "relative",
+          "dateExpression": "公布の日から起算して六月を経過した日"
+        },
+        {
+          "branch": "exception",
+          "item": "3",
+          "kind": "other-event",
+          "dateExpression": "民法の一部を改正する法律（平成二十九年法律第四十四号）の施行の日"
+        },
+        {
+          "branch": "exception",
+          "item": "4",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して二年を超えない範囲内において政令で定める日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "令和元年五月一七日法律第二号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "2",
+          "kind": "unknown",
+          "dateExpression": null
+        },
+        {
+          "branch": "exception",
+          "item": "3",
+          "kind": "other-event",
+          "dateExpression": "この法律の施行の日（以下「施行日」という。）又は前号に定める日のいずれか遅い日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "令和三年四月二八日法律第二四号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して二年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "令和三年五月一九日法律第三七号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "absolute",
+          "dateExpression": "令和三年九月一日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "2:3",
+          "kind": "unknown",
+          "dateExpression": null
+        },
+        {
+          "branch": "exception",
+          "item": "4",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において、各規定につき、政令で定める日"
+        }
+      ]
+    },
+    {
+      "sourceLaw": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "amendLawNum": "令和八年六月二四日法律第四五号",
+      "article": "1",
+      "branches": [
+        {
+          "branch": "default",
+          "item": null,
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して二年六月を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "1",
+          "kind": "promulgation",
+          "dateExpression": "公布の日"
+        },
+        {
+          "branch": "exception",
+          "item": "2",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して一年を超えない範囲内において政令で定める日"
+        },
+        {
+          "branch": "exception",
+          "item": "3",
+          "kind": "delegated",
+          "dateExpression": "公布の日から起算して三年を超えない範囲内において政令で定める日"
+        }
+      ]
+    }
+  ],
+  "coordinationExamples": [
+    {
+      "sourceLaw": "140AC0000000045",
+      "revision": "20260521_507AC0000000039",
+      "amendLawNum": "平成一七年六月二二日法律第六六号",
+      "article": "2",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "322AC0000000050",
+      "revision": "20260717_508AC0000000060",
+      "amendLawNum": "平成二三年五月二日法律第四〇号",
+      "article": "13",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "322AC0000000164",
+      "revision": "20261001_507AC0000000087",
+      "amendLawNum": "令和元年六月二六日法律第四六号",
+      "article": "5",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "323AC0000000025",
+      "revision": "20261130_505AC0000000079",
+      "amendLawNum": "平成二五年六月一九日法律第四五号",
+      "article": "34",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "323AC0000000130",
+      "revision": "20261001_507AC0000000063",
+      "amendLawNum": "令和三年六月九日法律第五八号",
+      "article": "10",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "324AC0000000181",
+      "revision": "20260812_508AC0000000064",
+      "amendLawNum": "平成二一年六月二四日法律第五八号",
+      "article": "7",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "324AC0000000252",
+      "revision": "20261118_508AC0000000080",
+      "amendLawNum": "平成二四年六月二七日法律第四七号",
+      "article": "81",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "325AC0000000131",
+      "revision": "20260903_508AC0000000027",
+      "amendLawNum": "平成二三年六月一日法律第六〇号",
+      "article": "7",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "325AC0000000218",
+      "revision": "20260903_508AC0000000027",
+      "amendLawNum": "平成二三年三月三一日法律第九号",
+      "article": "21",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "325AC0000000226",
+      "revision": "20261124_508AC0000000002",
+      "amendLawNum": "平成二三年六月一日法律第五七号",
+      "article": "3_2",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "326CO0000000319",
+      "revision": "20261001_508AC0000000032",
+      "amendLawNum": "平成一七年六月二二日法律第六六号",
+      "article": "4",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "326CO0000000319",
+      "revision": "20261001_508AC0000000032",
+      "amendLawNum": "平成一七年六月二二日法律第六六号",
+      "article": "4",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "327AC1000000180",
+      "revision": "20260723_508AC0000000065",
+      "amendLawNum": "平成二三年八月三〇日法律第一〇五号",
+      "article": "5",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "332AC0000000026",
+      "revision": "20261201_508AC0000000012",
+      "amendLawNum": "平成二五年六月一九日法律第五一号",
+      "article": "6",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "332AC0000000026",
+      "revision": "20261201_508AC0000000012",
+      "amendLawNum": "平成二五年一二月一一日法律第九八号",
+      "article": "31",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "332AC0000000026",
+      "revision": "20261201_508AC0000000012",
+      "amendLawNum": "平成二九年三月三一日法律第四号",
+      "article": "139",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "334AC0000000137",
+      "revision": "20250601_504AC0000000068",
+      "amendLawNum": "平成二〇年五月二日法律第二六号",
+      "article": "8",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "342AC0000000023",
+      "revision": "20261120_508AC0000000029",
+      "amendLawNum": "平成二一年七月一五日法律第八〇号",
+      "article": "6",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "342AC0000000035",
+      "revision": "20261101_508AC0000000021",
+      "amendLawNum": "平成二四年三月三一日法律第二五号",
+      "article": "10",
+      "condition": "strict-before"
+    },
+    {
+      "sourceLaw": "342AC0000000035",
+      "revision": "20261101_508AC0000000021",
+      "amendLawNum": "平成二四年三月三一日法律第二五号",
+      "article": "19",
+      "condition": "strict-before"
+    }
+  ]
+}
