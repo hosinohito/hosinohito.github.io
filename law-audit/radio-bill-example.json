@@ -1,0 +1,33 @@
+{
+  "source": "2026-07-24 -> 2026-07-30 e-Gov XML. Limited reconstruction of the label collision, not original amendment instruction.",
+  "provisions": [
+    {
+      "law": "325M50080000018",
+      "path": [
+        "24"
+      ],
+      "text": "第二十四条"
+    },
+    {
+      "law": "325M50080000018",
+      "path": [
+        "24",
+        "36"
+      ],
+      "text": "第五十四条の三第五項に規定する地球局の受信装置については、第一項の規定にかかわらず、総務大臣が別に告示する値とする。"
+    }
+  ],
+  "operations": [
+    {
+      "op": "add",
+      "law": "325M50080000018",
+      "path": [
+        "24",
+        "36"
+      ],
+      "value": {
+        "text": "八〇〇ＭＨｚ帯広帯域小電力無線システムの無線局の受信装置については、第一項の規定にかかわらず、次の表に定めるとおりとする。"
+      }
+    }
+  ]
+}
