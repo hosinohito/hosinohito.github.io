@@ -1,0 +1,2453 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "同条_no-leading-antecedent": 79737,
+    "同項_no-leading-antecedent": 71945,
+    "同項_different-level": 6830,
+    "同条_intervening-context": 8262,
+    "同項_resolved": 8584,
+    "同項_intervening-context": 10300,
+    "同号_no-leading-antecedent": 17271,
+    "同条_resolved": 691,
+    "同条_different-level": 4976,
+    "同号_different-level": 3248,
+    "同号_resolved": 420,
+    "同条_antecedent-unresolved": 2731,
+    "同項_distant-antecedent": 136,
+    "同項_antecedent-unresolved": 1257,
+    "同号_antecedent-unresolved": 310,
+    "同条_distant-antecedent": 11,
+    "同号_intervening-context": 287,
+    "同号_distant-antecedent": 2
+  },
+  "examples": {
+    "同条_no-leading-antecedent": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 8,
+        "amendLawNum": "平成二九年六月二一日法律第六七号",
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 154,
+        "quote": null,
+        "law": "117DF1000000032",
+        "revision": "20250601_504AC0000000068",
+        "title": "明治十七年太政官布告第三十二号（爆発物取締罰則）"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 4,
+        "amendLawNum": "平成一七年一〇月二一日法律第一〇二号",
+        "path": [
+          [
+            "Article",
+            "1"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同条",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 35,
+        "quote": null,
+        "law": "129AC0000000005",
+        "revision": "20051021_417AC0000000102",
+        "title": "国債証券買入銷却法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "258_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同条",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 51,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "384"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 44,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "466_3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同条",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 10,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同項_no-leading-antecedent": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 8,
+        "amendLawNum": "平成一六年一二月二七日政令第四一九号",
+        "path": [
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 125,
+        "quote": null,
+        "law": "126IO0000000261",
+        "revision": "20260318_508CO0000000038",
+        "title": "明治二十六年勅令第二百六十一号（政府ノ債務ニ対シ差押命令ヲ受クル場合ニ於ケル会計上ノ規程）"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "20"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 91,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "20"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 109,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "151"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 32,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "151"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同項",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 0,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同項_different-level": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "31"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前条",
+        "target": null,
+        "status": "different-level",
+        "position": 22,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "466_3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前条",
+        "target": null,
+        "status": "different-level",
+        "position": 45,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "468"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第四百六十六条",
+        "target": null,
+        "status": "different-level",
+        "position": 31,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "468"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第四百六十六条",
+        "target": null,
+        "status": "different-level",
+        "position": 92,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "468"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第四百六十六条",
+        "target": null,
+        "status": "different-level",
+        "position": 106,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同条_intervening-context": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "31"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": null,
+        "status": "intervening-context",
+        "position": 35,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "465_7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": null,
+        "status": "intervening-context",
+        "position": 52,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "465_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": null,
+        "status": "intervening-context",
+        "position": 51,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "468"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第四百六十六条",
+        "target": null,
+        "status": "intervening-context",
+        "position": 140,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "469"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第四百六十六条",
+        "target": null,
+        "status": "intervening-context",
+        "position": 150,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同項_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "147"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": [
+          [
+            "Article",
+            "147"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 51,
+        "quote": "前項の場合において、確定判決又は確定判決と同一の効力を有するものによって権利が確定したときは、時効は、同項各号に掲げる事由が終了した時から新たにその進行を始める。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "148"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": [
+          [
+            "Article",
+            "148"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 12,
+        "quote": "前項の場合には、時効は、同項各号に掲げる事由が終了した時から新たにその進行を始める。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "151"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": [
+          [
+            "Article",
+            "151"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 29,
+        "quote": "前項の規定により時効の完成が猶予されている間にされた再度の同項の合意は、同項の規定による時効の完成猶予の効力を有する。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "213_2"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第一項",
+        "target": [
+          [
+            "Article",
+            "213_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 18,
+        "quote": "第一項の規定による権利を有する者は、同項の規定により他の土地に設備を設置し、又は他人が所有する設備を使用するために当該他の土地又は当該他人が所有する設備がある土地を使用することができる。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "395"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": [
+          [
+            "Article",
+            "395"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 20,
+        "quote": "前項の規定は、買受人の買受けの時より後に同項の建物の使用をしたことの対価について、買受人が抵当建物使用者に対し相当の期間を定めてその一箇月分以上の支払の催告をし、その相当の期間内に履行がない場合には、適用しない。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同項_intervening-context": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "151"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "intervening-context",
+        "position": 36,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "262_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "intervening-context",
+        "position": 84,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "262_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "intervening-context",
+        "position": 119,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "398_20"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "intervening-context",
+        "position": 22,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "458_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "intervening-context",
+        "position": 54,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同号_no-leading-antecedent": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "167"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 51,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "384"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 70,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "465_7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同号",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 25,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "724_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 53,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "984"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "reference": "同号",
+        "antecedent": null,
+        "target": null,
+        "status": "no-leading-antecedent",
+        "position": 41,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "同条_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "211"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": [
+          [
+            "Article",
+            "210"
+          ]
+        ],
+        "status": "resolved",
+        "position": 19,
+        "quote": "前条の場合には、通行の場所及び方法は、同条の規定による通行権を有する者のために必要であり、かつ、他の土地のために損害が最も少ないものを選ばなければならない。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "538"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": [
+          [
+            "Article",
+            "537"
+          ]
+        ],
+        "status": "resolved",
+        "position": 48,
+        "quote": "前条の規定により第三者の権利が発生した後に、債務者がその第三者に対する債務を履行しない場合には、同条第一項の契約の相手方は、その第三者の承諾を得なければ、契約を解除することができない。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "610"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": [
+          [
+            "Article",
+            "609"
+          ]
+        ],
+        "status": "resolved",
+        "position": 10,
+        "quote": "前条の場合において、同条の賃借人は、不可抗力によって引き続き二年以上賃料より少ない収益を得たときは、契約の解除をすることができる。",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 18,
+        "amendLawNum": "平成七年五月八日法律第八五号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第一条",
+        "target": [
+          [
+            "Article",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 13,
+        "quote": "第一条の規定の施行の際現に同条の規定による改正前の鉄道抵当法（以下この条において「旧鉄道抵当法」という。）第二条ノ二第一項の規定により成立している鉄道財団は、第一条の規定による改正後の鉄道抵当法（以下この条において「新鉄道抵当法」という。）第二条ノ二第一項の規定による認可を受けて設定された鉄道財団とみなす。",
+        "law": "138AC0000000053",
+        "revision": "20260521_505AC0000000053",
+        "title": "鉄道抵当法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "229"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第二百二十四条",
+        "target": [
+          [
+            "Article",
+            "224"
+          ]
+        ],
+        "status": "resolved",
+        "position": 11,
+        "quote": "第二百二十四条の罪及び同条の罪を幇助する目的で犯した第二百二十七条第一項の罪並びにこれらの罪の未遂罪は、告訴がなければ公訴を提起することができない。",
+        "law": "140AC0000000045",
+        "revision": "20260521_507AC0000000039",
+        "title": "刑法"
+      }
+    ],
+    "同条_different-level": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "384"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第一号",
+        "target": null,
+        "status": "different-level",
+        "position": 107,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "466_6"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前項",
+        "target": null,
+        "status": "different-level",
+        "position": 37,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "774"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前項",
+        "target": null,
+        "status": "different-level",
+        "position": 39,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "797"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第一項",
+        "target": null,
+        "status": "different-level",
+        "position": 84,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "50"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第一項",
+        "target": null,
+        "status": "different-level",
+        "position": 61,
+        "quote": null,
+        "law": "130AC0000000029",
+        "revision": "20250601_504AC0000000068",
+        "title": "砂防法"
+      }
+    ],
+    "同号_different-level": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "385"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第三百八十三条",
+        "target": null,
+        "status": "different-level",
+        "position": 43,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "465_7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前条",
+        "target": null,
+        "status": "different-level",
+        "position": 114,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "465_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前条",
+        "target": null,
+        "status": "different-level",
+        "position": 96,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 40,
+        "amendLawNum": "平成一五年八月一日法律第一三四号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第一条",
+        "target": null,
+        "status": "different-level",
+        "position": 60,
+        "quote": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "60"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前項",
+        "target": null,
+        "status": "different-level",
+        "position": 28,
+        "quote": null,
+        "law": "141AC0000000053",
+        "revision": "20260624_508AC0000000046",
+        "title": "公証人法"
+      }
+    ],
+    "同号_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "168_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": [
+          [
+            "Article",
+            "168_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 12,
+        "quote": "前号に掲げるもののほか、同号の不正な指令を記述した電磁的記録その他の記録",
+        "law": "140AC0000000045",
+        "revision": "20260521_507AC0000000039",
+        "title": "刑法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "69"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": [
+          [
+            "Article",
+            "69"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 12,
+        "quote": "前号に掲げるもののほか、同号に規定する事業主を構成員とする法人",
+        "law": "215IO0000000243",
+        "revision": "20261001_508CO0000000276",
+        "title": "健康保険法施行令"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "46"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": null,
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": [
+          [
+            "Article",
+            "46"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 29,
+        "quote": "前号の期間内に保険料が払込まれないときは、当該保険契約は、同号の保険料払込期間を経過した日において、その効力を失つたものとして取扱はれること",
+        "law": "321M30000640001",
+        "revision": "19960401_408M50000640001",
+        "title": "金融機関再建整備法施行規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "12_2_16"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": [
+          [
+            "Article",
+            "12_2_16"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "position": 12,
+        "quote": "前号の期間において受けた同号の委託に係る次に掲げる事項",
+        "law": "322M40000008029",
+        "revision": "20261001_508M60000008086",
+        "title": "地方自治法施行規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "101_2"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": [
+          [
+            "Article",
+            "101_2"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        "status": "resolved",
+        "position": 35,
+        "quote": "前号に規定する場合には、組織変更をする会員金融商品取引所の会員に対する同号の金銭の割当てに関する事項",
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079",
+        "title": "金融商品取引法"
+      }
+    ],
+    "同条_antecedent-unresolved": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 16,
+        "amendLawNum": "平成二三年八月三〇日法律第一〇五号",
+        "path": [
+          [
+            "Article",
+            "45"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": null,
+        "reference": "同条",
+        "antecedent": "第九十六条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 15,
+        "quote": null,
+        "law": "141AC0000000050",
+        "revision": "20160401_426AC0000000069",
+        "title": "水害予防組合法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 16,
+        "amendLawNum": "平成二三年八月三〇日法律第一〇五号",
+        "path": [
+          [
+            "Article",
+            "45"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": null,
+        "reference": "同条",
+        "antecedent": "第九十六条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 15,
+        "quote": null,
+        "law": "141AC0000000050",
+        "revision": "20160401_426AC0000000069",
+        "title": "水害予防組合法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 13,
+        "amendLawNum": "平成六年一一月一一日法律第九七号",
+        "path": [
+          [
+            "Article",
+            "14"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第二十九条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 15,
+        "quote": null,
+        "law": "210AC0000000076",
+        "revision": "20220401_502AC0000000041",
+        "title": "軌道法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 13,
+        "amendLawNum": "平成六年一一月一一日法律第九七号",
+        "path": [
+          [
+            "Article",
+            "14"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第二十九条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 149,
+        "quote": null,
+        "law": "210AC0000000076",
+        "revision": "20220401_502AC0000000041",
+        "title": "軌道法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 13,
+        "amendLawNum": "平成六年一一月一一日法律第九七号",
+        "path": [
+          [
+            "Article",
+            "14"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第二十九条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 83,
+        "quote": null,
+        "law": "210AC0000000076",
+        "revision": "20220401_502AC0000000041",
+        "title": "軌道法"
+      }
+    ],
+    "同項_distant-antecedent": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "15"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 120,
+        "quote": null,
+        "law": "143AC0000000054",
+        "revision": "20260601_508AC0000000005",
+        "title": "関税定率法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 69,
+        "amendLawNum": "平成二一年三月二七日政令第六三号",
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 111,
+        "quote": null,
+        "law": "215IO0000000243",
+        "revision": "20261001_508CO0000000276",
+        "title": "健康保険法施行令"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "38_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 120,
+        "quote": null,
+        "law": "322AC0000000049",
+        "revision": "20260717_508AC0000000060",
+        "title": "労働基準法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "252_7"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 204,
+        "quote": null,
+        "law": "322AC0000000067",
+        "revision": "20261203_508AC0000000027",
+        "title": "地方自治法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "91"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "前項",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 105,
+        "quote": null,
+        "law": "322CO0000000016",
+        "revision": "20261001_508CO0000000274",
+        "title": "地方自治法施行令"
+      }
+    ],
+    "同項_antecedent-unresolved": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 3,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "9"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第百八十一条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 52,
+        "quote": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087",
+        "title": "健康保険法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 140,
+        "amendLawNum": "令和二年三月三一日法律第八号",
+        "path": [
+          [
+            "Article",
+            "1"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第十五条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 100,
+        "quote": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087",
+        "title": "健康保険法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 140,
+        "amendLawNum": "令和二年三月三一日法律第八号",
+        "path": [
+          [
+            "Article",
+            "1"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第十五条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 108,
+        "quote": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087",
+        "title": "健康保険法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "83_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第六十六条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 38,
+        "quote": null,
+        "law": "212AC0000000048",
+        "revision": "20260624_508AC0000000046",
+        "title": "恩給法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 3,
+        "amendLawNum": "昭和八年四月一〇日法律第五〇号",
+        "path": [
+          [
+            "Article",
+            "16"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同項",
+        "antecedent": "第九十一条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 28,
+        "quote": null,
+        "law": "212AC0000000048",
+        "revision": "20260624_508AC0000000046",
+        "title": "恩給法"
+      }
+    ],
+    "同号_antecedent-unresolved": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 151,
+        "amendLawNum": "令和六年六月一二日法律第四七号",
+        "path": [
+          [
+            "Article",
+            "47"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第七条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 67,
+        "quote": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087",
+        "title": "健康保険法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 151,
+        "amendLawNum": "令和六年六月一二日法律第四七号",
+        "path": [
+          [
+            "Article",
+            "47"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第十一条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 71,
+        "quote": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087",
+        "title": "健康保険法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 52,
+        "amendLawNum": "平成一七年五月二日政令第一七三号",
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第二条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 135,
+        "quote": null,
+        "law": "215IO0000000243",
+        "revision": "20261001_508CO0000000276",
+        "title": "健康保険法施行令"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 123,
+        "amendLawNum": "令和四年一二月一六日法律第一〇四号",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第四条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 75,
+        "quote": null,
+        "law": "322AC0000000164",
+        "revision": "20261001_507AC0000000087",
+        "title": "児童福祉法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 66,
+        "amendLawNum": "令和八年七月二四日法律第六七号",
+        "path": [
+          [
+            "Article",
+            "7"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第二条",
+        "target": null,
+        "status": "antecedent-unresolved",
+        "position": 79,
+        "quote": null,
+        "law": "323AC0000000131",
+        "revision": "20261020_508AC0000000067",
+        "title": "刑事訴訟法"
+      }
+    ],
+    "同条_distant-antecedent": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 112,
+        "amendLawNum": "平成一四年九月五日厚生労働省令第一一七号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第二条",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 242,
+        "quote": null,
+        "law": "215M10000008036",
+        "revision": "20261028_508M60000100151",
+        "title": "健康保険法施行規則"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 130,
+        "amendLawNum": "平成一八年九月八日厚生労働省令第一五七号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第一条",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 115,
+        "quote": null,
+        "law": "215M10000008036",
+        "revision": "20261028_508M60000100151",
+        "title": "健康保険法施行規則"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 73,
+        "amendLawNum": "令和元年一二月一六日国土交通省令第四六号",
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第六条",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 147,
+        "quote": null,
+        "law": "340M50000800039",
+        "revision": "20260101_507M60000800121",
+        "title": "海上における人命の安全のための国際条約等による証書に関する省令"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "前条",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 128,
+        "quote": null,
+        "law": "344M50000040039",
+        "revision": "20241215_505M60000040057",
+        "title": "関税暫定措置法施行規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "42_11"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同条",
+        "antecedent": "第四十二条の五",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 173,
+        "quote": null,
+        "law": "345AC0000000136",
+        "revision": "20260916_508AC0000000043",
+        "title": "海洋汚染等及び海上災害の防止に関する法律"
+      }
+    ],
+    "同号_intervening-context": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "112"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": null,
+        "status": "intervening-context",
+        "position": 86,
+        "quote": null,
+        "law": "322AC0000000120",
+        "revision": "20261102_508AC0000000062",
+        "title": "国家公務員法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "32"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": null,
+        "status": "intervening-context",
+        "position": 92,
+        "quote": null,
+        "law": "322AC0000000141",
+        "revision": "20260401_506AC0000000050",
+        "title": "職業安定法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "21_5_15"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "11"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第九号",
+        "target": null,
+        "status": "intervening-context",
+        "position": 55,
+        "quote": null,
+        "law": "322AC0000000164",
+        "revision": "20261001_507AC0000000087",
+        "title": "児童福祉法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "29_4_4"
+          ],
+          [
+            "Paragraph",
+            "8"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": null,
+        "status": "intervening-context",
+        "position": 28,
+        "quote": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079",
+        "title": "金融商品取引法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "124"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "第一号",
+        "target": null,
+        "status": "intervening-context",
+        "position": 51,
+        "quote": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079",
+        "title": "金融商品取引法"
+      }
+    ],
+    "同号_distant-antecedent": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "15"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 134,
+        "quote": null,
+        "law": "322CO0000000268",
+        "revision": "20251201_507CO0000000120",
+        "title": "昭和二十二年政令第二百六十八号（災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令）"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "97"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "reference": "同号",
+        "antecedent": "前号",
+        "target": null,
+        "status": "distant-antecedent",
+        "position": 103,
+        "quote": null,
+        "law": "340M50000040011",
+        "revision": "20261201_508M60000040017",
+        "title": "所得税法施行規則"
+      }
+    ]
+  },
+  "proof": {
+    "occurrences": 9695,
+    "unique": 8701,
+    "scopes": 2831,
+    "batches": 57,
+    "status": "pass",
+    "lean": "4.19.0"
+  },
+  "total": 216998
+}
