@@ -1,0 +1,562 @@
+{
+  "counts": {
+    "external-references": 105687,
+    "source-unclassified": 60830,
+    "source-surface": 36646,
+    "source-structural-dependency": 8211,
+    "definition-column-structural-candidate": 829,
+    "unique-defined-term-match": 750
+  },
+  "roleMarkers": {
+    "other": 49293,
+    "definition-or-provision": 34122,
+    "rule-reference": 3820,
+    "procedure": 14050,
+    "enumeration": 2108,
+    "exception": 926,
+    "delegation": 1012,
+    "application": 147,
+    "incorporation": 209
+  },
+  "examples": [
+    {
+      "sourceId": "583c633cfd09c7a4336d60f9b17af364e0aba32c374e213b2f731c5f78b93435",
+      "sourceLaw": "215IO0000000243",
+      "sourceRevision": "20261001_508CO0000000276",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[13]/Paragraph[3]/Item[6]/ItemSentence/Column[1]/Sentence",
+      "targetLaw": "340AC0000000033",
+      "targetPath": [
+        "2",
+        "1",
+        "22"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和四十年法律第三十三号）第二条第一項第二十二号",
+      "offset": 163,
+      "end": 188,
+      "textHash": "e81395eed948d919419248b73df508f885573afa5a9838efd536692fe65cf00b",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "各種所得の金額",
+          "d794e2027d55c812f51828fec8a338652a5727eafe823c15bf23ab59c3bff071"
+        ]
+      ]
+    },
+    {
+      "sourceId": "8725a3f962286054c927a43294c0d7f2510808d1130468c42501e1402cd4cbac",
+      "sourceLaw": "321IO0000000558",
+      "sourceRevision": "20250401_507CO0000000093",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Article[4]/Paragraph/Item[7]/ItemSentence/Sentence",
+      "targetLaw": "339AC0000000170",
+      "targetPath": [
+        "2",
+        "1",
+        "9"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和三十九年法律第百七十号）第二条第一項第九号",
+      "offset": 5,
+      "end": 29,
+      "textHash": "59805c801c008ff44efc6e806dd761c1d4c92a7455b46fe0f5775ae487e9297a",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "structural-dependency",
+      "definedTermCandidates": [
+        [
+          "一般送配電事業者",
+          "3eb57c16276f4595259cb4d02c6df46df4439655e9980b6c15a66ec9e6f9cc74"
+        ]
+      ]
+    },
+    {
+      "sourceId": "dcc115397e024c9cfd8d95c113d2ee2c44db919800b1572800b87429eaf22aa1",
+      "sourceLaw": "322AC0000000120",
+      "sourceRevision": "20261102_508AC0000000062",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]/ItemSentence/Sentence",
+      "targetLaw": "329AC0000000165",
+      "targetPath": [
+        "30_2",
+        "1",
+        "6"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第三十条の二第一項第六号",
+      "offset": 9,
+      "end": 21,
+      "textHash": "678d9f314ac592d80845a97c044e766468fccfb323358873f725e6b5c23e8e17",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "幹部隊員",
+          "a96e286bcbe87f428b7d4eaf4beb8c3c09257a5f23706d49f302444a61870ba6"
+        ]
+      ]
+    },
+    {
+      "sourceId": "8e4f5d8ae18f1b9ccbf2f4e1c597718889e5dd9550095f71abf99b6fffb81bac",
+      "sourceLaw": "322AC0000000185",
+      "sourceRevision": "20220401_502AC0000000008",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[2]/Paragraph[1]/Item[1]/ItemSentence/Sentence",
+      "targetLaw": "340AC0000000033",
+      "targetPath": [
+        "2",
+        "1",
+        "40"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和四十年法律第三十三号）第二条第一項第四十号",
+      "offset": 20,
+      "end": 44,
+      "textHash": "019cb566aed193fcaab44fbfcb67cf49ad07de4616556c4989721250d6ca440a",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "青色申告書",
+          "0a872be0db0d88e1deba79bb783474710b4228e5fb61dc4dcdddfc7c73c6e2c3"
+        ]
+      ]
+    },
+    {
+      "sourceId": "21464db3367a6422624d78878e73e449e5642a2e08be24b53dab31bc84229362",
+      "sourceLaw": "322CO0000000016",
+      "sourceRevision": "20261001_508CO0000000274",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[5]/Section[8]/Subsection[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence/Sentence",
+      "targetLaw": "339AC0000000170",
+      "targetPath": [
+        "2",
+        "1",
+        "17"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和三十九年法律第百七十号）第二条第一項第十七号",
+      "offset": 5,
+      "end": 30,
+      "textHash": "1e53c0c00b15d02fdec3e109d4754e2b0aa287f7e5e3a9487eba5f384b1c2868",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "電気事業者",
+          "4c28243e57487682ec00a06af17c8bddf4cf02e209deb20b95c8935dd9856295"
+        ]
+      ]
+    },
+    {
+      "sourceId": "dfbe2b1da66cb0332b517b564272d19286a77524f4eedb10535a8972998255b4",
+      "sourceLaw": "322CO0000000016",
+      "sourceRevision": "20261001_508CO0000000274",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[5]/Section[8]/Subsection[1]/Article[5]/Paragraph[1]/ParagraphSentence/Sentence",
+      "targetLaw": "339AC0000000170",
+      "targetPath": [
+        "2",
+        "1",
+        "17"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第十七号",
+      "offset": 40,
+      "end": 50,
+      "textHash": "1f614c4ca7c07e5c856ab6dd72026682f615458726adf8c5fcf8be5fb9f048e6",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "電気事業者",
+          "4c28243e57487682ec00a06af17c8bddf4cf02e209deb20b95c8935dd9856295"
+        ]
+      ]
+    },
+    {
+      "sourceId": "c3f4147273edb4a75417f999b187cbcd1d8e0bb2d57df04f4e5f77aa95bfd026",
+      "sourceLaw": "322CO0000000268",
+      "sourceRevision": "20251201_507CO0000000120",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Article[2]/Paragraph/ParagraphSentence/Sentence",
+      "targetLaw": "340AC0000000033",
+      "targetPath": [
+        "2",
+        "1",
+        "37"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第三十七号",
+      "offset": 25,
+      "end": 36,
+      "textHash": "af12d8c63dc17d6ee4b4b79f57beff4fa1e8a4e3e3ae7cfa14353ca75bf33abd",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "確定申告書",
+          "4aca3fbc30ef5f7e613119d16afcc6d6fb55719bf55cf8d941eba0d7544b4851"
+        ]
+      ]
+    },
+    {
+      "sourceId": "8dc3df4b75f3db8e588eff4d4c1dd9a50bf14d318bd501efe40d7e1d63cde49a",
+      "sourceLaw": "322IO0000000165",
+      "sourceRevision": "20260801_508CO0000000150",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[5]/Article[1]/Paragraph/Item[20]/Subitem1[2]/Subitem1Sentence/Sentence",
+      "targetLaw": "339AC0000000170",
+      "targetPath": [
+        "2",
+        "1",
+        "17"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和三十九年法律第百七十号）第二条第一項第十七号",
+      "offset": 22,
+      "end": 47,
+      "textHash": "2220421f99d94242e36b33f9d55aa6df0e45dc29d302e20ff3e3c803100367a5",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "電気事業者",
+          "4c28243e57487682ec00a06af17c8bddf4cf02e209deb20b95c8935dd9856295"
+        ]
+      ]
+    },
+    {
+      "sourceId": "86569de9126f2cbf97ef150b78d0d9b5fb5c50aec66a50a4e25b87cdc504b285",
+      "sourceLaw": "322IO0000000165",
+      "sourceRevision": "20260801_508CO0000000150",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[7]/Article[2]/Paragraph/Item[1]/ItemSentence/Sentence",
+      "targetLaw": "339AC0000000170",
+      "targetPath": [
+        "2",
+        "1",
+        "17"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第十七号",
+      "offset": 5,
+      "end": 15,
+      "textHash": "f9a51dbcda12e35c1f5331c165a78b5da0b5b24a55430f9c362281e711fd57a1",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "structural-dependency",
+      "definedTermCandidates": [
+        [
+          "電気事業者",
+          "4c28243e57487682ec00a06af17c8bddf4cf02e209deb20b95c8935dd9856295"
+        ]
+      ]
+    },
+    {
+      "sourceId": "381878cfaed9cd656e1810bfd412e809e6195f581388848b8ba1734cd46ced80",
+      "sourceLaw": "322M40000008029",
+      "sourceRevision": "20261001_508M60000008086",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Article[21]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+      "targetLaw": "415M60000008048",
+      "targetPath": [
+        "2",
+        "2",
+        "1"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第二項第一号",
+      "offset": 72,
+      "end": 81,
+      "textHash": "b937244f047bff775042ca7283c78173751ae53adfbee9232b26d4a3414e3f32",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "電子署名",
+          "beedae9d3c5aa064ff3ed95ba953d8bff20403a688db55566bdd2501343565f9"
+        ]
+      ]
+    },
+    {
+      "sourceId": "197c0ede0f8e05f8f1fa46675cd36bd1db9ebdafe1b326e4b7f87ca138d52907",
+      "sourceLaw": "322M40000008029",
+      "sourceRevision": "20261001_508M60000008086",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Article[44]/Paragraph/ParagraphSentence/Sentence",
+      "targetLaw": "415M60000008048",
+      "targetPath": [
+        "2",
+        "2",
+        "1"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第二項第一号",
+      "offset": 65,
+      "end": 74,
+      "textHash": "4aafc42d933153def478e5e7a146427603bc2c788a350221b79f6c661176e986",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "電子署名",
+          "beedae9d3c5aa064ff3ed95ba953d8bff20403a688db55566bdd2501343565f9"
+        ]
+      ]
+    },
+    {
+      "sourceId": "dc8f85a0926cf2672830d508bfcafdc4720395ea03cf0ac2dc68964efdaa5998",
+      "sourceLaw": "322M40002000012",
+      "sourceRevision": "20261001_508M60000100018",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[1]/ParagraphSentence/Sentence",
+      "targetLaw": "345AC0000000048",
+      "targetPath": [
+        "2",
+        "1",
+        "8"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和四十五年法律第四十八号）第二条第一項第八号",
+      "offset": 73,
+      "end": 97,
+      "textHash": "d060e9cb9752e12485e57c456259cd5bd354fdcd0fa1dc73629ee2d75a09c46f",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "放送",
+          "5ed8d477a1e31224e3b3aac3e313e03814bc371fc41df4d01a8d84b46be3c7b5"
+        ]
+      ]
+    },
+    {
+      "sourceId": "cd4606e55dab7e47283c82c59eed5e3d4bfb0d03276e7a25437b21c33b48cb31",
+      "sourceLaw": "323AC0000000124",
+      "sourceRevision": "20250601_504AC0000000068",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[2]/Item[2]/ItemSentence/Sentence",
+      "targetLaw": "328AC0000000014",
+      "targetPath": [
+        "2",
+        "1",
+        "25"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第二十五号",
+      "offset": 17,
+      "end": 28,
+      "textHash": "f2f28f07085b344db1a16865e5a78d42607a3aeb3b6bf68a762f50107e07745c",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "麻薬中毒者",
+          "1afe4a988cd7d54f691076897ee3db60510192fc08831a1e83fab43df443d074"
+        ]
+      ]
+    },
+    {
+      "sourceId": "5c59ad138a1bf337eb83a059a894895b063f79104b89d5af54cc8e9744e3f195",
+      "sourceLaw": "323AC0000000124",
+      "sourceRevision": "20250601_504AC0000000068",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[15]/Paragraph[1]/ParagraphSentence/Sentence",
+      "targetLaw": "328AC0000000014",
+      "targetPath": [
+        "2",
+        "1",
+        "23"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第二十三号",
+      "offset": 206,
+      "end": 217,
+      "textHash": "9c95175455c9037e23b823309420712d46b36d11fe7b4b6514382dde1fefc9a7",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "麻薬研究施設",
+          "9c01ad037df625e81746ce793f7403c965ee53b601a0c3a8a29220fdd14e09b5"
+        ]
+      ]
+    },
+    {
+      "sourceId": "70d9bff8bac71e5b03ae10c0bd41f77dae9f4acf27b42ecbac0b42dd13120ff2",
+      "sourceLaw": "323AC0000000124",
+      "sourceRevision": "20250601_504AC0000000068",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence/Sentence[2]",
+      "targetLaw": "328AC0000000014",
+      "targetPath": [
+        "2",
+        "1",
+        "12"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第十二号",
+      "offset": 286,
+      "end": 296,
+      "textHash": "0a78f403a6f63fcb83bb6280aeb888930f9d74d2652f6fd9d9d781f5f07130a8",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "麻薬製造業者",
+          "c511f374964cdba0be51e7fe0ba0c6894b20085bd29c35ca9dfd3f973a0db8d0"
+        ]
+      ]
+    },
+    {
+      "sourceId": "43785119352556d8fa2068e0c7aac12a447288fe50b076dad3f11f80effc3805",
+      "sourceLaw": "323AC0000000124",
+      "sourceRevision": "20250601_504AC0000000068",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence[2]",
+      "targetLaw": "328AC0000000014",
+      "targetPath": [
+        "2",
+        "1",
+        "12"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二条第一項第十二号",
+      "offset": 563,
+      "end": 573,
+      "textHash": "b22f4dd1d263052671c6bd408994a293fc23271b61f85cb72472e9fb8b12b203",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "麻薬製造業者",
+          "c511f374964cdba0be51e7fe0ba0c6894b20085bd29c35ca9dfd3f973a0db8d0"
+        ]
+      ]
+    },
+    {
+      "sourceId": "c4df05dd57befbc027070c0f534e3ed6b8c7d7204731f6e156095522b207f270",
+      "sourceLaw": "323CO0000000074",
+      "sourceRevision": "20261101_508CO0000000012",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence/Column[1]/Sentence",
+      "targetLaw": "325AC0000000226",
+      "targetPath": [
+        "292",
+        "1",
+        "13"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二百九十二条第一項第十三号",
+      "offset": 244,
+      "end": 258,
+      "textHash": "57c79b1869737b9b95e4c8060afd455ef998dde0ba42334baa5c22b0ba076515",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "surface",
+      "definedTermCandidates": [
+        [
+          "合計所得金額",
+          "71de4aa3fcc343f7c1f2e9ca7d7dc4016ee08271c352669fea485ba1703f41a4"
+        ]
+      ]
+    },
+    {
+      "sourceId": "154916a0053f23383a0fec36928f0fd85c84d84352dbd0127f8598bbd367a21e",
+      "sourceLaw": "323CO0000000074",
+      "sourceRevision": "20261101_508CO0000000012",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[28]/Paragraph[1]/Item[3]/ItemSentence/Column[1]/Sentence",
+      "targetLaw": "325AC0000000226",
+      "targetPath": [
+        "292",
+        "1",
+        "13"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二百九十二条第一項第十三号",
+      "offset": 133,
+      "end": 147,
+      "textHash": "a7bf6d8afb8097db9e6376c33c4a5568996d6efc1bdd61fdce071406d5c92541",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "合計所得金額",
+          "71de4aa3fcc343f7c1f2e9ca7d7dc4016ee08271c352669fea485ba1703f41a4"
+        ]
+      ]
+    },
+    {
+      "sourceId": "5c4b50b34a43b9284a196c610d3940a4ef2402de035f2329edebf5f630c41fe2",
+      "sourceLaw": "323CO0000000074",
+      "sourceRevision": "20261101_508CO0000000012",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[44]/Paragraph[1]/Item[3]/ItemSentence/Column[1]/Sentence",
+      "targetLaw": "325AC0000000226",
+      "targetPath": [
+        "292",
+        "1",
+        "13"
+      ],
+      "kind": "exact-name",
+      "status": "exists",
+      "reference": "第二百九十二条第一項第十三号",
+      "offset": 133,
+      "end": 147,
+      "textHash": "86a9666b8ee510920381d5cbe1adac1037752bdce6c180b280db0ab3dc312f49",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "合計所得金額",
+          "71de4aa3fcc343f7c1f2e9ca7d7dc4016ee08271c352669fea485ba1703f41a4"
+        ]
+      ]
+    },
+    {
+      "sourceId": "d19c0dd9831b7178bd223329e9c35ab5534ccb3d2f0862e42b011f315eedf8eb",
+      "sourceLaw": "323CO0000000246",
+      "sourceRevision": "20260527_508CO0000000176",
+      "sourceXmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[4]/Paragraph[2]/Item[1]/Subitem1[11]/Subitem1Sentence/Sentence",
+      "targetLaw": "333AC0000000079",
+      "targetPath": [
+        "2"
+      ],
+      "kind": "law-number",
+      "status": "exists",
+      "reference": "（昭和三十三年法律第七十九号）第二条",
+      "offset": 4,
+      "end": 22,
+      "textHash": "f1c1d70eb255f03e208dd07534752a012ca644e714cc1b1be004608badd0e54f",
+      "roleMarker": "definition-or-provision",
+      "connector": "に規定する",
+      "sourceClass": "unclassified",
+      "definedTermCandidates": [
+        [
+          "公共下水道",
+          "9698baecdecd54a41eb5c50efbf958e0f7a921c0c889aef69cb5ffd1a948ca46"
+        ]
+      ]
+    }
+  ],
+  "note": "Exact XML source/offset/hash verified; immediate connective role is a surface marker, not legal interpretation. Defined-term matching requires a unique two-column term within the cited target unit and a lexical boundary; it remains a semantic candidate."
+}
