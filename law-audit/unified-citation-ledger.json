@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "occurrences": 209628,
+    "evidence-records": 222098,
+    "multi-family-span": 12470,
+    "duplicate-source-span": 12470,
+    "unresolved-source-or-offset": 376
+  },
+  "byFamily": {
+    "relative-refs": {
+      "input": 80695,
+      "canonical": 80695
+    },
+    "range-refs": {
+      "input": 2019,
+      "canonical": 2019
+    },
+    "annex-refs": {
+      "input": 930,
+      "canonical": 930
+    },
+    "context-refs": {
+      "input": 9695,
+      "canonical": 9695
+    },
+    "context-compound-refs": {
+      "input": 3096,
+      "canonical": 2720,
+      "offset-ambiguous": 376
+    },
+    "canonical-typed": {
+      "input": 126039,
+      "canonical": 126039
+    }
+  },
+  "note": "Exact spans are occurrence identities; overlapping different-length spans are not merged and competing evidence is retained. Alias and external-comparison records lack full source location and require separate reconciliation."
+}
