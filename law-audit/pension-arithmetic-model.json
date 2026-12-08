@@ -1,0 +1,25 @@
+{
+  "sourceRevision": "20261001_507AC0000000074",
+  "externalReference": "https://dspace.jaist.ac.jp/dspace/bitstream/10119/16096/1/fulltext6.pdf",
+  "officialExample": "https://www.nenkin.go.jp/service/pamphlet/kyufu.files/LK03.pdf#page=6",
+  "article11": {
+    "worlds": 4096,
+    "monthMismatches": 0,
+    "categoryConflict": 0,
+    "sameMonthReacquisitionHistories": 1656
+  },
+  "article27": {
+    "counts": {
+      "worlds": 3971,
+      "differences": 3933,
+      "maxDifferenceYen": 97
+    },
+    "officialExample": {
+      "sourceAmount": 803170,
+      "referenceAmount": 803170,
+      "simplifiedRounding": 803200
+    },
+    "note": "Synthetic standard amounts and contribution counts; old transition rules and special additions excluded."
+  },
+  "note": "Article 17 final amount precision and Article 27 standard amount rounding are distinct; published research uses a simplified single rounding step. No individual calculation or legal determination."
+}
