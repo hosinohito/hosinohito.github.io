@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "present-not-marked-deleted": 376245,
+    "absent": 4457,
+    "explicit-deletion": 260,
+    "duplicate": 1
+  },
+  "note": "Deletion means all visible Sentence nodes of the target contain exactly 削除; absence or explicit deletion is separate from legal applicability, historical editions or spent rules."
+}
