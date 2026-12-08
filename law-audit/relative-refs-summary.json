@@ -1,0 +1,831 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "前項_resolved": 56924,
+    "前条_resolved": 13851,
+    "前号_resolved": 7477,
+    "次号_resolved": 47,
+    "前号_nested-context": 797,
+    "前項_boundary": 22,
+    "次項_resolved": 388,
+    "次条_resolved": 1158,
+    "前号_source-level-missing": 1,
+    "次条_boundary": 4,
+    "次号_nested-context": 19,
+    "前条_boundary": 2,
+    "次項_boundary": 4,
+    "次号_boundary": 1
+  },
+  "examples": {
+    "前項_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": null,
+        "quote": "前項ノ飾版五箇以上ニ達シタルトキハ五箇毎ニ別種ノ飾版一箇ヲ引替ヘ賜与ス",
+        "reference": "前項",
+        "target": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "114DF0000000063",
+        "revision": "20030501_414CO0000000278",
+        "title": "明治十四年太政官布告第六十三号（褒章条例）"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "6_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項ノ場合ニ於テ差押債権者ニ仕払フヘキ金額カ差押ヘラレタル保管金ノ一部分ナルトキハ保管金領収証書分割ノ手続ヲ為シタル後差押金額ノ仕払ヲ為スヘシ",
+        "reference": "前項",
+        "target": [
+          [
+            "Article",
+            "6_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "127M10000040002",
+        "revision": "20190701_501M60000040005",
+        "title": "明治二十七年大蔵省令第二号（政府カ第三債務者トシテ差押ヘラレタル債務額ノ仕払停止仕払執行及供託ニ関スル手続）"
+      }
+    ],
+    "前条_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 4,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前条ノ目的ヲ以テ爆発物ヲ使用セントスルノ際発覚シタル者ハ無期又ハ五年以上ノ拘禁刑ニ処ス",
+        "reference": "前条",
+        "target": [
+          [
+            "Article",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "117DF1000000032",
+        "revision": "20250601_504AC0000000068",
+        "title": "明治十七年太政官布告第三十二号（爆発物取締罰則）"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前条ニ違反シタル者ハ三年以下ノ拘禁刑ニ処ス",
+        "reference": "前条",
+        "target": [
+          [
+            "Article",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "128AC0000000028",
+        "revision": "20250601_504AC0000000068",
+        "title": "通貨及証券模造取締法"
+      }
+    ],
+    "前号_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "168"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前号に規定する各債権を行使することができる時から二十年間行使しないとき。",
+        "reference": "前号",
+        "target": [
+          [
+            "Article",
+            "168"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "469"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前号に掲げるもののほか、譲受人の取得した債権の発生原因である契約に基づいて生じた債権",
+        "reference": "前号",
+        "target": [
+          [
+            "Article",
+            "469"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "status": "resolved",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045",
+        "title": "民法"
+      }
+    ],
+    "次号_resolved": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 63,
+        "amendLawNum": "昭和四四年一二月一六日法律第九一号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次号及び第三号の普通恩給及び扶助料以外の普通恩給及び扶助料については、その年額の計算の基礎となつている俸給年額（六十五歳以上の者並びに六十五歳未満の扶助料を受ける妻及び子に係る普通恩給及び扶助料については、恩給法等の一部を改正する法律（昭和四十三年法律第四十八号。以下「法律第四十八号」という。）附則第二条第二項及び第三項の規定を適用しないとした場合における恩給の年額の計算の基礎となるべき俸給年額。以下同じ。）にそれぞれ対応する附則別表第一の仮定俸給年額を退職又は死亡当時の俸給年額とみなし、改正後の恩給法及び改正後の法律第百五十五号附則の規定によつて算出して得た年額",
+        "reference": "次号",
+        "target": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "status": "resolved",
+        "law": "212AC0000000048",
+        "revision": "20260624_508AC0000000046",
+        "title": "恩給法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 65,
+        "amendLawNum": "昭和四五年五月二六日法律第九九号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次号及び第三号の普通恩給及び扶助料以外の普通恩給及び扶助料については、その年額の計算の基礎となつている俸給年額にそれぞれ対応する附則別表第一の仮定俸給年額を退職又は死亡当時の俸給年額とみなし、改正後の恩給法及び改正後の法律第百五十五号附則の規定によつて算出して得た年額",
+        "reference": "次号",
+        "target": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "status": "resolved",
+        "law": "212AC0000000048",
+        "revision": "20260624_508AC0000000046",
+        "title": "恩給法"
+      }
+    ],
+    "前号_nested-context": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "155_6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前号ハ及びニに掲げる要件に該当すること。",
+        "reference": "前号",
+        "target": null,
+        "status": "nested-context",
+        "law": "215M10000008036",
+        "revision": "20261028_508M60000100151",
+        "title": "健康保険法施行規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ],
+          [
+            "Subitem1",
+            "4"
+          ]
+        ],
+        "sentence": null,
+        "quote": "前号に掲げるものを除くの外、金融緊急措置令施行規則第一条ノ三の規定により第二封鎖預金等となつた金額のある場合には、計算の際現に存する額のうち旧勘定に所属するものにつき主務大臣の指定する額を損失額とする。",
+        "reference": "前号",
+        "target": null,
+        "status": "nested-context",
+        "law": "321M30000F50001",
+        "revision": "19800930_355M50004F50001",
+        "title": "企業再建整備法施行規則"
+      }
+    ],
+    "前項_boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 4,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前項に規定する社会保険庁長官等がすべき決定、承認、指定、認可その他の処分若しくは通知その他の行為又は社会保険庁長官等に対してすべき申請、届出、その他の行為については、法令に別段の定めがあるもののほか、日本年金機構法の施行後は、同法の施行後の法令に基づく権限又は権限に係る事務の区分に応じ、それぞれ厚生労働大臣がすべきものとし、又は厚生労働大臣に対してすべきものとする。",
+        "reference": "前項",
+        "target": null,
+        "status": "boundary",
+        "law": "215M10000008036",
+        "revision": "20261028_508M60000100151",
+        "title": "健康保険法施行規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": null,
+        "quote": "前項の代金額のうち年賦延納を申請しようとする金額",
+        "reference": "前項",
+        "target": null,
+        "status": "boundary",
+        "law": "322M30000040046",
+        "revision": "20010106_412M50000040069",
+        "title": "昭和二十二年大蔵省令第四十六号（社寺等に無償で貸し付けてある国有財産の処分に関する法律施行規則）"
+      }
+    ],
+    "次項_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "25_58"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次項の規定による費用の負担をしないとき。",
+        "reference": "次項",
+        "target": [
+          [
+            "Article",
+            "25_58"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "status": "resolved",
+        "law": "308AC0000000011",
+        "revision": "20250601_504AC0000000068",
+        "title": "船舶安全法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "12_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "8"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次項の規定により意見を聴取した結果、手続実施基本契約（紛争解決等業務の実施に関し指定紛争解決機関（この項の規定により指定を受けた者をいう。第五項、次条及び第十二条の四において同じ。）と信託業務を営む金融機関との間で締結される契約をいう。以下この号及び次条において同じ。）の解除に関する事項その他の手続実施基本契約の内容（第十二条の四において準用する信託業法第八十五条の七第二項各号に掲げる事項を除く。）その他の業務規程の内容（同条第三項の規定によりその内容とするものでなければならないこととされる事項並びに同条第四項各号及び第五項第一号に掲げる基準に適合するために必要な事項を除く。）について異議（合理的な理由が付されたものに限る。）を述べた信託業務を営む金融機関の数の信託業務を営む金融機関の総数に占める割合が政令で定める割合以下の割合となったこと。",
+        "reference": "次項",
+        "target": [
+          [
+            "Article",
+            "12_2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "status": "resolved",
+        "law": "318AC0000000043",
+        "revision": "20260812_508AC0000000064",
+        "title": "金融機関の信託業務の兼営等に関する法律"
+      }
+    ],
+    "次条_resolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": null,
+        "quote": "次条各号ニ掲グル業務ヲ除クノ外左ニ掲グル業務ニ従事スル漁船（小型漁船ヲ除ク）ノ従業制限ハ之ヲ第一種トス",
+        "reference": "次条",
+        "target": [
+          [
+            "Article",
+            "4"
+          ]
+        ],
+        "status": "resolved",
+        "law": "309M10011000000",
+        "revision": "20010106_412M50000A00003",
+        "title": "漁船特殊規則"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "110"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "5"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次条第二項の規定により認証を取り消され、その取消しの日から二年を経過しない法人でないこと。",
+        "reference": "次条",
+        "target": [
+          [
+            "Article",
+            "111"
+          ]
+        ],
+        "status": "resolved",
+        "law": "322AC0000000026",
+        "revision": "20260617_508AC0000000037",
+        "title": "学校教育法"
+      }
+    ],
+    "前号_source-level-missing": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "3"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "前号但書の規定による方法を定める整備計画の認可を申請する場合には、その理由を附記しなければならない。",
+        "reference": "前号",
+        "target": null,
+        "status": "source-level-missing",
+        "law": "321IO0000000501",
+        "revision": "20201201_502CO0000000217",
+        "title": "企業再建整備法施行令"
+      }
+    ],
+    "次条_boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 69,
+        "amendLawNum": "令和四年一一月一八日法律第八六号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次条の規定による改正後の国会議員の選挙等の執行経費の基準に関する法律（昭和二十五年法律第百七十九号）第二十条の規定は、施行日以後その期日を公示され又は告示される国会議員の選挙、審査又は日本国憲法第九十五条の規定による投票について適用し、施行日の前日までにその期日を公示され又は告示された国会議員の選挙、審査又は日本国憲法第九十五条の規定による投票については、なお従前の例による。",
+        "reference": "次条",
+        "target": null,
+        "status": "boundary",
+        "law": "325AC0000000179",
+        "revision": "20250604_507AC0000000050",
+        "title": "国会議員の選挙等の執行経費の基準に関する法律"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 190,
+        "amendLawNum": "平成元年一一月一四日法律第六八号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次条に定めるものを除き、第一条の規定による改正後の所得税法（以下「新所得税法」という。）の規定及び第二条の規定による改正後の租税特別措置法（以下「新租税特別措置法」という。）の規定は、平成元年分（昭和六十四年一月一日から平成元年十二月三十一日までの期間に係る年分をいう。以下同じ。）以後の所得税について適用し、昭和六十三年分以前の所得税については、なお従前の例による。",
+        "reference": "次条",
+        "target": null,
+        "status": "boundary",
+        "law": "332AC0000000026",
+        "revision": "20261201_508AC0000000012",
+        "title": "租税特別措置法"
+      }
+    ],
+    "次号_nested-context": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "4"
+          ],
+          [
+            "Subitem1",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次号に掲げる取引（これに準ずる取引で商品取引所の定めるものを含む。）",
+        "reference": "次号",
+        "target": null,
+        "status": "nested-context",
+        "law": "325AC0000000239",
+        "revision": "20260101_506AC0000000056",
+        "title": "商品先物取引法"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "15_30"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次号の係留施設の機能を確保するための護岸",
+        "reference": "次号",
+        "target": null,
+        "status": "nested-context",
+        "law": "326M50000800098",
+        "revision": "20260401_508M60000800017",
+        "title": "港湾法施行規則"
+      }
+    ],
+    "前条_boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "26"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": null,
+        "quote": "前条の規定による奈良国際文化観光都市建設法第八条の改正に伴う経過措置については、第三十八条の規定の例による。",
+        "reference": "前条",
+        "target": null,
+        "status": "boundary",
+        "law": "325AC1000000250",
+        "revision": "20010106_411AC0000000160",
+        "title": "奈良国際文化観光都市建設法"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 2,
+        "amendLawNum": null,
+        "path": [
+          [
+            "Article",
+            "28"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": null,
+        "quote": "前条の規定による京都国際文化観光都市建設法第八条の改正に伴う経過措置については、第三十八条の規定の例による。",
+        "reference": "前条",
+        "target": null,
+        "status": "boundary",
+        "law": "325AC1000000251",
+        "revision": "20010106_411AC0000000160",
+        "title": "京都国際文化観光都市建設法"
+      }
+    ],
+    "次項_boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 22,
+        "amendLawNum": "昭和五六年一二月二二日政令第三四六号",
+        "path": [
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次項の規定による改正前の海上保安官に協力援助した者等の災害給付に関する法律施行令の一部を改正する政令（昭和四十二年政令第百三十号）附則第八条第一項の規定により行われた申出（同項の一時金の支給を受けていない者に係るものに限る。）は、新令附則第四条の規定により行われたものとみなす。",
+        "reference": "次項",
+        "target": null,
+        "status": "boundary",
+        "law": "328CO0000000062",
+        "revision": "20260507_508CO0000000160",
+        "title": "海上保安官に協力援助した者等の災害給付に関する法律施行令"
+      },
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 24,
+        "amendLawNum": "昭和五六年一二月二二日政令第三四七号",
+        "path": [
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "quote": "次項の規定による改正前の証人等の被害についての給付に関する法律施行令の一部を改正する政令（昭和四十二年政令第二百十五号）附則第四条第一項の規定により行われた申出（同項の一時金の支給を受けていない者に係るものに限る。）は、新令附則第四条の規定により行われたものとみなす。",
+        "reference": "次項",
+        "target": null,
+        "status": "boundary",
+        "law": "333CO0000000227",
+        "revision": "20260507_508CO0000000159",
+        "title": "証人等の被害についての給付に関する法律施行令"
+      }
+    ],
+    "次号_boundary": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 5,
+        "amendLawNum": "昭和四六年五月二九日法律第八一号",
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "1"
+          ]
+        ],
+        "sentence": null,
+        "quote": "次号及び第三号の普通恩給及び扶助料以外の普通恩給及び扶助料については、昭和四十六年一月分から同年九月分までにあつてはその年額の計算の基礎となつている俸給年額にそれぞれ対応する附則別表第一の仮定俸給年額を、同年十月分以降にあつてはその年額の計算の基礎となつている俸給年額にそれぞれ対応する附則別表第二の仮定俸給年額を退職又は死亡当時の俸給年額とみなし、改正後の恩給法及び改正後の法律第百五十五号附則の規定によつて算出して得た年額",
+        "reference": "次号",
+        "target": null,
+        "status": "boundary",
+        "law": "331AC0000000149",
+        "revision": "19710529_346AC0000000081",
+        "title": "昭和二十三年六月三十日以前に給与事由の生じた恩給等の年額の改定に関する法律"
+      }
+    ]
+  },
+  "proof": {
+    "membership": {
+      "occurrences": 79845,
+      "unique": 74450,
+      "scopes": 12211
+    },
+    "adjacency": {
+      "verifiedOccurrences": 79845,
+      "uniqueOrdinalPairs": 917,
+      "ambiguousInventoryPaths": 0
+    },
+    "leanVersion": "4.19.0",
+    "membershipBatchesPassed": 245,
+    "adjacencyBatchesPassed": 4
+  }
+}
