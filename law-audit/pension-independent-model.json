@@ -1,0 +1,75 @@
+{
+  "sourceRevision": "20261001_507AC0000000074",
+  "externalReference": "https://dspace.jaist.ac.jp/dspace/bitstream/10119/16096/1/fulltext6.pdf",
+  "benchmarkPages": [
+    43,
+    45,
+    46,
+    55,
+    56,
+    77,
+    78,
+    79,
+    91,
+    92
+  ],
+  "article8": {
+    "counts": {
+      "worlds": 80,
+      "unguarded_mismatches": 37,
+      "guarded_mismatches": 0,
+      "guarded_false_positive": 0
+    },
+    "examples": [
+      {
+        "before": {
+          "ageBand": 0,
+          "domicile": false,
+          "noExclusion": false
+        },
+        "after": {
+          "ageBand": 0,
+          "domicile": false,
+          "noExclusion": true
+        },
+        "unguardedEvent": true,
+        "eligibleTransition": false,
+        "guardedEvent": false
+      },
+      {
+        "before": {
+          "ageBand": 0,
+          "domicile": false,
+          "noExclusion": false
+        },
+        "after": {
+          "ageBand": 0,
+          "domicile": true,
+          "noExclusion": false
+        },
+        "unguardedEvent": true,
+        "eligibleTransition": false,
+        "guardedEvent": false
+      }
+    ],
+    "scope": "Neither category 2 nor 3 on either day; age bands monotone, exclusions combined. Guard comes from Article 8 introductory reference to Article 7. No claim about other categories."
+  },
+  "article18": {
+    "worlds": 6084,
+    "mismatches": 0,
+    "same_month_stop_cases": 936
+  },
+  "article94": {
+    "worlds": 96,
+    "unqualified_simplification_mismatches": 71,
+    "restricted_month_domain_and_prerequisites_mismatches": 0,
+    "note": "One otherwise eligible exempt month assumed. Source has status, approval, earlier-month range and partial remainder prerequisites; book model focuses on exemption and order. No complete repayment procedure modeled."
+  },
+  "article90": {
+    "worlds": 256,
+    "eligibility_formula_mismatches": 0,
+    "decision_without_qualification": 119,
+    "eligible_not_decided": 9
+  },
+  "comparison": "The publication reports a discrepancy for its event-only acquisition model. Adding the introductory eligibility scope eliminates it in the restricted category-1 domain. Article 18 monthly entitlement and suspension agree; irregular payment timing is outside a regular-even-month model. Model comparison, not legal determination."
+}
