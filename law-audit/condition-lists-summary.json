@@ -1,0 +1,1923 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "all_quantified-list": 2239,
+    "any_quantified-list": 12100,
+    "all_negation-unresolved": 93,
+    "any_list-structure-unresolved": 6,
+    "any_negation-unresolved": 15,
+    "all_list-structure-unresolved": 7
+  },
+  "sizes": [
+    [
+      "all",
+      2,
+      935
+    ],
+    [
+      "all",
+      3,
+      694
+    ],
+    [
+      "all",
+      4,
+      321
+    ],
+    [
+      "all",
+      5,
+      148
+    ],
+    [
+      "all",
+      6,
+      63
+    ],
+    [
+      "all",
+      7,
+      28
+    ],
+    [
+      "all",
+      8,
+      18
+    ],
+    [
+      "all",
+      9,
+      10
+    ],
+    [
+      "all",
+      10,
+      9
+    ],
+    [
+      "all",
+      11,
+      3
+    ],
+    [
+      "all",
+      12,
+      4
+    ],
+    [
+      "all",
+      13,
+      2
+    ],
+    [
+      "all",
+      14,
+      2
+    ],
+    [
+      "all",
+      15,
+      1
+    ],
+    [
+      "all",
+      36,
+      1
+    ],
+    [
+      "any",
+      2,
+      4437
+    ],
+    [
+      "any",
+      3,
+      3203
+    ],
+    [
+      "any",
+      4,
+      1579
+    ],
+    [
+      "any",
+      5,
+      1165
+    ],
+    [
+      "any",
+      6,
+      554
+    ],
+    [
+      "any",
+      7,
+      316
+    ],
+    [
+      "any",
+      8,
+      216
+    ],
+    [
+      "any",
+      9,
+      125
+    ],
+    [
+      "any",
+      10,
+      99
+    ],
+    [
+      "any",
+      11,
+      102
+    ],
+    [
+      "any",
+      12,
+      73
+    ],
+    [
+      "any",
+      13,
+      51
+    ],
+    [
+      "any",
+      14,
+      28
+    ],
+    [
+      "any",
+      15,
+      26
+    ],
+    [
+      "any",
+      16,
+      13
+    ],
+    [
+      "any",
+      17,
+      15
+    ],
+    [
+      "any",
+      18,
+      17
+    ],
+    [
+      "any",
+      19,
+      17
+    ],
+    [
+      "any",
+      20,
+      9
+    ],
+    [
+      "any",
+      21,
+      9
+    ],
+    [
+      "any",
+      22,
+      5
+    ],
+    [
+      "any",
+      23,
+      5
+    ],
+    [
+      "any",
+      24,
+      4
+    ],
+    [
+      "any",
+      25,
+      1
+    ],
+    [
+      "any",
+      26,
+      2
+    ],
+    [
+      "any",
+      27,
+      1
+    ],
+    [
+      "any",
+      28,
+      1
+    ],
+    [
+      "any",
+      29,
+      2
+    ],
+    [
+      "any",
+      30,
+      1
+    ],
+    [
+      "any",
+      31,
+      1
+    ],
+    [
+      "any",
+      32,
+      1
+    ],
+    [
+      "any",
+      33,
+      1
+    ],
+    [
+      "any",
+      35,
+      1
+    ],
+    [
+      "any",
+      36,
+      4
+    ],
+    [
+      "any",
+      37,
+      3
+    ],
+    [
+      "any",
+      38,
+      1
+    ],
+    [
+      "any",
+      40,
+      1
+    ],
+    [
+      "any",
+      41,
+      3
+    ],
+    [
+      "any",
+      43,
+      1
+    ],
+    [
+      "any",
+      44,
+      2
+    ],
+    [
+      "any",
+      47,
+      1
+    ],
+    [
+      "any",
+      50,
+      2
+    ],
+    [
+      "any",
+      62,
+      1
+    ],
+    [
+      "any",
+      80,
+      1
+    ]
+  ],
+  "examples": {
+    "all_quantified-list": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "424_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "quantified-list",
+        "modalType": "permission",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "424_3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": "permission",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "424_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": "permission",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "817_10"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "70_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "135"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "2",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "211AC0000000070",
+        "revision": "20261001_507AC0000000087"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "36"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "215IO0000000243",
+        "revision": "20261001_508CO0000000276"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "63"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 4,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "215IO0000000243",
+        "revision": "20261001_508CO0000000276"
+      }
+    ],
+    "any_quantified-list": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "765"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": "inability",
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "819"
+          ],
+          [
+            "Paragraph",
+            "7"
+          ]
+        ],
+        "sentence": "2",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "904_3"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "2",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "129AC0000000089",
+        "revision": "20260624_508AC0000000045"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "30"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "138AC0000000052",
+        "revision": "20251001_505AC0000000053"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "68"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "138AC0000000052",
+        "revision": "20251001_505AC0000000053"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "68"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "138AC0000000052",
+        "revision": "20251001_505AC0000000053"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "70"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 18,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "138AC0000000052",
+        "revision": "20251001_505AC0000000053"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 6,
+        "path": [
+          [
+            "Article",
+            "96_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "quantified-list",
+        "modalType": null,
+        "law": "140AC0000000045",
+        "revision": "20260521_507AC0000000039"
+      }
+    ],
+    "all_negation-unresolved": [
+      {
+        "scope": "SupplProvision",
+        "scopeIndex": 75,
+        "path": [
+          [
+            "Article",
+            "15"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": "duty",
+        "law": "212AC0000000048",
+        "revision": "20260624_508AC0000000046"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "78_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "322AC0000000120",
+        "revision": "20261102_508AC0000000062"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 3,
+        "itemKeys": [
+          "1",
+          "2",
+          "3"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "2_3"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "2_3"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "24"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "24_5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "323AC0000000025",
+        "revision": "20261130_505AC0000000079"
+      }
+    ],
+    "any_list-structure-unresolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "45_20"
+          ],
+          [
+            "Paragraph",
+            "3"
+          ],
+          [
+            "Item",
+            "1"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "49_20"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ],
+          [
+            "Subitem1",
+            "7"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "49_23_2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "49_24"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ],
+          [
+            "Item",
+            "1"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "49_24"
+          ],
+          [
+            "Paragraph",
+            "5"
+          ],
+          [
+            "Item",
+            "1"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 5,
+        "path": [
+          [
+            "Article",
+            "49_24"
+          ],
+          [
+            "Paragraph",
+            "6"
+          ],
+          [
+            "Item",
+            "1"
+          ],
+          [
+            "Subitem1",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "325M50080000018",
+        "revision": "20261102_508M60000008126"
+      }
+    ],
+    "any_negation-unresolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "10_5_6"
+          ],
+          [
+            "Paragraph",
+            "9"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "332AC0000000026",
+        "revision": "20261201_508AC0000000012"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "20"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 4,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "status": "negation-unresolved",
+        "modalType": "duty",
+        "law": "334M50000800047",
+        "revision": "20240401_506M60000800026"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 6,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "339CO0000000224",
+        "revision": "20260408_508CO0000000131"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "31_3"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 6,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "339CO0000000224",
+        "revision": "20260408_508CO0000000131"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "33"
+          ],
+          [
+            "Paragraph",
+            "2"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 6,
+        "itemKeys": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "339CO0000000224",
+        "revision": "20260408_508CO0000000131"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 3,
+        "path": [
+          [
+            "Article",
+            "34_37"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "357M50000040010",
+        "revision": "20260930_508M60000002086"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "143"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "357M50000040015",
+        "revision": "20260930_508M60000002086"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "125"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "7"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "any",
+        "negation": true,
+        "itemCount": 2,
+        "itemKeys": [
+          "1",
+          "2"
+        ],
+        "status": "negation-unresolved",
+        "modalType": null,
+        "law": "357M50002040001",
+        "revision": "20260930_508M60000102017"
+      }
+    ],
+    "all_list-structure-unresolved": [
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 1,
+        "path": [
+          [
+            "Article",
+            "6"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "3"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "345AC0000000145",
+        "revision": "20260101_507AC0000000041"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "31_4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": "prohibition",
+        "law": "347AC0000000057",
+        "revision": "20261001_507AC0000000033"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "98"
+          ],
+          [
+            "Paragraph",
+            "4"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "347AC0000000057",
+        "revision": "20261001_507AC0000000033"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "59"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "8"
+          ],
+          [
+            "Subitem1",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "423M60001000033",
+        "revision": "20260701_508M60001000019"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "2"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "1"
+          ],
+          [
+            "Subitem2",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "427M60001000004",
+        "revision": "20191214_501M60001000014"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "4"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "1"
+          ],
+          [
+            "Subitem2",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "427M60001000004",
+        "revision": "20191214_501M60001000014"
+      },
+      {
+        "scope": "MainProvision",
+        "scopeIndex": 2,
+        "path": [
+          [
+            "Article",
+            "5"
+          ],
+          [
+            "Paragraph",
+            "1"
+          ],
+          [
+            "Item",
+            "2"
+          ],
+          [
+            "Subitem1",
+            "1"
+          ],
+          [
+            "Subitem2",
+            "1"
+          ]
+        ],
+        "sentence": "1",
+        "mode": "all",
+        "negation": false,
+        "itemCount": 0,
+        "itemKeys": [],
+        "status": "list-structure-unresolved",
+        "modalType": null,
+        "law": "427M60001000004",
+        "revision": "20191214_501M60001000014"
+      }
+    ]
+  },
+  "proof": {
+    "counts": {
+      "verified": 14339,
+      "mismatch": 0
+    },
+    "sizes": [
+      [
+        "all",
+        2,
+        935
+      ],
+      [
+        "all",
+        3,
+        694
+      ],
+      [
+        "all",
+        4,
+        321
+      ],
+      [
+        "all",
+        5,
+        148
+      ],
+      [
+        "all",
+        6,
+        63
+      ],
+      [
+        "all",
+        7,
+        28
+      ],
+      [
+        "all",
+        8,
+        18
+      ],
+      [
+        "all",
+        9,
+        10
+      ],
+      [
+        "all",
+        10,
+        9
+      ],
+      [
+        "all",
+        11,
+        3
+      ],
+      [
+        "all",
+        12,
+        4
+      ],
+      [
+        "all",
+        13,
+        2
+      ],
+      [
+        "all",
+        14,
+        2
+      ],
+      [
+        "all",
+        15,
+        1
+      ],
+      [
+        "all",
+        36,
+        1
+      ],
+      [
+        "any",
+        2,
+        4437
+      ],
+      [
+        "any",
+        3,
+        3203
+      ],
+      [
+        "any",
+        4,
+        1579
+      ],
+      [
+        "any",
+        5,
+        1165
+      ],
+      [
+        "any",
+        6,
+        554
+      ],
+      [
+        "any",
+        7,
+        316
+      ],
+      [
+        "any",
+        8,
+        216
+      ],
+      [
+        "any",
+        9,
+        125
+      ],
+      [
+        "any",
+        10,
+        99
+      ],
+      [
+        "any",
+        11,
+        102
+      ],
+      [
+        "any",
+        12,
+        73
+      ],
+      [
+        "any",
+        13,
+        51
+      ],
+      [
+        "any",
+        14,
+        28
+      ],
+      [
+        "any",
+        15,
+        26
+      ],
+      [
+        "any",
+        16,
+        13
+      ],
+      [
+        "any",
+        17,
+        15
+      ],
+      [
+        "any",
+        18,
+        17
+      ],
+      [
+        "any",
+        19,
+        17
+      ],
+      [
+        "any",
+        20,
+        9
+      ],
+      [
+        "any",
+        21,
+        9
+      ],
+      [
+        "any",
+        22,
+        5
+      ],
+      [
+        "any",
+        23,
+        5
+      ],
+      [
+        "any",
+        24,
+        4
+      ],
+      [
+        "any",
+        25,
+        1
+      ],
+      [
+        "any",
+        26,
+        2
+      ],
+      [
+        "any",
+        27,
+        1
+      ],
+      [
+        "any",
+        28,
+        1
+      ],
+      [
+        "any",
+        29,
+        2
+      ],
+      [
+        "any",
+        30,
+        1
+      ],
+      [
+        "any",
+        31,
+        1
+      ],
+      [
+        "any",
+        32,
+        1
+      ],
+      [
+        "any",
+        33,
+        1
+      ],
+      [
+        "any",
+        35,
+        1
+      ],
+      [
+        "any",
+        36,
+        4
+      ],
+      [
+        "any",
+        37,
+        3
+      ],
+      [
+        "any",
+        38,
+        1
+      ],
+      [
+        "any",
+        40,
+        1
+      ],
+      [
+        "any",
+        41,
+        3
+      ],
+      [
+        "any",
+        43,
+        1
+      ],
+      [
+        "any",
+        44,
+        2
+      ],
+      [
+        "any",
+        47,
+        1
+      ],
+      [
+        "any",
+        50,
+        2
+      ],
+      [
+        "any",
+        62,
+        1
+      ],
+      [
+        "any",
+        80,
+        1
+      ]
+    ],
+    "mismatch": [],
+    "status": "pass",
+    "lean": "4.19.0",
+    "theorems": 63
+  }
+}
