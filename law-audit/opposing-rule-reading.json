@@ -1,0 +1,2218 @@
+{
+  "status": "first-reading-complete-for-candidate-groups",
+  "sourceReview": "126 source rules individually located in original XML; 35 groups read for object, condition, exception and scope. These are candidate group readings, not full individual articles of entire corpus.",
+  "groups": [
+    {
+      "index": 0,
+      "status": "priority-review",
+      "reason": "複数の登録制度が同一文言で集約されている。同一条内でも適格要件と欠格条件の優先を確認する必要。",
+      "law": "322AC0000000100",
+      "title": "船員法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "83_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260513_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Section[1]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "83_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260513_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Section[1]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "83_18"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260513_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "83_18"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260513_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "100_12"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260513_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[1]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "status": "priority-review",
+      "reason": "四つの制度で登録義務と欠格による禁止が併存。別制度の同文を同一行為とみなさず、各制度内の条件優先を確認。",
+      "law": "322M40000800023",
+      "title": "船員法施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[12]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[12]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_18"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[27]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_18"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[27]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_23"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[32]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_6_23"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[32]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_11_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[42]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "77_11_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[16]/Article[42]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "status": "priority-review",
+      "reason": "登録の要件と欠格要件が別に列挙される。条件同時成立可能性と禁止優先を読解する必要。",
+      "law": "323AC1000000186",
+      "title": "消防法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "21_46"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "21_46"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "status": "priority-review",
+      "reason": "別々の登録制度に同じ文型。各条内の適格・欠格条件を独立評価する必要。",
+      "law": "324AC0000000121",
+      "title": "水先法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "15"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "15"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "30"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[17]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "30"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[17]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "status": "priority-review",
+      "reason": "指示された登録が条により異なり、同条内の肯否は別の要件に依存。",
+      "law": "326AC0000000149",
+      "title": "船舶職員及び小型船舶操縦者法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "17_2"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "22_5"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[4]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "22_5"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[4]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "23_26"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "23_30"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Article[6]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "23_30"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507AC0000000032",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "status": "priority-review",
+      "reason": "全適格要件と一欠格要件の規範。優先順位は本文の条件外に求める必要。",
+      "law": "326M50000800071",
+      "title": "自動車整備士技能検定規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "6_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250708_507M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "6_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250708_507M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "status": "priority-review",
+      "reason": "別条の登録対象と同条内の適格・欠格条件を区分。",
+      "law": "326M50000800091",
+      "title": "船舶職員及び小型船舶操縦者法施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "4_6"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[19]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "9_7_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[51]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "70_4"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[12]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "70_4"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[12]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "84_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[29]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "84_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[29]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "status": "priority-review",
+      "reason": "同じ登録対象だが条件が別列挙。欠格条件の優先を確認。",
+      "law": "327AC0000000165",
+      "title": "気象業務法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "32_4"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260529_507AC0000000086",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[9]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "32_4"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260529_507AC0000000086",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[9]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "status": "priority-review",
+      "reason": "条によって別の登録制度。同一条内の肯否は条件依存。",
+      "law": "327AC0000000231",
+      "title": "航空法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "99_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20251201_507AC0000000055",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "99_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20251201_507AC0000000055",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "132_26"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20251201_507AC0000000055",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[11]/Section[2]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "132_70"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20251201_507AC0000000055",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "status": "different-object",
+      "reason": "一方は組合設立、他方は協定内容に関する認可。対象が異なる。",
+      "law": "328AC0000000007",
+      "title": "酒税の保全及び酒類業組合等に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "19"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[3]/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "43"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[5]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "status": "different-object",
+      "reason": "二つの『前項』は異なる条の承認を指す。同じ文字列でも実体が異なる。",
+      "law": "329AC0000000061",
+      "title": "関税法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "73"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260601_508AC0000000005",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[7]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "83"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260601_508AC0000000005",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "status": "explicit-exception",
+      "reason": "第7項が前項の場合以外と明記し、適用条件は補集合。",
+      "law": "331M50000800044",
+      "title": "旅客自動車運送事業運輸規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "50"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "revision": "20261001_508M60000800083",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[2]/Paragraph[6]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "50"
+            ],
+            [
+              "Paragraph",
+              "7"
+            ]
+          ],
+          "revision": "20261001_508M60000800083",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[2]/Paragraph[7]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "status": "different-object",
+      "reason": "異なる条・異なる認可対象。『前二項』を各条の文脈で解決する必要があり同一行為と扱えない。",
+      "law": "332AC0000000166",
+      "title": "核原料物質、核燃料物質及び原子炉の規制に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "12_6"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[17]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "16_2"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[5]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "27"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[1]/Article[8]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "43_3_9"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[2]/Article[5]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "43_8"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[5]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "45"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[5]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "51_7"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[1]/Article[6]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "64_3"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20250606_505AC0000000044",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[13]/Article[8]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "status": "different-object",
+      "reason": "調整規程の認可と組合設立の認可を区別。",
+      "law": "332AC1000000162",
+      "title": "内航海運組合法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "12"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250401_505AC0000000024",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "28"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250401_505AC0000000024",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[4]/Article[3]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "status": "priority-review",
+      "reason": "登録義務の適格条件と禁止の欠格条件が別の段落にある。",
+      "law": "336M50000008006",
+      "title": "消防法施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "1_4"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20260626_508M60000008081",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[3]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "1_4"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20260626_508M60000008081",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[3]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "status": "priority-review",
+      "reason": "講習登録の種類別に規定。適格・欠格条件を区分。",
+      "law": "337M50000800043",
+      "title": "船舶に乗り組む医師及び衛生管理者に関する省令",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "4_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "4_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "18"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[33]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "18"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[33]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "status": "priority-review",
+      "reason": "同一の登録について適格条件と欠格条件の優先が必要。",
+      "law": "337M50000800047",
+      "title": "救命艇手規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[13]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "13"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[13]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "status": "priority-review",
+      "reason": "登録申請者の適格・欠格条件をそれぞれ列挙。",
+      "law": "337M50000800049",
+      "title": "指定自動車整備事業規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "13_2"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250708_507M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[18]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "13_2"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20250708_507M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[18]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "status": "priority-review",
+      "reason": "異なる講習登録制度の表面同一文言。各条内の優先条件の確認が必要。",
+      "law": "339M50000800053",
+      "title": "船員労働安全衛生規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "78"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "78"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "91_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[17]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "91_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[17]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "93"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "93"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260401_508M60000800014",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "status": "different-object",
+      "reason": "第8条の掛金月額変更と第17条の掛金納付に関する承諾。条の見出しも一致せず指示語の対象が異なる。",
+      "law": "340AC0000000102",
+      "title": "小規模企業共済法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20210617_503AC0000000070",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[6]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "17"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20210617_503AC0000000070",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[21]/Paragraph[3]/ParagraphSentence/Sentence[2]",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "status": "priority-review",
+      "reason": "講習登録の適格・欠格条件の優先。",
+      "law": "341M50000800054",
+      "title": "小型船造船業法施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "23"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20240630_506M60000800058",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[22]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "23"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20240630_506M60000800058",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[22]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "status": "priority-review",
+      "reason": "登録制度別に適格・欠格条件の優先。",
+      "law": "346M50000800038",
+      "title": "海洋汚染等及び海上災害の防止に関する法律施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "12_2_8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260214_507M60000800090",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "12_2_8"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507M60000800090",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[8]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "12_2_23"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260214_507M60000800090",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[23]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "12_2_23"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260214_507M60000800090",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[23]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "status": "different-object",
+      "reason": "別条ごとの用具・作業場面を『これ』が指す。語句の一致は行為実体の一致ではない。",
+      "law": "347M50002000032",
+      "title": "労働安全衛生規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "105"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "106"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[1]/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "108"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[1]/Article[8]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "111"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[1]/Article[12]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "130_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[4]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "130_4"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[4]/Article[3]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "130_5"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[4]/Article[4]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "130_6"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[4]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "130_7"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[4]/Article[6]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "142"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[7]/Article[1]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "143"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[1]/Section[7]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "520"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[16]/Section[1]/Article[3]/Paragraph/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "539_7"
+            ],
+            [
+              "Paragraph",
+              "3"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[16]/Section[3]/Article[6]/Paragraph[3]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "552"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[17]/Section[1]/Article[13]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "563"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[17]/Section[2]/Subsection[1]/Article[6]/Paragraph[6]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "564"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[17]/Section[2]/Subsection[2]/Article[1]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "575_6"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20261001_508M60000100116",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[18]/Article[5]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "status": "priority-review",
+      "reason": "第8条の正の適格条件と負の欠格条件を原文の子項目まで確認。単純な独立条件モデルは両規範が同時適用可能。法的な欠格優先を別モデルとして保持し、確定矛盾とはしない。",
+      "law": "350M50000800007",
+      "title": "船内における食料の支給を行う者に関する省令",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261001_508M60000800082",
+          "xmlPath": "/Law/LawBody/MainProvision/Article[8]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "status": "priority-review",
+      "reason": "登録の適格・欠格条件の優先。",
+      "law": "362M50000800006",
+      "title": "鉄道事業法施行規則",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "24_4"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260401_507M60000800120",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[28]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "24_4"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260401_507M60000800120",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[28]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "status": "priority-review",
+      "reason": "講習の適格性と申請者の欠格性は異なる条件。優先づけなしの形式化は不十分。",
+      "law": "401AC0000000083",
+      "title": "貨物自動車運送事業法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "58_3"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260521_505AC0000000063",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "58_3"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260521_505AC0000000063",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "status": "reviewed-special-rule",
+      "reason": "同一条の一般許可に対する手続時点の制限とただし書。既存の独立モデルで検証済み。",
+      "law": "408AC0000000109",
+      "title": "民事訴訟法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[2]/Section[3]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "permission"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "24"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[2]/Section[3]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+          "type": "inability"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "status": "reviewed-special-rule",
+      "reason": "第161条は通常訴訟、第276条は簡易裁判所の訴訟手続に関する特則。原XML章見出しを確認。",
+      "law": "408AC0000000109",
+      "title": "民事訴訟法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "161"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[3]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "276"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[8]/Article[8]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "exemption"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "status": "different-object",
+      "reason": "設立認可と別条参照の認可が異なる。",
+      "law": "409AC0000000049",
+      "title": "密集市街地における防災街区の整備の促進に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "94"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261124_508AC0000000023",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Section[3]/Subsection[5]/Article[7]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "127"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261124_508AC0000000023",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[3]/Subsection[1]/Article[6]/Paragraph/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "141"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261124_508AC0000000023",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[3]/Subsection[2]/Division[2]/Article[7]/Paragraph/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "170"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20261124_508AC0000000023",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Section[3]/Subsection[3]/Article[6]/Paragraph/ParagraphSentence/Sentence",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "status": "different-object",
+      "reason": "合併・譲渡等の認可とそれ以外の業務上の認可が別条の対象。",
+      "law": "417AC0000000097",
+      "title": "郵政民営化法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "113"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[3]/Article[12]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "113"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[3]/Article[12]/Paragraph[6]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "115"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Section[3]/Article[14]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "141"
+            ],
+            [
+              "Paragraph",
+              "4"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Section[3]/Article[10]/Paragraph[4]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "141"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Section[3]/Article[10]/Paragraph[6]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "142"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20261201_508AC1000000050",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Section[3]/Article[11]/Paragraph[2]/ParagraphSentence/Sentence",
+          "type": "duty"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "status": "reviewed-special-rule",
+      "reason": "一般許可・手続時点の制限・例外。既存モデルで検証済み。",
+      "law": "423AC0000000051",
+      "title": "非訟事件手続法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "12"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "permission"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "12"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[2]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+          "type": "inability"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "status": "reviewed-special-rule",
+      "reason": "一般許可・手続時点の制限・例外。既存モデルで検証済み。",
+      "law": "423AC0000000052",
+      "title": "家事事件手続法",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "11"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000045",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "permission"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "11"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260624_508AC0000000045",
+          "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[4]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+          "type": "inability"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "status": "reviewed-special-rule",
+      "reason": "一般許可・手続時点の制限・例外。既存モデルで検証済み。",
+      "law": "425AC0000000048",
+      "title": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "39"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Subsection[1]/Division[2]/Article[2]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "permission"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "39"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "revision": "20260624_508AC0000000046",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Subsection[1]/Division[2]/Article[2]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+          "type": "inability"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "status": "explicit-exception",
+      "reason": "義務規定自身が次条の禁止対象を明示除外。",
+      "law": "426AC0000000084",
+      "title": "特定農林水産物等の名称の保護に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "28"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "duty"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "29"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "revision": "20250601_504AC0000000068",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[7]/Paragraph[1]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "status": "explicit-exception",
+      "reason": "禁止規定が先行許可規定の適用場合を明示除外。",
+      "law": "506AC0000000027",
+      "title": "重要経済安保情報の保護及び活用に関する法律",
+      "sourcePaths": [
+        {
+          "path": [
+            [
+              "Article",
+              "10"
+            ],
+            [
+              "Paragraph",
+              "6"
+            ]
+          ],
+          "revision": "20261102_508AC0000000062",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article/Paragraph[6]/ParagraphSentence/Sentence",
+          "type": "permission"
+        },
+        {
+          "path": [
+            [
+              "Article",
+              "10"
+            ],
+            [
+              "Paragraph",
+              "7"
+            ]
+          ],
+          "revision": "20261102_508AC0000000062",
+          "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article/Paragraph[7]/ParagraphSentence/Sentence",
+          "type": "prohibition"
+        }
+      ]
+    }
+  ],
+  "note": "語句一致のみでの矛盾確定は行わない。19群は条件と優先順位の読解が必要。残りは対象差・明示特則又は既存の特則モデルが根拠。",
+  "counts": {
+    "priority-review": 19,
+    "different-object": 8,
+    "explicit-exception": 3,
+    "reviewed-special-rule": 5
+  }
+}
