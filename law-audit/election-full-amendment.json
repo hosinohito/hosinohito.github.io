@@ -1,0 +1,43 @@
+{
+  "operations": [
+    [
+      "replace",
+      [
+        [
+          "Article",
+          "244"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2_2"
+        ]
+      ],
+      "第百四十二条の四第六項",
+      "第百四十二条の四第七項",
+      false
+    ],
+    [
+      "replace",
+      [
+        [
+          "Article",
+          "273"
+        ]
+      ],
+      "当該参議院合同選挙区選挙管理委員会又は都道府県若しくは",
+      "当該都道府県又は",
+      false
+    ]
+  ],
+  "supplementaryProvision": "令和三年六月二日法律第五一号",
+  "unmatchedAllPaths": 0,
+  "inventoryPaths": 5339,
+  "differences": [],
+  "beforeRevision": "325AC1000000100_20201212_502AC1000000045",
+  "afterRevision": "325AC1000000100_20210602_503AC0000000051",
+  "source": "https://houseikyoku.sangiin.go.jp/bill/pdf/R03-051.pdf"
+}
