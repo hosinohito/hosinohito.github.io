@@ -134,3 +134,11 @@ python tools/relative-proofgen.py output proof-context context-refs.jsonl.gz
 python tools/check-lean.py proof-context
 ```
 JAS法の直前版は `325AC0000000175_20220525_504AC0000000049`（2022-05-25施行版）を取得する。第69条のみの適用比較。
+
+## 法令名・略称の照合
+
+```sh
+python tools/alias-reference-check.py "$ZIP" "$REFS" "$DAY" law-audit.json output
+python tools/alias-proofgen.py "$ZIP" output/alias-refs-verified.jsonl.gz proof-alias
+python tools/check-lean.py proof-alias
+```
