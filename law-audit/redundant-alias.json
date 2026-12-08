@@ -1,0 +1,57 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "sentences": 2222396,
+    "live-text": 1
+  },
+  "candidates": [
+    {
+      "term": "受託者",
+      "fragment": "（以下この節において「受託者」という。）受託者",
+      "offset": 84,
+      "quoted": false,
+      "law": "426M60000100089",
+      "title": "再生医療等製品の臨床試験の実施の基準に関する省令",
+      "revision": "20260501_507M60000100117",
+      "article": "22",
+      "paragraph": "1",
+      "scope": "MainProvision",
+      "path": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[7]/Paragraph[1]/ParagraphSentence/Sentence",
+      "context": "live-text",
+      "review": {
+        "classification": "confirmed-xml",
+        "basis": "制定時厚労省公表本文31頁には括弧直後の反復語なし。2021年の厚労省ガイダンスの掲載条文には反復があり、最新版XMLと厚労省法令データに残る。法令原本と統合データのどちらで発生したかは改正原文の確認が必要。",
+        "originInterval": {
+          "after": "2014-07-30",
+          "by": "2021-07-30"
+        },
+        "sources": [
+          {
+            "date": "2014-07-30",
+            "kind": "ministry-original-publication",
+            "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/dl/140825_4-2.pdf#page=31",
+            "repeated": false
+          },
+          {
+            "date": "2021-07-30",
+            "kind": "ministry-guidance-copy",
+            "url": "https://www.ajha.or.jp/topics/admininfo/pdf/2021/210802_9.pdf#page=51",
+            "repeated": true
+          },
+          {
+            "date": "2026-05-01",
+            "kind": "egov-xml",
+            "url": "https://laws.e-gov.go.jp/law/426M60000100089/20260501_507M60000100117#Mp-At_22",
+            "repeated": true
+          },
+          {
+            "kind": "ministry-current-database",
+            "url": "https://www.mhlw.go.jp/web/t_doc?dataId=81ab4168&dataType=0&pageNo=1",
+            "repeated": true
+          }
+        ]
+      }
+    }
+  ]
+}
