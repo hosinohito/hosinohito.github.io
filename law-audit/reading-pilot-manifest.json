@@ -1,0 +1,1007 @@
+{
+  "seed": "reading-pilot-20261208",
+  "populationArticles": 383841,
+  "sampleSize": 100,
+  "rows": [
+    {
+      "sampleId": "00000a36529a5de028a6b407f099cdf95167da171d7cff1317529cc2fd33354a",
+      "law": "425AC0000000065",
+      "title": "障害を理由とする差別の解消の推進に関する法律",
+      "revision": "20261102_508AC0000000062",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[1]",
+      "article": "14",
+      "scope": "MainProvision",
+      "characters": 128
+    },
+    {
+      "sampleId": "00002f3c6c72a816e0e8d521a77a75fc581ffb4dc9bbe825c409c3c1e6aa5f55",
+      "law": "323CO0000000246",
+      "title": "国有財産法施行令",
+      "revision": "20260527_508CO0000000176",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[10]",
+      "article": "6_7",
+      "scope": "MainProvision",
+      "characters": 128
+    },
+    {
+      "sampleId": "000059c4afdbcdcfd265a210b353552bd9b8d21605381af23e2add8932653f01",
+      "law": "336AC0000000147",
+      "title": "原子力損害の賠償に関する法律",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/SupplProvision[10]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 839
+    },
+    {
+      "sampleId": "00007595e4cb0842fa576e026a925c3ebf517ed0460a2717cdc99d3334d2c2f4",
+      "law": "348AC1000000105",
+      "title": "動物の愛護及び管理に関する法律",
+      "revision": "20260605_508AC0000000030",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[2]",
+      "article": "2",
+      "scope": "MainProvision",
+      "characters": 211
+    },
+    {
+      "sampleId": "00009f30897c54dfdc3fde0962ba4ad79f3e426c47e29a30f893898233d9934b",
+      "law": "328AC0100000227",
+      "title": "労働金庫法",
+      "revision": "20260812_508AC0000000064",
+      "xmlPath": "/Law/LawBody/SupplProvision[13]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 44
+    },
+    {
+      "sampleId": "0000ad3b7f1265244fdf0b337571098f7b32476db73cee7867e35bb0f6eb3688",
+      "law": "333M50000040054",
+      "title": "国家公務員共済組合法施行規則",
+      "revision": "20261001_508M60000040062",
+      "xmlPath": "/Law/LawBody/SupplProvision[56]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 22
+    },
+    {
+      "sampleId": "0000b95c8ec6acda88948dedeea6c2702766e15391108bb26bafd133548a648c",
+      "law": "409AC0000000109",
+      "title": "財政構造改革の推進に関する特別措置法",
+      "revision": "20210401_502AC0000000063",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[3]/Article[3]",
+      "article": "18",
+      "scope": "MainProvision",
+      "characters": 303
+    },
+    {
+      "sampleId": "0000bb15a75a141dd92f9e2bc43b6722c0cd0eddee6c5d08453970e9eb114c17",
+      "law": "329AC0000000115",
+      "title": "厚生年金保険法",
+      "revision": "20261201_507AC0000000074",
+      "xmlPath": "/Law/LawBody/SupplProvision[59]/Article[10]",
+      "article": "20_2",
+      "scope": "SupplProvision",
+      "characters": 3359
+    },
+    {
+      "sampleId": "000144cc70871c3469cbc8b6dfe897460bf9bf9ea872a35ef1a287c8df189e4e",
+      "law": "357M50002040001",
+      "title": "労働金庫法施行規則",
+      "revision": "20260930_508M60000102017",
+      "xmlPath": "/Law/LawBody/SupplProvision[178]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 2171
+    },
+    {
+      "sampleId": "000154fd1422a1c1ff0f9efae82f66148e67318a21b0dbac081bcb42d464426e",
+      "law": "327AC0000000184",
+      "title": "公共工事の前払金保証事業に関する法律",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]",
+      "article": "3",
+      "scope": "MainProvision",
+      "characters": 46
+    },
+    {
+      "sampleId": "0001eb42c63326fbef0288625040455d883585f2f833c016db7430d634b453dc",
+      "law": "412AC0000000104",
+      "title": "建設工事に係る資材の再資源化等に関する法律",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[17]",
+      "article": "37",
+      "scope": "MainProvision",
+      "characters": 248
+    },
+    {
+      "sampleId": "0002125720cdc49550808d3cf62847b4be5031bdb5e4e035864c56cad0fd297f",
+      "law": "411AC0000000128",
+      "title": "不正アクセス行為の禁止等に関する法律",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/SupplProvision[4]/Article[2]",
+      "article": "4",
+      "scope": "SupplProvision",
+      "characters": 768
+    },
+    {
+      "sampleId": "0002eafebf6d52ba104b37bb479e91dd52bfebb0760c85fababb15d843c896da",
+      "law": "351RJNJ13003000",
+      "title": "人事院規則一三―三（災害補償の実施に関する審査の申立て等）",
+      "revision": "20210401_503RJNJ13003002",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[12]",
+      "article": "19",
+      "scope": "MainProvision",
+      "characters": 54
+    },
+    {
+      "sampleId": "00034be78273457d0d02f12821a6805af35bd860d71fb2c4f303287b19ba13d1",
+      "law": "339M50000800053",
+      "title": "船員労働安全衛生規則",
+      "revision": "20260401_508M60000800014",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[3]",
+      "article": "1_3",
+      "scope": "MainProvision",
+      "characters": 535
+    },
+    {
+      "sampleId": "000354f90b190007fbb71c6f75691487b4c44716f590918a1243f9e81298fe14",
+      "law": "337AC0000000139",
+      "title": "行政事件訴訟法",
+      "revision": "20261001_507AC0000000070",
+      "xmlPath": "/Law/LawBody/SupplProvision[27]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 23
+    },
+    {
+      "sampleId": "0003989b6112a7ae71f6a58c0ca1c6a373d2b0028c5c3cfa96aaf39cd9f6777e",
+      "law": "406RJNJ15014000",
+      "title": "人事院規則一五―一四（職員の勤務時間、休日及び休暇）",
+      "revision": "20261102_508RJNJ01083000",
+      "xmlPath": "/Law/LawBody/SupplProvision[43]/Article[2]",
+      "article": "15",
+      "scope": "SupplProvision",
+      "characters": 49
+    },
+    {
+      "sampleId": "0003aadc3cc0e327bd38d39f87e89beeee41d9b642e21893d164b5a08239d9f0",
+      "law": "324AC0000000139",
+      "title": "人権擁護委員法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[4]",
+      "article": "4",
+      "scope": "MainProvision",
+      "characters": 143
+    },
+    {
+      "sampleId": "0003c1048efea3be6af837bea69238b6a5bb9796e172e22f883e5439f669ae22",
+      "law": "411AC0000000018",
+      "title": "中小企業等経営強化法",
+      "revision": "20260101_507AC0000000041",
+      "xmlPath": "/Law/LawBody/SupplProvision[34]/Article[2]",
+      "article": "6",
+      "scope": "SupplProvision",
+      "characters": 84
+    },
+    {
+      "sampleId": "0003db0368acf36f94ffb3eb9bcecf0fc3d159372ac13240bd36d0b9543b2f73",
+      "law": "358CO0000000013",
+      "title": "船舶職員及び小型船舶操縦者法施行令",
+      "revision": "20260214_507CO0000000417",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[2]",
+      "article": "2",
+      "scope": "MainProvision",
+      "characters": 60
+    },
+    {
+      "sampleId": "000448bb0ddc3d6859a7ca73a7ff45ebde11e513e4b20e4ca1133e906f92a0a5",
+      "law": "323M40000100063",
+      "title": "児童福祉施設の設備及び運営に関する基準",
+      "revision": "20261001_508M60000002090",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[7]",
+      "article": "36_2",
+      "scope": "MainProvision",
+      "characters": 107
+    },
+    {
+      "sampleId": "00045b8c169e7fae5548513a7ea825adb3035d4e1baab8ddff801122dd81f0ce",
+      "law": "414AC0000000078",
+      "title": "マンションの再生等の円滑化に関する法律",
+      "revision": "20260401_507AC0000000047",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[1]/Subsection[3]/Article[11]",
+      "article": "163_28",
+      "scope": "MainProvision",
+      "characters": 198
+    },
+    {
+      "sampleId": "000554006abafa749caef34081f63149d2d80277d0a741c62f6c3cddefc82476",
+      "law": "328M50000100025",
+      "title": "医療施設調査規則",
+      "revision": "20260401_508M60000100046",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[2]",
+      "article": "2",
+      "scope": "MainProvision",
+      "characters": 69
+    },
+    {
+      "sampleId": "000573c353bb87f2db0c489caa7fecf04146a4fe4d83310fa89f9be93459505e",
+      "law": "323M40000800032",
+      "title": "船員職業安定法施行規則",
+      "revision": "20261001_508M60000800072",
+      "xmlPath": "/Law/LawBody/SupplProvision[30]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 44
+    },
+    {
+      "sampleId": "0005c375fce024ac544dd942a1a6ec1f771e2a073dfdf80cfec1189fc7732ba9",
+      "law": "411AC0000000097",
+      "title": "厚生労働省設置法",
+      "revision": "20260401_507AC0100000064",
+      "xmlPath": "/Law/LawBody/SupplProvision[59]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 192
+    },
+    {
+      "sampleId": "0005c9eabc2f7c2a904b560211f73c6197437370b38f5184f12a6d846d8073cc",
+      "law": "325CO0000000198",
+      "title": "肥料の品質の確保等に関する法律施行令",
+      "revision": "20211201_502CO0000000308",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]",
+      "article": "8",
+      "scope": "MainProvision",
+      "characters": 95
+    },
+    {
+      "sampleId": "0005de2b73d664cc921154dd510a3474bfaa2484f0db50e98c9560506f7e4ae7",
+      "law": "346M50002000027",
+      "title": "勤労者財産形成促進法施行規則",
+      "revision": "20260401_508M60000100071",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[12]",
+      "article": "1_6",
+      "scope": "MainProvision",
+      "characters": 1239
+    },
+    {
+      "sampleId": "0005e8064df430ff0ed252032216fe3915fc4287492d03c95bad1122b015ee49",
+      "law": "334AC0000000141",
+      "title": "国民年金法",
+      "revision": "20261001_507AC0000000074",
+      "xmlPath": "/Law/LawBody/SupplProvision[85]/Article[3]",
+      "article": "3",
+      "scope": "SupplProvision",
+      "characters": 196
+    },
+    {
+      "sampleId": "0005f89b5ca262904ce6e10ff6404cb81910d381a3e3cf650cb04196aa53057a",
+      "law": "325CO0000000338",
+      "title": "建築基準法施行令",
+      "revision": "20261101_508CO0000000284",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[9]/Article[1]",
+      "article": "130",
+      "scope": "MainProvision",
+      "characters": 540
+    },
+    {
+      "sampleId": "0006d96532e4a22379f0f7ed8aa22a36e2337979f002f29f29a47f15f87c7356",
+      "law": "336AC0000000159",
+      "title": "割賦販売法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/SupplProvision[37]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 31
+    },
+    {
+      "sampleId": "00072ac52a967d2b699910428468b82e90081db9b3290a228b211f8a10541972",
+      "law": "324AC0000000181",
+      "title": "中小企業等協同組合法",
+      "revision": "20260812_508AC0000000064",
+      "xmlPath": "/Law/LawBody/SupplProvision[94]/Article[9]",
+      "article": "9",
+      "scope": "SupplProvision",
+      "characters": 107
+    },
+    {
+      "sampleId": "0007a0858ae0a38fe160d98b03417f0804958684fa48744fe4b3af86a6a6ffbf",
+      "law": "323AC0000000082",
+      "title": "農薬取締法",
+      "revision": "20260701_508AC0000000022",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[2]",
+      "article": "25",
+      "scope": "MainProvision",
+      "characters": 271
+    },
+    {
+      "sampleId": "0007a41479aa9c9303de4ee0c68b37031d20eabd87be66337fe11154ea70d4fc",
+      "law": "347M50002000032",
+      "title": "労働安全衛生規則",
+      "revision": "20261001_508M60000100116",
+      "xmlPath": "/Law/LawBody/MainProvision/Part[4]/Chapter[1]/Article[2]",
+      "article": "635",
+      "scope": "MainProvision",
+      "characters": 158
+    },
+    {
+      "sampleId": "0007ac605d8cfa3c8f315f2f6fa9581019a8844220ee6cae50626eb18993ec29",
+      "law": "335AC0000000105",
+      "title": "道路交通法",
+      "revision": "20260721_508AC0000000052",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[1]/Article[6]",
+      "article": "19",
+      "scope": "MainProvision",
+      "characters": 42
+    },
+    {
+      "sampleId": "0007e641566122bcc1ee6b04123501ee56434258782dda1e2e92675d61ece82e",
+      "law": "409M50004000015",
+      "title": "密集市街地における防災街区の整備の促進に関する法律施行規則",
+      "revision": "20260527_508M60000800058",
+      "xmlPath": "/Law/LawBody/SupplProvision[15]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 22
+    },
+    {
+      "sampleId": "0007e904ffaa976c2221da27c0e0588e44251008b147d06fd9c6b5d916664555",
+      "law": "336M50000400095",
+      "title": "割賦販売法施行規則",
+      "revision": "20250624_507M60000400049",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[2]/Subsection[1]/Article[15]",
+      "article": "82",
+      "scope": "MainProvision",
+      "characters": 2357
+    },
+    {
+      "sampleId": "00083b0d4d2f3be9f07365268374c0f80c5bc10e1f97980e70d1891e364ac2fd",
+      "law": "332AC0000000166",
+      "title": "核原料物質、核燃料物質及び原子炉の規制に関する法律",
+      "revision": "20250606_505AC0000000044",
+      "xmlPath": "/Law/LawBody/SupplProvision[37]/Article[8]",
+      "article": "11",
+      "scope": "SupplProvision",
+      "characters": 101
+    },
+    {
+      "sampleId": "000840010f581020501046ea2ff2beeb8e5235f8a1400050463f2b7447d2a31d",
+      "law": "410M50004800005",
+      "title": "飛行場及びその施設が都市施設として都市計画に定められる場合における当該都市施設に係る飛行場及びその施設の設置又は変更の事業に係る第二種事業の判定の基準等を定める省令",
+      "revision": "20190701_501M60000800020",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[5]",
+      "article": "4",
+      "scope": "MainProvision",
+      "characters": 321
+    },
+    {
+      "sampleId": "000854ec5e8f0b9245d45f9d376b443422f0ed4e8fda3d734d9a77079845a0c2",
+      "law": "332CO0000000043",
+      "title": "租税特別措置法施行令",
+      "revision": "20261201_508CO0000000098",
+      "xmlPath": "/Law/LawBody/SupplProvision[453]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 982
+    },
+    {
+      "sampleId": "000890d73aeed3e7bd1c50c67d774f22e06439f9fe6997dd1f15b01b636d9599",
+      "law": "421CO0000000241",
+      "title": "平成二十一年八月八日から同月十一日までの間の豪雨及び暴風雨による災害についての激甚災害並びにこれに対し適用すべき措置の指定に関する政令",
+      "revision": "20100317_422CO0000000027",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[2]",
+      "article": "2",
+      "scope": "MainProvision",
+      "characters": 166
+    },
+    {
+      "sampleId": "0008c29d56f76b69d159a338faa3e6b427ba8317ad39c8c609cd5d7c6fe33907",
+      "law": "340M50000040012",
+      "title": "法人税法施行規則",
+      "revision": "20261001_505M60000040013",
+      "xmlPath": "/Law/LawBody/SupplProvision[181]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 551
+    },
+    {
+      "sampleId": "0008c49aee98b3a8aa6aa3baf8d54e5b13f446f13e140b3bb1ac6bb3e294e277",
+      "law": "333AC0000000006",
+      "title": "銃砲刀剣類所持等取締法",
+      "revision": "20250901_507AC0000000028",
+      "xmlPath": "/Law/LawBody/SupplProvision[18]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 385
+    },
+    {
+      "sampleId": "0008c9e567cf180da2ba154c40d3010f6eb6a13c52193f1ec6e6b993f30a20f9",
+      "law": "314AC0000000073",
+      "title": "船員保険法",
+      "revision": "20261001_507AC0000000087",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[1]/Article[18]",
+      "article": "46",
+      "scope": "MainProvision",
+      "characters": 480
+    },
+    {
+      "sampleId": "000924c4db0528c23739b5726cc6f6e2d4abf65546c04560619e3cae2d4dee31",
+      "law": "416M60001740001",
+      "title": "遺伝子組換え生物等の第二種使用等のうち産業上の使用等に当たって執るべき拡散防止措置等を定める省令",
+      "revision": "20220624_504M60001740002",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[5]",
+      "article": "5",
+      "scope": "MainProvision",
+      "characters": 263
+    },
+    {
+      "sampleId": "00095a773e2d14f6f35a880daf8af8e5029b3d2105a75db644ecfe0c1893bf99",
+      "law": "347M50002000042",
+      "title": "酸素欠乏症等防止規則",
+      "revision": "20260401_508M60000100003",
+      "xmlPath": "/Law/LawBody/SupplProvision[4]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 30
+    },
+    {
+      "sampleId": "000a1834b313d5a49676c18832aaf702c1bfc77847b2c9b88a663fabc15ac4ff",
+      "law": "326AC1000000313",
+      "title": "水産資源保護法",
+      "revision": "20260401_507AC0000000059",
+      "xmlPath": "/Law/LawBody/SupplProvision[26]/Article[2]",
+      "article": "5",
+      "scope": "SupplProvision",
+      "characters": 121
+    },
+    {
+      "sampleId": "000a8d72b8f32ca192d86941d60bb7d5bad3777f87e928fa108936debfec6cdb",
+      "law": "327M50000800097",
+      "title": "船舶区画規程",
+      "revision": "20241030_506M60000800094",
+      "xmlPath": "/Law/LawBody/MainProvision/Part[3]/Chapter[4]/Article[2]",
+      "article": "102_10_2",
+      "scope": "MainProvision",
+      "characters": 79
+    },
+    {
+      "sampleId": "000ac799c0be8c8fb95b2b5e73e8264e117c0d2a0a6e4b22a6b0084bbc0ace9d",
+      "law": "428M60000400078",
+      "title": "電気事業法等の一部を改正する等の法律附則第十八条第一項本文の規定に基づき一般ガス事業者が定める託送供給約款で設定する託送供給約款料金の算定に関する省令",
+      "revision": "20160627_000000000000000",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[11]",
+      "article": "12",
+      "scope": "MainProvision",
+      "characters": 98
+    },
+    {
+      "sampleId": "000b71fd69b70741974e65e73a4f4fd02014740651d3cb96df9c36afc95fe18f",
+      "law": "327M50000800056",
+      "title": "航空法施行規則",
+      "revision": "20261001_508M60000800082",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[14]",
+      "article": "145",
+      "scope": "MainProvision",
+      "characters": 1340
+    },
+    {
+      "sampleId": "000bc0be6903392b84163d0c3cf657339ee41aeafd67297fce08dc672aef676b",
+      "law": "347M50002000032",
+      "title": "労働安全衛生規則",
+      "revision": "20261001_508M60000100116",
+      "xmlPath": "/Law/LawBody/MainProvision/Part[2]/Chapter[2]/Section[2]/Article[5]",
+      "article": "151_81",
+      "scope": "MainProvision",
+      "characters": 174
+    },
+    {
+      "sampleId": "000bc920f21095813df6eed0614fd04454896a9d20c0846b29f706c433dacd31",
+      "law": "334AC0000000121",
+      "title": "特許法",
+      "revision": "20260624_508AC0000000046",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[3]",
+      "article": "173",
+      "scope": "MainProvision",
+      "characters": 434
+    },
+    {
+      "sampleId": "000bdfe14ecc47ac6853be9adac60f5f4fb0229daf501f5eac913a94d3c36ee0",
+      "law": "326AC0000000185",
+      "title": "道路運送車両法",
+      "revision": "20260401_508AC0000000002",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+      "article": "8",
+      "scope": "MainProvision",
+      "characters": 294
+    },
+    {
+      "sampleId": "000c0171d8d371a9d07514fc871ffd39e255a794b5cc5737759c0650725cc4e8",
+      "law": "335AC0000000089",
+      "title": "商工会法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/SupplProvision[26]/Article[4]",
+      "article": "7",
+      "scope": "SupplProvision",
+      "characters": 167
+    },
+    {
+      "sampleId": "000c25b191a63f2cec3eed0f5900eca6e75272f5d265f58a9ddbdb49586407f7",
+      "law": "334CO0000000240",
+      "title": "首都圏の近郊整備地帯及び都市開発区域の整備に関する法律施行令",
+      "revision": "20230401_505CO0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[7]",
+      "article": "8",
+      "scope": "MainProvision",
+      "characters": 180
+    },
+    {
+      "sampleId": "000ca813d4d8e909c065633880b98b368452318c1b3677b4d34595ef9775840c",
+      "law": "413M60000800003",
+      "title": "気象庁組織規則",
+      "revision": "20260408_508M60000800050",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[3]/Subsection[4]/Article[5]",
+      "article": "44",
+      "scope": "MainProvision",
+      "characters": 2
+    },
+    {
+      "sampleId": "000cf9085131a25597baca87541f90ffce1821cfbfa09ccad60cc578ceef7e62",
+      "law": "426M60000100121",
+      "title": "難病の患者に対する医療等に関する法律施行規則",
+      "revision": "20261001_508M60000100144",
+      "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 116
+    },
+    {
+      "sampleId": "000d14dbc30372349eb122f75c8376df4ecbed9047156003705d209e491e50a0",
+      "law": "415AC0000000100",
+      "title": "独立行政法人都市再生機構法",
+      "revision": "20260401_507AC0000000047",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+      "article": "10",
+      "scope": "MainProvision",
+      "characters": 61
+    },
+    {
+      "sampleId": "000d23b28d38de0ab3b9e2c1232adde20696f2e73955253e4d28498b3a8338f1",
+      "law": "421CO0000000222",
+      "title": "エネルギー供給事業者によるエネルギー源の環境適合利用及び化石エネルギー原料の有効な利用の促進に関する法律施行令",
+      "revision": "20230401_505CO0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[8]",
+      "article": "8",
+      "scope": "MainProvision",
+      "characters": 223
+    },
+    {
+      "sampleId": "000d24dc233ab28bd36f5d81d19c2fdbdf8675b4a8a57955f940cf989ceb3ca1",
+      "law": "337M5000008A001",
+      "title": "地方公務員等共済組合法施行規程",
+      "revision": "20261001_508M6000008A005",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Subsection[7]/Division[2]/Article[4]",
+      "article": "64",
+      "scope": "MainProvision",
+      "characters": 91
+    },
+    {
+      "sampleId": "000d61b6dde6cc12dbce43c24510080cde673852ee6710e1fdd07767497bea88",
+      "law": "334M50002000023",
+      "title": "中小企業退職金共済法施行規則",
+      "revision": "20231201_505M60000100128",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[4]",
+      "article": "17",
+      "scope": "MainProvision",
+      "characters": 179
+    },
+    {
+      "sampleId": "000d9632ef4ce918613c9accc547988acbd59791cf7e171c100c03ec1cc35b51",
+      "law": "419AC0000000037",
+      "title": "国際刑事裁判所に対する協力等に関する法律",
+      "revision": "20260521_507AC0000000039",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[11]",
+      "article": "63",
+      "scope": "MainProvision",
+      "characters": 71
+    },
+    {
+      "sampleId": "000dc92b1872e6ea3cd0a7b75cc23ec38b925a7eb5c7c40346a371a3fa2a2df8",
+      "law": "350AC0000000094",
+      "title": "船舶の所有者等の責任の制限に関する法律",
+      "revision": "20260521_505AC0000000053",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[7]/Article[5]",
+      "article": "60",
+      "scope": "MainProvision",
+      "characters": 89
+    },
+    {
+      "sampleId": "000dd50a45a46e769a77a0b41954cf8957811b43c94ef3140c5911a4a1303b41",
+      "law": "323AC1000000194",
+      "title": "政治資金規正法",
+      "revision": "20260101_507AC0000000041",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[3]",
+      "article": "31",
+      "scope": "MainProvision",
+      "characters": 176
+    },
+    {
+      "sampleId": "000e0c0e23e509fe736f492ea4d60379a0681cbdfa0bb599ec66336236d8367a",
+      "law": "329AC0000000115",
+      "title": "厚生年金保険法",
+      "revision": "20261201_507AC0000000074",
+      "xmlPath": "/Law/LawBody/SupplProvision[58]/Article[4]",
+      "article": "14",
+      "scope": "SupplProvision",
+      "characters": 96
+    },
+    {
+      "sampleId": "000e6c9c3b45f668059c1442580cef19ac8b01134c6027602f81086476a1fe2a",
+      "law": "340CO0000000321",
+      "title": "金融商品取引法施行令",
+      "revision": "20260812_508CO0000000238",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[23]",
+      "article": "1_9_2",
+      "scope": "MainProvision",
+      "characters": 458
+    },
+    {
+      "sampleId": "000e738bdd7dae5c2f159d9a1cd9e47c9b3170e150708063161ab0233f044050",
+      "law": "353M50000800070",
+      "title": "船舶に設置する原子炉（研究開発段階にあるものを除く。）の設置、運転等に関する規則",
+      "revision": "20261201_508M60080000008",
+      "xmlPath": "/Law/LawBody/SupplProvision[27]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 226
+    },
+    {
+      "sampleId": "000ecb516e2f65059cb65a5a30d00af008edbd63ae2253f80b5137354b1ab41f",
+      "law": "333AC0000000128",
+      "title": "国家公務員共済組合法",
+      "revision": "20261118_508AC0000000082",
+      "xmlPath": "/Law/LawBody/SupplProvision[89]/Article[37]",
+      "article": "48",
+      "scope": "SupplProvision",
+      "characters": 703
+    },
+    {
+      "sampleId": "000ef884b68e37bc89d5e943aaee18317d414c0c048f71d5047c423ec0add40d",
+      "law": "506M60200000005",
+      "title": "スマートフォンにおいて利用される特定ソフトウェアに係る競争の促進に関する法律施行規則",
+      "revision": "20260521_508M60200000002",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[3]/Article[15]",
+      "article": "70",
+      "scope": "MainProvision",
+      "characters": 68
+    },
+    {
+      "sampleId": "000f45a89f5b32c7d8deb028b98c08213d269699ba3ed63ffb6541dd16ae003b",
+      "law": "413AC0000000075",
+      "title": "社債、株式等の振替に関する法律",
+      "revision": "20260521_504AC0000000048",
+      "xmlPath": "/Law/LawBody/SupplProvision[10]/Article[26]",
+      "article": "26",
+      "scope": "SupplProvision",
+      "characters": 178
+    },
+    {
+      "sampleId": "000fcac5acaa95b6125471e293a48a5c79af0edd5e4fc333f3cedb68ed087415",
+      "law": "409AC0000000124",
+      "title": "介護保険法施行法",
+      "revision": "20180401_429AC0000000052",
+      "xmlPath": "/Law/LawBody/SupplProvision[4]/Article",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 483
+    },
+    {
+      "sampleId": "0010051e0ec7ccd6832f617b6e8295ade0da6152ebb50ae0337aa35b2ef4aa5b",
+      "law": "412M50000002130",
+      "title": "資産対応証券の募集等又はその取扱いを行う特定目的会社及び特定譲渡人に係る行為規制等に関する内閣府令",
+      "revision": "20250401_507M60000002008",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[27]",
+      "article": "24",
+      "scope": "MainProvision",
+      "characters": 370
+    },
+    {
+      "sampleId": "00101d300b770d1a15b8aeacb6ca1c704baecff69e33d281403c4ace61854d7b",
+      "law": "325AC0000000226",
+      "title": "地方税法",
+      "revision": "20261124_508AC0000000002",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Subsection[2]/Article[59]",
+      "article": "72_49_3",
+      "scope": "MainProvision",
+      "characters": 783
+    },
+    {
+      "sampleId": "00104e80c1f239309073e1a99a017098e731731227d25e38eaa6ff304e80fe06",
+      "law": "347M50002000044",
+      "title": "労働安全衛生法及びこれに基づく命令に係る登録及び指定に関する省令",
+      "revision": "20261001_508M60000100116",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[19]/Article[2]",
+      "article": "25_3_3",
+      "scope": "MainProvision",
+      "characters": 421
+    },
+    {
+      "sampleId": "0010701412a1f15f236b2ead216e15569fd3d646af2f337b84b504ffee3fa85f",
+      "law": "325AC0000000073",
+      "title": "相続税法",
+      "revision": "20260401_506AC0000000008",
+      "xmlPath": "/Law/LawBody/SupplProvision[89]/Article[2]",
+      "article": "34",
+      "scope": "SupplProvision",
+      "characters": 570
+    },
+    {
+      "sampleId": "0010a13b7c73b18f32263bec6d705b5ef3f26d8cbda95474aa993540f437434f",
+      "law": "505M60000200062",
+      "title": "漁港水面施設運営権登録令施行規則",
+      "revision": "20260521_508M60000200038",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Article[6]",
+      "article": "14",
+      "scope": "MainProvision",
+      "characters": 92
+    },
+    {
+      "sampleId": "0010cc43ebd1ee474f4ad85a5385f13a5f512682ae2c9d6017d5af0c7283ea06",
+      "law": "348AC1000000105",
+      "title": "動物の愛護及び管理に関する法律",
+      "revision": "20260605_508AC0000000030",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[8]",
+      "article": "47_3",
+      "scope": "MainProvision",
+      "characters": 76
+    },
+    {
+      "sampleId": "0010efe6073fc6d9b0b2442b0c7e80186d1da8d58f78e6f89065987d5155af33",
+      "law": "322M40000080011",
+      "title": "学校教育法施行規則",
+      "revision": "20260401_508M60000080007",
+      "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[3]",
+      "article": "3",
+      "scope": "SupplProvision",
+      "characters": 116
+    },
+    {
+      "sampleId": "001195944fbed5cdcd6173725115edfed1712d05c07d85d2d9c5f1cd583a5d67",
+      "law": "350M50002000003",
+      "title": "雇用保険法施行規則",
+      "revision": "20261022_508M60000100149",
+      "xmlPath": "/Law/LawBody/SupplProvision[198]/Article[7]",
+      "article": "7",
+      "scope": "SupplProvision",
+      "characters": 292
+    },
+    {
+      "sampleId": "00119c0468fa7e787f33c14bbf6005c9feb6893ba3c9c2b48f39717e2df42324",
+      "law": "323AC0000000028",
+      "title": "海上保安庁法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[2]",
+      "article": "28",
+      "scope": "MainProvision",
+      "characters": 44
+    },
+    {
+      "sampleId": "00119cd553ac0e54203e436403f64d1560ee8d95c44edd93ed8082852a614c52",
+      "law": "504M60000400015",
+      "title": "輸出貿易管理令別表第二の三の規定に基づき貨物を定める省令",
+      "revision": "20261016_508M60000400076",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[142]",
+      "article": "142",
+      "scope": "MainProvision",
+      "characters": 101
+    },
+    {
+      "sampleId": "0011b552f30f66a14ca49b3c910b253c9a891b26dc2e32bce0417412f06504f5",
+      "law": "329AC0000000165",
+      "title": "自衛隊法",
+      "revision": "20261001_507AC0000000044",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[45]",
+      "article": "115_15",
+      "scope": "MainProvision",
+      "characters": 618
+    },
+    {
+      "sampleId": "0011d036357edec637a22c94f1e665e204a8c2372d23bc63da68a986dcb64985",
+      "law": "417R00000003001",
+      "title": "日本学術会議事務局組織規則",
+      "revision": "20140801_426R00000003001",
+      "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 22
+    },
+    {
+      "sampleId": "0011f1b2091b8fe4b7046e93f000d29606ddd476d8c4fe2fa6dacf43fea88f67",
+      "law": "327AC0000000231",
+      "title": "航空法",
+      "revision": "20251201_507AC0000000055",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[37]",
+      "article": "123",
+      "scope": "MainProvision",
+      "characters": 161
+    },
+    {
+      "sampleId": "0012362a5fe5994897f1f873ca606d5a667dfdbb3197c7a5527835ab6581243e",
+      "law": "348AC0000000026",
+      "title": "金属鉱業等鉱害対策特別措置法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/SupplProvision[3]/Article[3]",
+      "article": "13",
+      "scope": "SupplProvision",
+      "characters": 38
+    },
+    {
+      "sampleId": "00123692ba4aa53de7f060efb355232a5739df5f9f4a79a635fde09798e59860",
+      "law": "323M40000100063",
+      "title": "児童福祉施設の設備及び運営に関する基準",
+      "revision": "20261001_508M60000002090",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[14]/Article[3]",
+      "article": "88_4",
+      "scope": "MainProvision",
+      "characters": 300
+    },
+    {
+      "sampleId": "0012762094021bf2f5689134f5140d257459bc6bfc41cb5e1c0672b4cc929b12",
+      "law": "322CO0000000024",
+      "title": "裁判所法施行令",
+      "revision": "19661220_341CO0000000381",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[15]",
+      "article": "15",
+      "scope": "MainProvision",
+      "characters": 286
+    },
+    {
+      "sampleId": "001278afeaba0ea6bebb70f6e639e20f268096c87c46b889b09840f97ba30aac",
+      "law": "342M50002000027",
+      "title": "建設業附属寄宿舎規程",
+      "revision": "20210401_502M60000100203",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[23]",
+      "article": "17",
+      "scope": "MainProvision",
+      "characters": 339
+    },
+    {
+      "sampleId": "0012c1493ae3675ce0cdaf74f3bd737e4d476a85e45308e853aee55485c6cd87",
+      "law": "415AC0000000077",
+      "title": "特定都市河川浸水被害対策法",
+      "revision": "20250601_504AC0000000068",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[1]",
+      "article": "30",
+      "scope": "MainProvision",
+      "characters": 441
+    },
+    {
+      "sampleId": "0012e62922af4562fb56921874c5fdcf91587c5dd927c924115f79751a552e2d",
+      "law": "408AC0000000109",
+      "title": "民事訴訟法",
+      "revision": "20260624_508AC0000000046",
+      "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[3]/Section[4]/Article[4]",
+      "article": "57",
+      "scope": "MainProvision",
+      "characters": 48
+    },
+    {
+      "sampleId": "0012faca5dd2b0e58462dc1e4b6cfd19a1d3636a1e03f501f121acb6bbb84e55",
+      "law": "345CO0000000335",
+      "title": "著作権法施行令",
+      "revision": "20260521_508CO0000000169",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[12]/Article[2]",
+      "article": "59",
+      "scope": "MainProvision",
+      "characters": 248
+    },
+    {
+      "sampleId": "001339a12667f8ca7449f9294efbfa21f5eba584c516339335f9ac85c4d75950",
+      "law": "415AC0000000110",
+      "title": "心神喪失等の状態で重大な他害行為を行った者の医療及び観察等に関する法律",
+      "revision": "20261001_507AC0000000087",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[7]/Article[4]",
+      "article": "77",
+      "scope": "MainProvision",
+      "characters": 223
+    },
+    {
+      "sampleId": "00136e958154611d6df164955cd8c5798816b1101416bc860d9661efcc0c00a1",
+      "law": "332M50000040015",
+      "title": "租税特別措置法施行規則",
+      "revision": "20261203_508M60000040021",
+      "xmlPath": "/Law/LawBody/SupplProvision[318]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 4640
+    },
+    {
+      "sampleId": "00137d7770f28aab52ffe1e90dd99103876011abc890f9c1941dac774466fa5f",
+      "law": "322AC0000000132",
+      "title": "農業協同組合法",
+      "revision": "20260812_508AC0000000064",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[3]/Article[2]",
+      "article": "82",
+      "scope": "MainProvision",
+      "characters": 714
+    },
+    {
+      "sampleId": "0013a99faa366e7cb036c5a38a01e08bbc153c991fdfe090b7d92ab5702bad80",
+      "law": "418AC0000000004",
+      "title": "石綿による健康被害の救済に関する法律",
+      "revision": "20261001_507AC0000000087",
+      "xmlPath": "/Law/LawBody/SupplProvision[19]/Article[2]",
+      "article": "2",
+      "scope": "SupplProvision",
+      "characters": 352
+    },
+    {
+      "sampleId": "001405b88a2730028e9d681602c36eeda8f90d52f414d1c17a4c870ff8c1f095",
+      "law": "334CO0000000306",
+      "title": "危険物の規制に関する政令",
+      "revision": "20260404_508CO0000000115",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[7]",
+      "article": "8_2",
+      "scope": "MainProvision",
+      "characters": 2866
+    },
+    {
+      "sampleId": "001430070181026ecd45b33c93ffd8d3e256a85fa0950f2700f8cf8bfde215e3",
+      "law": "402M50000100018",
+      "title": "歯科衛生士法に基づく指定登録機関及び指定試験機関に関する省令",
+      "revision": "20090901_421M60000100139",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[8]",
+      "article": "8",
+      "scope": "MainProvision",
+      "characters": 140
+    },
+    {
+      "sampleId": "001484f8dc410ca39f8c836bf1d1939ad9db93cfda44b34526c2ff2c5119b7c7",
+      "law": "413AC0000000065",
+      "title": "ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法",
+      "revision": "20260701_508AC0000000022",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[13]",
+      "article": "30",
+      "scope": "MainProvision",
+      "characters": 51
+    },
+    {
+      "sampleId": "0014dc08592978ccc04243e759dedded94c17743ef2610afd3300eeac5ea6938",
+      "law": "419CO0000000234",
+      "title": "独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構法施行令",
+      "revision": "20250501_507CO0000000101",
+      "xmlPath": "/Law/LawBody/MainProvision/Article[14]",
+      "article": "14",
+      "scope": "MainProvision",
+      "characters": 369
+    },
+    {
+      "sampleId": "00150d621f81eda63ba94276814bf4ca8a4ef1d6938898bf220789c35422e92a",
+      "law": "325CO0000000245",
+      "title": "地方税法施行令",
+      "revision": "20261124_508CO0000000083",
+      "xmlPath": "/Law/LawBody/SupplProvision[352]/Article[3]",
+      "article": "3",
+      "scope": "SupplProvision",
+      "characters": 1248
+    },
+    {
+      "sampleId": "00155cbe601aa7cd5f26fa09ffe3b9d0ebec415554499e565135ac3f87fc5de4",
+      "law": "413M60000002001",
+      "title": "内閣府本府組織規則",
+      "revision": "20261102_508M60000002093",
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[4]/Article[2]",
+      "article": "11",
+      "scope": "MainProvision",
+      "characters": 41
+    },
+    {
+      "sampleId": "0015690c5292a7b4f412fc8ff689926f9a6c5c64f043785fe529a34b4bc10ca5",
+      "law": "333CO0000000362",
+      "title": "国民健康保険法施行令",
+      "revision": "20260801_508CO0000000240",
+      "xmlPath": "/Law/LawBody/SupplProvision[72]/Article[1]",
+      "article": "1",
+      "scope": "SupplProvision",
+      "characters": 80
+    }
+  ]
+}
