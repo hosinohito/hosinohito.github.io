@@ -1,0 +1,407 @@
+{
+  "counts": {
+    "input": 376335,
+    "previous-unresolved": 44672,
+    "with-nested-definition": 56748,
+    "definition-markers": 72520,
+    "unresolved-with-nested-definition": 41926,
+    "unbalanced": 604,
+    "with-nested-effect": 123,
+    "effect-markers": 133,
+    "unresolved-with-outer-marker": 21,
+    "unresolved-with-both": 20
+  },
+  "outerTypes": [
+    {
+      "previous": "definition",
+      "outer": "definition",
+      "count": 1437
+    },
+    {
+      "previous": "definition",
+      "outer": "duty",
+      "count": 14
+    },
+    {
+      "previous": "definition",
+      "outer": "effort",
+      "count": 63
+    },
+    {
+      "previous": "definition",
+      "outer": "exemption",
+      "count": 28
+    },
+    {
+      "previous": "definition",
+      "outer": "inability",
+      "count": 32
+    },
+    {
+      "previous": "definition",
+      "outer": "permission",
+      "count": 1892
+    },
+    {
+      "previous": "definition",
+      "outer": "right",
+      "count": 1
+    },
+    {
+      "previous": "duty",
+      "outer": "duty",
+      "count": 6880
+    },
+    {
+      "previous": "duty",
+      "outer": "effort",
+      "count": 158
+    },
+    {
+      "previous": "duty",
+      "outer": "exemption",
+      "count": 1
+    },
+    {
+      "previous": "effect",
+      "outer": "effect",
+      "count": 1187
+    },
+    {
+      "previous": "effect",
+      "outer": "permission",
+      "count": 1
+    },
+    {
+      "previous": "effort",
+      "outer": "effort",
+      "count": 65
+    },
+    {
+      "previous": "exemption",
+      "outer": "exemption",
+      "count": 703
+    },
+    {
+      "previous": "inability",
+      "outer": "inability",
+      "count": 129
+    },
+    {
+      "previous": "penalty",
+      "outer": "penalty",
+      "count": 63
+    },
+    {
+      "previous": "permission",
+      "outer": "permission",
+      "count": 1672
+    },
+    {
+      "previous": "power_candidate",
+      "outer": "permission",
+      "count": 130
+    },
+    {
+      "previous": "prohibition",
+      "outer": "prohibition",
+      "count": 382
+    },
+    {
+      "previous": "right",
+      "outer": "right",
+      "count": 4
+    }
+  ],
+  "examples": [
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "10"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "第七条に規定する原因が消滅したときは、家庭裁判所は、本人、配偶者、四親等内の親族、後見人（未成年後見人及び成年後見人をいう。以下同じ。）、後見監督人（未成年後見監督人及び成年後見監督人をいう。以下同じ。）又は検察官の請求により、後見開始の審判を取り消さなければならない。",
+      "layers": {
+        "definitions": [
+          {
+            "parenthetical": [
+              45,
+              67
+            ],
+            "marker": [
+              58,
+              61
+            ]
+          },
+          {
+            "parenthetical": [
+              75,
+              101
+            ],
+            "marker": [
+              92,
+              95
+            ]
+          }
+        ],
+        "effects": [],
+        "outerMarker": {
+          "type": "duty",
+          "terminalStart": 74,
+          "terminalEnd": 82,
+          "conditionAnchorCount": 1,
+          "topicCandidates": [
+            0,
+            1
+          ],
+          "reviewRequired": true
+        },
+        "outerSpans": [
+          [
+            0,
+            44
+          ],
+          [
+            68,
+            74
+          ],
+          [
+            102,
+            135
+          ]
+        ]
+      }
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "制限行為能力者の相手方は、その制限行為能力者が行為能力者（行為能力の制限を受けない者をいう。以下同じ。）となった後、その者に対し、一箇月以上の期間を定めて、その期間内にその取り消すことができる行為を追認するかどうかを確答すべき旨の催告をすることができる。",
+      "layers": {
+        "definitions": [
+          {
+            "parenthetical": [
+              29,
+              51
+            ],
+            "marker": [
+              42,
+              45
+            ]
+          }
+        ],
+        "effects": [],
+        "outerMarker": {
+          "type": "permission",
+          "terminalStart": 96,
+          "terminalEnd": 102,
+          "conditionAnchorCount": 0,
+          "topicCandidates": [
+            0
+          ],
+          "reviewRequired": true
+        },
+        "outerSpans": [
+          [
+            0,
+            28
+          ],
+          [
+            52,
+            127
+          ]
+        ]
+      }
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "264_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "裁判所は、所有者を知ることができず、又はその所在を知ることができない土地（土地が数人の共有に属する場合にあっては、共有者を知ることができず、又はその所在を知ることができない土地の共有持分）について、必要があると認めるときは、利害関係人の請求により、その請求に係る土地又は共有持分を対象として、所有者不明土地管理人（第四項に規定する所有者不明土地管理人をいう。以下同じ。）による管理を命ずる処分（以下「所有者不明土地管理命令」という。）をすることができる。",
+      "layers": {
+        "definitions": [
+          {
+            "parenthetical": [
+              157,
+              184
+            ],
+            "marker": [
+              175,
+              178
+            ]
+          }
+        ],
+        "effects": [],
+        "outerMarker": {
+          "type": "permission",
+          "terminalStart": 112,
+          "terminalEnd": 118,
+          "conditionAnchorCount": 1,
+          "topicCandidates": [
+            0,
+            3
+          ],
+          "reviewRequired": true
+        },
+        "outerSpans": [
+          [
+            0,
+            36
+          ],
+          [
+            94,
+            156
+          ],
+          [
+            185,
+            196
+          ],
+          [
+            217,
+            227
+          ]
+        ]
+      }
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "264_8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "裁判所は、所有者を知ることができず、又はその所在を知ることができない建物（建物が数人の共有に属する場合にあっては、共有者を知ることができず、又はその所在を知ることができない建物の共有持分）について、必要があると認めるときは、利害関係人の請求により、その請求に係る建物又は共有持分を対象として、所有者不明建物管理人（第四項に規定する所有者不明建物管理人をいう。以下この条において同じ。）による管理を命ずる処分（以下この条において「所有者不明建物管理命令」という。）をすることができる。",
+      "layers": {
+        "definitions": [
+          {
+            "parenthetical": [
+              157,
+              191
+            ],
+            "marker": [
+              175,
+              178
+            ]
+          }
+        ],
+        "effects": [],
+        "outerMarker": {
+          "type": "permission",
+          "terminalStart": 112,
+          "terminalEnd": 118,
+          "conditionAnchorCount": 1,
+          "topicCandidates": [
+            0,
+            3
+          ],
+          "reviewRequired": true
+        },
+        "outerSpans": [
+          [
+            0,
+            36
+          ],
+          [
+            94,
+            156
+          ],
+          [
+            192,
+            203
+          ],
+          [
+            231,
+            241
+          ]
+        ]
+      }
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "264_9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "quote": "裁判所は、所有者による土地の管理が不適当であることによって他人の権利又は法律上保護される利益が侵害され、又は侵害されるおそれがある場合において、必要があると認めるときは、利害関係人の請求により、当該土地を対象として、管理不全土地管理人（第三項に規定する管理不全土地管理人をいう。以下同じ。）による管理を命ずる処分（以下「管理不全土地管理命令」という。）をすることができる。",
+      "layers": {
+        "definitions": [
+          {
+            "parenthetical": [
+              118,
+              144
+            ],
+            "marker": [
+              135,
+              138
+            ]
+          }
+        ],
+        "effects": [],
+        "outerMarker": {
+          "type": "permission",
+          "terminalStart": 131,
+          "terminalEnd": 137,
+          "conditionAnchorCount": 2,
+          "topicCandidates": [
+            0,
+            3
+          ],
+          "reviewRequired": true
+        },
+        "outerSpans": [
+          [
+            0,
+            117
+          ],
+          [
+            145,
+            156
+          ],
+          [
+            176,
+            186
+          ]
+        ]
+      }
+    }
+  ],
+  "note": "Nested and surrounding labels are separate hypotheses; offsets retained, legal scope not inferred."
+}
