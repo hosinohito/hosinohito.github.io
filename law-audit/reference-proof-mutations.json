@@ -1,0 +1,511 @@
+{
+  "counts": [
+    {
+      "type": "claim-evidence-mutation",
+      "correct": true,
+      "count": 12
+    },
+    {
+      "type": "control",
+      "correct": true,
+      "count": 12
+    },
+    {
+      "type": "neutral-unused-bit",
+      "correct": true,
+      "count": 12
+    },
+    {
+      "type": "target-duplicate-mutation",
+      "correct": true,
+      "count": 12
+    },
+    {
+      "type": "target-presence-mutation",
+      "correct": true,
+      "count": 12
+    }
+  ],
+  "rows": [
+    {
+      "sample": "Unified0000.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0000.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/00-target-presence-mutation.lean:6:128: error: tactic 'decide' proved that the proposition\n  (check0_0.all fun r => present0_0.testBit r.fst == r.snd.fst && multiple0_0.testBit r.fst == r.snd.snd) = true\nis false\n"
+    },
+    {
+      "sample": "Unified0000.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/00-target-duplicate-mutation.lean:6:128: error: tactic 'decide' proved that the proposition\n  (check0_0.all fun r => present0_0.testBit r.fst == r.snd.fst && multiple0_0.testBit r.fst == r.snd.snd) = true\nis false\n"
+    },
+    {
+      "sample": "Unified0000.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/00-claim-evidence-mutation.lean:6:128: error: tactic 'decide' proved that the proposition\n  (check0_0.all fun r => present0_0.testBit r.fst == r.snd.fst && multiple0_0.testBit r.fst == r.snd.snd) = true\nis false\n"
+    },
+    {
+      "sample": "Unified0000.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0035.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0035.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/01-target-presence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check1750_0.all fun r => present1750_0.testBit r.fst == r.snd.fst && multiple1750_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0035.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/01-target-duplicate-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check1750_0.all fun r => present1750_0.testBit r.fst == r.snd.fst && multiple1750_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0035.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/01-claim-evidence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check1750_0.all fun r => present1750_0.testBit r.fst == r.snd.fst && multiple1750_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0035.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0070.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0070.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/02-target-presence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check3500_0.all fun r => present3500_0.testBit r.fst == r.snd.fst && multiple3500_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0070.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/02-target-duplicate-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check3500_0.all fun r => present3500_0.testBit r.fst == r.snd.fst && multiple3500_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0070.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/02-claim-evidence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check3500_0.all fun r => present3500_0.testBit r.fst == r.snd.fst && multiple3500_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0070.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0105.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0105.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/03-target-presence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check5250_0.all fun r => present5250_0.testBit r.fst == r.snd.fst && multiple5250_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0105.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/03-target-duplicate-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check5250_0.all fun r => present5250_0.testBit r.fst == r.snd.fst && multiple5250_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0105.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/03-claim-evidence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check5250_0.all fun r => present5250_0.testBit r.fst == r.snd.fst && multiple5250_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0105.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0141.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0141.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/04-target-presence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check7050_0.all fun r => present7050_0.testBit r.fst == r.snd.fst && multiple7050_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0141.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/04-target-duplicate-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check7050_0.all fun r => present7050_0.testBit r.fst == r.snd.fst && multiple7050_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0141.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/04-claim-evidence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check7050_0.all fun r => present7050_0.testBit r.fst == r.snd.fst && multiple7050_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0141.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0176.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0176.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/05-target-presence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check8800_0.all fun r => present8800_0.testBit r.fst == r.snd.fst && multiple8800_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0176.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/05-target-duplicate-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check8800_0.all fun r => present8800_0.testBit r.fst == r.snd.fst && multiple8800_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0176.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/05-claim-evidence-mutation.lean:6:140: error: tactic 'decide' proved that the proposition\n  (check8800_0.all fun r => present8800_0.testBit r.fst == r.snd.fst && multiple8800_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0176.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0211.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0211.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/06-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check10550_0.all fun r => present10550_0.testBit r.fst == r.snd.fst && multiple10550_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0211.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/06-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check10550_0.all fun r => present10550_0.testBit r.fst == r.snd.fst && multiple10550_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0211.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/06-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check10550_0.all fun r => present10550_0.testBit r.fst == r.snd.fst && multiple10550_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0211.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0246.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0246.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/07-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check12300_0.all fun r => present12300_0.testBit r.fst == r.snd.fst && multiple12300_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0246.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/07-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check12300_0.all fun r => present12300_0.testBit r.fst == r.snd.fst && multiple12300_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0246.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/07-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check12300_0.all fun r => present12300_0.testBit r.fst == r.snd.fst && multiple12300_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0246.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0282.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0282.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/08-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check14100_0.all fun r => present14100_0.testBit r.fst == r.snd.fst && multiple14100_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0282.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/08-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check14100_0.all fun r => present14100_0.testBit r.fst == r.snd.fst && multiple14100_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0282.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/08-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check14100_0.all fun r => present14100_0.testBit r.fst == r.snd.fst && multiple14100_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0282.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0317.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0317.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/09-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check15850_0.all fun r => present15850_0.testBit r.fst == r.snd.fst && multiple15850_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0317.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/09-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check15850_0.all fun r => present15850_0.testBit r.fst == r.snd.fst && multiple15850_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0317.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/09-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check15850_0.all fun r => present15850_0.testBit r.fst == r.snd.fst && multiple15850_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0317.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0352.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0352.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/10-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check17600_0.all fun r => present17600_0.testBit r.fst == r.snd.fst && multiple17600_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0352.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/10-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check17600_0.all fun r => present17600_0.testBit r.fst == r.snd.fst && multiple17600_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0352.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/10-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check17600_0.all fun r => present17600_0.testBit r.fst == r.snd.fst && multiple17600_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0352.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0388.lean",
+      "type": "control",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "sample": "Unified0388.lean",
+      "type": "target-presence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/11-target-presence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check19400_0.all fun r => present19400_0.testBit r.fst == r.snd.fst && multiple19400_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0388.lean",
+      "type": "target-duplicate-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/11-target-duplicate-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check19400_0.all fun r => present19400_0.testBit r.fst == r.snd.fst && multiple19400_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0388.lean",
+      "type": "claim-evidence-mutation",
+      "expectedPass": false,
+      "actualPass": false,
+      "correct": true,
+      "diagnostic": "unified-reference-mutations/11-claim-evidence-mutation.lean:6:144: error: tactic 'decide' proved that the proposition\n  (check19400_0.all fun r => present19400_0.testBit r.fst == r.snd.fst && multiple19400_0.testBit r.fst == r.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "sample": "Unified0388.lean",
+      "type": "neutral-unused-bit",
+      "expectedPass": true,
+      "actualPass": true,
+      "correct": true,
+      "diagnostic": ""
+    }
+  ]
+}
