@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "reference-spans": 908460,
+    "unique-source-nodes": 468677,
+    "other-marker-in-sentence": 8798,
+    "near-preceding-marker": 6589
+  },
+  "note": "Conservative source-side historical-context tags, not target revision resolution. A present marker can be unrelated; absence of these markers does not establish present applicability."
+}
