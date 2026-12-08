@@ -22,7 +22,9 @@ def apply_and_check(z,manifest):
   counts.update(result['counts']);rows.append(dict(lawId=lid,mainPaths=sum(k[0][0]=='MainProvision' for k in e),unmatched=len(diff),referenceCounts=result['counts']))
  return {'amendment':manifest['amendment'],'stage':manifest['stage'],'rows':rows,'operations':sum(x['operations'] for x in events),'matches':sum(x['matches'] for x in events),'referenceCounts':counts,'limitations':'Central target after-state is the official published unimplemented version; 9 source laws are reconstructed by the amendment interpreter.'}
 def run(z,folder):
- p=Path(folder);manifest=json.load(open(p/'finance-stage-expanded.json'))
+ p=Path(folder);manifest_path=p/'finance-stage-expanded-manifest.json'
+ if not manifest_path.exists():manifest_path=p/'finance-stage-expanded.json'
+ manifest=json.load(open(manifest_path))
  mult=apply_and_check(z,manifest)
  old=json.load(open(p/'election-pre2021.json'));new=json.load(open(p/'election-fixed.json'))
  elec=u.compare_single_document(old,new,(p/'election-correction.txt').read_text(),'令和三年六月二日法律第五一号','公職選挙法')
