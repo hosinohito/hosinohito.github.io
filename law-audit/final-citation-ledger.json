@@ -1,0 +1,27 @@
+{
+  "states": {
+    "target-candidate": 878339,
+    "total": 908460,
+    "target-unresolved": 8469,
+    "possible-historical-target": 15387,
+    "target-absence-candidate": 5411,
+    "competing-targets": 854
+  },
+  "evidenceStatuses": {
+    "resolved": 92636,
+    "exists": 767901,
+    "exact-current-title": 71835,
+    "prior-explicit-alias": 36183,
+    "unresolved": 8492,
+    "ordered": 2019,
+    "absent-candidate": 6474,
+    "absent": 813,
+    "nested-context": 816,
+    "table-only-row-unresolved": 112,
+    "boundary": 33,
+    "row-scope-ambiguous": 3,
+    "source-level-missing": 1
+  },
+  "historicalTags": 15387,
+  "note": "Each located source span has an explicit review state. Target-candidate is not a verified semantic reading. Potential historical targets are not assumed to reference the latest target version. Unlocated external evidence is retained in a separate unresolved ledger."
+}
