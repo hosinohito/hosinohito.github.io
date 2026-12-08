@@ -1,0 +1,168 @@
+{
+  "asOf": "2026-12-08",
+  "sourceLaw": "502M60000800091",
+  "sourcePath": "12条1項",
+  "targetLaw": "327AC1000000180",
+  "targetPath": "47条の8第1項第1号",
+  "sourceURL": "https://laws.e-gov.go.jp/law/502M60000800091",
+  "targetURL": "https://laws.e-gov.go.jp/law/327AC1000000180",
+  "note": "施行日が同一の複数版やXML未取得は保留。過去版で代用しない。元の法令の引用が取得できた日だけを表示。",
+  "dates": [
+    {
+      "date": "2020-11-25",
+      "sourceRevision": [
+        "502M60000800091_20201125_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20201125_502AC0000000031"
+      ],
+      "targetStatus": "present",
+      "targetText": [
+        [
+          "協定の目的となる建物（以下「道路一体建物」という。）"
+        ]
+      ]
+    },
+    {
+      "date": "2020-12-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20201125_502AC0000000031"
+      ],
+      "targetStatus": "present",
+      "targetText": [
+        [
+          "協定の目的となる建物（以下「道路一体建物」という。）"
+        ]
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20210401_503AC0000000009"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2021-06-20",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20210620_503AC0000000009"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2021-09-25",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20210925_503AC0000000009"
+      ],
+      "targetStatus": "present",
+      "targetText": [
+        [
+          "協定の目的となる建物（以下「道路一体建物」という。）"
+        ]
+      ]
+    },
+    {
+      "date": "2022-04-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20220401_502AC0000000049",
+        "327AC1000000180_20220401_502AC0000000031"
+      ],
+      "targetStatus": "ambiguous",
+      "targetText": []
+    },
+    {
+      "date": "2022-06-17",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20220617_504AC0000000068"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2024-04-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20240401_505AC0000000034"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2025-04-16",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20250416_507AC0000000022"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2025-06-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20250601_504AC0000000068"
+      ],
+      "targetStatus": "missing-xml",
+      "targetText": []
+    },
+    {
+      "date": "2025-10-01",
+      "sourceRevision": [
+        "502M60000800091_20201201_000000000000000"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20251001_507AC0000000022"
+      ],
+      "targetStatus": "absent",
+      "targetText": []
+    },
+    {
+      "date": "2026-04-01",
+      "sourceRevision": [
+        "502M60000800091_20260401_508M60000800038"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20251001_507AC0000000022"
+      ],
+      "targetStatus": "absent",
+      "targetText": []
+    },
+    {
+      "date": "2026-07-23",
+      "sourceRevision": [
+        "502M60000800091_20260401_508M60000800038"
+      ],
+      "targetRevision": [
+        "327AC1000000180_20260723_508AC0000000065"
+      ],
+      "targetStatus": "absent",
+      "targetText": []
+    }
+  ]
+}
