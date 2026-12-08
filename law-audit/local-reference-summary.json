@@ -1,0 +1,415 @@
+{
+  "asOf": "20261208",
+  "sourceAsOf": "2026-11-29",
+  "counts": {
+    "eligible-hypotheses": 460602,
+    "exists": 205553,
+    "named-context-excluded": 155014,
+    "relative-form-unresolved": 25412,
+    "context-dependent-excluded": 50817,
+    "source-unresolved": 12346,
+    "nested-source-excluded": 7091,
+    "quote-not-found": 4253,
+    "absent-candidate": 97,
+    "relative-order-inconsistent": 16,
+    "duplicate-source-excluded": 3
+  },
+  "types": {
+    "PREV_exists": 119465,
+    "NEXT_exists": 22966,
+    "NAMED_exists": 35635,
+    "HERE_exists": 27487,
+    "NAMED_absent-candidate": 97
+  },
+  "samples": {
+    "exists": [
+      [
+        "114DF0000000063",
+        "3",
+        "114DF0000000063",
+        [
+          "3",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "122AC0000000034",
+        "4",
+        "122AC0000000034",
+        [
+          "4",
+          "1"
+        ],
+        "exists",
+        "前項ニ",
+        "local-PREV"
+      ],
+      [
+        "127M10000040002",
+        "6_2",
+        "127M10000040002",
+        [
+          "6_2",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "127M10000040002",
+        "9_2",
+        "127M10000040002",
+        [
+          "9_2",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "127M10000040002",
+        "18_3",
+        "127M10000040002",
+        [
+          "18_3",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "129AC0000000005",
+        "1",
+        "129AC0000000005",
+        [
+          "1",
+          "1"
+        ],
+        "exists",
+        "前項",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "4",
+        "130AC0000000029",
+        [
+          "4",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "4",
+        "130AC0000000029",
+        [
+          "4",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "6",
+        "130AC0000000029",
+        [
+          "6",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "14",
+        "130AC0000000029",
+        [
+          "14",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "23",
+        "130AC0000000029",
+        [
+          "23",
+          "1"
+        ],
+        "exists",
+        "前項ノ",
+        "local-PREV"
+      ],
+      [
+        "130AC0000000029",
+        "37",
+        "130AC0000000029",
+        [
+          "37",
+          "1"
+        ],
+        "exists",
+        "前項",
+        "local-PREV"
+      ]
+    ],
+    "absent-candidate": [
+      [
+        "322M40002000012",
+        "25_3",
+        "322M40002000012",
+        [
+          "25_3",
+          "2",
+          "4"
+        ],
+        "absent-candidate",
+        "第四号",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "6"
+        ],
+        "absent-candidate",
+        "第六項",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "4"
+        ],
+        "absent-candidate",
+        "第四項",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "6"
+        ],
+        "absent-candidate",
+        "第六項",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "6"
+        ],
+        "absent-candidate",
+        "第六項",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "6"
+        ],
+        "absent-candidate",
+        "第六項",
+        "local-NAMED"
+      ],
+      [
+        "324AC0000000195",
+        "96_4",
+        "324AC0000000195",
+        [
+          "96_4",
+          "6"
+        ],
+        "absent-candidate",
+        "第六項",
+        "local-NAMED"
+      ],
+      [
+        "325CO0000000089",
+        "59_8",
+        "325CO0000000089",
+        [
+          "59_8",
+          "10"
+        ],
+        "absent-candidate",
+        "第十項",
+        "local-NAMED"
+      ],
+      [
+        "325CO0000000089",
+        "59_8",
+        "325CO0000000089",
+        [
+          "59_8",
+          "12"
+        ],
+        "absent-candidate",
+        "第十二項",
+        "local-NAMED"
+      ],
+      [
+        "325CO0000000089",
+        "59_8",
+        "325CO0000000089",
+        [
+          "59_8",
+          "17"
+        ],
+        "absent-candidate",
+        "第十七項",
+        "local-NAMED"
+      ],
+      [
+        "326AC0000000126",
+        "36",
+        "326AC0000000126",
+        [
+          "36",
+          "2"
+        ],
+        "absent-candidate",
+        "第二項",
+        "local-NAMED"
+      ],
+      [
+        "326AC0000000126",
+        "36",
+        "326AC0000000126",
+        [
+          "36",
+          "4"
+        ],
+        "absent-candidate",
+        "第四項",
+        "local-NAMED"
+      ]
+    ]
+  },
+  "source": "https://huggingface.co/datasets/souzou-office/joubun-kun-law-data",
+  "attribution": "出典: e-Gov法令検索（デジタル庁）。条文くん（司法書士法人そうぞう）が加工、2026-12-07版、CC BY 4.0。当サイトで独自照合。",
+  "proof": {
+    "occurrences": {
+      "exists": 205553,
+      "absent-candidate": 97
+    },
+    "uniqueTargets": 151096,
+    "laws": 6467,
+    "passed": 130,
+    "leanVersion": "4.19.0"
+  },
+  "review": {
+    "counts": {
+      "table-only": 94,
+      "direct-or-mixed": 3
+    },
+    "directCases": [
+      {
+        "record": [
+          "326AC0000000126",
+          "36",
+          "326AC0000000126",
+          [
+            "36",
+            "2"
+          ],
+          "absent-candidate",
+          "第二項",
+          "local-NAMED"
+        ],
+        "title": "宗教法人法",
+        "classification": "direct-or-mixed",
+        "contexts": [
+          {
+            "table": false,
+            "parentTag": "ItemSentence",
+            "quote": "第二項中「第二十七条」とあるのは「第三十八条第一項」、「当該規則の変更の案」とあるのは「被包括関係の設定又は廃止に関する事項」"
+          }
+        ]
+      },
+      {
+        "record": [
+          "326AC0000000126",
+          "36",
+          "326AC0000000126",
+          [
+            "36",
+            "4"
+          ],
+          "absent-candidate",
+          "第四項",
+          "local-NAMED"
+        ],
+        "title": "宗教法人法",
+        "classification": "direct-or-mixed",
+        "contexts": [
+          {
+            "table": false,
+            "parentTag": "ItemSentence",
+            "quote": "第四項中「被包括関係の廃止に係る規則の変更の手続」とあるのは「被包括関係の廃止を伴う合併の手続」、「前三項」とあるのは「第三十四条から第三十七条まで」"
+          }
+        ]
+      },
+      {
+        "record": [
+          "409AC0000000123",
+          "12",
+          "409AC0000000123",
+          [
+            "12",
+            "2",
+            "1"
+          ],
+          "absent-candidate",
+          "第一号",
+          "local-NAMED"
+        ],
+        "title": "介護保険法",
+        "classification": "direct-or-mixed",
+        "contexts": [
+          {
+            "table": false,
+            "parentTag": "ParagraphSentence",
+            "quote": "第一号被保険者は、厚生労働省令で定めるところにより、被保険者の資格の取得及び喪失に関する事項その他必要な事項を市町村に届け出なければならない。"
+          },
+          {
+            "table": false,
+            "parentTag": "ParagraphSentence",
+            "quote": "第一号被保険者の属する世帯の世帯主は、その世帯に属する第一号被保険者に代わって、当該第一号被保険者に係る前項の規定による届出をすることができる。"
+          }
+        ]
+      }
+    ],
+    "conclusion": "94出現は読替え表等の文脈が必要。直接文3出現は宗教法人法の読替え指定2件と介護保険法の用語1件で、現行本則の参照先不在とはいえない。"
+  }
+}
