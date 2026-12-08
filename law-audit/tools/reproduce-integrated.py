@@ -9,7 +9,7 @@ def main():
  p.add_argument('archive',type=Path);p.add_argument('baseline',type=Path)
  p.add_argument('records',type=Path);p.add_argument('fixtures',type=Path)
  p.add_argument('destination',type=Path);p.add_argument('--stages',nargs='+',choices=['citations','proofs','types','mechanical','amendment','reading'],default=['citations','proofs','types','mechanical','amendment','reading'])
- p.add_argument('--plan-only',action='store_true')
+ p.add_argument('--plan-only',action='store_true');p.add_argument('--lean',default='lean');p.add_argument('--resume',action='store_true')
  a=p.parse_args();src=Path(__file__).resolve().parent
  z,b,r,f,o=[x.resolve() for x in (a.archive,a.baseline,a.records,a.fixtures,a.destination)]
  if o in (b,r,f) or any(x in o.parents for x in (b,r,f)):
@@ -20,9 +20,10 @@ def main():
    for block in iter(lambda:stream.read(4*1024*1024),b''):h.update(block)
   if h.hexdigest()!='4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15':
    p.error('wrong archive snapshot')
-  o.mkdir(parents=True,exist_ok=False)
+  o.mkdir(parents=True,exist_ok=a.resume)
   if 'citations' in a.stages and 'proofs' in a.stages:
-   (o/'provisions.jsonl.gz').symlink_to(b/'provisions.jsonl.gz')
+   link=o/'provisions.jsonl.gz'
+   if not link.exists():link.symlink_to(b/'provisions.jsonl.gz')
  day='20261208';steps=[]
  def cmd(script,*args):
   steps.append([sys.executable,str(src/script),*map(str,args)])
@@ -42,7 +43,7 @@ def main():
   cmd('explicit-inactive-targets.py',z,day,dep('final-citation-ledger','citations'),gz('explicit-inactive-targets'),summary('explicit-inactive-targets'))
   cmd('deletion-proof-packed.py',gz('explicit-inactive-targets'),b/'provisions.jsonl.gz',o/'deletion-proof')
   cmd('relative-group-proof.py',o if 'citations' in a.stages else b,o/'relative-group-proof')
-  for d in ('unified-proof','deletion-proof','relative-group-proof'):cmd('check-lean.py',o/d,'--jobs',4)
+  for d in ('unified-proof','deletion-proof','relative-group-proof'):cmd('check-lean.py',o/d,'--jobs',4,'--lean',a.lean)
  if 'types' in a.stages:
   cmd('article-rule-ledger.py',z,day,b/'integrated-rule-inventory.jsonl.gz',b/'rule-context-edges.jsonl.gz',dep('final-citation-ledger','citations'),r/'reading-pilot-result.json',gz('article-rule-ledger'),summary('article-rule-ledger'))
   cmd('nonarticle-rule-ledger.py',z,day,b/'integrated-rule-inventory.jsonl.gz',b/'rule-context-edges.jsonl.gz',gz('nonarticle-rule-ledger'),summary('nonarticle-rule-ledger'))
@@ -64,9 +65,16 @@ def main():
  if a.plan_only:
   print(json.dumps(steps,ensure_ascii=False,indent=2));return
  manifest={'stages':a.stages,'steps':[],'status':'running'}
+ if a.resume:
+  previous=json.loads((o/'execution.json').read_text())
+  if previous['stages']!=a.stages:p.error('resume stage mismatch')
+  for completed,planned in zip(previous['steps'],steps):
+   if completed['returncode']:break
+   if completed['command']!=planned:p.error('resume command mismatch')
+   manifest['steps'].append(completed)
  def save():(o/'execution.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
  save()
- for command in steps:
+ for command in steps[len(manifest['steps']):]:
   start=time.monotonic()
   with (o/'execution.log').open('a') as log:
    result=subprocess.run(command,stdout=log,stderr=subprocess.STDOUT)
