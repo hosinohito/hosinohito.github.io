@@ -212,3 +212,12 @@ python tools/check-lean.py proof-application
 (cd tools && python test-application-cycles.py)
 ```
 自己参照候補の独立読解は `application-cycles.json` の日本法令索引・改正番号を参照。機械上の循環と意味上の循環を区別する。
+
+## 規則型と適用範囲の比較
+```sh
+python tools/norm-v2.py "$ZIP" "$DAY" output
+python tools/norm-modal-pairs.py output
+lean proofs/ModalScope.lean
+(cd tools && python test-norm-modal-pairs.py)
+```
+18組の原文レビューの判定根拠・版は公開 `norm-modal-pairs.json` に保存した。手動判断と抽出結果は別工程。
