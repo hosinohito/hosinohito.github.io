@@ -2,19 +2,19 @@
   "counts": {
     "total-local-groups": 426003,
     "total-source-members": 752024,
-    "local-groups-read": 250,
-    "source-members-with-identical-local-text-read": 8807,
-    "context-marked-member-count-in-read-groups": 5023
+    "local-groups-read": 290,
+    "source-members-with-identical-local-text-read": 8848,
+    "context-marked-member-count-in-read-groups": 5064
   },
   "actualRepresentativeReadings": {
     "article-representatives-read": 100,
-    "article-text-group-representatives-read": 150
+    "article-text-group-representatives-read": 190
   },
   "firstReadingOutcomes": {
-    "no-local-candidate": 86,
-    "context-needed": 155,
+    "no-local-candidate": 88,
+    "context-needed": 191,
     "candidate": 4,
-    "no-rule": 3,
+    "no-rule": 5,
     "scope-needed": 2
   },
   "note": "Local reading may be shared for exact same text; the member-specific target/edition/context and separate second readings are not counted complete. Candidate group reviews are tracked separately."
