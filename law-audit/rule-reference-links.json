@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "external-reference-records": 105687,
+    "external-no-exact-candidate": 101798,
+    "external-linked-source": 3879,
+    "external-status-unresolved": 203,
+    "external-status-exists": 3640,
+    "external-status-absent": 36,
+    "external-ambiguous-candidate": 10,
+    "context-reference-records": 12791,
+    "context-no-exact-candidate": 6701,
+    "context-linked-source": 6090
+  },
+  "note": "Unique source candidate matched by exact normalized sentence hash and structural path; legacy external records lack revision/scope so unique matching is necessary, not sufficient for semantic identity. Target path remains citation locator, not a legal-rule dependency."
+}
