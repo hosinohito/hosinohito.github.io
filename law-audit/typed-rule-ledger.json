@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "typed-source-nodes": 953465,
+    "balanced-clause-candidates": 952861,
+    "with-topic-candidates": 803690,
+    "with-condition-candidates": 247733,
+    "non-typed-existing-node": 208650,
+    "unbalanced-clause-candidates": 604,
+    "typed-nonarticle-nodes": 146308,
+    "article-unclassified": 18027,
+    "article-machine-candidate": 362056,
+    "article-explicit-deletion": 3758,
+    "new-source-nodes": 921599,
+    "new-source-overlap": 504608
+  },
+  "types": {
+    "duty": 247663,
+    "effect": 474429,
+    "exemption": 32340,
+    "permission": 83545,
+    "definition": 155401,
+    "power": 177478,
+    "power_candidate": 3748,
+    "inability": 4627,
+    "penalty": 7727,
+    "right": 260,
+    "prohibition": 11860,
+    "effort": 6677
+  },
+  "note": "All visible article units remain represented; candidate types, conditions and topics are linked to exact source text. Neither an unclassified unit nor a candidate establishes a legal conclusion."
+}
