@@ -1,0 +1,197 @@
+{
+  "sampleBlocks": 8,
+  "variants": [
+    {
+      "file": "Deletion000.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion000.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/0-mutation.lean:7:166: error: tactic 'decide' proved that the proposition\n  (checks21.all fun r =>\n      present21.testBit r.fst == r.snd.fst && multiple21.testBit r.fst == r.snd.snd.fst &&\n        deleted21.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion000.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion001.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion001.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/1-mutation.lean:7:161: error: tactic 'decide' proved that the proposition\n  (checks7.all fun r =>\n      present7.testBit r.fst == r.snd.fst && multiple7.testBit r.fst == r.snd.snd.fst &&\n        deleted7.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion001.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion002.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion002.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/2-mutation.lean:7:161: error: tactic 'decide' proved that the proposition\n  (checks2.all fun r =>\n      present2.testBit r.fst == r.snd.fst && multiple2.testBit r.fst == r.snd.snd.fst &&\n        deleted2.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion002.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion003.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion003.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/3-mutation.lean:7:166: error: tactic 'decide' proved that the proposition\n  (checks40.all fun r =>\n      present40.testBit r.fst == r.snd.fst && multiple40.testBit r.fst == r.snd.snd.fst &&\n        deleted40.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion003.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion004.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion004.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/4-mutation.lean:7:166: error: tactic 'decide' proved that the proposition\n  (checks23.all fun r =>\n      present23.testBit r.fst == r.snd.fst && multiple23.testBit r.fst == r.snd.snd.fst &&\n        deleted23.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion004.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion005.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion005.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/5-mutation.lean:7:161: error: tactic 'decide' proved that the proposition\n  (checks0.all fun r =>\n      present0.testBit r.fst == r.snd.fst && multiple0.testBit r.fst == r.snd.snd.fst &&\n        deleted0.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion005.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion006.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion006.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/6-mutation.lean:7:166: error: tactic 'decide' proved that the proposition\n  (checks14.all fun r =>\n      present14.testBit r.fst == r.snd.fst && multiple14.testBit r.fst == r.snd.snd.fst &&\n        deleted14.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion006.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion007.lean",
+      "variant": "control",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    },
+    {
+      "file": "Deletion007.lean",
+      "variant": "mutation",
+      "expectedPass": false,
+      "passed": false,
+      "correct": true,
+      "diagnostic": "deletion-mutations/7-mutation.lean:7:166: error: tactic 'decide' proved that the proposition\n  (checks47.all fun r =>\n      present47.testBit r.fst == r.snd.fst && multiple47.testBit r.fst == r.snd.snd.fst &&\n        deleted47.testBit r.fst == r.snd.snd.snd) =\n    true\nis false\n"
+    },
+    {
+      "file": "Deletion007.lean",
+      "variant": "neutral",
+      "expectedPass": true,
+      "passed": true,
+      "correct": true,
+      "diagnostic": ""
+    }
+  ]
+}
