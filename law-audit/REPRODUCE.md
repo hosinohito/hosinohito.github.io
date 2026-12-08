@@ -124,3 +124,13 @@ python tools/check-lean.py proof-delegation
 python tools/amendment-text.py election-pre2021.json election-fixed.json election-correction-commands.json output/election-amendment-text.json
 ```
 参議院法制局の令和3年法律第51号のPDFから取得した本則2命令を使用。附則1パスは未適用。
+
+## 複合改正と文脈参照
+
+```sh
+python tools/amendment-compound.py jas-post2022.json jas-fixed.json jas-amendment-commands.json output/jas-amendment-compound.json
+python tools/context-refs.py "$ZIP" "$DAY" output
+python tools/relative-proofgen.py output proof-context context-refs.jsonl.gz
+python tools/check-lean.py proof-context
+```
+JAS法の直前版は `325AC0000000175_20220525_504AC0000000049` などではなく、`historical-regressions.json` とe-Gov版一覧に従い2022-05-25施行版を取得する。第69条のみの適用比較。
