@@ -1,0 +1,138 @@
+{
+  "amendment": "令和8年法律64号",
+  "stage": "2027-04-01",
+  "source": {
+    "url": "https://www.fsa.go.jp/common/diet/221/02/01.pdf",
+    "stagePages": [
+      442,
+      443
+    ],
+    "stageSelector": "附則第一条第四号"
+  },
+  "targets": [
+    {
+      "lawId": "324AC0000000183",
+      "title": "協同組合による金融事業に関する法律",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "326AC1000000238",
+      "title": "信用金庫法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "416AC0000000154",
+      "title": "信託業法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "327AC0000000187",
+      "title": "長期信用銀行法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "328AC0100000227",
+      "title": "労働金庫法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "356AC0000000059",
+      "title": "銀行法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    },
+    {
+      "lawId": "407AC0000000105",
+      "title": "保険業法",
+      "before": "20260812_508AC0000000064",
+      "after": "20270401_508AC0000000064"
+    }
+  ],
+  "commands": [
+    {
+      "lawId": "324AC0000000183",
+      "date": "2027-04-01",
+      "amendmentArticle": 48,
+      "sourcePage": 493,
+      "command": "第六条の五の十一第一項中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "326AC1000000238",
+      "date": "2027-04-01",
+      "amendmentArticle": 51,
+      "sourcePage": 496,
+      "command": "第八十九条の二第一項中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "416AC0000000154",
+      "date": "2027-04-01",
+      "amendmentArticle": 67,
+      "sourcePage": 511,
+      "command": "第二十四条の二中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "327AC0000000187",
+      "date": "2027-04-01",
+      "amendmentArticle": 52,
+      "sourcePage": 497,
+      "command": "第十七条の二中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "328AC0100000227",
+      "date": "2027-04-01",
+      "amendmentArticle": 53,
+      "sourcePage": 499,
+      "command": "第九十四条の二中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "356AC0000000059",
+      "date": "2027-04-01",
+      "amendmentArticle": 62,
+      "sourcePage": 504,
+      "command": "第十三条の四中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "356AC0000000059",
+      "date": "2027-04-01",
+      "amendmentArticle": 62,
+      "sourcePage": 505,
+      "command": "第五十二条の二の五中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "356AC0000000059",
+      "date": "2027-04-01",
+      "amendmentArticle": 62,
+      "sourcePage": 505,
+      "command": "第五十二条の四十五の二中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "356AC0000000059",
+      "date": "2027-04-01",
+      "amendmentArticle": 62,
+      "sourcePage": 505,
+      "command": "第五十二条の六十の十七中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    },
+    {
+      "lawId": "407AC0000000105",
+      "date": "2027-04-01",
+      "amendmentArticle": 63,
+      "sourcePage": 506,
+      "command": "第三百条の二中「特定投資家向け有価証券」を「特定投資家等向け有価証券」に改める。",
+      "allOccurrences": true
+    }
+  ]
+}
