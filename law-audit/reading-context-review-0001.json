@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "batch": 3,
+      "rowIndex": 22,
+      "unitId": "0013059473a653d7a58b32ecec7b4a06cd55d0214b85680ee0c741ab562399fa",
+      "sourceHash": "0013059473a653d7a58b32ecec7b4a06cd55d0214b85680ee0c741ab562399fa",
+      "representative": {
+        "articleId": "518ca0ca5602a3a1bf212862811ded18ba5557d078f759b61f1bf08dddaefee4",
+        "law": "356AC0000000059",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/SupplProvision[62]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "status": "explained-extract",
+      "reason": "固定XMLの親附則にExtract=true。公布法律附則第10条第2項は全8号で、銀行のみ第1号を収録した抄録。欠落誤りではない。",
+      "sources": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170602049.htm"
+      ]
+    },
+    {
+      "batch": 2,
+      "rowIndex": 17,
+      "unitId": "000adae7c27b4085c7b80697b55b92f95fff6a24422b6e83083cd19194971d81",
+      "sourceHash": "000adae7c27b4085c7b80697b55b92f95fff6a24422b6e83083cd19194971d81",
+      "representative": {
+        "articleId": "a9f6590186616509374a02830cb933355b9f6b53f0188a72238f5f2c3eb31181",
+        "law": "340CO0000000096",
+        "revision": "20261201_508CO0000000093",
+        "xmlPath": "/Law/LawBody/SupplProvision[154]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "status": "unresolved-scope",
+      "reason": "平成6年法律111号附則5条3項の3号は一定の仕入れ、4号は一定の譲渡等、5号は委任された仕入れ等。前後の日付と括弧の係り先が疑義の中心であり、3号・4号の参照は課税貨物に直接適合するとは限らない。5号の対象を定める当時の政令と原改正政令を確認するまで空条件・適用漏れを確定しない。",
+      "sources": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941202111.htm",
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941202109.htm"
+      ]
+    }
+  ],
+  "note": "局所一次読解とは別の再読・参照先確認。未解決の法的解釈を確定誤り扱いしない。"
+}
