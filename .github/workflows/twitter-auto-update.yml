@@ -1,6 +1,6 @@
 # Optional: copy this file to .github/workflows/twitter-auto-update.yml
 # and set GitHub Pages -> Build and deployment -> Source: GitHub Actions.
-# Builds on push and every 6 hours, no token/secret required for FxTwitter.
+# Deploys on push; refreshes Twitter on schedule or manual dispatch.
 name: Twitter snapshot + Pages
 on:
   push:
@@ -23,20 +23,35 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
         with:
           python-version: '3.12'
       - name: Refresh public posts (previous data kept on failure)
+        if: github.event_name != 'push'
         continue-on-error: true
         run: python tools/update_twitter.py
       - name: Save fetched posts
+        if: github.event_name != 'push'
         run: |
           git config user.name "portfolio-updater"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/twitter-snapshot.js
           if ! git diff --cached --quiet; then
             git commit -m "Update public Twitter snapshot"
-            git push
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
+            echo '::warning::Snapshot could not be saved after three attempts; deploying latest saved main.'
+            git fetch origin main
+            git reset --hard origin/main
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
