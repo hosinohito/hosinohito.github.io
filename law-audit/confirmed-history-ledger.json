@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-08",
   "counts": {
-    "confirmed-current-xml": 22,
+    "confirmed-current-xml": 23,
     "snapshot-limited": 3
   },
   "rows": [
@@ -505,6 +505,24 @@
       "previousClean": "2024-12-24",
       "causeStatus": "change-interval",
       "note": "ＡＭｎの除外がＡＯ’ｎを参照するが現行定義はＡＯｎ。旧2024年12月24日版ではＡＯ’ｎが広域化事業として定義されていた。発生改正、画像式、計算影響は未確定。"
+    },
+    {
+      "law": "346M50002000024",
+      "title": "高年齢者等の雇用の安定等に関する法律施行規則",
+      "classification": "confirmed-current-xml",
+      "firstObserved": "2026-04-01",
+      "causalAmendment": "令和7年厚生労働省令第30号（本則改正2025-04-01施行）",
+      "officialGazetteChecked": false,
+      "evidenceFiles": [
+        "reading-context-review-0004.json"
+      ],
+      "officialPublication": "https://www.jil.go.jp/kokunai/mm/hourei/syourei/20250328.html",
+      "id": "aged-employment-stale-item-7",
+      "site": "第6条第1項第4号・第5号",
+      "kind": "stale-renumbered-reference",
+      "previousClean": "2024-04-01",
+      "causeStatus": "target-renumbering",
+      "note": "同条第3項旧第4号削除と旧第5〜7号繰上げを独立行政法人労働政策研究・研修機構掲載新旧対照で確認。現行XMLの第3項は第6号までで、第1項に不存在第7号参照が2箇所残る。第1項の他の参照も繰上げに追随していない。官報正本未照合。"
     }
   ],
   "note": "現行XMLの不一致確認と官報原本における法律本文誤記を区別。取得不可能な版は無期限の作業待ちとせず、原因確度と調査範囲を記録。",
@@ -513,7 +531,7 @@
     "edition-transition": 3,
     "oldest-acquired-edition": 6,
     "snapshot-only": 2,
-    "target-renumbering": 2,
+    "target-renumbering": 3,
     "bounded-introduction": 1,
     "official-amendment-target-move": 1,
     "origin-unresolved": 6,
