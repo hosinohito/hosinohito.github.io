@@ -1,0 +1,305 @@
+{
+  "seed": 31,
+  "sample": 15,
+  "matches": 15,
+  "rows": [
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "85"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "definition",
+      "humanLabel": "definition",
+      "detail": "explicit-definition",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "26"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "definition",
+      "humanLabel": "definition",
+      "detail": "item-inherited-term",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "4_2"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "definition",
+      "humanLabel": "definition",
+      "detail": "item-inherited-term",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "252"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "duty",
+      "humanLabel": "duty",
+      "detail": "strict-duty",
+      "match": true
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "19"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "duty",
+      "humanLabel": "duty",
+      "detail": "strict-duty",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "816_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "duty",
+      "humanLabel": "duty",
+      "detail": "strict-duty",
+      "match": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "121"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "effect",
+      "humanLabel": "effect",
+      "detail": "legal-fiction",
+      "match": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "512"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "effect",
+      "humanLabel": "effect",
+      "detail": "incorporation-by-reference",
+      "match": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "420"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "effect",
+      "humanLabel": "effect",
+      "detail": "presumption",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "708"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "exemption",
+      "humanLabel": "exemption",
+      "detail": "exemption",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "206_2"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "exemption",
+      "humanLabel": "exemption",
+      "detail": "exemption",
+      "match": true
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "109_4"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "terminal": "exemption",
+      "humanLabel": "exemption",
+      "detail": "exemption",
+      "match": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "265"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "right",
+      "humanLabel": "right",
+      "detail": "use-right",
+      "match": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "741"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "right",
+      "humanLabel": "right",
+      "detail": "priority-right",
+      "match": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "192"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "terminal": "right",
+      "humanLabel": "right",
+      "detail": "acquisition-of-right",
+      "match": true
+    }
+  ],
+  "note": "Stratified purpose sample of three civil/commercial laws; validates broad terminal type only, not conditions or coverage."
+}
