@@ -1,0 +1,209 @@
+{
+  "reviews": [
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "37"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "連結条件は正しく保持。登記義務の主体はこの文だけからは特定しない。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "98"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "条件範囲は正しい。「意思表示」は文法上の主題であり行為者ではない。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "251"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "条件範囲は正しい。請求により、は行為そのものではなく手続条件。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "252_2"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "条件範囲は正しい。請求により、は手続条件。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "258"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "二条件の選択を保持。請求者の明示がない。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "262_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "不動産の共有と他共有者不明の条件を分けた点は一致。請求要件の意味分類が残る。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "262_3"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "共有条件と不明条件の区分は一致。停止条件は別の法律効果に属する。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "264_9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "侵害又はおそれを一範囲で保持。必要性判断と請求要件は別条件。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "264_14"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "improved",
+      "reason": "侵害又はおそれを一範囲で保持。必要性判断と請求要件は別条件。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "275"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "partial",
+      "reason": "不可抗力によって、が条件から離れて行為側に残る。共通原因の範囲の復元が必要。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "377"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "unresolved",
+      "reason": "通知を受け、の接続端を認識できず、選択条件の前半が行為側に残る。"
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "424_3"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "verdict": "partial",
+      "reason": "条件の主語を行為者と誤認。行為者の債権者は、が行為側に残る。"
+    }
+  ],
+  "note": "先頭12件の目的抽出、無作為標本ではない。条件境界の改善の判定であり完全な規則意味解析の正答率ではない。"
+}
