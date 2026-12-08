@@ -1,0 +1,210 @@
+{
+  "counts": {
+    "equal": 40,
+    "different": 0,
+    "missing": 0
+  },
+  "rows": [
+    {
+      "file": "amendment-audit-suite.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "article-rule-ledger-context.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "article-rule-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "article-rule-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "citation-graph-audit.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "defunct-agencies.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "defunct-agencies.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "explicit-inactive-targets.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "explicit-inactive-targets.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "external-citation-spans.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "external-citation-spans.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger-extended.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "historical-citation-context.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "historical-citation-context.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "merged-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "merged-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "nonarticle-rule-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "nonarticle-rule-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "norm-predicate-candidates.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "norm-predicate-candidates.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "norm-ranked-pairs-all.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "numbering-gaps.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "provisions.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "reading-context-update.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "reading-progress.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "reading-record-integrity.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "reading-unit-plan.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "reading-unit-plan.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-occurrences.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "submitted-bill-regression.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "typed-rule-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "typed-rule-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "typed-rule-quote-fidelity.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "unified-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "unified-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    }
+  ],
+  "note": "File equality is bytewise after gzip decompression or parsed JSON equality. This is not independent legal adjudication."
+}
