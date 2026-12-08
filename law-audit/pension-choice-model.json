@@ -1,0 +1,28 @@
+{
+  "law": "334AC0000000141",
+  "revision": "20261001_507AC0000000074",
+  "sourceArticle": "20",
+  "externalReference": "https://dspace.jaist.ac.jp/dspace/bitstream/10119/16096/1/fulltext6.pdf",
+  "pdfPages": [
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "officialPractice": "https://www.nenkin.go.jp/service/yougo/hagyo/heikyuchosei.html",
+  "simplifiedBothApplicationImpliesBothRelease": true,
+  "stateModel": {
+    "application-time-only": {
+      "reachableStates": 15,
+      "doubleReleaseStateCount": 3,
+      "counterexampleExists": true
+    },
+    "guard-at-decision": {
+      "reachableStates": 12,
+      "doubleReleaseStateCount": 0,
+      "counterexampleExists": false
+    }
+  },
+  "interpretation": "Paragraph 3 creates a deemed application, not an express automatic release. Paragraph 2 checks the other release. A model rechecking at decision preserves exclusivity; an application-only check leaves a concurrency ambiguity. Official administrative practice selects one in the mutually exclusive case. The experiment does not assert that the law requires the decision guard or that the published counterexample is a real legal defect."
+}
