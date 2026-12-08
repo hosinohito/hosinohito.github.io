@@ -1,0 +1,134 @@
+{
+  "counts": {
+    "proviso-sibling": 17750,
+    "direct-list-child": 230230,
+    "ambiguous-proviso-groups": 789,
+    "unique-dependencies": 247180,
+    "unlabeled-dependencies": 234426,
+    "reviewed-source-dependencies": 15,
+    "reviewed-source-covered-by-surface-or-dependency": 21
+  },
+  "pensionExamples": [
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "f0b53d7ad566d00a38465b3164f300230bdda417172d7c90ad451e48f87d0270",
+      "to": "2767b66a69ec036497361e4afc8d293e27555031cfdd4879255757ecfb1326bb",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "f0b53d7ad566d00a38465b3164f300230bdda417172d7c90ad451e48f87d0270",
+      "to": "160831b4f47281f140a67619d33bfdfd42d8f64b74f4e6d6bbdf8237eb001205",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "f0b53d7ad566d00a38465b3164f300230bdda417172d7c90ad451e48f87d0270",
+      "to": "a35b7aca43ee2792d86ce3a95ae53744c2ff0cec0e44182a632d2117f5b9ddad",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "to": "d4972c82225ac5a0218ad4603e878b71f167d7c86c8b1a56dc38433fd5421881",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "to": "450acce01113d872424bfc3cec4f4c87518221196dce38e215fa8f44e5b9fee7",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "to": "501ba43fe14dccf242fcc05522132b943405394eab1f28bc16109e4e1df3489e",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "to": "86a1f7cffdbf47f8c23e8e5275b259452b998a1dde4980c984107115904a0eae",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "to": "21fdb74a062263e0eab9c6b7ffb011b7f3a9749d96bf317f9a100f0a707e3b60",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "a559d23865da153b5efa4488bf30dd9b663f28a1ddb323fec9f5294eb19ce663",
+      "to": "b63e52da746661d931de50ae81d906359c6e1edbafcf2d9af6d61fccbb5355b8",
+      "kind": "proviso-sibling",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "63fa93b137a9fc8642ef18245d5c854c1bbfaf24c3fc4d30e612e69e7c67baea",
+      "to": "6856b6b19ca5c5567b3cf8ed66b270a81ef5462493accfb5db6732d386089bb5",
+      "kind": "proviso-sibling",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "to": "3b088e57ace9709397a8dd5b3fd696dcd3627b3b57b41c2e866e782fd4070382",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "to": "70e98586b1cd81f402c6d7601c85a6753067dd8e8e6ae4fa5266170b46a67fb8",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "to": "130fb504814cc585058c33d3b21ec2618c6284a477a330d7f9adf9ebb1fcd1de",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "to": "7a14c7f2688945d76653df157e8fb20349dd68c69f737f2a705f158c4b013331",
+      "kind": "direct-list-child",
+      "targetLabeled": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "from": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "to": "8a814ceafd9e250cd23a67b1e57ba509dd0be515f80328d8b858447d2edf47c8",
+      "kind": "proviso-sibling",
+      "targetLabeled": false
+    }
+  ],
+  "note": "Edges reflect direct XML structure and explicit list markers, not Boolean semantics or complete cross-reference resolution."
+}
