@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "joubun-verified-refs": {
+      "input": 915819,
+      "unique": 561209,
+      "ambiguous": 354417,
+      "unmatched": 193
+    },
+    "joubun-local-verified": {
+      "input": 205650,
+      "unique": 95617,
+      "ambiguous": 110033
+    },
+    "alias-refs-verified": {
+      "input": 201488,
+      "unique": 108018,
+      "ambiguous": 93470
+    }
+  },
+  "note": "External records already had structural target verification; this adds unique current XML source spans. No exact source if wording changed or occurs repeatedly in the source unit. Alias records are law-only targets."
+}
