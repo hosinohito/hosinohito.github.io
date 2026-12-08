@@ -57,6 +57,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .
+      - name: Wait for uploaded artifact visibility
+        run: sleep 10
       - id: deployment
         uses: actions/deploy-pages@v4
         continue-on-error: true
