@@ -221,3 +221,13 @@ lean proofs/ModalScope.lean
 (cd tools && python test-norm-modal-pairs.py)
 ```
 18組の原文レビューの判定根拠・版は公開 `norm-modal-pairs.json` に保存した。手動判断と抽出結果は別工程。
+
+## 明示個数・表合計・換算表記
+```sh
+python tools/enumerated-counts.py "$ZIP" "$DAY" output
+python tools/table-totals.py "$ZIP" "$DAY" output
+python tools/quantity-equivalence.py "$ZIP" "$DAY" output
+python tools/numerical-claims-proof.py output NumericalClaims.lean
+lean NumericalClaims.lean
+(cd tools && python test-enumerated-counts.py && python test-table-totals.py && python test-quantity-equivalence.py)
+```
