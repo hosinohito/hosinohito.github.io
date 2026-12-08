@@ -1,7 +1,12 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-08T15:44+09:00",
+  "fetchedAt": "2026-12-08T15:56+09:00",
   "posts": [
+    {
+      "id": "2130192701652079084",
+      "text": "埼玉ってあんなとこにあるんだ。知らなかった。",
+      "date": "Tue Dec 08 06:48"
+    },
     {
       "id": "2130190488745701586",
       "text": "あったかすぎる",
@@ -26,11 +31,6 @@ window.TWITTER_SNAPSHOT = {
       "id": "2130154785383031026",
       "text": "偽スイソゲームで遊んだ！\n融合 1063 回 / 超新星爆発 3 回\n#偽スイソゲーム https://hosinohito.github.io/fake-suiso/",
       "date": "Tue Dec 08 04:17"
-    },
-    {
-      "id": "2130108947503968677",
-      "text": "gmoの個人情報漏洩もやばいけどそれとは規模が違うやばい案件",
-      "date": "Tue Dec 08 01:15"
     }
   ]
 };
