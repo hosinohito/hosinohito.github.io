@@ -1,0 +1,122 @@
+{
+  "unitId": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+  "sourceHash": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+  "representative": {
+    "articleId": "2053553200c3c644c4ab5dccea179f143c693cb47cdcb5ea802235c2c97fd688",
+    "law": "337M50000008017",
+    "revision": "20260724_508M60000008092",
+    "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+    "contextMarked": true,
+    "reviewStatus": "unreviewed",
+    "classification": "machine-candidate"
+  },
+  "sentenceCount": 2608,
+  "characters": 124739,
+  "chunks": [
+    {
+      "index": 0,
+      "start": 0,
+      "end": 129,
+      "characters": 8949,
+      "chunkHash": "adcdf6ffd41031c26c436e89f406b1331b0a1ae5f7c1be84500f181bbbcde478"
+    },
+    {
+      "index": 1,
+      "start": 129,
+      "end": 359,
+      "characters": 8947,
+      "chunkHash": "c90a9b5c92060c778cb151d9a9666c48cbf24dd4691a910ae980ba33aae4d205"
+    },
+    {
+      "index": 2,
+      "start": 359,
+      "end": 572,
+      "characters": 8765,
+      "chunkHash": "34c4b948630441e563aa31496cab63a6bbca15ec3198ba4fab726a04d8f28789"
+    },
+    {
+      "index": 3,
+      "start": 572,
+      "end": 634,
+      "characters": 8800,
+      "chunkHash": "b733065e0fc37cf3b851b80efabe741cf4aa7b924aaf9c2d3c7045595bcc92d6"
+    },
+    {
+      "index": 4,
+      "start": 634,
+      "end": 794,
+      "characters": 8989,
+      "chunkHash": "ce74c3a007e678ba4354cfbd1216cb52296f3f988e31c3ef977aad443e3b5e8f"
+    },
+    {
+      "index": 5,
+      "start": 794,
+      "end": 962,
+      "characters": 8984,
+      "chunkHash": "4d7d07cfa91835659e9f88e4c68fe9ac67adef59c9a85153bfb81b29ed14924f"
+    },
+    {
+      "index": 6,
+      "start": 962,
+      "end": 1087,
+      "characters": 8997,
+      "chunkHash": "f4be605656a711493cdfeaaa2768ed1352d61ac4e77e3cd667e0976cec6e39ac"
+    },
+    {
+      "index": 7,
+      "start": 1087,
+      "end": 1474,
+      "characters": 8979,
+      "chunkHash": "820aa841092d66f8ed182c05c35a93056e54fd35b49984caec9b7109271d7687"
+    },
+    {
+      "index": 8,
+      "start": 1474,
+      "end": 1876,
+      "characters": 8978,
+      "chunkHash": "0cc6eea797e4e895f2faf0759d84d8e85421dabf92abcb1585bb8f013bcbdc0f"
+    },
+    {
+      "index": 9,
+      "start": 1876,
+      "end": 2006,
+      "characters": 8446,
+      "chunkHash": "a85ef80f6ee8a16157c0e87850dd652acbd29cbe5697cb5b7beaaeffdfe3b5a6"
+    },
+    {
+      "index": 10,
+      "start": 2006,
+      "end": 2088,
+      "characters": 8913,
+      "chunkHash": "36a4c251bcc517be57a9af0459fe6db1db02c96586d6a74a5382e01b0b2a1111"
+    },
+    {
+      "index": 11,
+      "start": 2088,
+      "end": 2333,
+      "characters": 8968,
+      "chunkHash": "bdf7d73bbec680758053ac2dd84ab15a687eb095ce10291f0e53898aacd96eb6"
+    },
+    {
+      "index": 12,
+      "start": 2333,
+      "end": 2524,
+      "characters": 8945,
+      "chunkHash": "ed6ffca0b07c7a1cf1c2d5aab294614fd95b66a847c91dfba3088d8b1ec6359f"
+    },
+    {
+      "index": 13,
+      "start": 2524,
+      "end": 2607,
+      "characters": 8908,
+      "chunkHash": "ea8ca62a4633d1a7511479ddf986f1c92a64e00c2de039a9332eae6234840045"
+    },
+    {
+      "index": 14,
+      "start": 2607,
+      "end": 2608,
+      "characters": 171,
+      "chunkHash": "5b1a2101b1147d131d8962fe2a6ced097f2587ec5e5c91e6a1015faf9e86a325"
+    }
+  ]
+}
