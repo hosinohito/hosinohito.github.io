@@ -36,6 +36,11 @@ def batch(initial,commands,stage):
   lid=c['lawId']
   if lid not in state:raise ValueError('unknown law '+lid)
   # Relative references are local to this legal target, not to a previous law.
+  if 'rewriteLeaf' in c:
+   p=tuple(map(tuple,c['rewriteLeaf']['path'])); keys=[k for k in state[lid] if k[0][0]=='MainProvision' and k[1][:len(p)]==p]
+   if len(keys)!=1 or keys[0][1]!=p or len(state[lid][keys[0]])!=1:raise ValueError('rewrite requires unique leaf')
+   state[lid][keys[0]]=[c['rewriteLeaf']['text']];prior[lid]=p
+   report.append({'lawId':lid,'operations':1,'matches':1});continue
   ops,prior[lid]=u.parse(c['command'],prior.get(lid,()))
   counts=[]
   for op in ops:
