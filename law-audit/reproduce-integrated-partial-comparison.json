@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "equal": 16,
+    "different": 0,
+    "missing": 0
+  },
+  "rows": [
+    {
+      "file": "external-citation-spans.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "external-citation-spans.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger-extended.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "final-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "historical-citation-context.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "historical-citation-context.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "merged-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "merged-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "provisions.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-occurrences.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-refs.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "relative-group-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "unified-citation-ledger.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "unified-citation-ledger.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    }
+  ],
+  "note": "File equality is bytewise after gzip decompression or parsed JSON equality. This is not independent legal adjudication."
+}
