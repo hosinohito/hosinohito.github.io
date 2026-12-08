@@ -1,0 +1,419 @@
+{
+  "all": {
+    "rows": 12,
+    "gold": 18,
+    "selected": 16,
+    "matches": 15,
+    "exactRows": 10
+  },
+  "holdout": {
+    "rows": 9,
+    "gold": 14,
+    "selected": 13,
+    "matches": 12,
+    "exactRows": 8
+  },
+  "rows": [
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "251"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "regression",
+      "gold": [
+        [
+          0,
+          1
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "811"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          1
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "997"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "matches": 2,
+      "exact": true
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "244"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "matches": 2,
+      "exact": true
+    },
+    {
+      "law": "408AC0000000109",
+      "revision": "20260624_508AC0000000046",
+      "path": [
+        [
+          "Article",
+          "3_9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "regression",
+      "gold": [
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "selected": [
+        [
+          5,
+          6
+        ]
+      ],
+      "matches": 1,
+      "exact": false
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "37"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "regression",
+      "gold": [
+        [
+          0,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          2
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "568"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "matches": 2,
+      "exact": true
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "918"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          1
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "697"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          1,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          1,
+          2
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "466_4"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "matches": 2,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "626"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          1
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "matches": 1,
+      "exact": true
+    },
+    {
+      "law": "129AC0000000089",
+      "revision": "20260624_508AC0000000045",
+      "path": [
+        [
+          "Article",
+          "567"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "sampleClass": "holdout",
+      "gold": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          0,
+          2
+        ]
+      ],
+      "matches": 0,
+      "exact": false
+    }
+  ],
+  "note": "Small fixed random sample of linked civil rules, not a general accuracy estimate."
+}
