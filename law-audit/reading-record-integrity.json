@@ -2,8 +2,8 @@
   "counts": {
     "batch-source-identity-exact": 246,
     "pilot-source-identity-and-length": 100,
-    "partial-chunks-linked": 11,
-    "partial-chunk-characters": 97747,
+    "partial-chunks-linked": 12,
+    "partial-chunk-characters": 106715,
     "partial-context-review-linked": 9,
     "separate-context-reviews-linked": 4
   },
