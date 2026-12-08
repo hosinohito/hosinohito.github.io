@@ -86,6 +86,12 @@ def compare(before,after,commands):
             'unmatchedTouchedPaths':sum(k[0][0]=='MainProvision' and k[1][0] in touched for k in diff),
             'unmatchedAllPaths':len(diff),'differences':sorted(diff)[:20]}
 if __name__=='__main__':
-    before,after,commands,out=sys.argv[1:]
-    result=compare(*(json.load(open(p)) for p in (before,after,commands)))
+    if len(sys.argv)>1 and sys.argv[1]=='--single-document':
+        before,after,doc,label,title,out=sys.argv[2:]
+        a,b=(json.loads(Path(p).read_text()) for p in (before,after))
+        result=compare_single_document(a,b,Path(doc).read_text(),label,title)
+        result.update(beforeRevision=a['revision_info']['law_revision_id'],afterRevision=b['revision_info']['law_revision_id'])
+    else:
+        before,after,commands,out=sys.argv[1:]
+        result=compare(*(json.loads(Path(p).read_text()) for p in (before,after,commands)))
     Path(out).write_text(json.dumps(result,ensure_ascii=False,indent=2));print({k:v for k,v in result.items() if k!='operations'})
