@@ -1,0 +1,27 @@
+{
+  "asOf": "20261208",
+  "direct": {
+    "penalty-sentences": 6711,
+    "other-form": 6462,
+    "target-exists": 249,
+    "target-type:prohibition": 228,
+    "target-type:effect": 1,
+    "target-type:permission": 1,
+    "target-type:inability": 3,
+    "target-type:duty": 15
+  },
+  "enumerated": {
+    "child-sentences": 10040,
+    "other-form": 9780,
+    "target-exists": 260
+  },
+  "proof": {
+    "occurrences": 509,
+    "unique": 507,
+    "scopes": 321,
+    "batches": 7,
+    "status": "pass",
+    "lean": "4.19.0"
+  },
+  "scope": "文頭に明示された同法同スコープの違反参照。適用される罰則の意味や適法性を判定しない。"
+}
