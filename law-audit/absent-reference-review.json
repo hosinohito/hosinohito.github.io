@@ -338,6 +338,117 @@
         }
       ],
       "firstBrokenRevision": "327AC1000000180_20220401_502AC0000000031"
+    },
+    {
+      "sourceLaw": "413M60000042002",
+      "title": "信託会社が信託財産として所有する登録国債の登録方法等に関する命令",
+      "sourceArticle": "2",
+      "targetLaw": "416AC0000000154",
+      "targetTitle": "信託業法",
+      "targetPath": [
+        "30",
+        "2"
+      ],
+      "reference": "第三十条第二項",
+      "sourceRevision": "20070930_419M60000042004",
+      "targetRevision": "20260812_508AC0000000064",
+      "status": "confirmed-xml",
+      "reason": "現行かつ取得可能な唯一の源条版は信託業法30条2項を引用するが、現行30条は第1項のみで登録国債の信託財産である旨の明示を規定。対象法の最古取得2017-04-01版でも同じ。官報原本未確認。",
+      "sourceVersions": [
+        {
+          "revision": "413M60000042002_20070930_419M60000042004",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "416AC0000000154_20170401_428AC0000000062",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        },
+        {
+          "revision": "416AC0000000154_20260812_508AC0000000064",
+          "paragraphs": [
+            [
+              "1",
+              []
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sourceLaw": "421M60000400022",
+      "title": "中小企業における経営の承継の円滑化に関する法律施行規則",
+      "sourceArticle": "3",
+      "targetLaw": "411AC0000000018",
+      "targetTitle": "中小企業等経営強化法",
+      "targetPath": [
+        "32",
+        "2"
+      ],
+      "reference": "第三十二条第二項",
+      "sourceRevision": "20260401_508M60000400033",
+      "targetRevision": "20260101_507AC0000000041",
+      "status": "confirmed-xml",
+      "reason": "認定経営革新等支援機関の定義は2019-07-16版から2020-06-24版までは32条2項。2020-10-01施行の令和2年法律58号で31条2項に移動し、現行32条に第2項は存在しない。源条2020-10-01版と現行版も旧番号のまま。官報原本未確認。",
+      "sourceVersions": [
+        {
+          "revision": "421M60000400022_20190716_501M60000400020",
+          "referenceFound": true
+        },
+        {
+          "revision": "421M60000400022_20200401_502M60000400030",
+          "referenceFound": true
+        },
+        {
+          "revision": "421M60000400022_20201001_502M60000400075",
+          "referenceFound": true
+        },
+        {
+          "revision": "421M60000400022_20260401_508M60000400033",
+          "referenceFound": true
+        }
+      ],
+      "targetVersions": [
+        {
+          "revision": "411AC0000000018_20190716_501AC0000000021",
+          "definitionPath": [
+            "32",
+            "2"
+          ],
+          "referenceExists": true
+        },
+        {
+          "revision": "411AC0000000018_20200624_502AC0000000063",
+          "definitionPath": [
+            "32",
+            "2"
+          ],
+          "referenceExists": true
+        },
+        {
+          "revision": "411AC0000000018_20201001_502AC0000000058",
+          "definitionPath": [
+            "31",
+            "2"
+          ],
+          "referenceExists": false
+        },
+        {
+          "revision": "411AC0000000018_20260101_507AC0000000041",
+          "definitionPath": [
+            "31",
+            "2"
+          ],
+          "referenceExists": false
+        }
+      ],
+      "firstBrokenRevision": "411AC0000000018_20201001_502AC0000000058"
     }
   ],
   "screenScope": {
