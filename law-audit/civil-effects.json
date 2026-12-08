@@ -1,0 +1,18 @@
+{
+  "lawId": "129AC0000000089",
+  "revision": "129AC0000000089_20260624_508AC0000000045",
+  "source": "https://laws.e-gov.go.jp/law/129AC0000000089",
+  "articles": [
+    176,
+    177,
+    178,
+    717
+  ],
+  "model": "効果、第三者対抗の必要条件、ただし書の責任割当を区別。必要条件を十分条件と扱わない。",
+  "proof": {
+    "file": "proofs/CivilEffects.lean",
+    "theorems": 9,
+    "status": "pass",
+    "lean": "4.19.0"
+  }
+}
