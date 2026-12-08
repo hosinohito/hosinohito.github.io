@@ -53,7 +53,7 @@ def scan(root):
     if len(dst)<2 or nodes[dst]!=1:continue
     # Count only additions beyond the older simple leading-antecedent resolver.
     if len(p)==len(source[:LEVEL[U.match(q)[2]]])+1 and len(dst)==d+1:continue
-    yield {'scopeIndex':si,'scope':scope.tag,'path':source,'sentence':e.get('Num'),'antecedent':q[:end],'reference':q[m.start():stop],'target':dst,'quote':q,'status':'resolved'}
+    yield {'scopeIndex':si,'scope':scope.tag,'path':source,'sentence':e.get('Num'),'antecedent':q[:end],'reference':q[m.start():stop],'position':m.start(),'target':dst,'quote':q,'status':'resolved'}
 def main():
  z=zipfile.ZipFile(sys.argv[1]);day=sys.argv[2];out=Path(sys.argv[3])
  rows=list(csv.DictReader(io.StringIO(z.read('all_law_list.csv').decode('utf-8-sig'))));future={(r['法令ID'],r['本文URL'].rsplit('/',1)[-1]) for r in rows if r.get('未施行')};chosen={}
