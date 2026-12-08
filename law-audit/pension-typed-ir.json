@@ -1,0 +1,658 @@
+{
+  "rules": [
+    {
+      "id": "pension-acquisition-I",
+      "source": [
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "7"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "21ab6b26ba6db3d93a2689b6806e779396effd051dadbc7fae91bbec7af67aa6"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "7"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "58a4abe5a301db5efb2b0ff26c151e5e2543d37a7f7f6ad00bde965cd8116cb2"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "7"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "456fa5a0490ab74db9acad59ce138967237d1eebda7059e32d83b959b03327d1"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "7"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "98d1c3784c37ec9e60b4c0731cc2b667f35be85e9984d7406f8c458a87cddd9a"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "c5f96198d3c2f9bb788864eb487d87c87f5452d364e165d3c99b6f368ddb880b"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "14ab01753852c8c3ae3cfce04c4a6365b45b17d245ac3714a17e2f5f20250445"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "b050f5c2c31ed193370f87b68e8a9f3f3484a11660f3da3255c3ef24343790a2"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "3817b5ef75d817758fde934c50c7d9e26cdddb3ab08aefbcb09ad8d60fcf7c45"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "4"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "fd6abe22e70edbc85655990fda3122ea155f42b1671a01f3274a67d3688a86fc"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "8"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "5"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "995c4b9775f6d2e538210d46fb4c548e24fcb13b924e2406154e8ffce0527fce"
+        }
+      ],
+      "variables": {
+        "age0": "bool",
+        "home0": "bool",
+        "clear0": "bool",
+        "age1": "bool",
+        "home1": "bool",
+        "clear1": "bool"
+      },
+      "expression": [
+        "all",
+        [
+          "all",
+          [
+            "var",
+            "age1"
+          ],
+          [
+            "var",
+            "home1"
+          ],
+          [
+            "var",
+            "clear1"
+          ]
+        ],
+        [
+          "any",
+          [
+            "rise",
+            [
+              "var",
+              "age0"
+            ],
+            [
+              "var",
+              "age1"
+            ]
+          ],
+          [
+            "rise",
+            [
+              "var",
+              "home0"
+            ],
+            [
+              "var",
+              "home1"
+            ]
+          ],
+          [
+            "rise",
+            [
+              "var",
+              "clear0"
+            ],
+            [
+              "var",
+              "clear1"
+            ]
+          ]
+        ]
+      ],
+      "effectKind": "state-effect",
+      "phase": "daily",
+      "outputType": "bool",
+      "semanticStatus": "reviewed-partial"
+    },
+    {
+      "id": "pension-month-due",
+      "source": [
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "18"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "3d9ce8ee52395c3a9028e8b68a958e5daa50aeab6fc766a8871aae9524a51977"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "18"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "606832ca332896ea6289a6620855f9bd346a3396caff7b47cb84da863a9cc690"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "18"
+            ],
+            [
+              "Paragraph",
+              "2"
+            ]
+          ],
+          "sentence": "2",
+          "textHash": "f39d29d0394566edf5aa44cefa859ded95175175f910c229d7fc4c5d3cbee639"
+        }
+      ],
+      "variables": {
+        "start": "month",
+        "end": "month",
+        "stopStart": "month",
+        "stopEnd": "month",
+        "month": "month"
+      },
+      "expression": [
+        "all",
+        [
+          "all",
+          [
+            "lt",
+            [
+              "var",
+              "start"
+            ],
+            [
+              "var",
+              "month"
+            ]
+          ],
+          [
+            "le",
+            [
+              "var",
+              "month"
+            ],
+            [
+              "var",
+              "end"
+            ]
+          ]
+        ],
+        [
+          "not",
+          [
+            "all",
+            [
+              "lt",
+              [
+                "var",
+                "stopStart"
+              ],
+              [
+                "var",
+                "month"
+              ]
+            ],
+            [
+              "le",
+              [
+                "var",
+                "month"
+              ],
+              [
+                "var",
+                "stopEnd"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "effectKind": "status",
+      "phase": "monthly",
+      "outputType": "bool",
+      "semanticStatus": "reviewed-partial"
+    },
+    {
+      "id": "pension-application-permission",
+      "source": [
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "779043626626085681605ab993a37aa427562b45950bd86108b6b75e9186d4ad"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "2",
+          "textHash": "aaa4ad7c78bd2fc7b49aec9e7c15b8b475a3f4232b438aef7e345f8abb099ebd"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "75a19170f1d4eafceaa309bbbf8d7899c86ada28a5805cfbea1bbb801f9ba0cb"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "2"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "e62cfc431c779ad4c5351a242fa3df7a0c99dfadb8a17a89e030e5e034cf3860"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "3"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "ad2784d49a0a06904df09bf8ea817a5a5a908004c8cef4ea58427d65dad554ad"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "90"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ],
+            [
+              "Item",
+              "4"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "4bf9b66b0907f8969e82062354361b9d83ed627e3b928b92c1f1776c58054dc4"
+        }
+      ],
+      "variables": {
+        "applicant": "bool",
+        "headExists": "bool",
+        "headQual": "bool",
+        "spouseExists": "bool",
+        "spouseQual": "bool",
+        "excluded": "bool",
+        "application": "bool"
+      },
+      "expression": [
+        "all",
+        [
+          "var",
+          "application"
+        ],
+        [
+          "var",
+          "applicant"
+        ],
+        [
+          "any",
+          [
+            "not",
+            [
+              "var",
+              "headExists"
+            ]
+          ],
+          [
+            "var",
+            "headQual"
+          ]
+        ],
+        [
+          "any",
+          [
+            "not",
+            [
+              "var",
+              "spouseExists"
+            ]
+          ],
+          [
+            "var",
+            "spouseQual"
+          ]
+        ],
+        [
+          "not",
+          [
+            "var",
+            "excluded"
+          ]
+        ]
+      ],
+      "effectKind": "permission",
+      "phase": "application",
+      "outputType": "bool",
+      "semanticStatus": "reviewed-partial"
+    },
+    {
+      "id": "pension-rounded-amount",
+      "source": [
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "27"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "6f7afe153c457d54d6bb54810be739c8871a9a433ebc227353d82d281415350e"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "27"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "2",
+          "textHash": "4e06727143bca931fb047c1c9eb3b02895e82ed2716e152bf169c93f075b04a6"
+        },
+        {
+          "law": "334AC0000000141",
+          "revision": "20261001_507AC0000000074",
+          "path": [
+            [
+              "Article",
+              "17"
+            ],
+            [
+              "Paragraph",
+              "1"
+            ]
+          ],
+          "sentence": "1",
+          "textHash": "94ce228520041086c4b42de87fcb9bdae94e54ad4fd7eaf2f89cf254b6a8565c"
+        }
+      ],
+      "variables": {
+        "base": "money",
+        "weightedRatio": "ratio"
+      },
+      "expression": [
+        "round",
+        [
+          "mul",
+          [
+            "round",
+            [
+              "var",
+              "base"
+            ],
+            [
+              "const",
+              "money",
+              100
+            ]
+          ],
+          [
+            "var",
+            "weightedRatio"
+          ]
+        ],
+        [
+          "const",
+          "money",
+          1
+        ]
+      ],
+      "effectKind": "amount",
+      "phase": "calculation",
+      "outputType": "money",
+      "semanticStatus": "reviewed-partial"
+    }
+  ],
+  "checks": {
+    "acquisition": 64,
+    "monthly": 1125,
+    "application": 128,
+    "amount": 3971
+  },
+  "note": "Reviewed partial expressions in one typed format, not automatic semantic transformation."
+}
