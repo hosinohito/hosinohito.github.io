@@ -1,0 +1,47 @@
+{
+  "sourceRevision": "20261001_507AC0000000074",
+  "article8": {
+    "branches": [
+      {
+        "selector": "同条第一項第二号及び第三号のいずれにも該当しない者",
+        "eventReference": "第一号から第三号までのいずれか",
+        "dayOffset": 0
+      },
+      {
+        "selector": "二十歳未満の者又は六十歳以上の者",
+        "eventReference": "第四号",
+        "dayOffset": 0
+      },
+      {
+        "selector": "その他の者",
+        "eventReference": "同号又は第五号のいずれか",
+        "dayOffset": 0
+      }
+    ],
+    "childEvents": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "selectorScope": "Article 7 eligibility reference retained literally"
+  },
+  "article9": {
+    "timing": {
+      "defaultOffset": 1,
+      "sameDayException": "第二号に該当するに至つた日に更に第七条第一項第二号若しくは第三号に該当するに至つたとき又は第三号から第五号までのいずれかに該当するに至つたとき（第四号については、厚生年金保険法に基づく老齢給付等を受けることができる者となつたときに限る。）",
+      "exceptionOffset": 0,
+      "effect": "被保険者の資格を喪失する"
+    },
+    "childEvents": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "note": "Structural typed extraction of time branches; same-day exception content requires separate legal interpretation."
+}
