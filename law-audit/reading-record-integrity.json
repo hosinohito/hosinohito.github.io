@@ -1,0 +1,8 @@
+{
+  "counts": {
+    "batch-source-identity-exact": 190,
+    "pilot-source-identity-and-length": 100,
+    "separate-context-reviews-linked": 4
+  },
+  "note": "Identity and coverage verification; not a semantic adjudication or independent re-reading."
+}
