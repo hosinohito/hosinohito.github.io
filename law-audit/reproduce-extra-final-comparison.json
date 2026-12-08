@@ -1,0 +1,166 @@
+{
+  "counts": {
+    "equal": 16,
+    "different": 3,
+    "missing": 0
+  },
+  "rows": [
+    {
+      "file": "condition-opposites.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "conflicting-figures.json",
+      "method": "parsed-json",
+      "status": "different"
+    },
+    {
+      "file": "date-check.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "date-ranges.json",
+      "method": "parsed-json",
+      "status": "different"
+    },
+    {
+      "file": "date-ranges.json.forms.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "definition-column-conflicts.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "definition-column-links.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "definition-column-scope.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "definition-cycles.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "delegation-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "delegation-verified.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "displayed-labels.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "numeric-interval-forms.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "numeric-intervals-summary.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "numeric-intervals.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "prelaw-deadlines.json",
+      "method": "parsed-json",
+      "status": "equal"
+    },
+    {
+      "file": "provisions.jsonl.gz",
+      "method": "decompressed-sha256",
+      "status": "equal"
+    },
+    {
+      "file": "redundant-alias.json",
+      "method": "parsed-json",
+      "status": "different"
+    },
+    {
+      "file": "term-corpus.json",
+      "method": "parsed-json",
+      "status": "equal"
+    }
+  ],
+  "note": "All differences are documented rather than counted as whole-file equality. Manual/source review is a separate input, not synthesized by regeneration.",
+  "explainedDifferences": [
+    {
+      "file": "date-ranges.json",
+      "status": "machine-core-equal",
+      "difference": "Existing file adds leanProof result; all computation fields exact."
+    },
+    {
+      "file": "redundant-alias.json",
+      "status": "machine-core-equal",
+      "difference": "Existing candidate adds manual review; regeneration adds full source quote; all shared extracted fields exact."
+    },
+    {
+      "file": "conflicting-figures.json",
+      "status": "expected-version-difference",
+      "initialEligible": 9709,
+      "currentEligible": 8708,
+      "initialGroups": 53,
+      "currentGroups": 51,
+      "removedReviewedFalsePositiveGroups": 2,
+      "newGroups": 0,
+      "retainedPathsAndQuantitiesEqual": true,
+      "difference": "Current matcher rejects fraction and fiscal-year false matches, as already described in the dashboard. Earlier published group list is historical; retained machine rows match."
+    }
+  ],
+  "additionalPublishedComparisons": [
+    {
+      "file": "application-cycles.json",
+      "status": "machine-core-equal",
+      "publishedOnlyFields": [
+        "confirmedCycles",
+        "independentProof"
+      ],
+      "regeneratedOnlyFields": [],
+      "rowCount": 1
+    },
+    {
+      "file": "quantity-equivalence.json",
+      "status": "equal",
+      "publishedOnlyFields": [],
+      "regeneratedOnlyFields": [],
+      "rowCount": null
+    },
+    {
+      "file": "table-totals.json",
+      "status": "machine-core-equal",
+      "publishedOnlyFields": [
+        "proof"
+      ],
+      "regeneratedOnlyFields": [],
+      "rowCount": 46
+    },
+    {
+      "file": "enumerated-counts.json",
+      "status": "machine-core-equal",
+      "publishedOnlyFields": [
+        "proof"
+      ],
+      "regeneratedOnlyFields": [],
+      "rowCount": null
+    }
+  ]
+}
