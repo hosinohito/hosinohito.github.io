@@ -1,0 +1,109 @@
+# 再現手順
+
+## 入力・環境
+
+- Python 3.11 以降、lxml、Lean 4.19.0。別のフォルダーに作業用出力を作る。
+- e-Gov法令検索「全法令 XML」: https://laws.e-gov.go.jp/bulkdownload?file_section=1&only_xml_flag=true
+- 本サイトの基準日は `20261208`。使用した ZIP の SHA-256 は
+  `4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15`。
+  配布ファイルが更新された場合は同じ結果にならないことがある。
+- 別の抽出方式との比較のみ、条文くん（司法書士法人そうぞう）加工、CC BY 4.0、2026-12-07版（元データ2026-11-29）の
+  https://huggingface.co/datasets/souzou-office/joubun-kun-law-data/resolve/main/data/refs.jsonl.gz を使用。
+  SHA-256: `b1a63a9144dc5d7d1149e5f3e894714831572e2f6f395b462b6b41068a08cddf`。
+- 原文や変更版の取得元は e-Gov API v2 `https://laws.e-gov.go.jp/api/2/law_data/<law_revision_id>`。
+  過去版が未提供の場合は、当該版を確認したとは扱わない。
+
+## コーパス全体の検査
+
+以下は law-audit ディレクトリをカレントとする例。ZIP・比較元は絶対パスで指定する。
+`output` などの生成物は再生成可。サイト内の手動原文確認記録を別の結果で上書きしない。
+
+```sh
+ZIP=/absolute/path/laws.zip
+REFS=/absolute/path/refs.jsonl.gz
+DAY=20261208
+mkdir -p output
+python audit.py "$ZIP" "$DAY"
+python tools/structure.py "$ZIP" "$DAY" output
+python tools/resolve.py "$ZIP" "$DAY" output
+python tools/norms.py "$ZIP" "$DAY" output
+python tools/provisos.py "$ZIP" "$DAY" output
+python tools/norm-v2.py "$ZIP" "$DAY" output
+python tools/dates.py "$ZIP" "$DAY" output
+python tools/displayed-labels.py "$ZIP" "$DAY" output
+python tools/term-corpus.py "$ZIP" "$DAY" output
+python tools/table-law-check.py "$ZIP" "$DAY" output
+python tools/relative-refs.py "$ZIP" "$DAY" output
+python tools/annex-refs.py "$ZIP" "$DAY" output
+python tools/range-refs.py "$ZIP" "$DAY" output
+python tools/compare-joubun.py output "$ZIP" "$REFS" "$DAY"
+python tools/compare-parser-overlap.py output
+python tools/joubun-scope.py output
+python tools/compare-joubun-local.py output "$ZIP" "$REFS" "$DAY"
+python tools/local-ref-review.py "$ZIP" "$DAY" output
+```
+
+各 JSONL は検査の全出現、summary は集計と原文例を書く。数は意味の解決済み件数とは区別する。
+`audit.py` の初期記事集計と参照候補は、後の独立した構造・参照照合で補完している。
+
+## Lean の再生成と実行
+
+```sh
+python tools/proofgen.py output proof-main
+python tools/relative-proofgen.py output proof-relative
+python tools/relative-adjacency.py output proof-adjacency
+python tools/annex-proofgen.py "$ZIP" output proof-annex
+python tools/range-proofgen.py output proof-range
+python tools/joubun-proofgen.py output proof-comparison
+python tools/joubun-proofgen.py output proof-local joubun-local-verified.jsonl.gz
+python tools/joubun-supp-proofgen.py output proof-supplementary
+python tools/structure-label-proofgen.py "$ZIP" "$DAY" proof-numbered
+for p in proof-main proof-relative proof-adjacency proof-annex proof-range proof-comparison proof-local proof-supplementary proof-numbered; do
+  python tools/check-lean.py "$p" --jobs 4 || exit 1
+done
+python tools/check-lean.py proofs --jobs 4
+```
+
+番号・順序・存在集合の検査を日本語の意味解釈の証明とは区別する。
+`proofs/CivilCapacity.lean`、`proofs/HistoricalRegressions.lean` は原文に基づく手動モデルであり、個別の事実認定や一般適用を証明するものではない。
+
+## 数値・引用・定義の初期検査と公開データ
+
+```sh
+python tools/semantic-scan.py "$ZIP"
+python tools/citation-scan.py "$ZIP"
+python tools/semantic-pack.py
+python tools/normpack.py output
+python tools/typed-pack.py output law-audit.json output
+python tools/cycles.py . output
+```
+
+`semantic-pack.py` は通常は証明結果を未実行として書く。2026-12-08の入力が一致し、同梱の
+`proofs/Proofs.lean` の実行と引用番号3件の原文レビューを実施した場合に限り
+`--verified-snapshot` を付ける。
+データの分割ファイル数が変わった場合は dashboard.js の読み込み数を調整する。
+初期集計の法令ID・条番号、確認済み原文の版・個別判定の情報は既存の公開 JSON を参照する。
+全ての JSONL や生成 Lean は大きいため Git に置かず、上記の手順で再生成する。
+
+## 改正の実例、回帰試験
+
+- `historical-regressions.json` の版IDを API v2 から取得し、次の名前で作業フォルダーに保存する。
+  - election-pre2018.json = before
+  - election-broken.json = introduced
+  - election-pre2021.json = preCorrection
+  - election-fixed.json = corrected
+  - jas-pre2022.json = before
+  - jas-fixed.json = corrected
+- `python tools/test-historical-regressions.py /path/to/fixtures` を実行。
+- `python tools/revision-diff.py before.json after.json output/diff.json output/joubun-verified-refs.jsonl.gz`。
+  参照元は後日時点の抽出仮説であって当時の参照集合ではない。
+- `python tools/bill-lint.py bill-example.json` と `python tools/bill-lint.py radio-bill-example.json`。
+  期待される異常を検出した場合は終了コード1になる。
+- 新旧対照・沿革は `sailors-trace.json`、`teacher-trace.json`、`local-grant-trace.json`、`radio-trace.json`、
+  `displayed-label-review.json` と各資料内の公式原文URLを参照。
+
+## 公開の確認
+
+GitHub Pages は index.html の単一ダッシュボード。
+原文確認済み、機械候補、未解決は別の表示分類にする。改版時は ROADMAP.md と集計を更新し、
+現在の法文・過去の修正済み記録・XML統合上の異常を混同しない。
