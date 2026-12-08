@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "rules": 180911,
+    "anchors": 105988,
+    "unique-score-top": 105149,
+    "multiple-options": 72454,
+    "margin-at-least-3": 51952,
+    "tied-top": 839
+  },
+  "note": "Scores rank structural alternatives, not probability of legal correctness."
+}
