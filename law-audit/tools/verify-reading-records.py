@@ -67,6 +67,42 @@ def run(archive,plan,records):
    doc,_=document(z,r,True)
    assert sum(map(len,doc))==m['characters'] and r['reason'].strip()
    c['pilot-source-identity-and-length']+=1
+  for f in sorted(d.glob('reading-batch-*-chunk-plan.json')):
+   plan=json.loads(f.read_text());base=f.name.removesuffix('-chunk-plan.json')
+   batch=json.loads((d/(base+'.json')).read_text())
+   rep=plan['representative'];r=next(x for x in batch['rows'] if x['unitId']==plan['unitId'])
+   assert r['sourceHash']==plan['sourceHash'] and r['representative']==rep
+   doc,_=document(z,rep,r['unitType']=='article-text-group')
+   assert fingerprint(doc)==plan['sourceHash'] and len(doc)==plan['sentenceCount']
+   assert sum(map(len,doc))==plan['characters']
+   start=0;chunks={}
+   for q in plan['chunks']:
+    assert q['start']==start and q['end']>start and q['end']<=len(doc)
+    assert q['index'] not in chunks
+    part=doc[start:q['end']]
+    assert fingerprint(part)==q['chunkHash'] and sum(map(len,part))==q['characters']
+    chunks[q['index']]=q;start=q['end']
+   assert start==len(doc)
+   review=json.loads((d/(base+'-chunk-review.json')).read_text())
+   assert review['unitId']==plan['unitId'] and review['sourceHash']==plan['sourceHash']
+   visited=set()
+   for q in review['chunks']:
+    idx=q['index'];assert idx not in visited
+    assert all(q[k]==chunks[idx][k] for k in ('start','end','characters','chunkHash'))
+    assert q['reason'].strip()
+    for field in ('candidates','scopeNeeded'):
+     assert all(q['start']<=i<q['end'] for i in q.get(field,[]))
+    visited.add(idx);c['partial-chunks-linked']+=1;c['partial-chunk-characters']+=q['characters']
+   # The ordinary completion record may only exist after all chunks have been read.
+   if plan['unitId'] in needed:assert visited==set(chunks)
+   context=d/(base+'-context-review.json')
+   if context.exists():
+    row=json.loads(context.read_text())
+    assert row['unitId']==plan['unitId'] and row['sourceHash']==plan['sourceHash'] and row['representative']==rep
+    for x in row['rows']:
+     assert all(any(chunks[j]['start']<=k<chunks[j]['end'] for j in visited) for k in [x['sentenceIndex'],*x.get('relatedSentenceIndices',[])])
+     assert x['reason'].strip() and x['sources']
+     c['partial-context-review-linked']+=1
  second=set()
  for f in sorted(d.glob('reading-context-review-*.json')):
   for r in json.loads(f.read_text())['rows']:
