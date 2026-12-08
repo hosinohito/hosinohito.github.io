@@ -1,0 +1,287 @@
+{
+  "counts": {
+    "scope-needed": 1,
+    "supported": 20,
+    "misclassified": 1,
+    "type-ambiguous": 2,
+    "dependency-only": 1
+  },
+  "rows": [
+    {
+      "sourceId": "31f2971c4704612575b44815ce933f879c9a8c71a280ca1860efdab4ef895d77",
+      "type": "definition",
+      "index": 97,
+      "evidence": {
+        "kind": "embedded-definition",
+        "marker": "以下本項において「特定設備」という"
+      },
+      "status": "scope-needed",
+      "reason": "読替え先の引用内に定義文言。現行文の外側規則と分離が必要。"
+    },
+    {
+      "sourceId": "f877f6b493fed5bd0c8edbb466d14604fad84419b0bb6720625b2638a17e74b1",
+      "type": "definition",
+      "index": 97,
+      "evidence": {
+        "kind": "embedded-definition",
+        "marker": "以下「改正法」という"
+      },
+      "status": "supported",
+      "reason": "明示の入れ子略称定義。"
+    },
+    {
+      "sourceId": "485d9d9d1f8c502300315a4a9e5a55adcfa27d4c4fd20268906c8f6dfaa8e757",
+      "type": "definition",
+      "index": 27,
+      "evidence": {
+        "kind": "enumerated-designation",
+        "marker": "列挙対象"
+      },
+      "status": "supported",
+      "reason": "委任に基づく対象列挙の定義。"
+    },
+    {
+      "sourceId": "bef969ca5b8816e9b5bd6e4bf3ca5ab74736409d7db6a34a2f4ca43f1c800dc1",
+      "type": "duty",
+      "index": 81,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "なければならない"
+      },
+      "status": "supported",
+      "reason": "事業開始条件となる許可取得義務。"
+    },
+    {
+      "sourceId": "4e1674b3cf365eb604329cd300b407163ab4209a1575da7835f981de51ca5c1b",
+      "type": "duty",
+      "index": 31,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "なければならない"
+      },
+      "status": "supported",
+      "reason": "請負人の参加義務。"
+    },
+    {
+      "sourceId": "6098781b626c87adfbdc344ef2b5908f5864493fe39fded7bc35e3064d158eed",
+      "type": "duty",
+      "index": 36,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "るものとする"
+      },
+      "status": "misclassified",
+      "reason": "読替えという適用効果であり、主体の行為義務とは区別すべき。"
+    },
+    {
+      "sourceId": "8cb642caa16f9cfd350e8c13699d6bb2be47afe06c36877ac157c571b1e7234e",
+      "type": "effect",
+      "index": 44,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "従前の例による"
+      },
+      "status": "supported",
+      "reason": "経過規定の旧法適用効果。"
+    },
+    {
+      "sourceId": "8184ee6df8ce0d355f6cafea7374ddd7b66b63e1a7f85ece4dca4b726e50d0a2",
+      "type": "effect",
+      "index": 33,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "施行する"
+      },
+      "status": "supported",
+      "reason": "規則の施行時点。"
+    },
+    {
+      "sourceId": "bd6ae25ad5227fbdfa39678be2da7a62ae18a06df35b882c019ebb6e349c5505",
+      "type": "effect",
+      "index": 40,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "施行する"
+      },
+      "status": "supported",
+      "reason": "施行期日の例外枝。"
+    },
+    {
+      "sourceId": "e460cc40234752c8333c871665de85b8579eef4317bd5254426d7621c7aad6d3",
+      "type": "effort",
+      "index": 19,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "努めなければならない"
+      },
+      "status": "supported",
+      "reason": "外部評価等の努力義務。"
+    },
+    {
+      "sourceId": "1315b7691e274f914b2eb2385c1f7b981a3bd37258ea355ea9698587093dd15b",
+      "type": "exemption",
+      "index": 38,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "含まれないものとする"
+      },
+      "status": "supported",
+      "reason": "対象となる規定の限定的適用除外。"
+    },
+    {
+      "sourceId": "425ba6452559aeef7969b705de60a64190aebff7aaf6d73904daec485a4c9ff4",
+      "type": "exemption",
+      "index": 86,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "この限りでない"
+      },
+      "status": "supported",
+      "reason": "明示ただし書。"
+    },
+    {
+      "sourceId": "c70740f50d1e689ff2897e216e103e2ba8c18d72164e34e251199fb5a85d4b98",
+      "type": "exemption",
+      "index": 65,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "課することができない"
+      },
+      "status": "supported",
+      "reason": "特別税の適用除外。"
+    },
+    {
+      "sourceId": "65ef7c5ba6fc6a3ee9b08e3440971ae7e42cfcf57eb78c585d06229da6b54200",
+      "type": "penalty",
+      "index": 67,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "を併科する"
+      },
+      "status": "supported",
+      "reason": "違反行為に対する罰則。"
+    },
+    {
+      "sourceId": "11b8bea4ae70d167f4687b33d76e3bf63dbee5f68685e8efe0075b2c410d9f0b",
+      "type": "penalty",
+      "index": 70,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "を科する"
+      },
+      "status": "supported",
+      "reason": "法人への罰則。"
+    },
+    {
+      "sourceId": "e7f99623c82827828c8dddc8815d5473934d4a2f649c25cc3b3dcfb0c62b20cf",
+      "type": "penalty",
+      "index": 74,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "に処する"
+      },
+      "status": "supported",
+      "reason": "違反行為に対する罰則。"
+    },
+    {
+      "sourceId": "2fca51ff676facda20931c09f39c5b3d780a93962495ded437a3d4e0470b7d56",
+      "type": "permission",
+      "index": 76,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "ことができる"
+      },
+      "status": "supported",
+      "reason": "従前様式利用の許可。"
+    },
+    {
+      "sourceId": "9f6dc6e05505c6eef43e8e6c938ab725ae883441f86585a0d075e706f25ed422",
+      "type": "permission",
+      "index": 10,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "ことができる"
+      },
+      "status": "type-ambiguous",
+      "reason": "許可の表面だが行政主体の権限として扱う方が適切。"
+    },
+    {
+      "sourceId": "6094647afacdd4b7e77a416e9896bcbcb2284eee5318498197a41bbeb1933e0f",
+      "type": "permission",
+      "index": 41,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "ことができる"
+      },
+      "status": "type-ambiguous",
+      "reason": "徴収権限としての読解が有力。一般の許可との区別が必要。"
+    },
+    {
+      "sourceId": "1634cc050bfb30369597ca5041421ef842346e0ea33b58c414a54a7365afb1ba",
+      "type": "power",
+      "index": 52,
+      "evidence": {
+        "kind": "delegation-marker",
+        "marker": "政令で定める"
+      },
+      "status": "dependency-only",
+      "reason": "委任元の法文を引用し対象区分を定める規定。明示した法令であることは権限の行使主体の確定ではない。"
+    },
+    {
+      "sourceId": "460cb4b557fce5027d166eb82cf31f85d9e1cb32db3816d38a5e945d2026610d",
+      "type": "power",
+      "index": 95,
+      "evidence": {
+        "kind": "possible-public-authority",
+        "marker": "ことができる"
+      },
+      "status": "supported",
+      "reason": "権限委任。"
+    },
+    {
+      "sourceId": "9f6dc6e05505c6eef43e8e6c938ab725ae883441f86585a0d075e706f25ed422",
+      "type": "power",
+      "index": 10,
+      "evidence": {
+        "kind": "possible-public-authority",
+        "marker": "ことができる"
+      },
+      "status": "supported",
+      "reason": "行政上の調査権限。"
+    },
+    {
+      "sourceId": "284ad312434642111635a47b788b0100b418ebde30fc6fb4221779072f07a258",
+      "type": "prohibition",
+      "index": 71,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "てはならない"
+      },
+      "status": "supported",
+      "reason": "条件付き指定禁止。"
+    },
+    {
+      "sourceId": "1138e710b4d7276e09849c97a6bfc24741555545d2e11332fabe8a787eecec84",
+      "type": "prohibition",
+      "index": 32,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "てはならない"
+      },
+      "status": "supported",
+      "reason": "行為の禁止。"
+    },
+    {
+      "sourceId": "fc50c371ce5aee07b8f06036e471fac36d59920af555855bd4f86c33aa523a2c",
+      "type": "prohibition",
+      "index": 30,
+      "evidence": {
+        "kind": "outer-terminal",
+        "marker": "てはならない"
+      },
+      "status": "supported",
+      "reason": "基準違反の禁止。"
+    }
+  ],
+  "note": "固定100条のうち一般法の候補源文から型別に最大3件を固定ハッシュ順で抽出。型標識の根拠を源文からレビュー。全体の正解率ではなく候補型の誤解傾向の診断。"
+}
