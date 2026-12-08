@@ -1,0 +1,639 @@
+{
+  "laws": 8999,
+  "asOf": "20261208",
+  "counts": {
+    "visible-sentences": 2218148,
+    "both-old-families": 180911,
+    "condition-component": 89104,
+    "proviso-record": 7267,
+    "nested-definition-component": 56748,
+    "event-component": 2647,
+    "column-term-component": 7385,
+    "canonical-candidates": 377008,
+    "broad-index-records": 376335,
+    "narrow-index-records": 180911,
+    "broad-index-unmatched": 0,
+    "narrow-index-unmatched": 0,
+    "broad-index-multiplicity-ambiguous": 204,
+    "narrow-index-multiplicity-ambiguous": 0
+  },
+  "exclusiveStatusCounts": {
+    "no-surface-marker": 1841140,
+    "terminal": 331059,
+    "fallback": 15720,
+    "event": 704,
+    "nested-only": 28377,
+    "unclassified-marker": 1148
+  },
+  "pensionExamples": [
+    {
+      "sourceId": "f0b53d7ad566d00a38465b3164f300230bdda417172d7c90ad451e48f87d0270",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence/Sentence",
+      "textHash": "21ab6b26ba6db3d93a2689b6806e779396effd051dadbc7fae91bbec7af67aa6",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "status-definition",
+        "fallbackLabel": "normative-declaration",
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "次の各号のいずれかに該当する者は、国民年金の被保険者とする。"
+    },
+    {
+      "sourceId": "2c8fc2823008de0fb497a140918585429d18a3612d605e20cdcd372b4c7a7ed8",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[1]/Paragraph[3]/ParagraphSentence/Sentence",
+      "textHash": "7b7ded8ebc59f659733d7140091bc0bac995fe9b4adcbab5af6496ef1a8e92da",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "exemption"
+        ],
+        "narrowLabels": [],
+        "terminalLabel": "exemption",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "前項の認定については、行政手続法（平成五年法律第八十八号）第三章（第十二条及び第十四条を除く。）の規定は、適用しない。"
+    },
+    {
+      "sourceId": "7c58b248aa53a9fb069e97fd42901484f9812f509adc8ddba3cfe98d1d55d9bd",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[2]/Paragraph/ParagraphSentence/Sentence",
+      "textHash": "c5f96198d3c2f9bb788864eb487d87c87f5452d364e165d3c99b6f368ddb880b",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "qualification-acquisition",
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "前条の規定による被保険者は、同条第一項第二号及び第三号のいずれにも該当しない者については第一号から第三号までのいずれかに該当するに至つた日に、二十歳未満の者又は六十歳以上の者については第四号に該当するに至つた日に、その他の者については同号又は第五号のいずれかに該当するに至つた日に、それぞれ被保険者の資格を取得する。"
+    },
+    {
+      "sourceId": "aabd0e45a6f9e0613d986b18373e5d0907d8e2987a38b226a0631b69c668215a",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[3]/Paragraph/ParagraphSentence/Sentence",
+      "textHash": "df5667ea77756e5ba54860ee6601ee0295d62c87bae4c872a87816f910034802",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "qualification-cessation",
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "第七条の規定による被保険者は、次の各号のいずれかに該当するに至つた日の翌日（第二号に該当するに至つた日に更に第七条第一項第二号若しくは第三号に該当するに至つたとき又は第三号から第五号までのいずれかに該当するに至つたとき（第四号については、厚生年金保険法に基づく老齢給付等を受けることができる者となつたときに限る。）は、その日）に、被保険者の資格を喪失する。"
+    },
+    {
+      "sourceId": "fad689016a13b8aae2825421f1455c8855367785d681d53b22fc866244a6cea1",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[1]/ParagraphSentence/Sentence",
+      "textHash": "3d9ce8ee52395c3a9028e8b68a958e5daa50aeab6fc766a8871aae9524a51977",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "period-start-end",
+        "fallbackLabel": "normative-declaration",
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "年金給付の支給は、これを支給すべき事由が生じた日の属する月の翌月から始め、権利が消滅した日の属する月で終るものとする。"
+    },
+    {
+      "sourceId": "a559d23865da153b5efa4488bf30dd9b663f28a1ddb323fec9f5294eb19ce663",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+      "textHash": "606832ca332896ea6289a6620855f9bd346a3396caff7b47cb84da863a9cc690",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "payment-suspension",
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "年金給付は、その支給を停止すべき事由が生じたときは、その事由が生じた日の属する月の翌月からその事由が消滅した日の属する月までの分の支給を停止する。"
+    },
+    {
+      "sourceId": "03697a7baae17fa202a35579e04c2b1ab0df021a885e9e0cabff15c010cfaa56",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[5]/Paragraph[3]/ParagraphSentence/Sentence[1]",
+      "textHash": "02716b556a67d942a7b3e7a666cfb5ed8aa158ab8b409cc3cbbc7c43844da2af",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "payment",
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "年金給付は、毎年二月、四月、六月、八月、十月及び十二月の六期に、それぞれの前月までの分を支払う。"
+    },
+    {
+      "sourceId": "5716cf8c4b76b278a4e447897f7cd8abd4017ba01f2e409df412e1a45eff2fda",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[10]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+      "textHash": "a60b5655edd8630a71ddee804ca7c61c1627a0c9e4e423f0d338430b4a88df0f",
+      "sentence": "1",
+      "proviso": false,
+      "category": "event",
+      "components": {
+        "broadLabels": [],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": "payment-suspension",
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "遺族基礎年金又は寡婦年金は、その受給権者が他の年金給付（付加年金を除く。）又は厚生年金保険法による年金たる保険給付（当該年金給付と同一の支給事由に基づいて支給されるものを除く。以下この条において同じ。）を受けることができるときは、その間、その支給を停止する。"
+    },
+    {
+      "sourceId": "705660cb99abc7e85db7d2175938683f0aa1143315f824431d137b65d46e95c7",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[10]/Paragraph[2]/ParagraphSentence/Sentence[1]",
+      "textHash": "e0d280df901790c93b2fc83b11952775760345eb79f4ce7728ca446d5d46a860",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "permission"
+        ],
+        "narrowLabels": [
+          "permission"
+        ],
+        "terminalLabel": "permission",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [
+          0
+        ],
+        "semanticStatus": "candidate"
+      },
+      "quote": "前項の規定によりその支給を停止するものとされた年金給付の受給権者は、同項の規定にかかわらず、その支給の停止の解除を申請することができる。"
+    },
+    {
+      "sourceId": "303bf6fe38a6594e717b37cbdf7e264fd9299f79fb7c926cf987ebb37b3b5b66",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[10]/Paragraph[3]/ParagraphSentence/Sentence",
+      "textHash": "b3797fd5ba9b2c5a4dbfc5faafac84614bbcfb6ad5833916de6afb81a59938ff",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "effect"
+        ],
+        "narrowLabels": [],
+        "terminalLabel": "effect",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "第一項の規定によりその支給を停止するものとされた年金給付について、その支給を停止すべき事由が生じた日の属する月分の支給が行われる場合は、その事由が生じたときにおいて、当該年金給付に係る前項の申請があつたものとみなす。"
+    },
+    {
+      "sourceId": "09213438c4ca42dbb016eeea8675c05b22b1c282623aa4fa6d160a4e2e428baf",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[10]/Paragraph[4]/ParagraphSentence/Sentence",
+      "textHash": "1418bc680246c757097a910b3c0d66d50517a29ff71c900f015416066d48aef1",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "permission"
+        ],
+        "narrowLabels": [
+          "permission"
+        ],
+        "terminalLabel": "permission",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [
+          0
+        ],
+        "semanticStatus": "candidate"
+      },
+      "quote": "第二項の申請（前項の規定により第二項の申請があつたものとみなされた場合における当該申請を含む。）は、いつでも、将来に向かつて撤回することができる。"
+    },
+    {
+      "sourceId": "63fa93b137a9fc8642ef18245d5c854c1bbfaf24c3fc4d30e612e69e7c67baea",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Article[2]/Paragraph/ParagraphSentence/Sentence[1]",
+      "textHash": "6f7afe153c457d54d6bb54810be739c8871a9a433ebc227353d82d281415350e",
+      "sentence": "1",
+      "proviso": false,
+      "category": "fallback",
+      "components": {
+        "broadLabels": [
+          "definition"
+        ],
+        "narrowLabels": [],
+        "terminalLabel": null,
+        "eventLabel": null,
+        "fallbackLabel": "normative-declaration",
+        "nestedDefinitionCount": 1,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "老齢基礎年金の額は、七十八万九百円に改定率（次条第一項の規定により設定し、同条（第一項を除く。）から第二十七条の五までの規定により改定した率をいう。以下同じ。）を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）とする。"
+    },
+    {
+      "sourceId": "b495fa49326a1d3fc63aee1a032d4436612a1ddd085dc9c05273f1a1587e2c1a",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+      "textHash": "779043626626085681605ab993a37aa427562b45950bd86108b6b75e9186d4ad",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "power_candidate"
+        ],
+        "narrowLabels": [
+          "permission"
+        ],
+        "terminalLabel": "permission",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [
+          {
+            "endSegment": 0,
+            "minStart": 0,
+            "startSegments": [
+              0
+            ],
+            "connector": null
+          }
+        ],
+        "rankedConditions": [
+          [
+            0,
+            0
+          ]
+        ],
+        "topicCandidates": [
+          1
+        ],
+        "semanticStatus": "candidate"
+      },
+      "quote": "次の各号のいずれかに該当する被保険者等から申請があつたときは、厚生労働大臣は、その指定する期間（次条第一項から第三項までの規定の適用を受ける期間又は学校教育法（昭和二十二年法律第二十六号）第五十条に規定する高等学校の生徒、同法第八十三条に規定する大学の学生その他の生徒若しくは学生であつて政令で定めるもの（以下「学生等」という。）である期間若しくは学生等であつた期間を除く。）に係る保険料につき、既に納付されたものを除き、これを納付することを要しないものとし、申請のあつた日以後、当該保険料に係る期間を第五条第三項に規定する保険料全額免除期間（第九十四条第一項の規定により追納が行われた場合にあつては、当該追納に係る期間を除く。）に算入することができる。"
+    },
+    {
+      "sourceId": "eba9f465b6f00a823fc629c861f09a2ea52bb9fb21c3837982eee610fd98213a",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "90"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[9]/Paragraph[2]/ParagraphSentence/Sentence",
+      "textHash": "276dad5623f7bfc3684a6b710d8c06e5eafd1afc4dcb332f3be681b0e5741bec",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "effect"
+        ],
+        "narrowLabels": [],
+        "terminalLabel": "effect",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "前項の規定による処分があつたときは、年金給付の支給要件及び額に関する規定の適用については、その処分は、当該申請のあつた日にされたものとみなす。"
+    },
+    {
+      "sourceId": "72ed2a3d28128d2e90d9cee3f61d75231282f5d4d41fa044da85f19a831e24a6",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[21]/Paragraph[1]/ParagraphSentence/Sentence[1]",
+      "textHash": "51d6c20367a0f9feaaecdc5000721d12769cff85774aa9eb152ddd18fc875ac0",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "permission"
+        ],
+        "narrowLabels": [
+          "permission"
+        ],
+        "terminalLabel": "permission",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [
+          0
+        ],
+        "semanticStatus": "candidate"
+      },
+      "quote": "被保険者又は被保険者であつた者（老齢基礎年金の受給権者を除く。）は、厚生労働大臣の承認を受け、第八十九条第一項、第九十条第一項又は第九十条の三第一項の規定により納付することを要しないものとされた保険料及び第九十条の二第一項から第三項までの規定によりその一部の額につき納付することを要しないものとされた保険料（承認の日の属する月前十年以内の期間に係るものに限る。）の全部又は一部につき追納をすることができる。"
+    },
+    {
+      "sourceId": "3d5c5a49e9b7429d8179e2cc0049f6033a55f0bd0a5bdcee28f2788dd5b1fc5b",
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "scopeIndex": 2,
+      "path": [
+        [
+          "Article",
+          "94"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[21]/Paragraph[4]/ParagraphSentence/Sentence",
+      "textHash": "33a52af2df896fa553556ce75c40a141309b6805bc2887677cef7cacb146a35b",
+      "sentence": "1",
+      "proviso": false,
+      "category": "terminal",
+      "components": {
+        "broadLabels": [
+          "effect"
+        ],
+        "narrowLabels": [],
+        "terminalLabel": "effect",
+        "eventLabel": null,
+        "fallbackLabel": null,
+        "nestedDefinitionCount": 0,
+        "nestedEffectCount": 0,
+        "conditionAnchors": [],
+        "rankedConditions": [],
+        "topicCandidates": [],
+        "semanticStatus": "candidate"
+      },
+      "quote": "第一項の規定により追納が行われたときは、追納が行われた日に、追納に係る月の保険料が納付されたものとみなす。"
+    }
+  ],
+  "note": "Canonical source nodes; candidate components may coexist. Source inventory does not imply semantic rules extracted."
+}
