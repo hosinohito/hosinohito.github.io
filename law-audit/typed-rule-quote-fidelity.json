@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "typed-quote-nodes": 953465,
+    "exact-normalized-quote": 953465
+  },
+  "lawRevisionGroups": 8959,
+  "mismatches": [],
+  "note": "Checks current frozen XML text and source identity, not correctness of candidate type; normalization removes XML formatting whitespace."
+}
