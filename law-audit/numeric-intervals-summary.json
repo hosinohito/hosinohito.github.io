@@ -1,0 +1,23 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "ranges": 1399,
+    "empty": 0,
+    "reverse": 0,
+    "differentUnits": 6,
+    "decimal": 67
+  },
+  "forms": 453,
+  "emptyCandidates": [],
+  "proof": {
+    "status": "pass",
+    "lean": "4.19.0",
+    "batches": 4,
+    "forms": 453
+  },
+  "review": {
+    "initialEmptyCandidates": 12,
+    "decision": "別の変数にそれぞれ適用される上限・下限であり、同一変数の空区間ではない。"
+  }
+}
