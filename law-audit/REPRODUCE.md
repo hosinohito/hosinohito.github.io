@@ -150,3 +150,11 @@ python tools/numeric-intervals.py "$ZIP" "$DAY" output
 python tools/numeric-proofgen.py output/numeric-interval-forms.json proof-numeric
 python tools/check-lean.py proof-numeric
 ```
+
+## 列挙条件
+
+```sh
+python tools/condition-lists.py "$ZIP" "$DAY" output
+python tools/condition-list-proofgen.py output proof-conditions
+python tools/check-lean.py proof-conditions
+```
