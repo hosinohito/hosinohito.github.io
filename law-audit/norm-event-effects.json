@@ -1,0 +1,156 @@
+{
+  "laws": 8999,
+  "counts": {
+    "sentences": 2218148,
+    "event-labels": 2647,
+    "new-surface-record": 673,
+    "previous-marker-match": 1974,
+    "timing-marker": 672,
+    "list-marker": 302
+  },
+  "types": {
+    "right-cessation": 50,
+    "effect-acquisition": 608,
+    "effect-cessation": 1296,
+    "right-acquisition": 40,
+    "qualification-acquisition": 54,
+    "qualification-cessation": 108,
+    "period-end": 140,
+    "period-start-end": 16,
+    "payment-suspension": 269,
+    "payment": 17,
+    "status-definition": 49
+  },
+  "pensionExamples": [
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "7"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "type": "status-definition",
+      "eventTimingMarkers": [],
+      "quantifiedListMarker": true
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "8"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "type": "qualification-acquisition",
+      "eventTimingMarkers": [
+        "まで",
+        "から",
+        "該当するに至"
+      ],
+      "quantifiedListMarker": true
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "9"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "type": "qualification-cessation",
+      "eventTimingMarkers": [
+        "翌日",
+        "その日",
+        "まで",
+        "から",
+        "該当するに至"
+      ],
+      "quantifiedListMarker": true
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "type": "period-start-end",
+      "eventTimingMarkers": [
+        "翌月",
+        "属する月",
+        "から"
+      ],
+      "quantifiedListMarker": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "type": "payment-suspension",
+      "eventTimingMarkers": [
+        "翌月",
+        "属する月",
+        "まで",
+        "から"
+      ],
+      "quantifiedListMarker": false
+    },
+    {
+      "law": "334AC0000000141",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "18"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "type": "payment",
+      "eventTimingMarkers": [
+        "まで"
+      ],
+      "quantifiedListMarker": false
+    }
+  ],
+  "note": "Timing markers and candidate event labels, not resolved dates or legal applicability."
+}
