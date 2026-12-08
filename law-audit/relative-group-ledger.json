@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "input-occurrences": 19395,
+    "located-resolved": 18748,
+    "target-edges": 76767,
+    "located-boundary": 647,
+    "review-target-candidate": 895789,
+    "merged-occurrences": 926835,
+    "merged-evidence": 1006713,
+    "review-target-unresolved": 9092,
+    "review-possible-historical-target": 15689,
+    "merged-existing-span": 1020,
+    "review-target-absence-candidate": 5411,
+    "review-competing-targets": 854,
+    "new-spans": 18375
+  },
+  "note": "A single plural expression has multiple target paths. Preserve it as one source span; target edges are not source occurrence counts. Bounds/unlocated sources are retained and not semantic errors."
+}
