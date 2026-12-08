@@ -110,3 +110,5 @@
 
 ## 実改正指示の自動適用
 - [令和3年法律第51号の原文](https://houseikyoku.sangiin.go.jp/bill/pdf/R03-051.pdf) の本則2命令を日本語から機械解析し、公職選挙法2020-12-12版に適用。2021-06-02版の全文条項テキストの本則差分0、全5,339パスのうち差は新規附則1のみ。重複適用や未対応構文を拒否する試験を含む3テスト成功。`tools/amendment-text.py`、`election-correction-commands.json`、`election-amendment-text.json`。次に複数操作、番号振替、附則を扱い、同一改正法の全操作の実例を検証する。
+
+- 複合改め文の実例：[令和4年JAS法改正原文](https://www.sangiin.go.jp/japanese/joho1/kousei/gian/208/pdf/s0802080532080.pdf) の第69条を対象に、同条・同項・同号の相対パス、複数語置換、号の振替・挿入を順序どおりに9操作に解析。2022-05-25版から2022-10-01版の第69条の全8パスを再構成し、本文との差0。未対応形式は拒否、対象衝突・相対指示語等4試験成功。`tools/amendment-compound.py`、`jas-amendment-commands.json`、`jas-amendment-compound.json`。改正法全体を適用できたわけではない。
