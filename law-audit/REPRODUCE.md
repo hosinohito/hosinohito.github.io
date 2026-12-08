@@ -236,3 +236,5 @@ lean NumericalClaims.lean
 `python tools/single-paragraph-refs.py laws.zip 20261208 single-paragraph-refs.json`。回帰試験は e-Gov API v2 law_data の `342AC0000000149_20240524_506AC0000000037` と `342AC0000000149_20240626_506AC0000000067` を同名JSONとして一時ディレクトリへ保存し `python tools/test-single-paragraph-refs.py <directory>`。35出現は候補であり、法的解釈済みの誤り件数ではない。
 
 一項建て候補の原文読解結果は `single-paragraph-review.json`。実体不一致2件の再試験は e-Gov API v2 `law_data` から `351M50000008031_20071001_419M60000008126`、`420M60000440001_20250401_507M60000440001`、`420M60000440001_20250613_507M60000440002` を取得して同名JSONとして保存し、`python tools/test-single-paragraph-discrepancies.py <directory>`。書面の下位項目が旧4条に存在し新4条に存在しないこと、新2条に存在することを独立した条項一覧で確認する。
+
+施行順序・調整規定：`python tools/test-amendment-schedule.py`、`lean proofs/AmendmentOrder.lean`。実例の対象部分の手動転記と両方の仮想施行順序の結果は `amendment-schedule.json`。全法文適用ではない。
