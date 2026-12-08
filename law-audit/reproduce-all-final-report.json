@@ -1,0 +1,636 @@
+{
+  "status": "executed",
+  "phaseCount": 4,
+  "successfulCommands": 105,
+  "sourceArchiveSha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "phases": [
+    {
+      "phase": "baseline",
+      "steps": [
+        {
+          "script": "audit.py",
+          "returncode": 0,
+          "seconds": 27.41
+        },
+        {
+          "script": "structure.py",
+          "returncode": 0,
+          "seconds": 42.25
+        },
+        {
+          "script": "resolve.py",
+          "returncode": 0,
+          "seconds": 54.07
+        },
+        {
+          "script": "norms.py",
+          "returncode": 0,
+          "seconds": 69.18
+        },
+        {
+          "script": "norm-v2.py",
+          "returncode": 0,
+          "seconds": 46.85
+        },
+        {
+          "script": "relative-refs.py",
+          "returncode": 0,
+          "seconds": 40.95
+        },
+        {
+          "script": "annex-refs.py",
+          "returncode": 0,
+          "seconds": 22.64
+        },
+        {
+          "script": "range-refs.py",
+          "returncode": 0,
+          "seconds": 23.79
+        },
+        {
+          "script": "context-refs.py",
+          "returncode": 0,
+          "seconds": 42.72
+        },
+        {
+          "script": "context-compound-refs.py",
+          "returncode": 0,
+          "seconds": 38.53
+        },
+        {
+          "script": "resolve-canonical.py",
+          "returncode": 0,
+          "seconds": 61.49
+        },
+        {
+          "script": "compare-joubun.py",
+          "returncode": 0,
+          "seconds": 53.2
+        },
+        {
+          "script": "compare-joubun-local.py",
+          "returncode": 0,
+          "seconds": 47.99
+        },
+        {
+          "script": "alias-reference-check.py",
+          "returncode": 0,
+          "seconds": 42.45
+        },
+        {
+          "script": "integrated-rule-inventory.py",
+          "returncode": 0,
+          "seconds": 94.03
+        },
+        {
+          "script": "typed-ir-provenance.py",
+          "returncode": 0,
+          "seconds": 2.51
+        },
+        {
+          "script": "rule-context-edges.py",
+          "returncode": 0,
+          "seconds": 58.81
+        },
+        {
+          "script": "norm-span-lattice-v2.py",
+          "returncode": 0,
+          "seconds": 12.01
+        }
+      ]
+    },
+    {
+      "phase": "integrated",
+      "steps": [
+        {
+          "script": "unified-citation-ledger.py",
+          "returncode": 0,
+          "seconds": 53.49
+        },
+        {
+          "script": "external-citation-spans.py",
+          "returncode": 0,
+          "seconds": 101.98
+        },
+        {
+          "script": "merge-citation-ledgers.py",
+          "returncode": 0,
+          "seconds": 45.7
+        },
+        {
+          "script": "historical-citation-context.py",
+          "returncode": 0,
+          "seconds": 31.08
+        },
+        {
+          "script": "finalize-citation-ledger.py",
+          "returncode": 0,
+          "seconds": 30.99
+        },
+        {
+          "script": "relative-group-refs.py",
+          "returncode": 0,
+          "seconds": 35.34
+        },
+        {
+          "script": "relative-group-ledger.py",
+          "returncode": 0,
+          "seconds": 71.53
+        },
+        {
+          "script": "unified-reference-proofgen.py",
+          "returncode": 0,
+          "seconds": 25.44
+        },
+        {
+          "script": "explicit-inactive-targets.py",
+          "returncode": 0,
+          "seconds": 52.31
+        },
+        {
+          "script": "deletion-proof-packed.py",
+          "returncode": 0,
+          "seconds": 14.86
+        },
+        {
+          "script": "relative-group-proof.py",
+          "returncode": 0,
+          "seconds": 12.05
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 260.31
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 16.78
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 2.57
+        },
+        {
+          "script": "article-rule-ledger.py",
+          "returncode": 0,
+          "seconds": 106.32
+        },
+        {
+          "script": "nonarticle-rule-ledger.py",
+          "returncode": 0,
+          "seconds": 34.86
+        },
+        {
+          "script": "norm-predicate-candidates.py",
+          "returncode": 0,
+          "seconds": 96.67
+        },
+        {
+          "script": "typed-rule-ledger-merge.py",
+          "returncode": 0,
+          "seconds": 115.45
+        },
+        {
+          "script": "typed-rule-quote-fidelity.py",
+          "returncode": 0,
+          "seconds": 62.49
+        },
+        {
+          "script": "citation-graph-audit.py",
+          "returncode": 0,
+          "seconds": 42.93
+        },
+        {
+          "script": "numbering-gaps.py",
+          "returncode": 0,
+          "seconds": 21.22
+        },
+        {
+          "script": "defunct-agencies.py",
+          "returncode": 0,
+          "seconds": 43.61
+        },
+        {
+          "script": "norm-ranked-pairs.py",
+          "returncode": 0,
+          "seconds": 5.75
+        },
+        {
+          "script": "amendment-audit-suite.py",
+          "returncode": 0,
+          "seconds": 4.92
+        },
+        {
+          "script": "submitted-bill-regression.py",
+          "returncode": 0,
+          "seconds": 0.99
+        },
+        {
+          "script": "update-reading-context.py",
+          "returncode": 0,
+          "seconds": 21.52
+        },
+        {
+          "script": "reading-unit-plan.py",
+          "returncode": 0,
+          "seconds": 22.27
+        },
+        {
+          "script": "reading-progress.py",
+          "returncode": 0,
+          "seconds": 5.08
+        },
+        {
+          "script": "verify-reading-records.py",
+          "returncode": 0,
+          "seconds": 11.21
+        }
+      ]
+    },
+    {
+      "phase": "mechanical-extra",
+      "steps": [
+        {
+          "script": "displayed-labels.py",
+          "returncode": 0,
+          "seconds": 63.58
+        },
+        {
+          "script": "dates.py",
+          "returncode": 0,
+          "seconds": 34.28
+        },
+        {
+          "script": "term-corpus.py",
+          "returncode": 0,
+          "seconds": 31.03
+        },
+        {
+          "script": "numeric-intervals.py",
+          "returncode": 0,
+          "seconds": 36.84
+        },
+        {
+          "script": "application-cycles.py",
+          "returncode": 0,
+          "seconds": 39.32
+        },
+        {
+          "script": "quantity-equivalence.py",
+          "returncode": 0,
+          "seconds": 39.11
+        },
+        {
+          "script": "table-totals.py",
+          "returncode": 0,
+          "seconds": 18.57
+        },
+        {
+          "script": "enumerated-counts.py",
+          "returncode": 0,
+          "seconds": 30.43
+        },
+        {
+          "script": "conflicting-figures.py",
+          "returncode": 0,
+          "seconds": 26.65
+        },
+        {
+          "script": "condition-opposites.py",
+          "returncode": 0,
+          "seconds": 34.18
+        },
+        {
+          "script": "definition-column-links.py",
+          "returncode": 0,
+          "seconds": 12.46
+        },
+        {
+          "script": "definition-column-conflicts.py",
+          "returncode": 0,
+          "seconds": 11.99
+        },
+        {
+          "script": "prelaw-deadlines.py",
+          "returncode": 0,
+          "seconds": 17.44
+        },
+        {
+          "script": "redundant-alias.py",
+          "returncode": 0,
+          "seconds": 19.25
+        },
+        {
+          "script": "date-ranges.py",
+          "returncode": 0,
+          "seconds": 17.75
+        },
+        {
+          "script": "definition-column-scope.py",
+          "returncode": 0,
+          "seconds": 4.62
+        },
+        {
+          "script": "delegation-check.py",
+          "returncode": 0,
+          "seconds": 136.87
+        },
+        {
+          "script": "semantic-scan.py",
+          "returncode": 0,
+          "seconds": 29.22
+        },
+        {
+          "script": "citation-scan.py",
+          "returncode": 0,
+          "seconds": 23.11
+        },
+        {
+          "script": "semantic-pack.py",
+          "returncode": 0,
+          "seconds": 0.85
+        },
+        {
+          "script": "cycles.py",
+          "returncode": 0,
+          "seconds": 0.18
+        },
+        {
+          "script": "structure-label-proofgen.py",
+          "returncode": 0,
+          "seconds": 50.05
+        },
+        {
+          "script": "numeric-proofgen.py",
+          "returncode": 0,
+          "seconds": 0.02
+        },
+        {
+          "script": "definition-column-scope-proof.py",
+          "returncode": 0,
+          "seconds": 0.03
+        },
+        {
+          "script": "application-cycle-proof.py",
+          "returncode": 0,
+          "seconds": 0.03
+        },
+        {
+          "script": "delegation-proofgen.py",
+          "returncode": 0,
+          "seconds": 6.06
+        },
+        {
+          "script": "numerical-claims-proof.py",
+          "returncode": 0,
+          "seconds": 0.03
+        },
+        {
+          "script": "NumericalClaims.lean",
+          "returncode": 0,
+          "seconds": 1.3
+        },
+        {
+          "script": "date-range-proof.py",
+          "returncode": 0,
+          "seconds": 12.34
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 118.53
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 0.6
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 2.64
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 0.49
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 9.26
+        }
+      ]
+    },
+    {
+      "phase": "legacy-proofs",
+      "steps": [
+        {
+          "script": "proofgen.py",
+          "returncode": 0,
+          "seconds": 6.17
+        },
+        {
+          "script": "relative-proofgen.py",
+          "returncode": 0,
+          "seconds": 6.85
+        },
+        {
+          "script": "relative-adjacency.py",
+          "returncode": 0,
+          "seconds": 12.69
+        },
+        {
+          "script": "annex-proofgen.py",
+          "returncode": 0,
+          "seconds": 2.23
+        },
+        {
+          "script": "range-proofgen.py",
+          "returncode": 0,
+          "seconds": 3.98
+        },
+        {
+          "script": "joubun-proofgen.py",
+          "returncode": 0,
+          "seconds": 8.45
+        },
+        {
+          "script": "joubun-proofgen.py",
+          "returncode": 0,
+          "seconds": 6.02
+        },
+        {
+          "script": "joubun-supp-proofgen.py",
+          "returncode": 0,
+          "seconds": 4.69
+        },
+        {
+          "script": "alias-proofgen.py",
+          "returncode": 0,
+          "seconds": 1.36
+        },
+        {
+          "script": "context-compound-proof.py",
+          "returncode": 0,
+          "seconds": 4.58
+        },
+        {
+          "script": "relative-proofgen.py",
+          "returncode": 0,
+          "seconds": 6.56
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 35.25
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 51.78
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 0.78
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 2.25
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 0.73
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 100.06
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 68.75
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 49.88
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 18.25
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 3.47
+        },
+        {
+          "script": "check-lean.py",
+          "returncode": 0,
+          "seconds": 29.77
+        },
+        {
+          "script": "reference-proof-mutations.py",
+          "returncode": 0,
+          "seconds": 10.07
+        },
+        {
+          "script": "deletion-proof-mutations.py",
+          "returncode": 0,
+          "seconds": 5.68
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "baselineExact": 34,
+    "integratedExact": 40,
+    "extraExact": 16,
+    "extraExplainedDifferences": 3,
+    "extraAdditionalPublishedComparisons": 4
+  },
+  "proofBatches": {
+    "integrated": 488,
+    "additional": 293,
+    "legacy": {
+      "main": 180,
+      "relative": 245,
+      "adjacency": 4,
+      "annex": 9,
+      "range": 3,
+      "comparison": 133,
+      "local": 130,
+      "supplementary": 12,
+      "alias": 55,
+      "compound": 20,
+      "relative-group": 100
+    },
+    "individualNumericalClaims": 1,
+    "total": 1673
+  },
+  "mutations": {
+    "reference": [
+      {
+        "type": "claim-evidence-mutation",
+        "correct": true,
+        "count": 12
+      },
+      {
+        "type": "control",
+        "correct": true,
+        "count": 12
+      },
+      {
+        "type": "neutral-unused-bit",
+        "correct": true,
+        "count": 12
+      },
+      {
+        "type": "target-duplicate-mutation",
+        "correct": true,
+        "count": 12
+      },
+      {
+        "type": "target-presence-mutation",
+        "correct": true,
+        "count": 12
+      }
+    ],
+    "deletion": {
+      "control": 8,
+      "neutral": 8,
+      "mutation": 8,
+      "padding-mutation": 8
+    },
+    "neutralControl": "unrelated definition; padding bits are also checked by the current encoding"
+  },
+  "manualReadingSnapshot": {
+    "localProcessedGroups": 620,
+    "sourceIdentitiesAndCoverageReproduced": true,
+    "meaningNotAutomated": true,
+    "remainingB4NotComplete": true
+  },
+  "correctionsDuringRun": [
+    "Amendment source fixture separated from similarly named generated result; resumed from unsuccessful command.",
+    "Deletion mutation harness updated to actual full-mask proof encoding; padding mutation now rejected, unrelated-definition neutral control accepted. Resumed only failed command."
+  ],
+  "note": "All four phases executed to successful completion after the two corrected issues. Exact comparison counts are per-phase, not a deduplicated count. Scope is reproducibility of machine checks and existing review records; not full semantic review of all statutes.",
+  "supplementaryRegression": {
+    "historicalElectionAndJAS": 2,
+    "passed": 2,
+    "command": "python tools/test-historical-regressions.py /path/to/fixtures"
+  },
+  "metadataReconstruction": {
+    "batches": 20,
+    "sourceIdentities": 711,
+    "exactReconstructedBatches": 20
+  }
+}
