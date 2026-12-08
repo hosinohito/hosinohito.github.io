@@ -1,0 +1,848 @@
+{
+  "law": "334AC0000000141",
+  "revision": "20261001_507AC0000000074",
+  "selectedArticles": [
+    "11",
+    "11_2",
+    "20",
+    "26",
+    "27",
+    "28"
+  ],
+  "records": [
+    {
+      "article": "11",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被保険者期間を計算する場合には、月によるものとし、被保険者の資格を取得した日の属する月からその資格を喪失した日の属する月の前月までをこれに算入する。",
+      "sha256": "1dcf18419233e00b6e1c5d110a869d2924e1b0ed1fc1148fd11e5ae8858fa96e",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "11",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被保険者がその資格を取得した日の属する月にその資格を喪失したときは、その月を一箇月として被保険者期間に算入する。",
+      "sha256": "dd3c7ed0088ab945d32df82a019a9042d3925ed72b88780190ff087dd08fba5f",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "11",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、その月にさらに被保険者の資格を取得したときは、この限りでない。",
+      "sha256": "79450bef1d9999eadc157502bd9937c2fc966da490b34c26c591e312c3aae73f",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "11",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "被保険者の資格を喪失した後、さらにその資格を取得した者については、前後の被保険者期間を合算する。",
+      "sha256": "7fa4c30ee6f753244930a974731af77cc5d0d4f626fb78b7bd57b69f1658dcab",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "11_2",
+      "path": [
+        [
+          "Article",
+          "11_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一号被保険者としての被保険者期間、第二号被保険者としての被保険者期間又は第三号被保険者としての被保険者期間を計算する場合には、被保険者の種別（第一号被保険者、第二号被保険者又は第三号被保険者のいずれであるかの区別をいう。以下同じ。）に変更があつた月は、変更後の種別の被保険者であつた月とみなす。",
+      "sha256": "16074fc9932b20afc96323df29e1205b6df9e61a3898586ac510dbdc45b0c9c1",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 143,
+        "terminalEnd": 147,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          1,
+          2
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "11_2",
+      "path": [
+        [
+          "Article",
+          "11_2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "同一の月において、二回以上にわたり被保険者の種別に変更があつたときは、その月は最後の種別の被保険者であつた月とみなす。",
+      "sha256": "7d479d4b34fc944d619e0a94c67fe8433e2230f308e6b4c3a5abc0118206a51f",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 54,
+        "terminalEnd": 58,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "遺族基礎年金又は寡婦年金は、その受給権者が他の年金給付（付加年金を除く。）又は厚生年金保険法による年金たる保険給付（当該年金給付と同一の支給事由に基づいて支給されるものを除く。以下この条において同じ。）を受けることができるときは、その間、その支給を停止する。",
+      "sha256": "a60b5655edd8630a71ddee804ca7c61c1627a0c9e4e423f0d338430b4a88df0f",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "老齢基礎年金の受給権者が他の年金給付（付加年金を除く。）又は同法による年金たる保険給付（遺族厚生年金を除く。）を受けることができる場合における当該老齢基礎年金及び障害基礎年金の受給権者が他の年金給付（付加年金を除く。）を受けることができる場合における当該障害基礎年金についても、同様とする。",
+      "sha256": "8fdf13f511345b0ec393cc238c77e456b160a4b6e21a39c08696589d01e43dae",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "前項の規定によりその支給を停止するものとされた年金給付の受給権者は、同項の規定にかかわらず、その支給の停止の解除を申請することができる。",
+      "sha256": "e0d280df901790c93b2fc83b11952775760345eb79f4ce7728ca446d5d46a860",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 61,
+        "terminalEnd": 67,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": []
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、その者に係る同項に規定する他の年金給付又は厚生年金保険法による年金たる保険給付について、この項の本文若しくは次項又は他の法令の規定でこれらに相当するものとして政令で定めるものによりその支給の停止が解除されているときは、この限りでない。",
+      "sha256": "a6a6186b98dea884914f99dda0add674ed122968af2c8ef45e7fe7572955d430",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の規定によりその支給を停止するものとされた年金給付について、その支給を停止すべき事由が生じた日の属する月分の支給が行われる場合は、その事由が生じたときにおいて、当該年金給付に係る前項の申請があつたものとみなす。",
+      "sha256": "b3797fd5ba9b2c5a4dbfc5faafac84614bbcfb6ad5833916de6afb81a59938ff",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 103,
+        "terminalEnd": 107,
+        "conditionAnchorCount": 2,
+        "topicCandidates": [
+          1
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "20",
+      "path": [
+        [
+          "Article",
+          "20"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第二項の申請（前項の規定により第二項の申請があつたものとみなされた場合における当該申請を含む。）は、いつでも、将来に向かつて撤回することができる。",
+      "sha256": "1418bc680246c757097a910b3c0d66d50517a29ff71c900f015416066d48aef1",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 66,
+        "terminalEnd": 72,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": []
+    },
+    {
+      "article": "26",
+      "path": [
+        [
+          "Article",
+          "26"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "老齢基礎年金は、保険料納付済期間又は保険料免除期間（第九十条の三第一項の規定により納付することを要しないものとされた保険料に係るものを除く。）を有する者が六十五歳に達したときに、その者に支給する。",
+      "sha256": "8ee8519b87f754494f0beb58c7a905d360a510d800f649492fa8bdd0842b197a",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "26",
+      "path": [
+        [
+          "Article",
+          "26"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、その者の保険料納付済期間と保険料免除期間とを合算した期間が十年に満たないときは、この限りでない。",
+      "sha256": "ede37702cd1199ae7ecbfd7f2ec8c8376fe8302b733e68df55e007d097b0c1a6",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "老齢基礎年金の額は、七十八万九百円に改定率（次条第一項の規定により設定し、同条（第一項を除く。）から第二十七条の五までの規定により改定した率をいう。以下同じ。）を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）とする。",
+      "sha256": "6f7afe153c457d54d6bb54810be739c8871a9a433ebc227353d82d281415350e",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、保険料納付済期間の月数が四百八十に満たない者に支給する場合は、当該額に、次の各号に掲げる月数を合算した月数（四百八十を限度とする。）を四百八十で除して得た数を乗じて得た額とする。",
+      "sha256": "4e06727143bca931fb047c1c9eb3b02895e82ed2716e152bf169c93f075b04a6",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料納付済期間の月数",
+      "sha256": "891d9ada44f0ef2ade7c1c246c5fc78ae87d09b9c67cc9fc60e1db6ba6ccc355",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料四分の一免除期間の月数（四百八十から保険料納付済期間の月数を控除して得た月数を限度とする。）の八分の七に相当する月数",
+      "sha256": "d799fb23ad4e972a6e11e2f451977d1043ac25256632c20db78f312bf13699cb",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料四分の一免除期間の月数から前号に規定する保険料四分の一免除期間の月数を控除して得た月数の八分の三に相当する月数",
+      "sha256": "f32bfd851793e38f31e40c2bb99877e2ad36d1a39501b32f17fc0e27ed008b7a",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料半額免除期間の月数（四百八十から保険料納付済期間の月数及び保険料四分の一免除期間の月数を合算した月数を控除して得た月数を限度とする。）の四分の三に相当する月数",
+      "sha256": "fa21598d4cf2e7262bd0f2895c683e8aaa5d9a4dfd9848dd1a1dd05e2428a926",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料半額免除期間の月数から前号に規定する保険料半額免除期間の月数を控除して得た月数の四分の一に相当する月数",
+      "sha256": "0d01af66b247d4de31d84135503bcc2a182be3bb865dd29ef2cb4b9573a97fe3",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "6"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料四分の三免除期間の月数（四百八十から保険料納付済期間の月数、保険料四分の一免除期間の月数及び保険料半額免除期間の月数を合算した月数を控除して得た月数を限度とする。）の八分の五に相当する月数",
+      "sha256": "f8e204a666013f684577b56739ce47b042f95fc17adb8153e41c68ef054c878c",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "7"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料四分の三免除期間の月数から前号に規定する保険料四分の三免除期間の月数を控除して得た月数の八分の一に相当する月数",
+      "sha256": "91e508c8fbf57a37de0d437154056abfdec29bfbfe1db19979f654c653398ff1",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "27",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "8"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "保険料全額免除期間（第九十条の三第一項の規定により納付することを要しないものとされた保険料に係るものを除く。）の月数（四百八十から保険料納付済期間の月数、保険料四分の一免除期間の月数、保険料半額免除期間の月数及び保険料四分の三免除期間の月数を合算した月数を控除して得た月数を限度とする。）の二分の一に相当する月数",
+      "sha256": "82dbcd7aa55b3c27b7243a6604a9a19c53086a09641a73b6d331951b044f97e9",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "老齢基礎年金の受給権を有する者であつて六十六歳に達する前に当該老齢基礎年金を請求していなかつたものは、厚生労働大臣に当該老齢基礎年金の支給繰下げの申出をすることができる。",
+      "sha256": "7883d5f07847352ed18ddf92625b02b0446760cd1bd67e10ce216e19260f0e83",
+      "terminal": {
+        "type": "permission",
+        "terminalStart": 78,
+        "terminalEnd": 84,
+        "conditionAnchorCount": 0,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": []
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、その者が六十五歳に達したときに、他の年金たる給付（他の年金給付（付加年金を除く。）又は厚生年金保険法による年金たる保険給付（老齢を支給事由とするものを除く。）をいう。以下この条において同じ。）の受給権者であつたとき、又は六十五歳に達した日から六十六歳に達した日までの間において他の年金たる給付の受給権者となつたときは、この限りでない。",
+      "sha256": "b2418f62f0f77ac4d9b9bc2b3e47931a6f5e656e8630cf6839f397873c5ebf63",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "六十六歳に達した日後に次の各号に掲げる者が前項の申出（第五項の規定により前項の申出があつたものとみなされた場合における当該申出を除く。以下この項において同じ。）をしたときは、当該各号に定める日において、前項の申出があつたものとみなす。",
+      "sha256": "7bcef6e8702bfbfe3ca77dcadd385b81c1c097882f21924c286757b9ec894514",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 112,
+        "terminalEnd": 116,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "七十五歳に達する日前に他の年金たる給付の受給権者となつた者",
+      "sha256": "d9d4d3d21c31833440708fa36ea89e46774dbb7c5cdfcf99c8b4c6b682498ffe",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "他の年金たる給付を支給すべき事由が生じた日",
+      "sha256": "0d3a8949378c1db3988c9eaddc6ce2d51000af6a6dd494432dbe17c667d2260d",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "七十五歳に達した日後にある者（前号に該当する者を除く。）",
+      "sha256": "5570d79cc350c5680682409af46cdeca0c35cf5f9187ad9fc1028aeaab8acc9f",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "2"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "七十五歳に達した日",
+      "sha256": "7cdf878d4935f18790942eccc56f704dedbbd7b414c51dd507ef9cfe28d5601a",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "3"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の申出（第五項の規定により第一項の申出があつたものとみなされた場合における当該申出を含む。次項において同じ。）をした者に対する老齢基礎年金の支給は、第十八条第一項の規定にかかわらず、当該申出のあつた日の属する月の翌月から始めるものとする。",
+      "sha256": "1ff66e30e26a477fbe92afafc74bbd4ca98075c1cd7cb7c3fb3e5df6f480bc58",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "4"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の申出をした者に支給する老齢基礎年金の額は、第二十七条の規定にかかわらず、同条に定める額に政令で定める額を加算した額とする。",
+      "sha256": "2dff8954c276f86b42022f597ff40b50fb6455db5b6292f3db2ea19d8783d0ff",
+      "terminal": null,
+      "outerFallback": "normative-declaration",
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "第一項の規定により老齢基礎年金の支給繰下げの申出をすることができる者が、七十歳に達した日後に当該老齢基礎年金を請求し、かつ、当該請求の際に同項の申出をしないときは、当該請求をした日の五年前の日に同項の申出があつたものとみなす。",
+      "sha256": "407142bf8e7434f708f760e62ef4aacfba4d8ce66249c6c742fbe5474d66fe48",
+      "terminal": {
+        "type": "effect",
+        "terminalStart": 108,
+        "terminalEnd": 112,
+        "conditionAnchorCount": 1,
+        "topicCandidates": [
+          0,
+          3
+        ],
+        "reviewRequired": true
+      },
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ]
+      ],
+      "sentence": "2",
+      "quote": "ただし、その者が次の各号のいずれかに該当する場合は、この限りでない。",
+      "sha256": "90d340b27fe3fca9f397ac8464810e310b9e4c7c861b57483685a6bc4c22326a",
+      "terminal": null,
+      "outerFallback": "exception-reference",
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "八十歳に達した日以後にあるとき。",
+      "sha256": "f76a58cd876ba167ce018a941dd894b5b3a76935afbc6f5bc40248926d5260fa",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    },
+    {
+      "article": "28",
+      "path": [
+        [
+          "Article",
+          "28"
+        ],
+        [
+          "Paragraph",
+          "5"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "sentence": "1",
+      "quote": "六十五歳に達した日から当該請求をした日の五年前の日までの間において他の年金たる給付の受給権者となつたとき。",
+      "sha256": "b7321fc71507c9d16de9567b17974ad32b876c1566967404bd1b25efef3eec36",
+      "terminal": null,
+      "outerFallback": null,
+      "rankedConditions": null
+    }
+  ],
+  "note": "Frozen before consulting detailed external model; surface classifications, not semantic formulas."
+}
