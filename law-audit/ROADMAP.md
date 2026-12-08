@@ -188,3 +188,6 @@
 
 ## 施行順序と調整規定の検査
 - [参議院法制局の実例](https://houseikyoku.sangiin.go.jp/column/column059.htm)（平成24年法律27号と53号附則5条4号・31条2項）から、法令IDと題名および改正指示の文字列を別々に保持。明示的調整規定を厳密な先後条件で適用する有限モデルを追加。2順序とも成功・同一終状態、調整規定を除くとA先行のみ失敗。同日で法的先後不明なら保留。合成・実例の対象部分7試験とLean3定理成功。全改め文ではなく手動形式化した題名・アンカー部分の検査。最大7イベントの全順序列挙。`tools/amendment-schedule.py`、`tools/test-amendment-schedule.py`、`proofs/AmendmentOrder.lean`、`amendment-schedule.json`。複数施行期日と調整規定の自動抽出は残る。
+
+## 施行日時点を揃えた外部参照検査
+- 源法令と対象法令の施行日を独立に照合し、該当するXMLが未取得なら旧版で代用せず、同日複数版も自動確定しない。既知の道路法47条の8第1項第1号の外部参照を時系列で検査し、2021-09-25版には定義があり、2025-10-01以降の取得3版では不在。2022-04-01は同日2版のため自動判定保留（既存の個別原文確認とは別）。4試験成功。`tools/temporal-reference.py`、`tools/test-temporal-reference.py`、[時系列結果](temporal-reference.json)。再現には上記2法令のe-Gov API v2 revisions と取得済み law_data JSON が必要。施行順序と同日統合版の同定、源側の取得欠落の扱い、全法令への適用は残る。
