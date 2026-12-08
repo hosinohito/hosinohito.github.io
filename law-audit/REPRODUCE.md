@@ -169,3 +169,10 @@ python tools/relative-proofgen.py output proof-penalty penalty-targets.jsonl.gz
 python tools/check-lean.py proof-penalty
 lean proofs/CivilEffects.lean
 ```
+
+## 明示外部参照の原文レビュー
+
+```sh
+python tools/absent-explicit-review.py output "$ZIP" law-audit.json
+```
+`absent-reference-review.json` の源条・対象版IDをe-Gov APIから取得する。現在の源条と旧版だけが取得できた源条を区別する。
