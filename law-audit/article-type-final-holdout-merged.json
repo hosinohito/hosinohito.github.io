@@ -1,0 +1,309 @@
+{
+  "counts": {
+    "main": {
+      "articles": 10,
+      "requiredTypes": 15,
+      "foundTypes": 13,
+      "allRequiredTypesPresent": 7,
+      "no-rule-explicit-deletion": 1
+    },
+    "supplementary": {
+      "articles": 10,
+      "requiredTypes": 11,
+      "foundTypes": 9,
+      "allRequiredTypesPresent": 9
+    }
+  },
+  "byType": {
+    "permission": {
+      "required": 3,
+      "found": 3
+    },
+    "power": {
+      "required": 2,
+      "found": 0
+    },
+    "effect": {
+      "required": 11,
+      "found": 10
+    },
+    "exemption": {
+      "required": 3,
+      "found": 3
+    },
+    "duty": {
+      "required": 5,
+      "found": 4
+    },
+    "prohibition": {
+      "required": 1,
+      "found": 1
+    },
+    "penalty": {
+      "required": 1,
+      "found": 1
+    }
+  },
+  "rows": [
+    {
+      "index": 41,
+      "group": "main",
+      "required": [
+        "effect",
+        "exemption",
+        "permission",
+        "power"
+      ],
+      "observed": [
+        "effect",
+        "exemption",
+        "permission"
+      ],
+      "missing": [
+        "power"
+      ],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 42,
+      "group": "main",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [
+        "duty"
+      ],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 45,
+      "group": "main",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "duty",
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 46,
+      "group": "main",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 48,
+      "group": "main",
+      "required": [
+        "exemption",
+        "prohibition"
+      ],
+      "observed": [
+        "exemption",
+        "prohibition"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 49,
+      "group": "main",
+      "required": [
+        "duty",
+        "exemption",
+        "permission"
+      ],
+      "observed": [
+        "duty",
+        "exemption",
+        "inability",
+        "permission"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 50,
+      "group": "main",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 52,
+      "group": "main",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect",
+        "power"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 53,
+      "group": "main",
+      "required": [],
+      "observed": [],
+      "missing": [],
+      "classification": "explicit-deletion"
+    },
+    {
+      "index": 55,
+      "group": "main",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 51,
+      "group": "supplementary",
+      "required": [
+        "duty"
+      ],
+      "observed": [
+        "duty"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 54,
+      "group": "supplementary",
+      "required": [
+        "effect",
+        "power"
+      ],
+      "observed": [
+        "permission"
+      ],
+      "missing": [
+        "effect",
+        "power"
+      ],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 62,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 64,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 67,
+      "group": "supplementary",
+      "required": [
+        "penalty"
+      ],
+      "observed": [
+        "penalty"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 68,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 72,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "definition",
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 75,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 76,
+      "group": "supplementary",
+      "required": [
+        "permission"
+      ],
+      "observed": [
+        "permission"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    },
+    {
+      "index": 80,
+      "group": "supplementary",
+      "required": [
+        "effect"
+      ],
+      "observed": [
+        "effect"
+      ],
+      "missing": [],
+      "classification": "machine-candidate"
+    }
+  ],
+  "note": "Recall of frozen primary-type annotations in selected groups; extra candidate types are not automatically errors. Source-level review evaluates candidate labels separately."
+}
