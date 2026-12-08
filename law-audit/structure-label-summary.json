@@ -1,0 +1,1032 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "Paragraph": 833980,
+    "Item": 530773,
+    "Article": 383841,
+    "Part": 180,
+    "Chapter": 13879,
+    "Section": 8532,
+    "Subsection": 3296,
+    "Division": 854,
+    "Subitem1": 112368,
+    "Subitem2": 26391,
+    "Subitem3": 5504,
+    "Subitem4": 1841,
+    "Subitem5": 217,
+    "Subitem6": 13
+  },
+  "parents": 745465,
+  "siblingMultiplicity": {
+    "1": 1921450,
+    "2": 31,
+    "3": 5,
+    "9": 2,
+    "4": 6,
+    "6": 4,
+    "26": 1,
+    "50": 1
+  },
+  "scopeArticleMultiplicity": {
+    "1": 383841
+  },
+  "siblings": {
+    "identifiers": 1921500,
+    "occurrences": 1921669,
+    "duplicateGroups": 50,
+    "extraOccurrences": 169
+  },
+  "articles": {
+    "identifiers": 383841,
+    "occurrences": 383841,
+    "duplicateGroups": 0,
+    "extraOccurrences": 0
+  },
+  "issues": [
+    {
+      "scope": [
+        "MainProvision",
+        4,
+        null
+      ],
+      "parent": [
+        [
+          "Chapter",
+          "3",
+          3
+        ],
+        [
+          "Section",
+          "2",
+          2
+        ],
+        [
+          "Subsection",
+          "4",
+          4
+        ],
+        [
+          "Article",
+          "63",
+          7
+        ],
+        [
+          "Paragraph",
+          "2",
+          2
+        ],
+        [
+          "Item",
+          "2",
+          2
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 2,
+      "law": "325M50080000017",
+      "revision": "20260723_508M60000008090",
+      "title": "無線局運用規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        112,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 3,
+      "law": "325M50080000017",
+      "revision": "20260723_508M60000008090",
+      "title": "無線局運用規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        113,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "325M50080000017",
+      "revision": "20260723_508M60000008090",
+      "title": "無線局運用規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        113,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "1",
+          2
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 2,
+      "law": "325M50080000017",
+      "revision": "20260723_508M60000008090",
+      "title": "無線局運用規則"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        5,
+        null
+      ],
+      "parent": [
+        [
+          "Chapter",
+          "3",
+          3
+        ],
+        [
+          "Article",
+          "24",
+          1
+        ]
+      ],
+      "tag": "Paragraph",
+      "number": "36",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "SupplProvision",
+        363,
+        "令和八年七月三〇日総務省令第九五号"
+      ],
+      "parent": [
+        [
+          "Article",
+          "4",
+          4
+        ],
+        [
+          "Paragraph",
+          "1",
+          1
+        ]
+      ],
+      "tag": "Item",
+      "number": "2",
+      "count": 9,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        366,
+        null
+      ],
+      "parent": [
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Remarks",
+          null,
+          1
+        ]
+      ],
+      "tag": "Item",
+      "number": "6",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        366,
+        null
+      ],
+      "parent": [
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Remarks",
+          null,
+          1
+        ],
+        [
+          "Item",
+          "31",
+          31
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "5",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        366,
+        null
+      ],
+      "parent": [
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Remarks",
+          null,
+          1
+        ],
+        [
+          "Item",
+          "58",
+          58
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "2",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "2",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "27",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "28",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "29",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "30",
+      "count": 2,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        367,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "30",
+          81
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 4,
+      "law": "325M50080000018",
+      "revision": "20261102_508M60000008126",
+      "title": "無線設備規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        72,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 6,
+      "law": "326M50000100052",
+      "revision": "20240401_506M60000100065",
+      "title": "乳及び乳製品の成分規格等に関する命令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        72,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "2",
+      "count": 3,
+      "law": "326M50000100052",
+      "revision": "20240401_506M60000100065",
+      "title": "乳及び乳製品の成分規格等に関する命令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        72,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "3",
+      "count": 3,
+      "law": "326M50000100052",
+      "revision": "20240401_506M60000100065",
+      "title": "乳及び乳製品の成分規格等に関する命令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        72,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "4",
+      "count": 3,
+      "law": "326M50000100052",
+      "revision": "20240401_506M60000100065",
+      "title": "乳及び乳製品の成分規格等に関する命令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        72,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "5",
+      "count": 2,
+      "law": "326M50000100052",
+      "revision": "20240401_506M60000100065",
+      "title": "乳及び乳製品の成分規格等に関する命令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        53,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "1",
+          1
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 6,
+      "law": "327M50000002073",
+      "revision": "20260924_507M60000008087",
+      "title": "地方公営企業法施行規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        53,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "2",
+          2
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 6,
+      "law": "327M50000002073",
+      "revision": "20260924_507M60000008087",
+      "title": "地方公営企業法施行規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        53,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "3",
+          3
+        ]
+      ],
+      "tag": "Subitem1",
+      "number": "1",
+      "count": 6,
+      "law": "327M50000002073",
+      "revision": "20260924_507M60000008087",
+      "title": "地方公営企業法施行規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        275,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "327M50000800056",
+      "revision": "20261001_508M60000800082",
+      "title": "航空法施行規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        275,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "4",
+      "count": 2,
+      "law": "327M50000800056",
+      "revision": "20261001_508M60000800082",
+      "title": "航空法施行規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        26,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 4,
+      "law": "331M50400000004",
+      "revision": "20250401_507M60400000003",
+      "title": "警察官の服制に関する規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        26,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "2",
+      "count": 4,
+      "law": "331M50400000004",
+      "revision": "20250401_507M60400000003",
+      "title": "警察官の服制に関する規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        26,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "3",
+      "count": 4,
+      "law": "331M50400000004",
+      "revision": "20250401_507M60400000003",
+      "title": "警察官の服制に関する規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        26,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "4",
+      "count": 2,
+      "law": "331M50400000004",
+      "revision": "20250401_507M60400000003",
+      "title": "警察官の服制に関する規則"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        18,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 26,
+      "law": "337M50000800031",
+      "revision": "20251020_507M60000800104",
+      "title": "海上保安庁職員服制"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        19,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 9,
+      "law": "337M50000800031",
+      "revision": "20251020_507M60000800104",
+      "title": "海上保安庁職員服制"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        20,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 50,
+      "law": "337M50000800031",
+      "revision": "20251020_507M60000800104",
+      "title": "海上保安庁職員服制"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        21,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 3,
+      "law": "337M50000800031",
+      "revision": "20251020_507M60000800104",
+      "title": "海上保安庁職員服制"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        129,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "3",
+      "count": 2,
+      "law": "344RJNJ09008000",
+      "revision": "20261118_508RJNJ09008098",
+      "title": "人事院規則九―八（初任給、昇格、昇給等の基準）"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        129,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "3",
+          3
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Remarks",
+          null,
+          1
+        ]
+      ],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "344RJNJ09008000",
+      "revision": "20261118_508RJNJ09008098",
+      "title": "人事院規則九―八（初任給、昇格、昇給等の基準）"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        129,
+        null
+      ],
+      "parent": [
+        [
+          "Item",
+          "3",
+          3
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Remarks",
+          null,
+          1
+        ]
+      ],
+      "tag": "Item",
+      "number": "2",
+      "count": 2,
+      "law": "344RJNJ09008000",
+      "revision": "20261118_508RJNJ09008098",
+      "title": "人事院規則九―八（初任給、昇格、昇給等の基準）"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        46,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "347AC0000000057",
+      "revision": "20261001_507AC0000000033",
+      "title": "労働安全衛生法"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        49,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "347AC0000000057",
+      "revision": "20261001_507AC0000000033",
+      "title": "労働安全衛生法"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "1",
+      "count": 2,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "2",
+      "count": 2,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "3",
+      "count": 2,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "4",
+      "count": 2,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "5",
+      "count": 4,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "6",
+      "count": 2,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "AppdxTable",
+        3,
+        null
+      ],
+      "parent": [],
+      "tag": "Item",
+      "number": "7",
+      "count": 4,
+      "law": "418M60000020004",
+      "revision": "20260701_508M60000020019",
+      "title": "国外における旅券手数料の額を定める省令"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        2,
+        null
+      ],
+      "parent": [
+        [
+          "Article",
+          "18",
+          18
+        ],
+        [
+          "Paragraph",
+          "1",
+          1
+        ]
+      ],
+      "tag": "Item",
+      "number": "17",
+      "count": 2,
+      "law": "429M60000008079",
+      "revision": "20260801_508M60000008096",
+      "title": "地方独立行政法人法別表及び地方独立行政法人法施行令第五条第一項の総務省令で定める事務を定める省令"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        2,
+        null
+      ],
+      "parent": [
+        [
+          "Paragraph",
+          "1",
+          1
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Table",
+          null,
+          1
+        ],
+        [
+          "TableRow",
+          null,
+          2
+        ],
+        [
+          "TableColumn",
+          null,
+          2
+        ]
+      ],
+      "tag": "Paragraph",
+      "number": "1",
+      "count": 2,
+      "law": "503CO0000000017",
+      "revision": "20251218_507CO0000000279",
+      "title": "特定デジタルプラットフォームの透明性及び公正性の向上に関する法律第四条第一項の事業の区分及び規模を定める政令"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        2,
+        null
+      ],
+      "parent": [
+        [
+          "Paragraph",
+          "1",
+          1
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Table",
+          null,
+          1
+        ],
+        [
+          "TableRow",
+          null,
+          2
+        ],
+        [
+          "TableColumn",
+          null,
+          3
+        ]
+      ],
+      "tag": "Paragraph",
+      "number": "1",
+      "count": 2,
+      "law": "503CO0000000017",
+      "revision": "20251218_507CO0000000279",
+      "title": "特定デジタルプラットフォームの透明性及び公正性の向上に関する法律第四条第一項の事業の区分及び規模を定める政令"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        2,
+        null
+      ],
+      "parent": [
+        [
+          "Paragraph",
+          "1",
+          1
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Table",
+          null,
+          1
+        ],
+        [
+          "TableRow",
+          null,
+          3
+        ],
+        [
+          "TableColumn",
+          null,
+          2
+        ]
+      ],
+      "tag": "Paragraph",
+      "number": "1",
+      "count": 2,
+      "law": "503CO0000000017",
+      "revision": "20251218_507CO0000000279",
+      "title": "特定デジタルプラットフォームの透明性及び公正性の向上に関する法律第四条第一項の事業の区分及び規模を定める政令"
+    },
+    {
+      "scope": [
+        "MainProvision",
+        2,
+        null
+      ],
+      "parent": [
+        [
+          "Paragraph",
+          "1",
+          1
+        ],
+        [
+          "TableStruct",
+          null,
+          1
+        ],
+        [
+          "Table",
+          null,
+          1
+        ],
+        [
+          "TableRow",
+          null,
+          4
+        ],
+        [
+          "TableColumn",
+          null,
+          2
+        ]
+      ],
+      "tag": "Paragraph",
+      "number": "1",
+      "count": 2,
+      "law": "503CO0000000017",
+      "revision": "20251218_507CO0000000279",
+      "title": "特定デジタルプラットフォームの透明性及び公正性の向上に関する法律第四条第一項の事業の区分及び規模を定める政令"
+    }
+  ],
+  "proof": {
+    "siblingPatterns": 17571,
+    "articlePatterns": 5952,
+    "coveredOccurrences": {
+      "siblings": 1921669,
+      "articles": 383841
+    },
+    "passed": 237,
+    "version": "4.19.0",
+    "scope": "Num付き要素の親・タグ・番号キーを整数に一対一変換。全親の実番号パターンを重複排除し、全隣接番号の等値をLeanで確認。XML抽出自体は別。"
+  }
+}
