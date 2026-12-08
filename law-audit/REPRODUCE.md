@@ -117,3 +117,10 @@ python tools/delegation-proofgen.py "$ZIP" output proof-delegation
 python tools/check-lean.py proof-delegation
 ```
 の順に各コマンドを実行する。出力は委任仮説の存在・種別に限る。
+
+## 改め文の自動適用
+
+```sh
+python tools/amendment-text.py election-pre2021.json election-fixed.json election-correction-commands.json output/election-amendment-text.json
+```
+参議院法制局の令和3年法律第51号のPDFから取得した本則2命令を使用。附則1パスは未適用。
