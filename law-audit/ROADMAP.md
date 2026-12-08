@@ -290,3 +290,5 @@
 
 ## 規則候補と参照の出典連結
 - 一意候補台帳と参照を正規化全文ハッシュ・構造パスで突合。外部105,687出現中3,879（存在3,640、未解決203、不存在仮説36）を単一候補に接続。文脈参照12,791出現中6,090を版・スコープ込みで接続。外部の重複10、全文一致なし101,798は保留。従来外部抽出には短縮引用・版・スコープの欠落があるため、接続を意味的依存と見なさない。次は原XMLで外部参照の全文・位置を再抽出し、対象の複数候補を保持する。合成試験で重複・断片・別スコープを除外。`tools/rule-reference-links.py`、`tools/test-rule-reference-links.py`、`rule-reference-links.json`。
+
+- 外部参照抽出を同じ8,999法令の原XMLで再実行。従来の126,039出現・全分類件数と一致し、各出現に版・XMLパス・文ハッシュ・文字位置を付与。外部105,687出現中36,646を一意の規則候補の出典へ、うち24,189出現を参照先本則の候補集合（35,662延べノード）へ連結。残69,041は表面分類候補外。参照先集合と意味的依存は別で、附則・曖昧な参照解決の拡張は残る。再現：`python tools/resolve-canonical.py laws.zip 20261208 output`、`python tools/canonical-reference-join.py output/integrated-rule-inventory.jsonl.gz output/canonical-typed-refs.jsonl.gz output/canonical-reference-join.jsonl.gz output/canonical-reference-join.json`。合成試験成功。`canonical-reference-join.json`。
