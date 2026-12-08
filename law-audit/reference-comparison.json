@@ -1,0 +1,448 @@
+{
+  "source": "https://huggingface.co/datasets/souzou-office/joubun-kun-law-data",
+  "attribution": "出典: e-Gov法令検索（デジタル庁）。条文くん（司法書士法人そうぞう）が加工 https://huggingface.co/datasets/souzou-office/joubun-kun-law-data（2026-12-07版、CC BY 4.0）。当サイトで照合・集計を追加。",
+  "sourceDates": {
+    "2026-11-29": 2113540
+  },
+  "ourAsOf": "20261208",
+  "counts": {
+    "no-article-target": 1020622,
+    "exists": 902495,
+    "unsupported-target": 54865,
+    "source-missing": 14190,
+    "quoted-excluded": 49495,
+    "non-main-source": 23287,
+    "absent-candidate": 13324,
+    "quote-not-found": 35262
+  },
+  "eligibleByType": {
+    "internal_exists": 381698,
+    "external_exists": 520797,
+    "external_absent-candidate": 13314,
+    "internal_absent-candidate": 10
+  },
+  "uniqueTargets": 270266,
+  "samples": {
+    "exists": [
+      [
+        "114DF0000000063",
+        "2",
+        "114DF0000000063",
+        [
+          "2"
+        ],
+        "exists",
+        "本条",
+        "internal"
+      ],
+      [
+        "114DF0000000063",
+        "5",
+        "114DF0000000063",
+        [
+          "1"
+        ],
+        "exists",
+        "第一条ノ",
+        "internal"
+      ],
+      [
+        "114DF0000000063",
+        "6",
+        "114DF0000000063",
+        [
+          "6"
+        ],
+        "exists",
+        "本条",
+        "internal"
+      ],
+      [
+        "117DF1000000032",
+        "2",
+        "117DF1000000032",
+        [
+          "1"
+        ],
+        "exists",
+        "前条ノ",
+        "internal"
+      ],
+      [
+        "117DF1000000032",
+        "3",
+        "117DF1000000032",
+        [
+          "1"
+        ],
+        "exists",
+        "第一条ノ",
+        "internal"
+      ]
+    ],
+    "absent-candidate": [
+      [
+        "205M10000040031",
+        "1_2",
+        "322AC0000000165",
+        [
+          "75_3"
+        ],
+        "absent-candidate",
+        "第七十五条ノ三ノ",
+        "external"
+      ],
+      [
+        "211AC0000000070",
+        "221",
+        "329AC0000000115",
+        [
+          "204_4",
+          "1"
+        ],
+        "absent-candidate",
+        "第二百四条の四第一項",
+        "external"
+      ],
+      [
+        "211AC0000000070",
+        "221",
+        "329AC0000000115",
+        [
+          "204_5",
+          "1"
+        ],
+        "absent-candidate",
+        "第二百四条の五第一項",
+        "external"
+      ],
+      [
+        "211AC0000000070",
+        "221",
+        "329AC0000000115",
+        [
+          "204_6",
+          "2"
+        ],
+        "absent-candidate",
+        "第二百四条の六第二項",
+        "external"
+      ],
+      [
+        "215IO0000000243",
+        "25_2",
+        "211AC0000000070",
+        [
+          "3_2",
+          "1"
+        ],
+        "absent-candidate",
+        "附則第三条の二第一項",
+        "external"
+      ]
+    ]
+  },
+  "sourceFileSha256": "b1a63a9144dc5d7d1149e5f3e894714831572e2f6f395b462b6b41068a08cddf",
+  "sourceDownload": "https://huggingface.co/datasets/souzou-office/joubun-kun-law-data/resolve/main/data/refs.jsonl.gz",
+  "proof": {
+    "occurrences": {
+      "exists": 902495,
+      "absent-candidate": 13324
+    },
+    "uniqueTargets": 270266,
+    "laws": 6631,
+    "passed": 133,
+    "leanVersion": "4.19.0"
+  },
+  "overlap": {
+    "ownDistinct": 101786,
+    "externalDistinct": 696923,
+    "intersection": 87881,
+    "ownOnly": 13905,
+    "externalOnly": 609042,
+    "statuses": {
+      "same-status": 87881
+    }
+  },
+  "scope": {
+    "counts": {
+      "unscoped_main-only": 771623,
+      "unscoped_main-and-supplementary": 128880,
+      "unscoped_no-key": 9475,
+      "explicit-supplementary_multiple-supplementary": 1484,
+      "explicit-supplementary_scope-match": 1881,
+      "unscoped_supplementary-only": 1719,
+      "explicit-supplementary_no-supplementary-key": 757
+    },
+    "uniqueKeys": 270266,
+    "examples": {
+      "unscoped_main-only": [
+        [
+          "114DF0000000063",
+          "2",
+          "114DF0000000063",
+          [
+            "2"
+          ],
+          "本条",
+          [
+            "MainProvision:2"
+          ]
+        ],
+        [
+          "114DF0000000063",
+          "5",
+          "114DF0000000063",
+          [
+            "1"
+          ],
+          "第一条ノ",
+          [
+            "MainProvision:2"
+          ]
+        ]
+      ],
+      "unscoped_main-and-supplementary": [
+        [
+          "117DF1000000032",
+          "2",
+          "117DF1000000032",
+          [
+            "1"
+          ],
+          "前条ノ",
+          [
+            "MainProvision:4",
+            "SupplProvision:6",
+            "SupplProvision:7",
+            "SupplProvision:8"
+          ]
+        ],
+        [
+          "117DF1000000032",
+          "3",
+          "117DF1000000032",
+          [
+            "1"
+          ],
+          "第一条ノ",
+          [
+            "MainProvision:4",
+            "SupplProvision:6",
+            "SupplProvision:7",
+            "SupplProvision:8"
+          ]
+        ]
+      ],
+      "unscoped_no-key": [
+        [
+          "205M10000040031",
+          "1_2",
+          "322AC0000000165",
+          [
+            "75_3"
+          ],
+          "第七十五条ノ三ノ",
+          []
+        ],
+        [
+          "211AC0000000070",
+          "221",
+          "329AC0000000115",
+          [
+            "204_4",
+            "1"
+          ],
+          "第二百四条の四第一項",
+          []
+        ]
+      ],
+      "explicit-supplementary_multiple-supplementary": [
+        [
+          "215IO0000000243",
+          "25",
+          "211AC0000000070",
+          [
+            "3",
+            "1"
+          ],
+          "附則第三条第一項",
+          [
+            "MainProvision:2",
+            "SupplProvision:125",
+            "SupplProvision:145",
+            "SupplProvision:149",
+            "SupplProvision:155",
+            "SupplProvision:28",
+            "SupplProvision:3",
+            "SupplProvision:42",
+            "SupplProvision:58",
+            "SupplProvision:63"
+          ]
+        ],
+        [
+          "215IO0000000243",
+          "38",
+          "329AC0000000115",
+          [
+            "28"
+          ],
+          "附則第二十八条",
+          [
+            "MainProvision:3",
+            "SupplProvision:106",
+            "SupplProvision:125",
+            "SupplProvision:126",
+            "SupplProvision:131",
+            "SupplProvision:4",
+            "SupplProvision:62",
+            "SupplProvision:72",
+            "SupplProvision:88"
+          ]
+        ]
+      ],
+      "explicit-supplementary_scope-match": [
+        [
+          "215IO0000000243",
+          "25_2",
+          "211AC0000000070",
+          [
+            "3_2",
+            "1"
+          ],
+          "附則第三条の二第一項",
+          [
+            "SupplProvision:3"
+          ]
+        ],
+        [
+          "215IO0000000243",
+          "42",
+          "325AC0000000226",
+          [
+            "33_2",
+            "5"
+          ],
+          "附則第三十三条の二第五項",
+          [
+            "SupplProvision:3"
+          ]
+        ]
+      ],
+      "unscoped_supplementary-only": [
+        [
+          "215IO0000000243",
+          "25_2",
+          "211AC0000000070",
+          [
+            "3_2",
+            "2"
+          ],
+          "同条第二項",
+          [
+            "SupplProvision:3"
+          ]
+        ],
+        [
+          "215IO0000000243",
+          "66",
+          "211AC0000000070",
+          [
+            "2",
+            "3"
+          ],
+          "同条第三項",
+          [
+            "SupplProvision:147",
+            "SupplProvision:155",
+            "SupplProvision:3",
+            "SupplProvision:52",
+            "SupplProvision:53",
+            "SupplProvision:54",
+            "SupplProvision:55",
+            "SupplProvision:84"
+          ]
+        ]
+      ],
+      "explicit-supplementary_no-supplementary-key": [
+        [
+          "322M40000040094",
+          "16",
+          "341AC0000000111",
+          [
+            "13"
+          ],
+          "附則第十三条",
+          [
+            "MainProvision:1"
+          ]
+        ],
+        [
+          "323CO0000000242",
+          "18",
+          "323AC0000000158",
+          [
+            "3",
+            "2"
+          ],
+          "附則第三条第二項",
+          []
+        ]
+      ]
+    }
+  },
+  "internalReview": {
+    "reviewedOccurrences": 10,
+    "confirmedCurrentLawErrors": 0,
+    "review": [
+      {
+        "law": "325AC0000000226",
+        "article": "32",
+        "count": 2,
+        "revision": "20261124_508AC0000000002",
+        "classification": "target-misidentified",
+        "basis": "XML本文では第32条の次は第33条。次条を第32条の2とした抽出対象が不一致。"
+      },
+      {
+        "law": "325AC0000000226",
+        "article": "56",
+        "count": 4,
+        "revision": "20261124_508AC0000000002",
+        "classification": "target-misidentified",
+        "basis": "本文の「同条」は直前に示された第55条又は第53条を参照しており、第15条の11を指す根拠がない。"
+      },
+      {
+        "law": "332M50000002084",
+        "article": "6_3_2",
+        "count": 1,
+        "revision": "20261201_508M60080000008",
+        "classification": "version-difference-review-needed",
+        "basis": "比較元の2026-11-29より新しい2026-12-01施行版。旧版の項号を確認してから判定する。"
+      },
+      {
+        "law": "408CO0000000018",
+        "article": "2",
+        "count": 1,
+        "revision": "20261001_508CO0000000274",
+        "classification": "wrong-scope-and-law",
+        "basis": "本文では平成20年改正政令の附則第2条第2項。現行本則第2条第2項を指さない。"
+      },
+      {
+        "law": "415CO0000000479",
+        "article": "2",
+        "count": 1,
+        "revision": "20250401_506CO0000000172",
+        "classification": "wrong-law",
+        "basis": "第8条第1項は直前に明示された所有者不明土地の利用の円滑化等に関する特別措置法の参照。"
+      },
+      {
+        "law": "419CO0000000030",
+        "article": "9",
+        "count": 1,
+        "revision": "20260401_507CO0000000388",
+        "classification": "wrong-law",
+        "basis": "同条第2項は文頭の法第18条の参照であり、施行令第8条ではない。"
+      }
+    ]
+  }
+}
