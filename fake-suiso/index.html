@@ -10,7 +10,7 @@
 <script>
 'use strict';const C=document.querySelector('#c'),ctx=C.getContext('2d'),W=500,H=700,$=id=>document.getElementById(id);
 const S={H:{r:15,m:1,label:'p',color:'#88e1ff'},D:{r:20,m:2,label:'D',color:'#98c5f3'},He3:{r:25,m:3,label:'³He',color:'#ffe3a2'},He4:{r:30,m:4,label:'⁴He',color:'#ffc76d'},C:{r:33,m:12,label:'C',color:'#c1d8e8'},O:{r:35,m:16,label:'O',color:'#efb8cd'},Ne:{r:36,m:20,label:'Ne',color:'#ccb7e9'},Mg:{r:37,m:24,label:'Mg',color:'#a8d8bd'},Si:{r:38,m:28,label:'Si',color:'#b7c9ea'},S:{r:39,m:32,label:'S',color:'#e8d6a5'},Ar:{r:40,m:36,label:'Ar',color:'#d0b9d4'},Ca:{r:41,m:40,label:'Ca',color:'#b9d9df'},Ti:{r:42,m:44,label:'Ti',color:'#b8c4dc'},Cr:{r:43,m:48,label:'Cr',color:'#b6d5c6'},Fe:{r:44,m:52,label:'Fe',color:'#d7b9a8'}};
-for(const p of Object.values(S))p.r=12*Math.sqrt(p.m);S.Fe.r=12*Math.sqrt(56);S.Co={r:12*Math.sqrt(59),m:52,label:'Co',color:'#b9a5db'};S.Ni={r:12*Math.sqrt(58),m:52,label:'Ni',color:'#a6c8c4'};
+for(const p of Object.values(S))p.r=14.4*Math.sqrt(p.m);S.Fe.r=14.4*Math.sqrt(56);S.Co={r:14.4*Math.sqrt(59),m:52,label:'Co',color:'#b9a5db'};S.Ni={r:14.4*Math.sqrt(58),m:52,label:'Ni',color:'#a6c8c4'};
 // Collectibles are game rewards, not modeled nuclear reaction products.
 const discoveries=[{symbol:'Ni',name:'ニッケル',detail:'SN 1987Aの観測で確認された放射性ニッケル'},{symbol:'Co',name:'コバルト',detail:'放射性ニッケルの崩壊による生成が観測された'}];
 let collection={},dropQueue=[];let bodies=[],rays=[],fx=[],nova=[],gameOver=false,soundOn=true,ac=null,iron=0,novaCount=0,g=95,aim=250,next='H',score=0,lost=0,last=performance.now(),lastDrop=-Infinity,logs=[],t=0;
