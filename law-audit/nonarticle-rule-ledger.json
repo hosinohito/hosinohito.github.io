@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "nonarticle-visible-sentences": 368183,
+    "unclassified": 353989,
+    "machine-candidate": 12366,
+    "structural-dependency": 1828
+  },
+  "note": "Every visible sentence with no Article ancestor is retained. Unclassified does not mean no legal rule."
+}
