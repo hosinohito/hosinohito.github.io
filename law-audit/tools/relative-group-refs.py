@@ -45,14 +45,16 @@ def main():
   lid,d,v=m.groups()
   if d<=day and (lid,d+'_'+v) not in future and (lid not in chosen or (d,v)>chosen[lid][:2]):chosen[lid]=(d,v,file)
  counts=collections.Counter();examples=collections.defaultdict(list);edges=0
- with gzip.open(out/'relative-group-refs.jsonl.gz','wt') as f:
+ with gzip.open(out/'relative-group-refs.jsonl.gz','wt') as f,gzip.open(out/'relative-group-occurrences.jsonl.gz','wt') as occ:
   for lid,(d,v,file) in sorted(chosen.items()):
    root=E.fromstring(z.read(file),parser=E.XMLParser(resolve_entities=False,no_network=True,huge_tree=True))
    for row in scan(root):
     row.update(law=lid,revision=d+'_'+v);key=row['status'];counts[key]+=1
     if len(examples[key])<15:examples[key].append(row)
+    occ.write(json.dumps(row,ensure_ascii=False)+'\n')
     for target in row['targets']:
      edges+=1;f.write(json.dumps(dict(row,target=target),ensure_ascii=False)+'\n')
  result={'asOf':day,'laws':len(chosen),'counts':counts,'edges':edges,'examples':examples}
  (out/'relative-group-summary.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print(counts,edges)
 if __name__=='__main__':main()
+
