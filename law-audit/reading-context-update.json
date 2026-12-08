@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "total-articles": 383841,
+    "context-marked": 342459,
+    "new-context-marked": 953,
+    "plural-reference-articles": 16803
+  },
+  "note": "Source-local context flag only; reading group identity and results remain unchanged."
+}
