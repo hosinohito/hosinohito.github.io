@@ -1,0 +1,101 @@
+{
+  "beforeRevision": "325M50080000018_20260724_508M60000008091",
+  "afterRevision": "325M50080000018_20260730_508M60000008095",
+  "ministryPDF": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319108",
+  "gazetteOriginalChecked": false,
+  "results": [
+    {
+      "scope": "Article24",
+      "page": 9,
+      "records": [
+        {
+          "anchor": "八〇〇MHz帯広帯域小電力無線システム",
+          "before": null,
+          "after": {
+            "num": "36",
+            "label": "36"
+          },
+          "expectedLabel": "37",
+          "matches": false
+        },
+        {
+          "anchor": "第五十四条の三第五項",
+          "before": {
+            "num": "36",
+            "label": "36"
+          },
+          "after": {
+            "num": "36",
+            "label": "36"
+          },
+          "expectedLabel": "36",
+          "matches": true
+        }
+      ],
+      "labelMismatchCount": 1
+    },
+    {
+      "scope": "別表第二号",
+      "page": 12,
+      "records": [
+        {
+          "anchor": "846.5MHz以上854.5MHz以下",
+          "before": null,
+          "after": {
+            "num": "30",
+            "label": "第85"
+          },
+          "expectedLabel": "第86",
+          "matches": false
+        },
+        {
+          "anchor": "第58条の2の13",
+          "before": {
+            "num": "30",
+            "label": "第85"
+          },
+          "after": {
+            "num": "2",
+            "label": "第85"
+          },
+          "expectedLabel": "第85",
+          "matches": true
+        }
+      ],
+      "labelMismatchCount": 1
+    },
+    {
+      "scope": "別表第三号",
+      "page": 14,
+      "records": [
+        {
+          "anchor": "第54条の3第5項",
+          "before": {
+            "num": "72",
+            "label": "72"
+          },
+          "after": {
+            "num": "73",
+            "label": "73"
+          },
+          "expectedLabel": "73",
+          "matches": true
+        },
+        {
+          "anchor": "総務大臣は、特に必要があると認めるときは",
+          "before": {
+            "num": "73",
+            "label": "73"
+          },
+          "after": {
+            "num": "74",
+            "label": "73"
+          },
+          "expectedLabel": "74",
+          "matches": false
+        }
+      ],
+      "labelMismatchCount": 1
+    }
+  ]
+}
