@@ -5,7 +5,8 @@ import collections,gzip,json,sys
 from pathlib import Path
 p=Path(sys.argv[1]);dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
 refs=collections.defaultdict(set);counts=collections.Counter()
-for l in gzip.open(p/'joubun-verified-refs.jsonl.gz','rt'):
+input_name=sys.argv[3] if len(sys.argv)>3 else 'joubun-verified-refs.jsonl.gz'
+for l in gzip.open(p/input_name,'rt'):
  src,site,dst,k,status,q,t=json.loads(l);refs[dst].add(('/'.join(k),status=='exists'));counts[status]+=1
 inv=collections.defaultdict(set)
 for l in gzip.open(p/'provisions.jsonl.gz','rt'):
