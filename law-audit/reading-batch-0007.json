@@ -1,0 +1,295 @@
+{
+  "unitCount": 16,
+  "characters": 6317,
+  "rows": [
+    {
+      "unitId": "002d3f512c568ac3060d08188ad5244007f33632a864d69c1cdf8d1610a73045",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "7cdc67639caed25f1f10c5946162892ac7aea470e6b7205bed1b9028319b71cf",
+        "law": "325AC0000000110",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[15]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 70,
+      "sourceHash": "002d3f512c568ac3060d08188ad5244007f33632a864d69c1cdf8d1610a73045",
+      "title": "資産再評価法"
+    },
+    {
+      "unitId": "002d6986fe6f81c8693b1f9b8e151bc04d5fb938397ec9642415775261c1803c",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "0041f48da628f0f141efd80881f67b9abab4f67ff94380f00a7574402c400261",
+        "law": "340CO0000000321",
+        "revision": "20260812_508CO0000000238",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[15]/Article[21]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 148,
+      "sourceHash": "002d6986fe6f81c8693b1f9b8e151bc04d5fb938397ec9642415775261c1803c",
+      "title": "金融商品取引法施行令"
+    },
+    {
+      "unitId": "002d8dbf79f0b3b242b104acdd4bc26abf84c3a1ea4f50eff89dadfc1a219288",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b1de33fe4399c99828f76008f0e79674ab163c610cec1a6eda7a4e18a270d887",
+        "law": "362M50000800006",
+        "revision": "20260401_507M60000800120",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[58]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 284,
+      "sourceHash": "002d8dbf79f0b3b242b104acdd4bc26abf84c3a1ea4f50eff89dadfc1a219288",
+      "title": "鉄道事業法施行規則"
+    },
+    {
+      "unitId": "002dbf4f620825f5d2ead85130f6d1ae7d552a42852a98a2e07257dd4fe16351",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "d600e4d0aa5a85374237b315cb8f2449adf0c77b28576452dba68295ac9ec04d",
+        "law": "329AC0000000115",
+        "revision": "20261201_507AC0000000074",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[2]/Article[9]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 1127,
+      "sourceHash": "002dbf4f620825f5d2ead85130f6d1ae7d552a42852a98a2e07257dd4fe16351",
+      "title": "厚生年金保険法"
+    },
+    {
+      "unitId": "002ddec8c7e1d98671e1004e20f67eaa685c0bdc824764a1ffa397a4679d1058",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "80cf7a0285171279971c164a5c2ac675ec03500663d18b0316521acee676f3c5",
+        "law": "340M50000008002",
+        "revision": "20250730_507M60000008073",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[18]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 509,
+      "sourceHash": "002ddec8c7e1d98671e1004e20f67eaa685c0bdc824764a1ffa397a4679d1058",
+      "title": "閉鎖型スプリンクラーヘッドの技術上の規格を定める省令"
+    },
+    {
+      "unitId": "002e08f2fd95e62f93588d8cc34ad3764e35a386b1843f11027290d6ae7c4cb5",
+      "unitType": "article-text-group",
+      "memberCount": 2,
+      "representative": {
+        "articleId": "7058f2e6aad7bd87b50b2d7a8830185e5aef789114a9d08d4763d034e9a4e061",
+        "law": "428M60000100079",
+        "revision": "20220401_503M60000100176",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[4]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 2,
+      "characters": 56,
+      "sourceHash": "002e08f2fd95e62f93588d8cc34ad3764e35a386b1843f11027290d6ae7c4cb5",
+      "title": "社会福祉法人会計基準"
+    },
+    {
+      "unitId": "002e38058e0b6e8573a239b924d0c27b665c9153945d9f70ddfc5e36a6990775",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "4db3f0497be5befc9b5806222e3043e99dad8cba773145dca9b3806394b495d5",
+        "law": "407AC0000000078",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 104,
+      "sourceHash": "002e38058e0b6e8573a239b924d0c27b665c9153945d9f70ddfc5e36a6990775",
+      "title": "サリン等による人身被害の防止に関する法律"
+    },
+    {
+      "unitId": "002e7acaf28ed9d56dc81c3119ee71fb07df4df5db3d5b52e27cdf023e8186c1",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "c3886f89b65a31afbbec35b79a51af0093b24cb12e4589676dd4e465d410574d",
+        "law": "423CO0000000131",
+        "revision": "20260408_508CO0000000127",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 412,
+      "sourceHash": "002e7acaf28ed9d56dc81c3119ee71fb07df4df5db3d5b52e27cdf023e8186c1",
+      "title": "東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する政令"
+    },
+    {
+      "unitId": "002e7bd9862eff3df3a6c5667b9eb9bf3e204cdb6fe0b79805fed3b8aac2018d",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "62168ea71f545bfe8d17b528e03d1967036e0f2e1ce8ed8a2f0ffa4c1f86bb19",
+        "law": "504AC0000000051",
+        "revision": "20221115_000000000000000",
+        "xmlPath": "/Law/LawBody/SupplProvision/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 80,
+      "sourceHash": "002e7bd9862eff3df3a6c5667b9eb9bf3e204cdb6fe0b79805fed3b8aac2018d",
+      "title": "国際卓越研究大学の研究及び研究成果の活用のための体制の強化に関する法律"
+    },
+    {
+      "unitId": "002ea1a3fd81f8582433178e56bd3e0e42948d1b835a3ebe00a190d904c32299",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "b6e0f17cf270a9216bb6d45e5495b10ba814a879907d2528809446c8d67900f7",
+        "law": "346CO0000000300",
+        "revision": "20260916_508CO0000000279",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[16]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 200,
+      "sourceHash": "002ea1a3fd81f8582433178e56bd3e0e42948d1b835a3ebe00a190d904c32299",
+      "title": "廃棄物の処理及び清掃に関する法律施行令"
+    },
+    {
+      "unitId": "002eb179738bc27986d97e52e94db775b9c0e6ede18154c019022e451a7acd72",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "fff2bd0c0305a875165b7ac4bb32ee61a102045730d0b75ddd8f659145b6c539",
+        "law": "410AC1000000143",
+        "revision": "20190524_501AC0000000013",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[10]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 289,
+      "sourceHash": "002eb179738bc27986d97e52e94db775b9c0e6ede18154c019022e451a7acd72",
+      "title": "金融機能の早期健全化のための緊急措置に関する法律"
+    },
+    {
+      "unitId": "002ed219191471726fe7bd3a644964878b0cd9e54e3e3250e329961d0d595008",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "4d54c0a64a6592e82edd84cd7969976befc1c5dd5038da2c30009327ed0480d6",
+        "law": "140AC0000000045",
+        "revision": "20260521_507AC0000000039",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[1]/Chapter[1]/Article[11]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 0,
+      "characters": 54,
+      "sourceHash": "002ed219191471726fe7bd3a644964878b0cd9e54e3e3250e329961d0d595008",
+      "title": "刑法"
+    },
+    {
+      "unitId": "002f0e13fcc32456e3493a703b15fd8854fb2cdc31543ef3bd1823c0755bf9d8",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "16d8ec715832dc92c9fa00aeeeae09a564017e4646956870ab80f9445d8acf1f",
+        "law": "325AC0000000209",
+        "revision": "20201001_502AC0000000021",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 402,
+      "sourceHash": "002f0e13fcc32456e3493a703b15fd8854fb2cdc31543ef3bd1823c0755bf9d8",
+      "title": "家畜改良増殖法"
+    },
+    {
+      "unitId": "002f758f53747307b3bb96cfe690410c7fcda0d5023f0a19bc3945086723cca2",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "ec143ba96a859d20bd23c701601055c5aa69b47b43e6eb65de459579327a2985",
+        "law": "347AC0000000031",
+        "revision": "20220401_504AC0000000007",
+        "xmlPath": "/Law/LawBody/SupplProvision[1]/Article[9]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 229,
+      "sourceHash": "002f758f53747307b3bb96cfe690410c7fcda0d5023f0a19bc3945086723cca2",
+      "title": "沖縄振興開発金融公庫法"
+    },
+    {
+      "unitId": "0030081c82f18758803895bbe51c068f114245e4fdae1eac25264746f491e23b",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "474872548f55899c202c39674ee2bbfad6e8cc02551dc92b76862f1205fa82ce",
+        "law": "360M50400000001",
+        "revision": "20260812_508M60400000017",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 2012,
+      "sourceHash": "0030081c82f18758803895bbe51c068f114245e4fdae1eac25264746f491e23b",
+      "title": "風俗営業等の規制及び業務の適正化等に関する法律施行規則"
+    },
+    {
+      "unitId": "0030303f554199544775b0ab0ad19df4914a10c130cc8e3357f610157a6d9311",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "bc2814884364ab8ce13a6826fd684464825fb710869f02aebd8d0d419113d925",
+        "law": "427AC0000000053",
+        "revision": "20260731_508AC0000000075",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[5]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "contextMemberCount": 1,
+      "characters": 341,
+      "sourceHash": "0030303f554199544775b0ab0ad19df4914a10c130cc8e3357f610157a6d9311",
+      "title": "建築物のエネルギー消費性能の向上等に関する法律"
+    }
+  ],
+  "note": "Prepared sources are not reviewed. Read the complete source text; write individual reason and status in a separate reading-batch-review file."
+}
