@@ -1,0 +1,25 @@
+{
+  "unitCount": 1,
+  "characters": 124739,
+  "rows": [
+    {
+      "unitId": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+      "unitType": "article-text-group",
+      "memberCount": 1,
+      "representative": {
+        "articleId": "2053553200c3c644c4ab5dccea179f143c693cb47cdcb5ea802235c2c97fd688",
+        "law": "337M50000008017",
+        "revision": "20260724_508M60000008092",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Article[5]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "contextMemberCount": 1,
+      "characters": 124739,
+      "sourceHash": "0030738e3d8dbf0cc54a25a6b14c81be16d867cb0caf2485bbda825ffd352913",
+      "title": "普通交付税に関する省令"
+    }
+  ],
+  "note": "Prepared sources are not reviewed. Read the complete source text; write individual reason and status in a separate reading-batch-review file."
+}
