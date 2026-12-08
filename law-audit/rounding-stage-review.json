@@ -1,0 +1,129 @@
+{
+  "reviews": [
+    {
+      "law": "325AC1000000095",
+      "title": "一般職の職員の給与に関する法律",
+      "revision": "20261118_508AC0000000079",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "SupplProvision",
+      "scopeIndex": 96,
+      "amendLawNum": "平成一七年一一月七日法律第一一三号",
+      "classification": "intermediate-referent-requires-reading",
+      "sourceVerified": true
+    },
+    {
+      "law": "327AC0000000266",
+      "title": "防衛省の職員の給与等に関する法律",
+      "revision": "20261120_508AC0000000089",
+      "path": [
+        [
+          "Article",
+          "15"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "SupplProvision",
+      "scopeIndex": 125,
+      "amendLawNum": "平成一七年一一月七日法律第一二二号",
+      "classification": "intermediate-referent-requires-reading",
+      "sourceVerified": true
+    },
+    {
+      "law": "334AC0000000141",
+      "title": "国民年金法",
+      "revision": "20261001_507AC0000000074",
+      "path": [
+        [
+          "Article",
+          "27"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "MainProvision",
+      "scopeIndex": 2,
+      "amendLawNum": null,
+      "classification": "same-rounded-base",
+      "sourceVerified": true
+    },
+    {
+      "law": "336RJNJ09034000",
+      "title": "人事院規則九―三四（初任給調整手当）",
+      "revision": "20261201_508RJNJ09034037",
+      "path": [
+        [
+          "Article",
+          "13"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "MainProvision",
+      "scopeIndex": 3,
+      "amendLawNum": null,
+      "classification": "same-rounded-base",
+      "sourceVerified": true
+    },
+    {
+      "law": "409AC0000000065",
+      "title": "一般職の任期付研究員の採用、給与及び勤務時間の特例に関する法律",
+      "revision": "20261118_508AC0000000079",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "SupplProvision",
+      "scopeIndex": 19,
+      "amendLawNum": "平成一七年一一月七日法律第一一三号",
+      "classification": "intermediate-referent-requires-reading",
+      "sourceVerified": true
+    },
+    {
+      "law": "412AC0000000125",
+      "title": "一般職の任期付職員の採用及び給与の特例に関する法律",
+      "revision": "20261118_508AC0000000079",
+      "path": [
+        [
+          "Article",
+          "11"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ]
+      ],
+      "scope": "SupplProvision",
+      "scopeIndex": 6,
+      "amendLawNum": "平成一七年一一月七日法律第一一三号",
+      "classification": "intermediate-referent-requires-reading",
+      "sourceVerified": true
+    }
+  ],
+  "counts": {
+    "same-rounded-base": 2,
+    "intermediate-referent-requires-reading": 4
+  },
+  "note": "Parent paragraph and revision verified. Four transitional cases have additional intermediate amounts; not asserted to refer directly to the first rounded amount."
+}
