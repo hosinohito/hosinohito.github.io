@@ -13,6 +13,8 @@ def check_cell(text,titles):
     # A parenthesized canonical law number is not part of the title.
     title=re.sub(r'（(?:明治|大正|昭和|平成|令和)[^（）]+?年法律第[^（）]+?号）$','',text)
     if title in titles:return 'known-numbered'
+    for m in re.finditer(r'及び|並びに|又は|若しくは',text):
+        if m.start() and m.end()<len(text) and all(check_cell(part,titles).startswith('known') for part in (text[:m.start()],text[m.end():])):return 'known-compound'
     if text.endswith(('法','法律')):return 'unknown-law-name'
     return 'not-law-name'
 def scan(root,titles):
