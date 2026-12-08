@@ -1,0 +1,15 @@
+{
+  "steps": 34,
+  "allSucceeded": true,
+  "proofBatches": {
+    "numbering": 237,
+    "numeric": 4,
+    "definition-scope": 9,
+    "application": 2,
+    "delegations": 1,
+    "date-range": 40
+  },
+  "individualProofFile": "NumericalClaims.lean",
+  "comparison": "reproduce-extra-final-comparison.json",
+  "note": "Generated from frozen baseline. Direct proof batches all passed; manual review separate."
+}
