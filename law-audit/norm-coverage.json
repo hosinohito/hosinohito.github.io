@@ -1,0 +1,60 @@
+{
+  "counts": {
+    "broadOccurrences": 376335,
+    "narrowOccurrences": 180911,
+    "broadOnlyOccurrences": 195461,
+    "oneToOneMatched": 180874,
+    "narrowOnlyOccurrences": 37
+  },
+  "broadOnlyByType": {
+    "definition": 64773,
+    "effect": 40283,
+    "duty": 62468,
+    "penalty": 6711,
+    "prohibition": 4123,
+    "exemption": 12279,
+    "permission": 3983,
+    "inability": 520,
+    "right": 255,
+    "power_candidate": 47,
+    "effort": 19
+  },
+  "matchedTypePairs": [
+    {
+      "broad": "duty",
+      "narrow": "duty",
+      "count": 126495
+    },
+    {
+      "broad": "effort",
+      "narrow": "effort",
+      "count": 1948
+    },
+    {
+      "broad": "exemption",
+      "narrow": "exemption",
+      "count": 1287
+    },
+    {
+      "broad": "inability",
+      "narrow": "inability",
+      "count": 4051
+    },
+    {
+      "broad": "permission",
+      "narrow": "permission",
+      "count": 36111
+    },
+    {
+      "broad": "power_candidate",
+      "narrow": "permission",
+      "count": 3701
+    },
+    {
+      "broad": "prohibition",
+      "narrow": "prohibition",
+      "count": 7281
+    }
+  ],
+  "note": "Source sentence identity plus exact quote, not equivalence of legal meaning. Broad-only means absent from the narrower syntax recognizer."
+}
