@@ -1,0 +1,91 @@
+{
+  "asOf": "20261208",
+  "laws": 8999,
+  "counts": {
+    "two-column-candidates": 47005,
+    "explicit-definition-pairs": 6659
+  },
+  "examples": [
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "1"
+        ]
+      ],
+      "term": "会社",
+      "definition": "株式会社、合名会社、合資会社又は合同会社をいう。"
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "2"
+        ]
+      ],
+      "term": "外国会社",
+      "definition": "外国の法令に準拠して設立された法人その他の外国の団体であって、会社と同種のもの又は会社に類似するものをいう。"
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3"
+        ]
+      ],
+      "term": "子会社",
+      "definition": "会社がその総株主の議決権の過半数を有する株式会社その他の当該会社がその経営を支配している法人として法務省令で定めるものをいう。"
+    },
+    {
+      "law": "417AC0000000086",
+      "revision": "20260812_508AC0000000064",
+      "path": [
+        [
+          "Article",
+          "2"
+        ],
+        [
+          "Paragraph",
+          "1"
+        ],
+        [
+          "Item",
+          "3_2"
+        ]
+      ],
+      "term": "子会社等",
+      "definition": "次のいずれかに該当する者をいう。"
+    }
+  ],
+  "note": "Exact two-column form and definition ending only. Scope and legal interpretation not inferred."
+}
