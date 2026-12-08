@@ -1,0 +1,122 @@
+{
+  "counts": {
+    "input": 376335,
+    "terminal-marker": 331059,
+    "grammatical-topic-candidate": 319253,
+    "explicit-condition-anchor": 140365,
+    "unresolved": 45276
+  },
+  "typePairs": [
+    {
+      "broad": "definition",
+      "terminal": "definition",
+      "count": 18431
+    },
+    {
+      "broad": "definition",
+      "terminal": "duty",
+      "count": 4
+    },
+    {
+      "broad": "definition",
+      "terminal": "effort",
+      "count": 63
+    },
+    {
+      "broad": "definition",
+      "terminal": "exemption",
+      "count": 28
+    },
+    {
+      "broad": "definition",
+      "terminal": "inability",
+      "count": 31
+    },
+    {
+      "broad": "definition",
+      "terminal": "permission",
+      "count": 1886
+    },
+    {
+      "broad": "duty",
+      "terminal": "duty",
+      "count": 185455
+    },
+    {
+      "broad": "duty",
+      "terminal": "effort",
+      "count": 2985
+    },
+    {
+      "broad": "duty",
+      "terminal": "exemption",
+      "count": 7
+    },
+    {
+      "broad": "effect",
+      "terminal": "effect",
+      "count": 40162
+    },
+    {
+      "broad": "effect",
+      "terminal": "permission",
+      "count": 2
+    },
+    {
+      "broad": "effort",
+      "terminal": "effort",
+      "count": 1966
+    },
+    {
+      "broad": "exemption",
+      "terminal": "exemption",
+      "count": 13373
+    },
+    {
+      "broad": "exemption",
+      "terminal": "inability",
+      "count": 25
+    },
+    {
+      "broad": "exemption",
+      "terminal": "permission",
+      "count": 12
+    },
+    {
+      "broad": "inability",
+      "terminal": "inability",
+      "count": 4566
+    },
+    {
+      "broad": "penalty",
+      "terminal": "penalty",
+      "count": 6711
+    },
+    {
+      "broad": "permission",
+      "terminal": "permission",
+      "count": 39958
+    },
+    {
+      "broad": "power_candidate",
+      "terminal": "permission",
+      "count": 3748
+    },
+    {
+      "broad": "prohibition",
+      "terminal": "permission",
+      "count": 1
+    },
+    {
+      "broad": "prohibition",
+      "terminal": "prohibition",
+      "count": 11390
+    },
+    {
+      "broad": "right",
+      "terminal": "right",
+      "count": 255
+    }
+  ],
+  "note": "Terminal surface labels only; not proof of legal actor, condition, or effect."
+}
