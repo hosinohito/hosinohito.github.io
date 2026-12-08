@@ -50,7 +50,7 @@ Recent Workは手動の公開履歴と、取得できたGitHubのリポジトリ
 
 1. `tools/twitter-auto-update.yml.example` を `.github/workflows/twitter-auto-update.yml` にコピーします。
 2. GitHub Pagesの Source を **GitHub Actions** に変更します（`Deploy from a branch` のままではActionsのボットpushだけでPagesが再ビルドされません）。
-3. Actionsのワークフローを有効にすると、push時と6時間ごとの実行で公開投稿の控えの取得・Pagesデプロイを試みます。API側が不調でも保存済みの表示を維持します。
+3. Actionsのワークフローを有効にすると、push時はPagesのみをデプロイし、6時間ごとの実行と手動実行では公開投稿の控えの取得も試みます。更新時は最新のmainへ取り込み、競合時は最大3回再試行します。API側が不調でも保存済みの表示を維持します。
 
 Pagesへの公開が失敗した場合は、10秒待って一度だけ再試行します。再試行も失敗した場合は、ワークフローが失敗として記録されます。
 
