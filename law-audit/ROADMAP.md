@@ -261,3 +261,11 @@
 
 ## 二列定義の同一語・別定義比較
 - 二列定義6,659対を法令内で突合し、同語別定義114組（同じ章節構造69、別構造45）。年金改定関係13組を原文の親項と実体を照合し、退職期日・支給基準日・適用元法律の別に属することを確認。確定競合0、残り101組は別読解（章節構造は法的適用範囲と同一ではない）。`tools/definition-column-conflicts.py`、`definition-column-conflicts.json`、`definition-column-pension-review.json`。
+
+- 二列定義候補114組の明示適用範囲を原XMLの親項から再解決。章・項・条・範囲、前項と号、明示された対象区分を構造上の項集合に接続。99組の異なる定義161対は明示範囲の集合が非交差（号は所属項の上限集合で保守的照合）。Lean9バッチ161定理成功、5試験成功。年金13組と重複なし。残2組のうち金融商品取引業等に関する内閣府令の一般定義と第4章局所定義の重なりを原文・両引用先を確認。特別規定優先のモデルLean3定理成功、確定競合ではない。残1組は適用範囲の読解保留。`tools/definition-column-scope.py`、`tools/definition-column-scope-proof.py`、`definition-column-scope.json`、`definition-special-scope.json`。
+
+## 外部参照の改正原因を公布本文から照合
+- 地方税法757条4号の2026-11-24取得XMLは租税特別措置の適用状況の透明化等に関する法律2条1項9号を参照。同法2026-04-01取得XMLは8号までで、用語は8号に存在。2010年の両公布本文では9号参照は正当。令和2年法律8号附則141条が旧6号を削除し旧9号を8号に移す旨を明示、2022-04-01施行。取得版の参照残留と導入時点を確証。源の11月26日版は検索上存在するがXML未取得のため、厳密な最新現行確認15件に加えず取得版確認として別記。`tools/transparency-reference.py`、`transparency-reference.json`。[2010原文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100331004.htm)、[2010定義](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100331008.htm)、[2020改正原文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200331008.htm)。
+
+## 外部の独立意味検証資料（次工程）
+- JAIST Press『法令工学の実践 国民年金法の述語論理による記述と検証』第6版（2025年、https://hdl.handle.net/10119/16096）及び複数文にわたる要件・効果の関連研究（https://hdl.handle.net/10119/10582）を比較候補として追加。既存解析結果を凍結し、版を揃えて独立の述語論理・境界条件と比較する。法改正差は意味誤認と区別。
