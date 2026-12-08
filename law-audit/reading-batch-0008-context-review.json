@@ -43,11 +43,13 @@
     {
       "sentenceIndex": 500,
       "relatedSentenceIndices": [
-        502
+        502,
+        1840,
+        1844
       ],
       "status": "confirmed-current-xml",
       "kind": "particle-omission",
-      "reason": "Ｘｎ・Ｘ’ｎの両定義で「（事業に）係るもの限る」となり、同一括弧内の「上水道事業に係るものに限る」と文型が不一致。「ものに限る」の助詞にが脱落したと判断。対象そのものは判別可能。発生経路と官報正本は未確認。",
+      "reason": "都道府県のＸｎ・Ｘ’ｎ及び市町村のＡＱｎ・ＡＱ’ｎの四定義で同じ「係るもの限る」。同一括弧内の「上水道事業に係るものに限る」と文型が不一致。「ものに限る」の助詞にが脱落したと判断。対象そのものは判別可能。発生経路と官報正本は未確認。",
       "sources": [
         "https://laws.e-gov.go.jp/law/337M50000008017"
       ]
@@ -63,6 +65,50 @@
       "sources": [
         "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/3d0f6299-369c-4de8-8393-edbcf1d731b4/f5baa93a/20230929_policies_kokoseido_mushouka_tsuuchi_07.pdf#page=1",
         "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
+    },
+    {
+      "sentenceIndex": 1311,
+      "status": "confirmed-current-xml",
+      "kind": "year-character-omission",
+      "reason": "Ｑ’令元のイの区分で「令和元度」と表記。同じ年のア及び他の全年度区分は「令和元年度」等であり、年の字の脱落を固定XML・e-Gov表示で照合。適用年度は符号により判別可能。発生時期・官報正本未確認。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
+    },
+    {
+      "sentenceIndex": 1230,
+      "status": "unresolved-scope",
+      "kind": "temporal-condition-difference",
+      "reason": "市町村保健衛生費Ｐｎの後半のみ平成15年度着手に限定され、他の対象や都道府県対応規定は平成15年度以降。旧2024年12月24日版にも同差異あり。対象事業が重複除外されている事情と公的繰出基準を確認するまで適用漏れと断定しない。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017",
+        "https://laws.e-gov.go.jp/law/337M50000008017/20241224_506M60000008115"
+      ]
+    },
+    {
+      "sentenceIndex": 1065,
+      "relatedSentenceIndices": [
+        1063
+      ],
+      "status": "unresolved-punctuation",
+      "kind": "replacement-source-punctuation",
+      "reason": "原文の「この場合において、表示」に対し置換元は「この場合において表示」で読点がない。完全文字列照合では相違するが法的読替え上は識別可能。実際の処理の不整合とは断定しない。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017"
+      ]
+    },
+    {
+      "sentenceIndex": 1749,
+      "relatedSentenceIndices": [
+        1818
+      ],
+      "status": "confirmed-current-xml",
+      "kind": "undefined-calculation-symbol",
+      "reason": "市町村保健衛生費ＡＭｎの除外がＡＯ’ｎを参照するが、第9条の全2,608テキスト源文中でＡＯ’ｎはこの1出現のみ。定義一覧で広域化推進事業をＡＯｎと定義。2024年12月24日版では通常額ＡＯｎ・広域化額ＡＯ’ｎの定義があり除外と一致していた。現行の定義名変更後に引用が残った形。画像式や原改正省令の確認、実際の算定影響は未確定。",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/337M50000008017",
+        "https://laws.e-gov.go.jp/law/337M50000008017/20241224_506M60000008115"
       ]
     }
   ],
