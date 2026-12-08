@@ -142,3 +142,11 @@ python tools/alias-reference-check.py "$ZIP" "$REFS" "$DAY" law-audit.json outpu
 python tools/alias-proofgen.py "$ZIP" output/alias-refs-verified.jsonl.gz proof-alias
 python tools/check-lean.py proof-alias
 ```
+
+## 有理数の数量条件
+
+```sh
+python tools/numeric-intervals.py "$ZIP" "$DAY" output
+python tools/numeric-proofgen.py output/numeric-interval-forms.json proof-numeric
+python tools/check-lean.py proof-numeric
+```
