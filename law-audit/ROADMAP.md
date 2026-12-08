@@ -315,3 +315,7 @@
 - 外部参照抽出を同じ8,999法令の原XMLで再実行。従来の126,039出現・全分類件数と一致し、各出現に版・XMLパス・文ハッシュ・文字位置を付与。外部105,687出現中36,646を一意の規則候補の出典へ、うち24,189出現を参照先本則の候補集合（35,662延べノード）へ連結。残69,041は表面分類候補外。参照先集合と意味的依存は別で、附則・曖昧な参照解決の拡張は残る。再現：`python tools/resolve-canonical.py laws.zip 20261208 output`、`python tools/canonical-reference-join.py output/integrated-rule-inventory.jsonl.gz output/canonical-typed-refs.jsonl.gz output/canonical-reference-join.jsonl.gz output/canonical-reference-join.json`。合成試験成功。`canonical-reference-join.json`。
 
 - 外部参照105,687出現の原文XML・文字位置・ハッシュを照合。規則候補36,646、構造依存8,211、未分類60,830。直後の接続句56,394出現を参照用途候補に分類。二列定義に対する一意語照合750出現（225出典ノード）を独立原XMLで全件確認。`tools/citation-role-review.py`、`tools/citation-term-target-check.py`、`citation-role-review.json`、`citation-term-target-check.json`。A3/B2の中間成果であり完了条件は未達。
+
+## B4 読解工数の初回実測（固定100条）
+- 383,841条の可視条文（本則・附則、削除表示等も含む）から版＋XML位置の固定ハッシュで100条を抽出。40,359字、一次読解の開始から記録完了まで133秒。条内疑義2（外部検証前）、要外部/旧版/委任元の確認49、条内疑義なし48、削除表示1。全100条の根拠を記録。単純外挿は約5.9日連続実行（24h稼働、使用枠待機なし）の一次読解のみで、必要な原文追跡と二次読解は含まない。全条文読解の終了日は未確定。B4の完成扱いにはしない。
+- `tools/reading-pilot-sample.py`、`reading-pilot-manifest.json`、`reading-pilot-result.json`。次は一時的な疑義2件を独立原文で検証しつつ、A3統合台帳へ集中する。特に附則の抄録・削除と歴史的版に起因する誤判定に注意。
