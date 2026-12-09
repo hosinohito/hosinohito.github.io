@@ -163,6 +163,7 @@ const keyLight={x:-W*.85,y:-H*.12,z:D*.60};
 function normalized(x,y,z){const m=Math.hypot(x,y,z)||1;return [x/m,y/m,z/m]}
 function viewVector(x,y,z){const c=Math.cos(yaw),sn=Math.sin(yaw),ce=Math.cos(elevation),se=Math.sin(elevation),rx=x*c-z*sn,rz=x*sn+z*c;return [rx,y*ce+rz*se,rz*ce-y*se]}
 const sphereScratch=new Map(),sphereFrameCache=new WeakMap();
+const littleEndian=new Uint8Array(new Uint32Array([0x01020304]).buffer)[0]===4;
 const sphereGamma=Uint8Array.from({length:1025},(_,i)=>Math.round(255*Math.pow(i/1024,1/2.2)));
 function sphereBuffer(size){
  if(sphereScratch.has(size))return sphereScratch.get(size);
@@ -183,29 +184,31 @@ function sphereTexture(b,r){
  if(!cached||cached.size!==size){const canvas=document.createElement('canvas');canvas.width=canvas.height=size;cached={size,canvas,c:canvas.getContext('2d')};sphereFrameCache.set(b,cached)}
  const {center,key}=sphereLighting(b);
  const rgb=[1,3,5].map(i=>Math.pow(parseInt(b.color.slice(i,i+2),16)/255,2.2)),radius=b.r;
- const [cx,cy,cz]=center,[kx,ky,kz]=key,power=Math.min(1.6,1.7/(.6+(kx*kx+ky*ky+kz*kz)/(H*H*2)));
+ const [cx,cy,cz]=center,[kx,ky,kz]=key,vx=-cx,vy=-cy,vz=cameraDistance-cz;
+ const kk=kx*kx+ky*ky+kz*kz,vv=vx*vx+vy*vy+vz*vz,kv=kx*vx+ky*vy+kz*vz,rad2=radius*radius,power=Math.min(1.6,1.7/(.6+kk/(H*H*2)));
+ const kConst=kk+rad2,vConst=vv+rad2,cross=kv+rad2,diffuseScale=.72*power,rr=rgb[0],gg=rgb[1],bb=rgb[2],pixels=new Uint32Array(img.data.buffer),gamma=sphereGamma;
  for(let k=0;k<size*size;k++){
-  const i=k*3,p=k*4,x=normals[i],y=normals[i+1],z=normals[i+2];if(z<0)continue;
-  const lx=kx-radius*x,ly=ky-radius*y,lz=kz-radius*z,il=1/Math.sqrt(lx*lx+ly*ly+lz*lz);
-  const vx=-cx-radius*x,vy=-cy-radius*y,vz=cameraDistance-cz-radius*z,iv=1/Math.sqrt(vx*vx+vy*vy+vz*vz);
-  const ndl=Math.max(0,(x*lx+y*ly+z*lz)*il);
-  // Blinn-Phong specular, only on the illuminated and visible surface.
-  const hx=lx*il+vx*iv,hy=ly*il+vy*iv,hz=lz*il+vz*iv,ih=1/(Math.sqrt(hx*hx+hy*hy+hz*hz)||1);
-  const hn=clamp((x*hx+y*hy+z*hz)*ih,0,1),h2=hn*hn,h4=h2*h2,h8=h4*h4,h16=h8*h8,h32=h16*h16;
-  const spec=ndl>0?h32*h8*h2*Math.min(1,ndl*4)*power:0;
-  const diffuse=.32+.72*ndl*power;
-  for(let ch=0;ch<3;ch++){const linear=rgb[ch]*diffuse+.63*spec;img.data[p+ch]=sphereGamma[Math.round(clamp(linear,0,1)*1024)];}
+  const i=k*3,x=normals[i],y=normals[i+1],z=normals[i+2],kn=x*kx+y*ky+z*kz;
+  let diffuse=.32,spec=0;
+  if(kn>radius){
+   const il=1/Math.sqrt(Math.max(1e-12,kConst-2*radius*kn)),ndl=(kn-radius)*il,vn=x*vx+y*vy+z*vz,iv=1/Math.sqrt(Math.max(1e-12,vConst-2*radius*vn));
+   const halfLength=Math.sqrt(Math.max(1e-12,2+2*(cross-radius*(kn+vn))*il*iv));
+   const hn=clamp((ndl+(vn-radius)*iv)/halfLength,0,1),h2=hn*hn,h4=h2*h2,h8=h4*h4,h16=h8*h8,h32=h16*h16;
+   spec=.63*h32*h8*h2*Math.min(1,ndl*4)*power;diffuse+=diffuseScale*ndl;
+  }
+  const R=gamma[Math.min(1024,Math.max(0,Math.round((rr*diffuse+spec)*1024)))],G=gamma[Math.min(1024,Math.max(0,Math.round((gg*diffuse+spec)*1024)))],B=gamma[Math.min(1024,Math.max(0,Math.round((bb*diffuse+spec)*1024)))];
+  pixels[k]=littleEndian?((255<<24)|(B<<16)|(G<<8)|R):((R<<24)|(G<<16)|(B<<8)|255);
  }
  cached.c.putImageData(img,0,0);Object.assign(cached,{x:b.x,y:b.y,z:b.z,yaw,elevation,color:b.color,radius:b.r});return cached.canvas;
 }
 // GPU sphere atlas: one shader batch per frame; Canvas2D remains a complete fallback.
-let gpuAtlas=null,gpuAtlasTried=false,gpuSphereJobs=[];
+let gpuAtlas=null,gpuAtlasTried=false,gpuSphereJobs=[],gpuAtlasError='';
 function getSphereAtlas(){
  if(gpuAtlasTried)return gpuAtlas;
  gpuAtlasTried=true;
  try{
-  const canvas=document.createElement('canvas'),gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:true});
-  if(!gl||typeof gl.createShader!=='function')return null;
+  const canvas=document.createElement('canvas'),gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:true,failIfMajorPerformanceCaveat:true});
+  if(!gl||typeof gl.createShader!=='function'){gpuAtlasError='WebGL context not available';return null;}
   const vs='attribute vec2 aPos;attribute vec2 aUV;attribute vec3 aCenter;attribute vec3 aKey;attribute vec4 aMaterial;varying vec2 vUV;varying vec3 vCenter;varying vec3 vKey;varying vec4 vMaterial;void main(){gl_Position=vec4(aPos,0.,1.);vUV=aUV;vCenter=aCenter;vKey=aKey;vMaterial=aMaterial;}';
   const fs='precision highp float;varying vec2 vUV;varying vec3 vCenter;varying vec3 vKey;varying vec4 vMaterial;uniform float uCamera;void main(){float rr=dot(vUV,vUV);vec2 xy=vUV/max(1.,sqrt(rr));vec3 n=vec3(xy,sqrt(max(0.,1.-rr)));vec3 L=normalize(vKey-vMaterial.w*n);vec3 V=normalize(vec3(-vCenter.xy,uCamera-vCenter.z)-vMaterial.w*n);float ndl=max(0.,dot(n,L));float power=min(1.6,1.7/(.6+dot(vKey,vKey)/845000.));float hn=clamp(dot(n,normalize(L+V)),0.,1.);float spec=pow(hn,42.)*min(1.,ndl*4.)*power;vec3 linear=vMaterial.rgb*(.32+.72*ndl*power)+vec3(.63*spec);gl_FragColor=vec4(pow(clamp(linear,0.,1.),vec3(1./2.2)),1.);}';
   function compile(type,source){const sh=gl.createShader(type);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh}
@@ -214,10 +217,11 @@ function getSphereAtlas(){
   if(limit<128)return null;
   gpuAtlas={canvas,gl,program,attrs,buffer:gl.createBuffer(),camera:gl.getUniformLocation(program,'uCamera'),limit};
   canvas.addEventListener('webglcontextlost',()=>{gpuAtlas=null});return gpuAtlas;
- }catch(e){return null}
+ }catch(e){gpuAtlasError=String(e);return null}
 }
 function renderSphereAtlas(jobs){
- const atlas=getSphereAtlas();if(!atlas||!jobs.length)return;
+ if(jobs.length<12)return;
+ const atlas=getSphereAtlas();if(!atlas)return;
  const {canvas,gl,program,attrs,buffer,camera,limit}=atlas;
  if(gl.isContextLost())return;
  let x=1,y=1,rowH=0,maxX=0,tiles=[];
@@ -240,7 +244,7 @@ function renderSphereAtlas(jobs){
   gl.uniform1f(camera,cameraDistance);gl.drawArrays(gl.TRIANGLES,0,tiles.length*6);gl.flush();
   if(gl.getError()!==gl.NO_ERROR)return;
   for(const tile of tiles)tile.job.tile={canvas,x:tile.x,y:tile.y,size:tile.size};
- }catch(e){gpuAtlas=null;}
+ }catch(e){gpuAtlasError=String(e);gpuAtlas=null;}
 }
 function drawShadow(b){
  const height=Math.max(0,H-b.y-b.r),t=height/Math.max(1,b.y-keyLight.y),p=project(b.x+(b.x-keyLight.x)*t,H+.5,b.z+(b.z-keyLight.z)*t),r=b.r*p.scale*(1+Math.min(height/350,.8)),alpha=.20/(1+height/100);
@@ -344,7 +348,7 @@ for(const p of fx){const special=p.label==='☄'||p.label==='✦';eventStreak(qu
  if(special&&p.life<.6){const root={x:p.x-p.vx*p.life,y:p.y-p.vy*p.life,z:p.z-p.vz*p.life,shockPhase:0};eventShell(queue,root,12+p.life*105,1-p.life/.6);eventEjecta(queue,root,12+p.life*105,.6*(1-p.life/.6));}}
 for(const n of nova)drawNovaGeometry(queue,n);
 // Fully covered opaque discs are invisible in the painter order, skip both shading and paint.
-const front=gpuSphereJobs.slice().sort((a,b)=>b.p.depth-a.p.depth),cover=[];for(const job of front){const canHide=!job.ghost&&!shockActive(job.b)&&job.b.heat<=2000;job.hidden=canHide&&cover.some(v=>v.r>=job.r+1&&((v.p.x-job.p.x)**2+(v.p.y-job.p.y)**2)<(v.r-job.r-1)**2);if(!job.hidden&&!job.ghost)cover.push(job)}
+const front=gpuSphereJobs.slice().sort((a,b)=>b.p.depth-a.p.depth),cover=[];for(const job of front){const canHide=!job.ghost&&!shockActive(job.b)&&(job.b.heat||0)<=2000;job.hidden=canHide&&cover.some(v=>v.r>=job.r+1&&((v.p.x-job.p.x)**2+(v.p.y-job.p.y)**2)<(v.r-job.r-1)**2);if(!job.hidden&&!job.ghost)cover.push(job)}
 renderSphereAtlas(gpuSphereJobs.filter(job=>!job.hidden));
 queue.sort((a,b)=>a.depth-b.depth);for(const item of queue)item.paint();
 for(const n of nova)drawNovaLabels(n);
