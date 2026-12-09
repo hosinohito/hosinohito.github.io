@@ -202,7 +202,7 @@ function sphereTexture(b,r){
  cached.c.putImageData(img,0,0);Object.assign(cached,{x:b.x,y:b.y,z:b.z,yaw,elevation,color:b.color,radius:b.r});return cached.canvas;
 }
 // GPU sphere atlas: one shader batch per frame; Canvas2D remains a complete fallback.
-let gpuAtlas=null,gpuAtlasTried=false,gpuSphereJobs=[],gpuAtlasError='';
+let gpuAtlas=null,gpuAtlasTried=false,gpuSphereJobs=[],gpuAtlasError='',gpuMode='cpu';
 function getSphereAtlas(){
  if(gpuAtlasTried)return gpuAtlas;
  gpuAtlasTried=true;
@@ -220,7 +220,7 @@ function getSphereAtlas(){
  }catch(e){gpuAtlasError=String(e);return null}
 }
 function renderSphereAtlas(jobs){
- if(jobs.length<12)return;
+ if(gpuMode==='cpu'||jobs.length<12)return;
  const atlas=getSphereAtlas();if(!atlas)return;
  const {canvas,gl,program,attrs,buffer,camera,limit}=atlas;
  if(gl.isContextLost())return;
@@ -243,7 +243,13 @@ function renderSphereAtlas(jobs){
   for(let i=0;i<attrs.length;i++){gl.enableVertexAttribArray(attrs[i]);gl.vertexAttribPointer(attrs[i],sizes[i],gl.FLOAT,false,14*4,offsets[i]*4)}
   gl.uniform1f(camera,cameraDistance);gl.drawArrays(gl.TRIANGLES,0,tiles.length*6);gl.flush();
   if(gl.getError()!==gl.NO_ERROR)return;
-  for(const tile of tiles)tile.job.tile={canvas,x:tile.x,y:tile.y,size:tile.size};
+  let source=canvas;
+  if(gpuMode==='snapshot'){
+   if(!atlas.snapshot){const c=document.createElement('canvas');atlas.snapshot={canvas:c,ctx:c.getContext('2d',{willReadFrequently:true})}}
+   const snap=atlas.snapshot;if(snap.canvas.width!==w||snap.canvas.height!==h){snap.canvas.width=w;snap.canvas.height=h}
+   snap.ctx.drawImage(canvas,0,0);source=snap.canvas;
+  }
+  for(const tile of tiles)tile.job.tile={canvas:source,x:tile.x,y:tile.y,size:tile.size};
  }catch(e){gpuAtlasError=String(e);gpuAtlas=null;}
 }
 function drawShadow(b){

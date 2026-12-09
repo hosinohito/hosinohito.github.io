@@ -4,8 +4,8 @@
  const c=document.querySelector('#c'),el={style:{},setAttribute(){}},doc={querySelector:()=>c,getElementById:()=>el,createElement:t=>document.createElement(t)};
  const test=new Function('document','localStorage','performance','window',src+`
  function setup(count){reset();soundOn=false;g=0;yaw=.55;elevation=.46;zoom=.82;const names=['C','O','Ne','Mg','Si','S'];for(let i=0;i<count;i++){const b=body(names[i%6],42+(i%6)*73,90+(Math.floor(i/30)%6)*89,0,0,0,42+(Math.floor(i/6)%5)*73);b.cool=10;bodies.push(b)}}
- function run(useGpu,count){gpuAtlasError='';gpuAtlasTried=!useGpu;if(!useGpu)gpuAtlas=null;setup(count);for(let i=0;i<8;i++){yaw+=.02;draw();ctx.getImageData(0,0,1,1)}const values=[];let tiles=0;for(let i=0;i<40;i++){yaw+=.02;let start=performance.now();draw();ctx.getImageData(0,0,1,1);values.push(performance.now()-start);tiles+=gpuSphereJobs.filter(j=>j.tile).length}values.sort((a,b)=>a-b);return {mode:useGpu?'WebGL':'CPU',count,medianMs:values[20],p95Ms:values[37],gpuTilesPerFrame:tiles/40,atlasActive:!!gpuAtlas,gpuError:gpuAtlasError}}
- const cpu30=run(false,30),cpu90=run(false,90),gpu30=run(true,30),gpu90=run(true,90);return [cpu30,cpu90,gpu30,gpu90];
+ function run(mode,count){gpuMode=mode;gpuAtlasError='';gpuAtlasTried=mode==='cpu';if(mode==='cpu')gpuAtlas=null;setup(count);for(let i=0;i<8;i++){yaw+=.02;draw();ctx.getImageData(0,0,1,1)}const values=[];let tiles=0;for(let i=0;i<40;i++){yaw+=.02;let start=performance.now();draw();ctx.getImageData(0,0,1,1);values.push(performance.now()-start);tiles+=gpuSphereJobs.filter(j=>j.tile).length}values.sort((a,b)=>a-b);return {mode:mode,count,medianMs:values[20],p95Ms:values[37],gpuTilesPerFrame:tiles/40,atlasActive:!!gpuAtlas,gpuError:gpuAtlasError}}
+ return ['cpu','direct','snapshot'].flatMap(mode=>[run(mode,30),run(mode,90)]);
  `);
  document.querySelector('#result').textContent=JSON.stringify(test(doc,{getItem:()=>null,setItem(){}},performance,{}),null,2);
 }catch(e){document.querySelector('#result').textContent='ERROR: '+e.stack}})();
