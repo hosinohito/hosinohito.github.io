@@ -169,8 +169,8 @@ function sphereBuffer(size){
  const canvas=document.createElement('canvas');canvas.width=canvas.height=size;
  const c=canvas.getContext('2d'),img=c.createImageData(size,size),normals=new Float32Array(size*size*3);
  for(let j=0;j<size;j++)for(let i=0;i<size;i++){const x=(i+.5-size/2)/(size/2),y=(j+.5-size/2)/(size/2),r2=x*x+y*y,k=j*size+i;
- if(r2>=1){normals[k*3+2]=-1;continue}
- normals[k*3]=x;normals[k*3+1]=y;normals[k*3+2]=Math.sqrt(1-r2);img.data[k*4+3]=Math.round(Math.min(1,(1-r2)*size*.65)*255);}
+ const edge=Math.max(1,Math.sqrt(r2));
+ normals[k*3]=x/edge;normals[k*3+1]=y/edge;normals[k*3+2]=Math.sqrt(Math.max(0,1-r2));img.data[k*4+3]=255;}
  const state={canvas,c,img,normals};sphereScratch.set(size,state);return state;
 }
 function sphereLighting(b){
@@ -178,7 +178,7 @@ function sphereLighting(b){
  return {center,key};
 }
 function sphereTexture(b,r){
- const size=r<13?24:r<26?40:64,{canvas,c,img,normals}=sphereBuffer(size),{center,key}=sphereLighting(b);
+ const size=r<13?32:r<26?48:r<48?96:128,{canvas,c,img,normals}=sphereBuffer(size),{center,key}=sphereLighting(b);
  const rgb=[1,3,5].map(i=>Math.pow(parseInt(b.color.slice(i,i+2),16)/255,2.2)),radius=b.r;
  const [cx,cy,cz]=center,[kx,ky,kz]=key,power=Math.min(1.6,1.7/(.6+(kx*kx+ky*ky+kz*kz)/(H*H*2)));
  for(let k=0;k<size*size;k++){
@@ -200,8 +200,8 @@ function drawShadow(b){
 }
 function drawBall(b,ghost=false){
  let p=project(b.x,b.y,b.z),r=b.r*p.scale;if(r<.5)return;
- ctx.globalAlpha=ghost?.58:1;ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);
- ctx.beginPath();ctx.arc(p.x,p.y,r*.985,0,Math.PI*2);ctx.strokeStyle='rgba(63,58,103,.35)';ctx.lineWidth=.8;ctx.stroke();
+ ctx.globalAlpha=ghost?.58:1;ctx.save();ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);ctx.restore();
+ ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);
  ctx.fillStyle='#13243e';ctx.font='bold '+Math.max(9,r*.67)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(b.label,p.x,p.y);ctx.globalAlpha=1;
  if(shockActive(b)){ctx.save();ctx.shadowColor='#bca1ff';ctx.shadowBlur=12;ctx.strokeStyle='#b798f0';ctx.lineWidth=3;ctx.stroke();ctx.restore()}
  if(b.heat>2000){ctx.save();ctx.shadowColor='#ffcf72';ctx.shadowBlur=8;ctx.strokeStyle='rgba(255,211,110,'+Math.min(.8,b.heat/65000)+')';ctx.lineWidth=2;ctx.stroke();ctx.restore()}
