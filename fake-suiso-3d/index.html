@@ -158,33 +158,41 @@ const cameraDistance=1450;
 function project(x,y,z){let dx=x-W/2,dz=z-D/2,dy=y-H/2,c=Math.cos(yaw),sn=Math.sin(yaw),rx=dx*c-dz*sn,rz=dx*sn+dz*c,ce=Math.cos(elevation),se=Math.sin(elevation),depth=rz*ce-dy*se,scale=zoom*cameraDistance/Math.max(350,cameraDistance-depth);return {x:CW/2+rx*scale,y:CH/2+(dy*ce+rz*se)*scale,depth,scale}}
 function line3(a,b,color,width=1,dash=[]){const p=project(...a),q=project(...b);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();ctx.setLineDash([])}
 function poly3(points,fill,stroke){const a=points.map(p=>project(...p));ctx.beginPath();ctx.moveTo(a[0].x,a[0].y);for(const p of a.slice(1))ctx.lineTo(p.x,p.y);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke()}}
-// World-space point lights, transformed into the view frame for sphere shading.
-const sphereMaterialCache=new Map();
-const keyLight={x:-W*.48,y:-H*.52,z:D*.18};
-const fillLight={x:W*1.35,y:H*.24,z:D*1.25};
+// No matcap or baked highlights: a neutral sphere is lit in camera space each frame.
+const keyLight={x:-W*.85,y:-H*.12,z:D*.60};
 function normalized(x,y,z){const m=Math.hypot(x,y,z)||1;return [x/m,y/m,z/m]}
 function viewVector(x,y,z){const c=Math.cos(yaw),sn=Math.sin(yaw),ce=Math.cos(elevation),se=Math.sin(elevation),rx=x*c-z*sn,rz=x*sn+z*c;return [rx,y*ce+rz*se,rz*ce-y*se]}
-function sphereLighting(b){
- const key=viewVector(keyLight.x-b.x,keyLight.y-b.y,keyLight.z-b.z),fill=viewVector(fillLight.x-b.x,fillLight.y-b.y,fillLight.z-b.z),center=viewVector(b.x-W/2,b.y-H/2,b.z-D/2);
- const L=normalized(...key),F=normalized(...fill),V=normalized(-center[0],-center[1],cameraDistance-center[2]);
- const half=(a)=>normalized(a[0]+V[0],a[1]+V[1],a[2]+V[2]);
- const strength= Math.min(1.35,1.5/(.65+Math.hypot(...key)**2/(H*H*2.2)));
- return [...L,...F,...half(L),...half(F),strength];
+const sphereScratch=new Map();
+const sphereGamma=Uint8Array.from({length:1025},(_,i)=>Math.round(255*Math.pow(i/1024,1/2.2)));
+function sphereBuffer(size){
+ if(sphereScratch.has(size))return sphereScratch.get(size);
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=size;
+ const c=canvas.getContext('2d'),img=c.createImageData(size,size),normals=new Float32Array(size*size*3);
+ for(let j=0;j<size;j++)for(let i=0;i<size;i++){const x=(i+.5-size/2)/(size/2),y=(j+.5-size/2)/(size/2),r2=x*x+y*y,k=j*size+i;
+ if(r2>=1){normals[k*3+2]=-1;continue}
+ normals[k*3]=x;normals[k*3+1]=y;normals[k*3+2]=Math.sqrt(1-r2);img.data[k*4+3]=Math.round(Math.min(1,(1-r2)*size*.65)*255);}
+ const state={canvas,c,img,normals};sphereScratch.set(size,state);return state;
 }
-function sphereTexture(b){
- const color=b.color,q=sphereLighting(b).map(v=>Math.round(v*10)/10),key=color+'|'+q.join(',');
- if(sphereMaterialCache.has(key)){const cached=sphereMaterialCache.get(key);sphereMaterialCache.delete(key);sphereMaterialCache.set(key,cached);return cached}
- const size=64,canvas=document.createElement('canvas');canvas.width=canvas.height=size;const c=canvas.getContext('2d'),img=c.createImageData(size,size),rgb=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16));
- const [lx,ly,lz,fx,fy,fz,hx,hy,hz,jx,jy,jz,power]=q;
- for(let j=0;j<size;j++)for(let i=0;i<size;i++){
-  const x=(i+.5-size/2)/(size/2-1),y=(j+.5-size/2)/(size/2-1),r2=x*x+y*y,k=(j*size+i)*4;
-  if(r2>=1){img.data[k+3]=0;continue}
-  const z=Math.sqrt(1-r2),diff=Math.max(0,x*lx+y*ly+z*lz),bounce=Math.max(0,x*fx+y*fy+z*fz),spec=Math.pow(clamp(x*hx+y*hy+z*hz,0,1),34),soft=Math.pow(clamp(x*jx+y*jy+z*jz,0,1),12),rim=Math.pow(1-z,2.6);
-  const diffuse=.25+.72*diff*power+.29*bounce,gloss=clamp(.72*spec*power+.26*soft+.09*rim,0,.92);
-  for(let ch=0;ch<3;ch++){const tint=[106,119,168][ch],base=rgb[ch]*diffuse+tint*.20*(1-diff);img.data[k+ch]=Math.round(clamp(base*(1-gloss)+255*gloss,0,255))}
-  img.data[k+3]=Math.round(Math.min(1,(1-r2)*size*.55)*255);
+function sphereLighting(b){
+ const center=viewVector(b.x-W/2,b.y-H/2,b.z-D/2),key=viewVector(keyLight.x-b.x,keyLight.y-b.y,keyLight.z-b.z);
+ return {center,key};
+}
+function sphereTexture(b,r){
+ const size=r<13?24:r<26?40:64,{canvas,c,img,normals}=sphereBuffer(size),{center,key}=sphereLighting(b);
+ const rgb=[1,3,5].map(i=>Math.pow(parseInt(b.color.slice(i,i+2),16)/255,2.2)),radius=b.r;
+ const [cx,cy,cz]=center,[kx,ky,kz]=key,power=Math.min(1.6,1.7/(.6+(kx*kx+ky*ky+kz*kz)/(H*H*2)));
+ for(let k=0;k<size*size;k++){
+  const i=k*3,p=k*4,x=normals[i],y=normals[i+1],z=normals[i+2];if(z<0)continue;
+  const lx=kx-radius*x,ly=ky-radius*y,lz=kz-radius*z,il=1/Math.hypot(lx,ly,lz);
+  const vx=-cx-radius*x,vy=-cy-radius*y,vz=cameraDistance-cz-radius*z,iv=1/Math.hypot(vx,vy,vz);
+  const ndl=Math.max(0,(x*lx+y*ly+z*lz)*il);
+  // Blinn-Phong specular, only on the illuminated and visible surface.
+  const hx=lx*il+vx*iv,hy=ly*il+vy*iv,hz=lz*il+vz*iv,ih=1/(Math.hypot(hx,hy,hz)||1);
+  const spec=ndl>0?Math.pow(clamp((x*hx+y*hy+z*hz)*ih,0,1),42)*Math.min(1,ndl*4)*power:0;
+  const diffuse=.32+.72*ndl*power;
+  for(let ch=0;ch<3;ch++){const linear=rgb[ch]*diffuse+.63*spec;img.data[p+ch]=sphereGamma[Math.round(clamp(linear,0,1)*1024)];}
  }
- c.putImageData(img,0,0);sphereMaterialCache.set(key,canvas);if(sphereMaterialCache.size>256)sphereMaterialCache.delete(sphereMaterialCache.keys().next().value);return canvas;
+ c.putImageData(img,0,0);return canvas;
 }
 function drawShadow(b){
  const height=Math.max(0,H-b.y-b.r),t=height/Math.max(1,b.y-keyLight.y),p=project(b.x+(b.x-keyLight.x)*t,H+.5,b.z+(b.z-keyLight.z)*t),r=b.r*p.scale*(1+Math.min(height/350,.8)),alpha=.20/(1+height/100);
@@ -192,7 +200,7 @@ function drawShadow(b){
 }
 function drawBall(b,ghost=false){
  let p=project(b.x,b.y,b.z),r=b.r*p.scale;if(r<.5)return;
- ctx.globalAlpha=ghost?.58:1;ctx.drawImage(sphereTexture(b),p.x-r,p.y-r,r*2,r*2);
+ ctx.globalAlpha=ghost?.58:1;ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);
  ctx.beginPath();ctx.arc(p.x,p.y,r*.985,0,Math.PI*2);ctx.strokeStyle='rgba(63,58,103,.35)';ctx.lineWidth=.8;ctx.stroke();
  ctx.fillStyle='#13243e';ctx.font='bold '+Math.max(9,r*.67)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(b.label,p.x,p.y);ctx.globalAlpha=1;
  if(shockActive(b)){ctx.save();ctx.shadowColor='#bca1ff';ctx.shadowBlur=12;ctx.strokeStyle='#b798f0';ctx.lineWidth=3;ctx.stroke();ctx.restore()}
