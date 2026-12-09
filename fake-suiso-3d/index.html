@@ -198,13 +198,57 @@ function sphereTexture(b,r){
  }
  cached.c.putImageData(img,0,0);Object.assign(cached,{x:b.x,y:b.y,z:b.z,yaw,elevation,color:b.color,radius:b.r});return cached.canvas;
 }
+// GPU sphere atlas: one shader batch per frame; Canvas2D remains a complete fallback.
+let gpuAtlas=null,gpuAtlasTried=false,gpuSphereJobs=[];
+function getSphereAtlas(){
+ if(gpuAtlasTried)return gpuAtlas;
+ gpuAtlasTried=true;
+ try{
+  const canvas=document.createElement('canvas'),gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:true});
+  if(!gl||typeof gl.createShader!=='function')return null;
+  const vs='attribute vec2 aPos;attribute vec2 aUV;attribute vec3 aCenter;attribute vec3 aKey;attribute vec4 aMaterial;varying vec2 vUV;varying vec3 vCenter;varying vec3 vKey;varying vec4 vMaterial;void main(){gl_Position=vec4(aPos,0.,1.);vUV=aUV;vCenter=aCenter;vKey=aKey;vMaterial=aMaterial;}';
+  const fs='precision highp float;varying vec2 vUV;varying vec3 vCenter;varying vec3 vKey;varying vec4 vMaterial;uniform float uCamera;void main(){float rr=dot(vUV,vUV);vec2 xy=vUV/max(1.,sqrt(rr));vec3 n=vec3(xy,sqrt(max(0.,1.-rr)));vec3 L=normalize(vKey-vMaterial.w*n);vec3 V=normalize(vec3(-vCenter.xy,uCamera-vCenter.z)-vMaterial.w*n);float ndl=max(0.,dot(n,L));float power=min(1.6,1.7/(.6+dot(vKey,vKey)/845000.));float hn=clamp(dot(n,normalize(L+V)),0.,1.);float spec=pow(hn,42.)*min(1.,ndl*4.)*power;vec3 linear=vMaterial.rgb*(.32+.72*ndl*power)+vec3(.63*spec);gl_FragColor=vec4(pow(clamp(linear,0.,1.),vec3(1./2.2)),1.);}';
+  function compile(type,source){const sh=gl.createShader(type);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh}
+  const program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,vs));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,fs));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+  const attrs=['aPos','aUV','aCenter','aKey','aMaterial'].map(name=>gl.getAttribLocation(program,name)),limit=Math.min(2048,gl.getParameter(gl.MAX_TEXTURE_SIZE),...gl.getParameter(gl.MAX_VIEWPORT_DIMS));
+  if(limit<128)return null;
+  gpuAtlas={canvas,gl,program,attrs,buffer:gl.createBuffer(),camera:gl.getUniformLocation(program,'uCamera'),limit};
+  canvas.addEventListener('webglcontextlost',()=>{gpuAtlas=null});return gpuAtlas;
+ }catch(e){return null}
+}
+function renderSphereAtlas(jobs){
+ const atlas=getSphereAtlas();if(!atlas||!jobs.length)return;
+ const {canvas,gl,program,attrs,buffer,camera,limit}=atlas;
+ if(gl.isContextLost())return;
+ let x=1,y=1,rowH=0,maxX=0,tiles=[];
+ for(const job of jobs){
+  const size=Math.max(24,Math.min(96,Math.ceil(job.r*2/8)*8));
+  if(x+size+1>limit){x=1;y+=rowH+2;rowH=0}
+  if(y+size+1>limit)continue;
+  const tile={x,y,size,job};tiles.push(tile);x+=size+2;rowH=Math.max(rowH,size);maxX=Math.max(maxX,x);
+ }
+ if(!tiles.length)return;
+ const w=Math.min(limit,Math.max(128,Math.ceil(maxX/128)*128)),h=Math.min(limit,Math.max(128,Math.ceil((y+rowH+1)/128)*128));
+ try{
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+  const verts=new Float32Array(tiles.length*6*14);let at=0;
+  for(const tile of tiles){const {job,size,x,y}=tile,{b}=job,{center,key}=sphereLighting(b),rgb=[1,3,5].map(i=>Math.pow(parseInt(b.color.slice(i,i+2),16)/255,2.2));for(const [u,v] of [[0,0],[1,0],[0,1],[0,1],[1,0],[1,1]]){
+   verts.set([2*(x+u*size)/w-1,1-2*(y+v*size)/h,u*2-1,v*2-1,...center,...key,...rgb,b.r],at);at+=14;
+  }}
+  gl.viewport(0,0,w,h);gl.useProgram(program);gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,verts,gl.DYNAMIC_DRAW);const sizes=[2,2,3,3,4],offsets=[0,2,4,7,10];
+  for(let i=0;i<attrs.length;i++){gl.enableVertexAttribArray(attrs[i]);gl.vertexAttribPointer(attrs[i],sizes[i],gl.FLOAT,false,14*4,offsets[i]*4)}
+  gl.uniform1f(camera,cameraDistance);gl.drawArrays(gl.TRIANGLES,0,tiles.length*6);gl.flush();
+  if(gl.getError()!==gl.NO_ERROR)return;
+  for(const tile of tiles)tile.job.tile={canvas,x:tile.x,y:tile.y,size:tile.size};
+ }catch(e){gpuAtlas=null;}
+}
 function drawShadow(b){
  const height=Math.max(0,H-b.y-b.r),t=height/Math.max(1,b.y-keyLight.y),p=project(b.x+(b.x-keyLight.x)*t,H+.5,b.z+(b.z-keyLight.z)*t),r=b.r*p.scale*(1+Math.min(height/350,.8)),alpha=.20/(1+height/100);
  ctx.save();const floorClip=[[0,H,0],[W,H,0],[W,H,D],[0,H,D]].map(v=>project(...v));ctx.beginPath();ctx.moveTo(floorClip[0].x,floorClip[0].y);for(const q of floorClip.slice(1))ctx.lineTo(q.x,q.y);ctx.closePath();ctx.clip();ctx.translate(p.x,p.y);ctx.scale(1,Math.max(.15,Math.sin(elevation)));const sh=ctx.createRadialGradient(0,0,r*.06,0,0,Math.max(1,r*1.6));sh.addColorStop(0,'rgba(38,35,72,'+alpha+')');sh.addColorStop(.55,'rgba(38,35,72,'+alpha*.40+')');sh.addColorStop(1,'rgba(38,35,72,0)');ctx.fillStyle=sh;ctx.beginPath();ctx.arc(0,0,r*1.6,0,Math.PI*2);ctx.fill();ctx.restore();
 }
-function drawBall(b,ghost=false){
- let p=project(b.x,b.y,b.z),r=b.r*p.scale;if(r<.5)return;
- ctx.globalAlpha=ghost?.58:1;ctx.save();ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);ctx.restore();
+function drawBall(b,ghost=false,job=null){
+ let p=job?.p??project(b.x,b.y,b.z),r=job?.r??b.r*p.scale;if(r<.5)return;
+ ctx.globalAlpha=ghost?.58:1;ctx.save();ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';if(job?.tile){const q=job.tile;ctx.drawImage(q.canvas,q.x,q.y,q.size,q.size,p.x-r,p.y-r,r*2,r*2)}else ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);ctx.restore();
  ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);
  ctx.fillStyle='#13243e';ctx.font='bold '+Math.max(9,r*.67)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(b.label,p.x,p.y);ctx.globalAlpha=1;
  if(shockActive(b)){ctx.save();ctx.shadowColor='#bca1ff';ctx.shadowBlur=12;ctx.strokeStyle='#b798f0';ctx.lineWidth=3;ctx.stroke();ctx.restore()}
@@ -244,7 +288,7 @@ function eventShell(queue,n,r,alpha,warm=false){
  }}
  for(let side=0;side<2;side++){const buffer=pair[side];buffer.c.putImageData(buffer.img,0,0);enqueue(queue,cz+(side===0?-1:1)*r*.72,()=>{ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';ctx.drawImage(buffer.canvas,left,top,dw,dh);ctx.restore()})}
 }
-function eventBall(queue,b,ghost=false){const p=project(b.x,b.y,b.z);enqueue(queue,p.depth,()=>drawBall(b,ghost))}
+function eventBall(queue,b,ghost=false){const p=project(b.x,b.y,b.z),r=b.r*p.scale;if(p.x+r<0||p.x-r>CW||p.y+r<0||p.y-r>CH)return;const job={b,p,r,ghost};gpuSphereJobs.push(job);enqueue(queue,p.depth,()=>{if(!job.hidden)drawBall(b,ghost,job)})}
 function eventStreak(queue,from,to,color,alpha,radius=2,label=''){
  const p=project(...from),q=project(...to),r=Math.max(.7,radius*q.scale),size=Math.max(1,r*1.9);
  enqueue(queue,(p.depth+q.depth)/2,()=>{
@@ -291,7 +335,7 @@ function draw(){ctx.clearRect(0,0,CW,CH);
  for(let y of [64,95,H]){const col=y===95?'#a483b59c':'#8d9eb1';for(let i=0;i<4;i++){const p=corners[i],q=corners[(i+1)%4];line3([p[0],y,p[1]],[q[0],y,q[1]],col,y===95?1:2,y===95?[5,5]:[])}}
  for(const b of bodies)if(!b.dead)drawShadow(b);
 line3([aim,64,aimZ],[aim,H,aimZ],'#77709999',1,[6,5]);let floor=project(aim,H,aimZ);ctx.fillStyle='#8477b3';ctx.beginPath();ctx.arc(floor.x,floor.y,4,0,Math.PI*2);ctx.fill();
-shellPoolIndex=0;
+shellPoolIndex=0;gpuSphereJobs=[];
 const queue=[];
 for(const b of bodies)if(!b.dead)eventBall(queue,b);
 eventBall(queue,{...S[next],x:aim,y:64,z:aimZ,heat:0},true);
@@ -299,6 +343,9 @@ for(const p of rays)eventStreak(queue,[p.x-p.vx*.045,p.y-p.vy*.045,p.z-p.vz*.045
 for(const p of fx){const special=p.label==='☄'||p.label==='✦';eventStreak(queue,[p.x-p.vx*.08,p.y-p.vy*.08,p.z-p.vz*.08],[p.x,p.y,p.z],p.color,1,special?4:2,p.label);
  if(special&&p.life<.6){const root={x:p.x-p.vx*p.life,y:p.y-p.vy*p.life,z:p.z-p.vz*p.life,shockPhase:0};eventShell(queue,root,12+p.life*105,1-p.life/.6);eventEjecta(queue,root,12+p.life*105,.6*(1-p.life/.6));}}
 for(const n of nova)drawNovaGeometry(queue,n);
+// Fully covered opaque discs are invisible in the painter order, skip both shading and paint.
+const front=gpuSphereJobs.slice().sort((a,b)=>b.p.depth-a.p.depth),cover=[];for(const job of front){const canHide=!job.ghost&&!shockActive(job.b)&&job.b.heat<=2000;job.hidden=canHide&&cover.some(v=>v.r>=job.r+1&&((v.p.x-job.p.x)**2+(v.p.y-job.p.y)**2)<(v.r-job.r-1)**2);if(!job.hidden&&!job.ghost)cover.push(job)}
+renderSphereAtlas(gpuSphereJobs.filter(job=>!job.hidden));
 queue.sort((a,b)=>a.depth-b.depth);for(const item of queue)item.paint();
 for(const n of nova)drawNovaLabels(n);
 $('flight').textContent='上空 '+bodies.filter(b=>b.y<0).length+' 個';$('next').textContent='次 '+S[next].label+'　融合 '+score+(dropQueue.length?'　落下待ち '+dropQueue.length:'');
