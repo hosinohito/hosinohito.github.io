@@ -1,36 +1,31 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-09T04:10+09:00",
+  "fetchedAt": "2026-12-09T20:30+09:00",
   "posts": [
     {
-      "id": "2130281411592761573",
-      "text": "きれいだなあ。",
-      "date": "Tue Dec 08 12:40"
+      "id": "2130610171722531280",
+      "text": "いいはなし",
+      "date": "Wed Dec 09 10:27"
     },
     {
-      "id": "2130192701652079084",
-      "text": "埼玉ってあんなとこにあるんだ。知らなかった。",
-      "date": "Tue Dec 08 06:48"
+      "id": "2130606008015925406",
+      "text": "dotに人格が宿ったら満たされる気がする。",
+      "date": "Wed Dec 09 10:10"
     },
     {
-      "id": "2130190488745701586",
-      "text": "あったかすぎる",
-      "date": "Tue Dec 08 06:39",
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HY_08rsb0AAH9ot.jpg?name=orig"
-        }
-      ]
+      "id": "2130585946668281900",
+      "text": "ここからが本題ですが、人類はヘリウムから炭素を、作ったことがない",
+      "date": "Wed Dec 09 08:50"
     },
     {
-      "id": "2130157036293988731",
-      "text": "核融合を楽しむゲームできました。完全な運ゲーです。",
-      "date": "Tue Dec 08 04:26"
+      "id": "2130567962889519479",
+      "text": "これうちでも昨日やってみたけど、ちょっと処理時間かかりそうなので断念した。https://hosinohito.github.io/law-audit/",
+      "date": "Wed Dec 09 07:39"
     },
     {
-      "id": "2130157251210125517",
-      "text": "https://hosinohito.github.io/fake-suiso/",
-      "date": "Tue Dec 08 04:27"
+      "id": "2130568333896638798",
+      "text": "たぶん24並列ぐらいで処理すると6時間で終わる。",
+      "date": "Wed Dec 09 07:40"
     }
   ]
 };
