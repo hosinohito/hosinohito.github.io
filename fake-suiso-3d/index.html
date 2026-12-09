@@ -162,7 +162,7 @@ function poly3(points,fill,stroke){const a=points.map(p=>project(...p));ctx.begi
 const keyLight={x:-W*.85,y:-H*.12,z:D*.60};
 function normalized(x,y,z){const m=Math.hypot(x,y,z)||1;return [x/m,y/m,z/m]}
 function viewVector(x,y,z){const c=Math.cos(yaw),sn=Math.sin(yaw),ce=Math.cos(elevation),se=Math.sin(elevation),rx=x*c-z*sn,rz=x*sn+z*c;return [rx,y*ce+rz*se,rz*ce-y*se]}
-const sphereScratch=new Map();
+const sphereScratch=new Map(),sphereFrameCache=new WeakMap();
 const sphereGamma=Uint8Array.from({length:1025},(_,i)=>Math.round(255*Math.pow(i/1024,1/2.2)));
 function sphereBuffer(size){
  if(sphereScratch.has(size))return sphereScratch.get(size);
@@ -178,21 +178,25 @@ function sphereLighting(b){
  return {center,key};
 }
 function sphereTexture(b,r){
- const size=r<13?32:r<26?48:r<48?96:128,{canvas,c,img,normals}=sphereBuffer(size),{center,key}=sphereLighting(b);
+ const size=Math.max(24,Math.min(96,Math.ceil(r*1.4/8)*8)),{img,normals}=sphereBuffer(size);
+ let cached=sphereFrameCache.get(b);if(cached&&cached.size===size&&Math.abs(cached.x-b.x)<.25&&Math.abs(cached.y-b.y)<.25&&Math.abs(cached.z-b.z)<.25&&Math.abs(cached.yaw-yaw)<.002&&Math.abs(cached.elevation-elevation)<.002&&cached.color===b.color&&cached.radius===b.r)return cached.canvas;
+ if(!cached||cached.size!==size){const canvas=document.createElement('canvas');canvas.width=canvas.height=size;cached={size,canvas,c:canvas.getContext('2d')};sphereFrameCache.set(b,cached)}
+ const {center,key}=sphereLighting(b);
  const rgb=[1,3,5].map(i=>Math.pow(parseInt(b.color.slice(i,i+2),16)/255,2.2)),radius=b.r;
  const [cx,cy,cz]=center,[kx,ky,kz]=key,power=Math.min(1.6,1.7/(.6+(kx*kx+ky*ky+kz*kz)/(H*H*2)));
  for(let k=0;k<size*size;k++){
   const i=k*3,p=k*4,x=normals[i],y=normals[i+1],z=normals[i+2];if(z<0)continue;
-  const lx=kx-radius*x,ly=ky-radius*y,lz=kz-radius*z,il=1/Math.hypot(lx,ly,lz);
-  const vx=-cx-radius*x,vy=-cy-radius*y,vz=cameraDistance-cz-radius*z,iv=1/Math.hypot(vx,vy,vz);
+  const lx=kx-radius*x,ly=ky-radius*y,lz=kz-radius*z,il=1/Math.sqrt(lx*lx+ly*ly+lz*lz);
+  const vx=-cx-radius*x,vy=-cy-radius*y,vz=cameraDistance-cz-radius*z,iv=1/Math.sqrt(vx*vx+vy*vy+vz*vz);
   const ndl=Math.max(0,(x*lx+y*ly+z*lz)*il);
   // Blinn-Phong specular, only on the illuminated and visible surface.
-  const hx=lx*il+vx*iv,hy=ly*il+vy*iv,hz=lz*il+vz*iv,ih=1/(Math.hypot(hx,hy,hz)||1);
-  const spec=ndl>0?Math.pow(clamp((x*hx+y*hy+z*hz)*ih,0,1),42)*Math.min(1,ndl*4)*power:0;
+  const hx=lx*il+vx*iv,hy=ly*il+vy*iv,hz=lz*il+vz*iv,ih=1/(Math.sqrt(hx*hx+hy*hy+hz*hz)||1);
+  const hn=clamp((x*hx+y*hy+z*hz)*ih,0,1),h2=hn*hn,h4=h2*h2,h8=h4*h4,h16=h8*h8,h32=h16*h16;
+  const spec=ndl>0?h32*h8*h2*Math.min(1,ndl*4)*power:0;
   const diffuse=.32+.72*ndl*power;
   for(let ch=0;ch<3;ch++){const linear=rgb[ch]*diffuse+.63*spec;img.data[p+ch]=sphereGamma[Math.round(clamp(linear,0,1)*1024)];}
  }
- c.putImageData(img,0,0);return canvas;
+ cached.c.putImageData(img,0,0);Object.assign(cached,{x:b.x,y:b.y,z:b.z,yaw,elevation,color:b.color,radius:b.r});return cached.canvas;
 }
 function drawShadow(b){
  const height=Math.max(0,H-b.y-b.r),t=height/Math.max(1,b.y-keyLight.y),p=project(b.x+(b.x-keyLight.x)*t,H+.5,b.z+(b.z-keyLight.z)*t),r=b.r*p.scale*(1+Math.min(height/350,.8)),alpha=.20/(1+height/100);
@@ -200,7 +204,7 @@ function drawShadow(b){
 }
 function drawBall(b,ghost=false){
  let p=project(b.x,b.y,b.z),r=b.r*p.scale;if(r<.5)return;
- ctx.globalAlpha=ghost?.58:1;ctx.save();ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);ctx.restore();
+ ctx.globalAlpha=ghost?.58:1;ctx.save();ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';ctx.drawImage(sphereTexture(b,r),p.x-r,p.y-r,r*2,r*2);ctx.restore();
  ctx.beginPath();ctx.arc(p.x,p.y,r,0,Math.PI*2);
  ctx.fillStyle='#13243e';ctx.font='bold '+Math.max(9,r*.67)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(b.label,p.x,p.y);ctx.globalAlpha=1;
  if(shockActive(b)){ctx.save();ctx.shadowColor='#bca1ff';ctx.shadowBlur=12;ctx.strokeStyle='#b798f0';ctx.lineWidth=3;ctx.stroke();ctx.restore()}
@@ -208,11 +212,12 @@ function drawBall(b,ghost=false){
 }
 // Event geometry lives in world space. A painter queue interleaves translucent
 // shell faces and ejecta with solid game particles; text remains a billboard.
-const eventSphereMesh=(()=>{const out=[],lat=20,lon=40;
+function makeEventSphereMesh(lat,lon){const out=[];
  const point=(i,j)=>{const a=i*Math.PI/lat,b=j*2*Math.PI/lon;return [Math.sin(a)*Math.cos(b),Math.cos(a),Math.sin(a)*Math.sin(b)]};
  for(let i=0;i<lat;i++)for(let j=0;j<lon;j++){const a=point(i,j),b=point(i+1,j),c=point(i+1,j+1),d=point(i,j+1),vertices=i===0?[a,b,c]:i===lat-1?[a,b,d]:[a,b,c,d];
  const normal=normalized(...vertices.reduce((s,v)=>s.map((x,k)=>x+v[k]),[0,0,0]));out.push({vertices,normal});}return out;
-})();
+}
+const eventSphereMeshes=[makeEventSphereMesh(10,20),makeEventSphereMesh(14,28),makeEventSphereMesh(20,40)];
 function enqueue(queue,depth,paint){queue.push({depth,paint})}
 function eventShell(queue,n,r,alpha,warm=false){
  if(alpha<=.005||r<=0)return;
@@ -220,8 +225,10 @@ function eventShell(queue,n,r,alpha,warm=false){
  // Opacity rises at grazing angles, where the visible path through the shell is longer.
  const center=viewVector(n.x-W/2,n.y-H/2,n.z-D/2),phase=n.shockPhase||0;
  const layers=warm?[{scale:.91,opacity:.34},{scale:1,opacity:1}]:[{scale:1,opacity:1}];
- for(const layer of layers)for(const {vertices,normal} of eventSphereMesh){
+ const pixelRadius=r*project(n.x,n.y,n.z).scale;
+ for(const layer of layers)for(const {vertices,normal} of eventSphereMeshes[pixelRadius*layer.scale<90?0:pixelRadius*layer.scale<180?1:2]){
   const rr=r*layer.scale,points=vertices.map(v=>project(n.x+rr*v[0],n.y+rr*v[1],n.z+rr*v[2])),depth=points.reduce((sum,p)=>sum+p.depth,0)/points.length;
+  if(points.every(p=>p.x<-2)||points.every(p=>p.x>CW+2)||points.every(p=>p.y<-2)||points.every(p=>p.y>CH+2))continue;
   const nv=viewVector(...normal),eye=normalized(-center[0]-rr*nv[0],-center[1]-rr*nv[1],cameraDistance-center[2]-rr*nv[2]);
   const facing=nv[0]*eye[0]+nv[1]*eye[1]+nv[2]*eye[2],limb=Math.pow(1-Math.min(1,Math.abs(facing)),2);
   const lit=Math.max(0,-normal[0]*.65-normal[1]*.65+normal[2]*.39);
