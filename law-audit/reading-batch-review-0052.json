@@ -1,0 +1,732 @@
+{
+  "batchFile": "reading-batch-0052.json",
+  "rows": [
+    {
+      "unitId": "018b06d7208b2b22410c4ac12ff6b9cc30f7535fd39080854375159f3daa2d94",
+      "unitType": "article-text-group",
+      "sourceHash": "018b06d7208b2b22410c4ac12ff6b9cc30f7535fd39080854375159f3daa2d94",
+      "representative": {
+        "articleId": "a4dfd8f31aa3fa919bd22425683737ffaf54a71a0c2cae3357160eb85631f189",
+        "law": "409CO0000000086",
+        "revision": "20250401_507CO0000000108",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 876,
+      "status": "context-needed",
+      "reason": "遺族年金控除後の額のみなし適用は列挙された一元化前法・附則・準用の各版照合を要する。"
+    },
+    {
+      "unitId": "018b1ce85e85f498d34a84307374ce2b8b40d4c2aee39326add4f74b427ae68a",
+      "unitType": "article-text-group",
+      "sourceHash": "018b1ce85e85f498d34a84307374ce2b8b40d4c2aee39326add4f74b427ae68a",
+      "representative": {
+        "articleId": "8785e8cf7d6d198edc356c107ac044c2af5d4d33a2bd2f760f6ecdb4c9d31332",
+        "law": "417CO0000000011",
+        "revision": "20251001_507CO0000000263",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[3]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 160,
+      "status": "context-needed",
+      "reason": "所有権登記と船舶管理人選任登記の連動及び受付番号の共通化は第十二条の対象を確認する。"
+    },
+    {
+      "unitId": "018b2d98c149e05f3ce324d6384de65409db7d41db44f50a444465afee915604",
+      "unitType": "article-text-group",
+      "sourceHash": "018b2d98c149e05f3ce324d6384de65409db7d41db44f50a444465afee915604",
+      "representative": {
+        "articleId": "96464b26ecd845afcecd735883fcf5bb4805d6e1e4c1f6bf7209c25add290d3e",
+        "law": "418AC0000000048",
+        "revision": "20260624_508AC0000000046",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[2]/Subsection[1]/Article[1]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 39,
+      "status": "no-local-candidate",
+      "reason": "社員の定款による経費支払義務に局所競合なし。"
+    },
+    {
+      "unitId": "018b5eab6a3c4ff068ff9446b6161bf8f96011d8086b1f04fcad02e20375b3fc",
+      "unitType": "article-text-group",
+      "sourceHash": "018b5eab6a3c4ff068ff9446b6161bf8f96011d8086b1f04fcad02e20375b3fc",
+      "representative": {
+        "articleId": "d38789b274207e540f73c71e63cedd2ea6e258ca26efed2f9d1efa4e9b7b798b",
+        "law": "412M50004000020",
+        "revision": "20250401_507M60000800023",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[1]/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 126,
+      "status": "context-needed",
+      "reason": "住宅品質関係の検査様式交付・再交付は別記様式の照合を要する。"
+    },
+    {
+      "unitId": "018bc8d001a76b6ca37cf639c66b554a052b251a820ffe0076641159a9c2af1d",
+      "unitType": "article-text-group",
+      "sourceHash": "018bc8d001a76b6ca37cf639c66b554a052b251a820ffe0076641159a9c2af1d",
+      "representative": {
+        "articleId": "14765149bac553ffa4d71e73318138a46c1ed49ec9e0691cb5e8cf411e5b5c8e",
+        "law": "333AC0000000128",
+        "revision": "20261118_508AC0000000082",
+        "xmlPath": "/Law/LawBody/SupplProvision[174]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 229,
+      "status": "context-needed",
+      "reason": "育児休業開始時点による旧新手当の適用は施行日・新旧法を照合する。"
+    },
+    {
+      "unitId": "018bcb0eed2878d02351203d14ea39b1cd3ee5960109ee0e82a0901ff0b66ee8",
+      "unitType": "article-text-group",
+      "sourceHash": "018bcb0eed2878d02351203d14ea39b1cd3ee5960109ee0e82a0901ff0b66ee8",
+      "representative": {
+        "articleId": "ecfde33152015a5295a09defe817645d969765b7add8a4af8891ab4fc9076a59",
+        "law": "412M50000002129",
+        "revision": "20260918_508M60000002082",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Section[1]/Article[9]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 167,
+      "status": "no-local-candidate",
+      "reason": "投資法人不成立時の届出と理由書添付義務に局所競合なし。"
+    },
+    {
+      "unitId": "018c4d0fc00b2576bbf8698c5f0e3d50ccafab858d03bbd37c8221bc78e42597",
+      "unitType": "article-text-group",
+      "sourceHash": "018c4d0fc00b2576bbf8698c5f0e3d50ccafab858d03bbd37c8221bc78e42597",
+      "representative": {
+        "articleId": "a721c6778c125d50c6c7010dd6d98e16d2367640afa5aca702481cf2b0594e93",
+        "law": "332M50000002083",
+        "revision": "20261201_508M60080000008",
+        "xmlPath": "/Law/LawBody/SupplProvision[55]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 16,
+      "characters": 125,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "018c7b319ec4ae1aefd1280239d6ae7a09ef72812b10b7f47fa00926454406fd",
+      "unitType": "article-text-group",
+      "sourceHash": "018c7b319ec4ae1aefd1280239d6ae7a09ef72812b10b7f47fa00926454406fd",
+      "representative": {
+        "articleId": "5645ed353d4fcfa1a9e6d8cca7cb2a5775e8262f69e7d17bb2b493cae151f83e",
+        "law": "419M60000010028",
+        "revision": "20231227_505M60000010052",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Section[2]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 362,
+      "status": "context-needed",
+      "reason": "合併直後と直前の貸借対照表差額による債務・資産算定は法第二百五十一条第二項の委任と照合する。"
+    },
+    {
+      "unitId": "018cf95d3f8d1b1fc186fee3e1b3db3847593a460ed52e77df2cbb765068c078",
+      "unitType": "article-text-group",
+      "sourceHash": "018cf95d3f8d1b1fc186fee3e1b3db3847593a460ed52e77df2cbb765068c078",
+      "representative": {
+        "articleId": "edabeb2d098603fe5ec0f1d433cb1686e5d473db999baffb1531b90e724c339c",
+        "law": "407CO0000000425",
+        "revision": "20260601_507CO0000000429",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[1]/Article[89]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 227,
+      "status": "context-needed",
+      "reason": "清算人登記時の引用読替えは商業登記法及び保険業法の準用先を確認する。"
+    },
+    {
+      "unitId": "018d0dd994556d2f11b51585bf8db9482593c0f0e6dd2286fb8da64feba29be0",
+      "unitType": "article-text-group",
+      "sourceHash": "018d0dd994556d2f11b51585bf8db9482593c0f0e6dd2286fb8da64feba29be0",
+      "representative": {
+        "articleId": "4049c645c2c99e3f9ef98e4674af88ea4eecc094b528dd97c7b229d0d590b593",
+        "law": "409M50004000015",
+        "revision": "20260527_508M60000800058",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[1]/Article[7]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 125,
+      "status": "context-needed",
+      "reason": "敷地面積の原則・例外は建替事業区域定義及び根拠法の照合を要する。"
+    },
+    {
+      "unitId": "018d57a67153741a239a9f7e5889a34c1e2913f64bc534bc6f85471426d992bf",
+      "unitType": "article-text-group",
+      "sourceHash": "018d57a67153741a239a9f7e5889a34c1e2913f64bc534bc6f85471426d992bf",
+      "representative": {
+        "articleId": "16812f1ce422445fb20a3b4a320a2bdde5c463ee31080b8b238e94d3412a78a5",
+        "law": "410CO0000000412",
+        "revision": "20261001_508CO0000000274",
+        "xmlPath": "/Law/LawBody/SupplProvision[83]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 494,
+      "status": "context-needed",
+      "reason": "二種の改正介護保険給付規定について施行日前後・受給者範囲を参照先に照合する。"
+    },
+    {
+      "unitId": "018d809fdcdb9eff6ac4e9ad8cbb500470d8b8f5b83a2f361e5b30813e7df59e",
+      "unitType": "article-text-group",
+      "sourceHash": "018d809fdcdb9eff6ac4e9ad8cbb500470d8b8f5b83a2f361e5b30813e7df59e",
+      "representative": {
+        "articleId": "1423c16ab90b1fc8924f7ecf8fedd877e86eb9a6e814d3d02d2e241a4155966f",
+        "law": "413M60000010004",
+        "revision": "20250401_507M60000010022",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[29]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 106,
+      "status": "no-local-candidate",
+      "reason": "院長所長による事項決定と事務分掌細目への大臣承認は局所整合。"
+    },
+    {
+      "unitId": "018d855a10a925d88e616a6998825084c61b5e8b842187a63e6da0b593a80cd3",
+      "unitType": "article-text-group",
+      "sourceHash": "018d855a10a925d88e616a6998825084c61b5e8b842187a63e6da0b593a80cd3",
+      "representative": {
+        "articleId": "9e70a066da8038eb2b55ad4045c221d5e006a436e6299c21bb5903ca351f79f9",
+        "law": "406AC0000000077",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 95,
+      "status": "context-needed",
+      "reason": "事業年度後三月以内報告の提出先は第三条第一項の許可主体と照合する。"
+    },
+    {
+      "unitId": "018d96bc373959ab5c7b918aab2b86abc2f5d807b2b53b8dbb50b174fc06d4c7",
+      "unitType": "article-text-group",
+      "sourceHash": "018d96bc373959ab5c7b918aab2b86abc2f5d807b2b53b8dbb50b174fc06d4c7",
+      "representative": {
+        "articleId": "f54ad5586f401c28e9ad57d1a2299b5f3273af69fa93807fbe2155acab35ff24",
+        "law": "414AC0000000014",
+        "revision": "20251001_507AC0000000025",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[4]/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 512,
+      "status": "context-needed",
+      "reason": "認定要件、年次報告、措置要求、取消公表は区域・事業定義及び委任政省令を確認する。"
+    },
+    {
+      "unitId": "018df515894f7f1de36e876740a6ef528aca7b854314971841c9d430cdb6e6f6",
+      "unitType": "article-text-group",
+      "sourceHash": "018df515894f7f1de36e876740a6ef528aca7b854314971841c9d430cdb6e6f6",
+      "representative": {
+        "articleId": "f9e001575c71bd55062366d7159142fbf307fa6a640058a3be28f4ccf91c0611",
+        "law": "328AC0000000068",
+        "revision": "20260521_507AC0000000039",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[32]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 119,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "018e17486fee0c353fec09885fa7f9a471e5e2d12096025eca2cacac1807af4e",
+      "unitType": "article-text-group",
+      "sourceHash": "018e17486fee0c353fec09885fa7f9a471e5e2d12096025eca2cacac1807af4e",
+      "representative": {
+        "articleId": "507e54480d7c1b2fa2f3e64da39d3c022f8902faa376a0594a8a5a7172b0ba21",
+        "law": "407CO0000000416",
+        "revision": "20010106_412CO0000000303",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[2]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 34,
+      "status": "no-local-candidate",
+      "reason": "会議庶務の担当指定に局所競合なし。"
+    },
+    {
+      "unitId": "018e1af3f90691d9534c037da7c726ce66109569657a9fa52873225402279082",
+      "unitType": "article-text-group",
+      "sourceHash": "018e1af3f90691d9534c037da7c726ce66109569657a9fa52873225402279082",
+      "representative": {
+        "articleId": "36d4817df58d4a40d98939d28431ea3038fc7c177389b41b977a6f84ee418053",
+        "law": "351AC0000000088",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[3]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 89,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "018e47a57797eedca6d367ed60a3183437526801e46b2e9cf94d3020c30bf94f",
+      "unitType": "article-text-group",
+      "sourceHash": "018e47a57797eedca6d367ed60a3183437526801e46b2e9cf94d3020c30bf94f",
+      "representative": {
+        "articleId": "c5742c74eec5f27b9a6c8f08e11b10dac0812952d6113dc1da8e8949f21ae52d",
+        "law": "422AC0000000019",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[5]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 2,
+      "characters": 190,
+      "status": "context-needed",
+      "reason": "支給状況報告主体は第十六条による第六条読替えと照合する。"
+    },
+    {
+      "unitId": "018e63a85d2ce93ef78c11d8dca9da8c6dcb938043183c6776ff75a4efe880b2",
+      "unitType": "article-text-group",
+      "sourceHash": "018e63a85d2ce93ef78c11d8dca9da8c6dcb938043183c6776ff75a4efe880b2",
+      "representative": {
+        "articleId": "4e62dd12892cfea221d046395208bfd5da457100bc26be6970116718894161c7",
+        "law": "416M60000100179",
+        "revision": "20260501_507M60000100117",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Section[3]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 716,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "018e7a9ccfe35e7d5d86341b9eb0380d37b3361cc473e0e7d7b9af8f4fb47f3f",
+      "unitType": "article-text-group",
+      "sourceHash": "018e7a9ccfe35e7d5d86341b9eb0380d37b3361cc473e0e7d7b9af8f4fb47f3f",
+      "representative": {
+        "articleId": "bc91bc770f588f3ef582e3c6b0b5b18a38f4ee1e09c775752df8f77a716dd021",
+        "law": "336M50000100001",
+        "revision": "20261116_508M60000100156",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[1]/Article[74]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 594,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "018ebce25352a1d32f27664d353cc5a4de3cf365814369b02ed0994d1315122c",
+      "unitType": "article-text-group",
+      "sourceHash": "018ebce25352a1d32f27664d353cc5a4de3cf365814369b02ed0994d1315122c",
+      "representative": {
+        "articleId": "83a0e3605b112dea90f97fbe8d94b35e7a7ffe9a4e05deccf2146d2bb9245792",
+        "law": "418M60000800116",
+        "revision": "20260401_508M60000800038",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[3]/Article[5]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 302,
+      "status": "no-local-candidate",
+      "reason": "通路構造の各要件及び勾配・側面の例外は局所的に区別される。"
+    },
+    {
+      "unitId": "018f193910682c3c11d89b34f550ff440eda90b34362de2dc36b7825b6ff481b",
+      "unitType": "article-text-group",
+      "sourceHash": "018f193910682c3c11d89b34f550ff440eda90b34362de2dc36b7825b6ff481b",
+      "representative": {
+        "articleId": "740af8497b293f8236fe4a93cd7bb1780b4978d274e9a011356f735d914f6e77",
+        "law": "322AC0000000217",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[19]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 7,
+      "characters": 53,
+      "status": "no-local-candidate",
+      "reason": "試験機関の休廃止の許可義務に局所競合なし。"
+    },
+    {
+      "unitId": "018f8b0a428d60acd95b0146b9222594642a5a6225aa51f8d8353f807c672caf",
+      "unitType": "article-text-group",
+      "sourceHash": "018f8b0a428d60acd95b0146b9222594642a5a6225aa51f8d8353f807c672caf",
+      "representative": {
+        "articleId": "6d3671a9dea4ec594888f8b3759b2a65c3a23823d6ca610d0c83196a16063b74",
+        "law": "350M50002000003",
+        "revision": "20261022_508M60000100149",
+        "xmlPath": "/Law/LawBody/SupplProvision[302]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 77,
+      "status": "context-needed",
+      "reason": "公布日施行と指定附則の遡及適用は改正政令の版を確認する。"
+    },
+    {
+      "unitId": "018f8cca94412cfc14af2df34a3372aea8dbebce0f60a1f4ca57c36d82e32662",
+      "unitType": "article-text-group",
+      "sourceHash": "018f8cca94412cfc14af2df34a3372aea8dbebce0f60a1f4ca57c36d82e32662",
+      "representative": {
+        "articleId": "614a0eb6041893cb0bd23a4d2d15b8ab66a4f0cff83ab1f2f2cd7af1557558b1",
+        "law": "423AC0000000040",
+        "revision": "20251001_504AC0000000104",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[10]/Article[4]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 168,
+      "status": "context-needed",
+      "reason": "被災住宅土地補修資金の追加貸付業務は機構法業務範囲及び特例対象の確認が必要。"
+    },
+    {
+      "unitId": "018faeba7cdd6696b86e24a34de2a4c688461065b19297b0889ab4ffd20ab9d2",
+      "unitType": "article-text-group",
+      "sourceHash": "018faeba7cdd6696b86e24a34de2a4c688461065b19297b0889ab4ffd20ab9d2",
+      "representative": {
+        "articleId": "dae9ee950d826e47b2b5ed0adf70a2cd4dea83b8a4aacd4c98871b3ecff876db",
+        "law": "356AC0000000059",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/SupplProvision[20]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 165,
+      "status": "context-needed",
+      "reason": "施行前和議申立・決定の従前例は省略部分と銀行法の旧新規定を照合する。"
+    },
+    {
+      "unitId": "018fcc5bce08013b7ca4c03f01b7ece8d451db749964d900e88385f66d85605e",
+      "unitType": "article-text-group",
+      "sourceHash": "018fcc5bce08013b7ca4c03f01b7ece8d451db749964d900e88385f66d85605e",
+      "representative": {
+        "articleId": "6a52afa78261c59ec57d70c79833e78d9f50c6b5f8e022a98f75ffea9e21d6df",
+        "law": "327M50004000025",
+        "revision": "20260401_508M60000800038",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[27]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 251,
+      "status": "context-needed",
+      "reason": "占用入札対象の法人・個人別事項及び占用料の条件は根拠法の参照先を確認する。"
+    },
+    {
+      "unitId": "018ffffdefd04698a57a4a971af885d2a168efdf99dad495648aa3eef6d6edc4",
+      "unitType": "article-text-group",
+      "sourceHash": "018ffffdefd04698a57a4a971af885d2a168efdf99dad495648aa3eef6d6edc4",
+      "representative": {
+        "articleId": "c9670d63715f1de50e476ca6563da1f259792995284ba933dc737f81828981d7",
+        "law": "309M10001000006",
+        "revision": "20261001_508M60000800037",
+        "xmlPath": "/Law/LawBody/SupplProvision[98]/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 122,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "01902de3e1b47f879161e939103e75f1c6b3a1c28284a4c3ef99aee2bd6bea7a",
+      "unitType": "article-text-group",
+      "sourceHash": "01902de3e1b47f879161e939103e75f1c6b3a1c28284a4c3ef99aee2bd6bea7a",
+      "representative": {
+        "articleId": "3187ba548f251ca1c08eda9eeee7e82a804b99b87957b1d95a4042d39bb355b5",
+        "law": "417AC0000000086",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 752,
+      "status": "candidate",
+      "reason": "特別清算時の閲覧対象列挙で同章第一節が二度出現し、一方に限定句が付く。列挙の重複又は別対象の誤参照の疑いがあるため会社法の章節構造・改正原典照合を要する。"
+    },
+    {
+      "unitId": "0190942a4571e6f326b5efe7ffaa4d80e6de83ddb24ffca4b609186b88ecba04",
+      "unitType": "article-text-group",
+      "sourceHash": "0190942a4571e6f326b5efe7ffaa4d80e6de83ddb24ffca4b609186b88ecba04",
+      "representative": {
+        "articleId": "997e4444a7c5596a72f6a275e6e54f1351f2238ef1e4188a20c5ef6a71d08763",
+        "law": "359AC0000000086",
+        "revision": "20260527_507AC0000000046",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[4]/Subsection[2]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 1167,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "0190ccd1c995ad732b20cdfc7f75754e08ed9395cbc517abb84bed5a7ae22e84",
+      "unitType": "article-text-group",
+      "sourceHash": "0190ccd1c995ad732b20cdfc7f75754e08ed9395cbc517abb84bed5a7ae22e84",
+      "representative": {
+        "articleId": "f5d76b4378e0a435fe74262a608e8c290d9f8933dd02aac0926a9bd43e2bbd62",
+        "law": "328AC0000000114",
+        "revision": "20250601_504AC0000000068",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[19]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 254,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "0190fab226b3ac0d7eac03e82a57ae0c69709ad99888829a0f2dda0e8be6e4de",
+      "unitType": "article-text-group",
+      "sourceHash": "0190fab226b3ac0d7eac03e82a57ae0c69709ad99888829a0f2dda0e8be6e4de",
+      "representative": {
+        "articleId": "fdceef93307ab51f8f3da8d771b5fe8a6f6abdb6fae985e2fa169ef3707482b9",
+        "law": "323M40000100011",
+        "revision": "20261001_508M60000100144",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[8]/Article[23]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 294,
+      "status": "no-local-candidate",
+      "reason": "書面で行う作成保存等を電磁的記録で代替できる一般規定に局所競合なし。"
+    },
+    {
+      "unitId": "019214c6e58b6c7b40ea3bf43275bcfc5a02b3a427ea96966d89377bd24443f6",
+      "unitType": "article-text-group",
+      "sourceHash": "019214c6e58b6c7b40ea3bf43275bcfc5a02b3a427ea96966d89377bd24443f6",
+      "representative": {
+        "articleId": "96018da9db4d7c391e1634f3b216ec6861b08d3cb3b7299bef32d478d5b679f2",
+        "law": "327AC1000000028",
+        "revision": "20220901_501AC0000000071",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[2]/Section[6]/Article[1]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 149,
+      "status": "context-needed",
+      "reason": "組合設立登記の期限と登記事項は第十九条第一項の参照号を確認する。"
+    },
+    {
+      "unitId": "01923b5a6a9af86a1c003f03fa4f3e4359214dd38dc6e79f374bdc04c08d76af",
+      "unitType": "article-text-group",
+      "sourceHash": "01923b5a6a9af86a1c003f03fa4f3e4359214dd38dc6e79f374bdc04c08d76af",
+      "representative": {
+        "articleId": "c2254d62cd98f2f49c3616ab168a1f6c9dafd270db3540b6970be06a3b05eb87",
+        "law": "359M50000100017",
+        "revision": "20260831_508M60001000023",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[7]/Article[11]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 153,
+      "status": "context-needed",
+      "reason": "講習実施報告と修了者一覧添付は講習認定の関連規定を確認する。"
+    },
+    {
+      "unitId": "019243463e3bf95b5222d6abb81f9d6ff22eeea58aa57196f4ae3268b140194d",
+      "unitType": "article-text-group",
+      "sourceHash": "019243463e3bf95b5222d6abb81f9d6ff22eeea58aa57196f4ae3268b140194d",
+      "representative": {
+        "articleId": "1027ae37156683acd4a8796329ac3d6b0b3d6052c244e082cb7ff383f4d60d63",
+        "law": "416M60000100051",
+        "revision": "20260528_508M60000100094",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[49]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 240,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    },
+    {
+      "unitId": "019258b061134e3dd5528dc013cbbe513b1fc8bbf14ca5de6819ea89116a07a7",
+      "unitType": "article-text-group",
+      "sourceHash": "019258b061134e3dd5528dc013cbbe513b1fc8bbf14ca5de6819ea89116a07a7",
+      "representative": {
+        "articleId": "3d39163da952cc5fbe73864659b4ffebf2651ffcf17c728682eeb97a37d98aa4",
+        "law": "504M60000100089",
+        "revision": "20221001_504M60000100113",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Article[10]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 197,
+      "status": "context-needed",
+      "reason": "財産目録に基づく貸借対照表の三部区分と細分は準用会社法の対象範囲と照合する。"
+    },
+    {
+      "unitId": "01928109c4af1691cb191e2bce2ea664e972e19e5f8e1ca9533958cbbdcabaeb",
+      "unitType": "article-text-group",
+      "sourceHash": "01928109c4af1691cb191e2bce2ea664e972e19e5f8e1ca9533958cbbdcabaeb",
+      "representative": {
+        "articleId": "20696e94214c6c88f7936560e74a62c356a1961e7fea50c566c23fbe1dcfe92e",
+        "law": "407AC0000000112",
+        "revision": "20110830_423AC0000000105",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[6]/Article[6]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 141,
+      "status": "context-needed",
+      "reason": "軽微変更除外及び変更認定への準用は前条第二項・第三項との照合を要する。"
+    },
+    {
+      "unitId": "019315339efa1bc2a166541d625f0f38ad070868870ec9861a646a8c18d3e530",
+      "unitType": "article-text-group",
+      "sourceHash": "019315339efa1bc2a166541d625f0f38ad070868870ec9861a646a8c18d3e530",
+      "representative": {
+        "articleId": "fe3bd3184b79f34217285197a2bb6b88800fc3cf0a8175b79d18d38862e9adfc",
+        "law": "415CO0000000045",
+        "revision": "20030301_000000000000000",
+        "xmlPath": "/Law/LawBody/MainProvision/Article[2]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 167,
+      "status": "no-local-candidate",
+      "reason": "専門調査会の設置・委員任命・非常勤・終了時廃止は局所整合。"
+    },
+    {
+      "unitId": "01934c1f98039c2ca672e82e244e94b3d5cc0829f723e7d0e0eb85cde47702c5",
+      "unitType": "article-text-group",
+      "sourceHash": "01934c1f98039c2ca672e82e244e94b3d5cc0829f723e7d0e0eb85cde47702c5",
+      "representative": {
+        "articleId": "9e88138db625eafef3318dedf986993529cca53df19b2fa27e7c02c998cb3517",
+        "law": "405M50000040014",
+        "revision": "20261005_508M60000002079",
+        "xmlPath": "/Law/LawBody/SupplProvision[80]/Article",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 2,
+      "characters": 21,
+      "status": "no-local-candidate",
+      "reason": "施行日指定に局所競合なし。"
+    },
+    {
+      "unitId": "01935282a51b75f8a2b855a73eea3dcca8aff9e6cbb4285e87ebbd4e43df4059",
+      "unitType": "article-text-group",
+      "sourceHash": "01935282a51b75f8a2b855a73eea3dcca8aff9e6cbb4285e87ebbd4e43df4059",
+      "representative": {
+        "articleId": "54ae965391a6a654fe75415278d954110c6c64426bab53f1b1e1bd48203383b1",
+        "law": "411M50000100036",
+        "revision": "20261112_508M60000100153",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[4]/Section[2]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "memberCount": 1,
+      "characters": 1655,
+      "status": "context-needed",
+      "reason": "新規・更新申請の事項と既提出書類の省略及び別制度との対応表は参照元法令を照合する。"
+    },
+    {
+      "unitId": "019353c2b832b40e3e2b953e891859b4431722c55348018c6c68aa037eabc088",
+      "unitType": "article-text-group",
+      "sourceHash": "019353c2b832b40e3e2b953e891859b4431722c55348018c6c68aa037eabc088",
+      "representative": {
+        "articleId": "1efd21892ff74b7e3c5c239f75fbd06f36c8a8f2ee65cfd2968781362d073c32",
+        "law": "412CO0000000251",
+        "revision": "20260401_508CO0000000045",
+        "xmlPath": "/Law/LawBody/MainProvision/Chapter[1]/Section[2]/Subsection[3]/Division[7]/Article[7]",
+        "contextMarked": false,
+        "reviewStatus": "unreviewed",
+        "classification": "unclassified"
+      },
+      "memberCount": 1,
+      "characters": 688,
+      "status": "scope-needed",
+      "reason": "範囲保留・個別分析なし。"
+    }
+  ],
+  "counts": {
+    "context-needed": 20,
+    "no-local-candidate": 9,
+    "scope-needed": 10,
+    "candidate": 1
+  },
+  "note": "局所一次処理。範囲保留は局所全文読解・意味確定と異なる。個別文脈と第二読解は別。"
+}

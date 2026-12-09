@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "unitId": "01902de3e1b47f879161e939103e75f1c6b3a1c28284a4c3ef99aee2bd6bea7a",
+      "sourceHash": "01902de3e1b47f879161e939103e75f1c6b3a1c28284a4c3ef99aee2bd6bea7a",
+      "representative": {
+        "articleId": "3187ba548f251ca1c08eda9eeee7e82a804b99b87957b1d95a4042d39bb355b5",
+        "law": "417AC0000000086",
+        "revision": "20260812_508AC0000000064",
+        "xmlPath": "/Law/LawBody/MainProvision/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[8]",
+        "contextMarked": true,
+        "reviewStatus": "unreviewed",
+        "classification": "machine-candidate"
+      },
+      "batch": 52,
+      "rowIndex": 27,
+      "status": "confirmed-redundancy-not-substantive",
+      "reason": "固定XML会社法第886条第1項は第二編第九章の第一節・第二節・第一節（限定）の和集合。同章は第一節総則475〜509条、第二節特別清算510〜574条で、限定された第一節は無限定第一節に包含される。衆議院掲載の平成17年法律86号公布本文にも同じ重複があり、制定時から存在する文言の冗長性を確認。法的効果の矛盾や本来の改めるべき参照先は断定せず、確定誤り数へ加算しない。",
+      "sources": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726086.htm",
+        "https://laws.e-gov.go.jp/law/417AC0000000086?occasion_date=20260818"
+      ]
+    }
+  ],
+  "note": "局所一次読解とは別の原文・構造照合。"
+}
