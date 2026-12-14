@@ -63,8 +63,29 @@
     tone(notes[noteIndex++%notes.length],0,.085,.40);
   }
   function clickSound(){
-    tone(587.33,0,.17,.85);
-    tone(783.99,.065,.23,.65);
+    if(!enabled||!unlocked||!context||volume<=0||context.state!=='running')return;
+    try{
+      const now=context.currentTime;
+      const level=.055*volume/100;
+      // Inharmonic, quickly damped resonances: one metal tap, not two notes.
+      for(const [frequency,strength,decay] of [
+        [1350,.55,.085],[2189,.24,.057],[3370,.14,.033],[5070,.07,.018]
+      ]){
+        const partial=context.createOscillator();
+        const envelope=context.createGain();
+        partial.type='sine';
+        partial.frequency.setValueAtTime(frequency,now);
+        envelope.gain.setValueAtTime(.00001,now);
+        envelope.gain.linearRampToValueAtTime(level*strength,now+.0012);
+        envelope.gain.exponentialRampToValueAtTime(.00001,now+decay);
+        envelope.gain.linearRampToValueAtTime(0,now+decay+.003);
+        partial.connect(envelope);
+        envelope.connect(context.destination);
+        partial.addEventListener('ended',()=>{partial.disconnect();envelope.disconnect();},{once:true});
+        partial.start(now);
+        partial.stop(now+decay+.004);
+      }
+    }catch{ /* Audio is optional, including unsupported browser policies */ }
   }
 
   // React to real user gestures only. Hover sounds do not play on first load.
