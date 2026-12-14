@@ -1,5 +1,5 @@
 /* Small synthesized interface sounds, isolated from content/network/UI logic.
- * No sound starts until a user gesture unlocks AudioContext. No audio files.
+ * No sound starts until a user gesture unlocks AudioContext. The click uses a bundled handbell recording.
  */
 (() => {
   'use strict';
@@ -62,30 +62,50 @@
   function hoverSound(){
     tone(notes[noteIndex++%notes.length],0,.085,.40);
   }
-  function clickSound(){
-    if(!enabled||!unlocked||!context||volume<=0||context.state!=='running')return;
+  // RP1312, "2016.07.22 Bell Single 01.wav" (CC0 1.0):
+  // https://freesound.org/people/RP1312/sounds/350616/
+  // Trimmed to one 700 ms chime, with a short fade at either end.
+  const clickSampleUrl=new URL('assets/handbell-click.mp3',document.currentScript?.src||document.baseURI);
+  let clickSampleRequest=null, clickDecode=null, clickBuffer=null, clickVoices=0;
+  function preloadClick(){
+    if(!clickSampleRequest){
+      clickSampleRequest=fetch(clickSampleUrl).then(response=>response.ok?response.arrayBuffer():null).catch(()=>null);
+    }
+    return clickSampleRequest;
+  }
+  if(enabled)void preloadClick();
+  function playClickSample(){
+    if(!enabled||volume<=0||context?.state!=='running'||!clickBuffer||clickVoices>=6)return;
     try{
-      const now=context.currentTime;
-      const level=.041*volume/100;
-      // Soft strike, with a long prime and a softer octave like a small handbell.
-      for(const [frequency,strength,decay] of [
-        [1660,.64,.43],[3327,.23,.29],[830,.075,.33],[4515,.055,.12]
-      ]){
-        const partial=context.createOscillator();
-        const envelope=context.createGain();
-        partial.type='sine';
-        partial.frequency.setValueAtTime(frequency,now);
-        envelope.gain.setValueAtTime(.00001,now);
-        envelope.gain.linearRampToValueAtTime(level*strength,now+.004);
-        envelope.gain.exponentialRampToValueAtTime(.00001,now+decay);
-        envelope.gain.linearRampToValueAtTime(0,now+decay+.003);
-        partial.connect(envelope);
-        envelope.connect(context.destination);
-        partial.addEventListener('ended',()=>{partial.disconnect();envelope.disconnect();},{once:true});
-        partial.start(now);
-        partial.stop(now+decay+.004);
-      }
-    }catch{ /* Audio is optional, including unsupported browser policies */ }
+      const source=context.createBufferSource();
+      const level=context.createGain();
+      source.buffer=clickBuffer;
+      level.gain.value=.044*volume/100;
+      source.connect(level);
+      level.connect(context.destination);
+      source.addEventListener('ended',()=>{
+        source.disconnect();level.disconnect();
+        clickVoices--;
+      },{once:true});
+      source.start();
+      clickVoices++;
+    }catch{ /* Audio is optional */ }
+  }
+  function clickSound(){
+    if(!enabled||!unlocked||!context||volume<=0)return;
+    if(clickBuffer){playClickSample();return;}
+    const started=performance.now();
+    if(!clickDecode){
+      clickDecode=preloadClick()
+        .then(bytes=>bytes?context.decodeAudioData(bytes):null)
+        .then(buffer=>{clickBuffer=buffer;return buffer;})
+        .catch(()=>null);
+    }
+    void clickDecode.then(buffer=>{
+      if(!enabled||volume<=0||performance.now()-started>250)return;
+      if(buffer)playClickSample();
+      else tone(2078,0,.22,.42);
+    });
   }
 
   // React to real user gestures only. Hover sounds do not play on first load.
