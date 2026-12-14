@@ -74,12 +74,23 @@
     return clickSampleRequest;
   }
   if(enabled)void preloadClick();
+  // 25 chromatic pitches, from one octave below the recording to one above.
+  const clickPitchCount=25;
+  let previousClickPitch=-1;
+  function nextClickRate(){
+    const first=previousClickPitch<0;
+    let pitch=Math.floor(Math.random()*(first?clickPitchCount:clickPitchCount-1));
+    if(!first && pitch>=previousClickPitch)pitch++;
+    previousClickPitch=pitch;
+    return 2**((pitch-12)/12);
+  }
   function playClickSample(){
     if(!enabled||volume<=0||context?.state!=='running'||!clickBuffer||clickVoices>=6)return;
     try{
       const source=context.createBufferSource();
       const level=context.createGain();
       source.buffer=clickBuffer;
+      source.playbackRate.value=nextClickRate();
       level.gain.value=.044*volume/100;
       source.connect(level);
       level.connect(context.destination);
@@ -104,7 +115,7 @@
     void clickDecode.then(buffer=>{
       if(!enabled||volume<=0||performance.now()-started>250)return;
       if(buffer)playClickSample();
-      else tone(2078,0,.22,.42);
+      else tone(2078*nextClickRate(),0,.22,.42);
     });
   }
 
