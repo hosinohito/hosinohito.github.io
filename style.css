@@ -292,10 +292,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 @keyframes float-star{from{opacity:1;transform:translate(-50%,-50%) scale(.65)}to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(60deg) scale(1.35)}}
 .click-ripple {
   position:absolute;z-index:1;left:0;top:0;
-  --wave-radius:4px;--wave-sigma:.22px;
-  width:var(--wave-diameter,9.54px);height:var(--wave-diameter,9.54px);
-  transform:translate(-50%,-50%);opacity:var(--wave-opacity,.96);
-  /* A Gaussian across the moving circumference, not at the center. */
+  --wave-radius:0px;--wave-sigma:3.5px;
+  width:var(--wave-diameter,24.5px);height:var(--wave-diameter,24.5px);
+  transform:translate(-50%,-50%);opacity:var(--wave-opacity,0);
+  /* A Gaussian crest that begins at the center and travels outward. */
   background:radial-gradient(circle at center,
     rgba(var(--wave-rgb, 177, 63, 159), 0.00000) calc(var(--wave-radius) - 3.5 * var(--wave-sigma)),
     rgba(var(--wave-rgb, 177, 63, 159), 0.00509) calc(var(--wave-radius) - 3.25 * var(--wave-sigma)),

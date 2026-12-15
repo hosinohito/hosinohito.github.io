@@ -833,28 +833,31 @@
     return [wavePalette[start],wavePalette[end]];
   }
   function waveAppearance(t,colors){
-    const radius=4+176*t+24*t*t;
-    const opacity=.96*(1+t/.36)*Math.exp(-4.05*t);
-    const sigma=.22+14*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
+    // The crest starts at the click itself, then accelerates out into a ring.
+    const radius=176*t*(-Math.expm1(-t/.042))+24*t*t;
+    const opacity=.98*(1+t/.48)*Math.exp(-2.7*t);
+    const sigma=.85+2.65*Math.exp(-t/.025)
+      +13.25*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
     const u=Math.min(1,t/.9);
     const mix=u*u*(3-2*u);
     const [start,end]=colors;
     const rgb=start.map((v,i)=>Math.round(v+(end[i]-v)*mix));
     return {radius,opacity,sigma,rgb:rgb.join(',')};
   }
-  document.addEventListener('pointerdown',event=>{
-    if(!canAnimate()||event.button!==0||!effectLayer)return;
+  const pressedWaves=new Map();
+  function addWave(x,y,delay=0){
     const ripple=node('i','click-ripple');
-    ripple.style.left=`${event.clientX}px`;
-    ripple.style.top=`${event.clientY}px`;
-    effectLayer.append(ripple);
+    ripple.style.left=`${x}px`;
+    ripple.style.top=`${y}px`;
     const colors=wavePalettePair();
-    const started=performance.now();
+    const started=performance.now()+delay;
     function drawWave(now){
       if(!ripple.isConnected)return;
-      const state=waveAppearance(Math.max(0,now-started)/1000,colors);
+      if(!canAnimate()){ripple.remove();return;}
+      if(now<started){requestAnimationFrame(drawWave);return;}
+      const state=waveAppearance((now-started)/1000,colors);
       // Fade below visibility, rather than stopping or clamping at a radius.
-      if(state.opacity<.006||!canAnimate()){ripple.remove();return;}
+      if(state.opacity<.006){ripple.remove();return;}
       ripple.style.setProperty('--wave-diameter',`${(2*(state.radius+3.5*state.sigma)).toFixed(2)}px`);
       ripple.style.setProperty('--wave-opacity',state.opacity.toFixed(4));
       ripple.style.setProperty('--wave-radius',`${state.radius.toFixed(3)}px`);
@@ -862,7 +865,14 @@
       ripple.style.setProperty('--wave-rgb',state.rgb);
       requestAnimationFrame(drawWave);
     }
-    drawWave(started);
+    ripple.style.setProperty('--wave-opacity','0');
+    effectLayer.append(ripple);
+    drawWave(performance.now());
+  }
+  document.addEventListener('pointerdown',event=>{
+    if(!canAnimate()||event.button!==0||!event.isPrimary||!effectLayer)return;
+    pressedWaves.set(event.pointerId,performance.now());
+    addWave(event.clientX,event.clientY);
     if(finePointer?.matches){
       for(let i=0;i<9;i++){
         const angle=i*Math.PI*2/9+Math.random()*.16;
@@ -870,7 +880,17 @@
         addSparkle(event.clientX+Math.cos(angle)*radius,event.clientY+Math.sin(angle)*radius);
       }
     }
-  },{passive:true});
+  },{capture:true,passive:true});
+  document.addEventListener('pointerup',event=>{
+    const pressed=pressedWaves.get(event.pointerId);
+    if(pressed===undefined)return;
+    pressedWaves.delete(event.pointerId);
+    if(!canAnimate())return;
+    // Separate the two pulses even when a quick tap lands in a single frame.
+    addWave(event.clientX,event.clientY,Math.max(0,110-(performance.now()-pressed)));
+  },{capture:true,passive:true});
+  document.addEventListener('pointercancel',event=>pressedWaves.delete(event.pointerId),{capture:true,passive:true});
+  window.addEventListener('blur',()=>pressedWaves.clear());
 
   // Tests can call pure filters without triggering network fetches when the
   // page is opened in a mocked environment. It is never a user-visible API.
