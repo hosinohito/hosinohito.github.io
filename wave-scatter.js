@@ -19,12 +19,12 @@
   let width=0,height=0,scale=0,frame=0,built=-Infinity,faces=[],pulses=[],obstacle=0;
   const rayCache=new Map();
   const welcome=document.querySelector('.welcome');
-  let barrier=null,dirty=null;
+  let barrier=null,dirty=null,texts=[],closedCards=[],paintClips=null;
   const CACHE_ENTRIES=24;
   function fit(){
     const w=layer.clientWidth,h=layer.clientHeight,d=Math.min(1.5,window.devicePixelRatio||1);
     if(w===width&&h===height&&d===scale)return;
-    width=w;height=h;scale=d;built=-Infinity;barrier=null;dirty=null;
+    width=w;height=h;scale=d;built=-Infinity;barrier=null;dirty=null;paintClips=null;
     for(const p of pulses)p.faces=null;
     canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);
     ctx.setTransform(d,0,0,d,0,0);
@@ -33,8 +33,8 @@
   const visible=r=>r.width>0&&r.height>0&&r.bottom>0&&r.top<height&&r.right>0&&r.left<width;
   function makeFaces(now){
     if(now-built<120)return faces;
-    const oldFaces=faces;
-    built=now;faces=[];obstacle=0;
+    const oldFaces=faces,oldTexts=texts,oldCards=closedCards;
+    built=now;faces=[];texts=[];closedCards=[];obstacle=0;
     const root=document.querySelector('.site-wrap')||document.body;
     const seen=new Set(), styles=new WeakMap(), clipping=new WeakMap(), states=new WeakMap();
     const screen={left:0,top:0,right:width,bottom:height};
@@ -146,6 +146,11 @@
       const isCard=el.matches('.work-entry,.featured-entry,.activity-item,.side-panel,.note-entry,.ref-entry,.memory-entry');
       bounds=clipBounds(el.parentElement);
       outline(r,css,sides,isCard?1:.88);
+      if(sides.every(Boolean)&&el.matches('.work-entry,.featured-entry,.activity-item')){
+        const token=css.borderTopLeftRadius||'0';
+        const radius=clamp((parseFloat(token)||0)*(token.includes('%')?Math.min(r.width,r.height)/100:1),0,Math.min(r.width,r.height)/2);
+        closedCards.push({left:r.left,top:r.top,right:r.right,bottom:r.bottom,radius});
+      }
     }
     // A rectangle for each laid-out line of a text run. No per-character collision.
     const range=document.createRange(), walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
@@ -165,6 +170,8 @@
         const paintedHeight=Math.min(r.bottom,bounds.bottom)-Math.max(r.top,bounds.top);
         if(paintedWidth<3||paintedHeight<Math.max(3,r.height*.4))continue;
         outline(r,{},[true,true,true,true],.53);
+        texts.push({left:Math.max(r.left,bounds.left),top:Math.max(r.top,bounds.top),
+          right:Math.min(r.right,bounds.right),bottom:Math.min(r.bottom,bounds.bottom)});
       }
     }
     const samePoint=(a,b)=>a.x===b.x&&a.y===b.y&&a.nx===b.nx&&a.ny===b.ny;
@@ -174,6 +181,8 @@
     });
     if(unchanged)faces=oldFaces;
     else rayCache.clear();
+    const sameRects=(a,b)=>a.length===b.length&&a.every((r,i)=>r.left===b[i].left&&r.top===b[i].top&&r.right===b[i].right&&r.bottom===b[i].bottom&&r.radius===b[i].radius);
+    if(!sameRects(texts,oldTexts)||!sameRects(closedCards,oldCards))paintClips=null;
     return faces;
   }
   function lerpFace(f,t){
@@ -247,7 +256,7 @@
     return spans.map(({lo,hi,f})=>{
       const inset=Math.min(1e-8,(hi-lo)/8);
       const a=cast(f,p,lo+inset),b=cast(f,p,hi-inset);
-      return a&&b?{a:lerpFace(f,a.t),b:lerpFace(f,b.t),gain:f.gain,obstacle:f.obstacle}:null;
+      return a&&b?{a:lerpFace(f,a.t),b:lerpFace(f,b.t),gain:f.gain,obstacle:f.obstacle,lo,hi}:null;
     }).filter(Boolean);
   }
   function clip(p,f,r){
@@ -456,17 +465,29 @@
       stroke(tint,opacity*key/16,clamp(1.5*sigma,1,5.6));
     }
   }
-  function maskIncident(p,spans){
-    if(!spans.length){if(p.mask){p.el.style.maskImage='';p.mask='';}return;}
-    const unit=n=>(n*180/Math.PI).toFixed(3)+'deg';
-    const stops=[];let previous=0;
-    for(const {lo,hi} of spans){
-      if(lo>previous)stops.push('#000 '+unit(previous)+' '+unit(lo));
-      stops.push('transparent '+unit(lo)+' '+unit(hi));previous=hi;
+  function directClip(p,faces){
+    if(!faces.length)return '';
+    // This polygon is absolute in space around the click, not set by the
+    // animated crest angle. It clips the entire Gaussian cross-section.
+    const points=[],outer=1000;
+    function open(lo,hi){
+      if(hi-lo<1e-8)return;
+      const count=Math.ceil((hi-lo)/(Math.PI/6));
+      for(let k=0;k<=count;k++){
+        const a=lo+(hi-lo)*k/count;
+        points.push([outer*Math.sin(a),-outer*Math.cos(a)]);
+      }
     }
-    if(previous<TURN)stops.push('#000 '+unit(previous)+' 360deg');
-    const mask='conic-gradient('+stops.join(',')+')';
-    if(mask!==p.mask){p.el.style.maskImage=mask;p.mask=mask;}
+    let angle=0;
+    for(const f of faces){
+      open(angle,f.lo);
+      points.push([f.a.x-p.x,f.a.y-p.y],[f.b.x-p.x,f.b.y-p.y]);
+      angle=f.hi;
+    }
+    open(angle,TURN);
+    if(points.length<3)return '';
+    const fmt=n=>Math.abs(n)<.005?'50%':'calc(50% '+(n<0?'-':'+')+' '+Math.abs(n).toFixed(2)+'px)';
+    return 'polygon('+points.map(([x,y])=>fmt(x)+' '+fmt(y)).join(',')+')';
   }
   // Pick the leading point reached along this ray by either edge wave.
   // On the shadow boundary the edge and original circle are tangent at r.
@@ -533,19 +554,51 @@
     const r=b.radius,dx=p.x-clamp(p.x,b.left+r,b.right-r),dy=p.y-clamp(p.y,b.top+r,b.bottom-r);
     return dx*dx+dy*dy<=r*r;
   }
-  function clipPrimary(p,b,r,sigma){
-    if(!b)return false;
-    const half=r+3.5*sigma,inside=isInside(p,b);
-    const intersects=p.x+half>b.left&&p.x-half<b.right&&p.y+half>b.top&&p.y-half<b.bottom;
-    if(!intersects){
-      if(p.regionClip){p.el.style.clipPath='';p.regionClip='';}
-      return inside;
+  function textExterior(boxes){
+    const path=new Path2D();
+    path.rect(0,0,width,height);
+    // Union the rectangular text areas so an overlapping pair does not open
+    // a hole in the even-odd paint clip.
+    const ys=[...new Set(boxes.flatMap(b=>[b.top,b.bottom]))].sort((a,b)=>a-b);
+    for(let i=1;i<ys.length;i++){
+      const y=ys[i-1],next=ys[i];
+      const spans=boxes.filter(b=>b.top<=y&&b.bottom>=next).sort((a,b)=>a.left-b.left);
+      let left=0,right=-1;
+      for(const b of spans){
+        if(b.left<=right)right=Math.max(right,b.right);
+        else{
+          if(right>left)path.rect(left,y,right-left,next-y);
+          left=b.left;right=b.right;
+        }
+      }
+      if(right>left)path.rect(left,y,right-left,next-y);
     }
-    const size=2*half;
-    const hole=roundedOutline(b,-p.x+half,-p.y+half);
-    const path='path(evenodd, "'+(inside?'':'M0 0H'+size+'V'+size+'H0Z')+hole+'")';
-    if(p.regionClip!==path){p.el.style.clipPath=path;p.regionClip=path;}
-    return inside;
+    return path;
+  }
+  function visiblePaintClips(){
+    if(paintClips)return paintClips;
+    const outside='M0 0H'+width+'V'+height+'H0Z';
+    paintClips={
+      textOutside:texts.length?textExterior(texts):null,
+      cardsOutside:closedCards.length?new Path2D(outside+closedCards.map(r=>roundedOutline(r)).join('')):null,
+      cards:closedCards.map(r=>({r,inside:new Path2D(roundedOutline(r))})),
+    };
+    return paintClips;
+  }
+  function clipScatteredPaint(p,region){
+    const scene=visiblePaintClips();
+    if(region)ctx.clip(isInside(p,region)?region.inside:region.outside,'evenodd');
+    const card=scene.cards.find(c=>isInside(p,c.r));
+    if(card)ctx.clip(card.inside);
+    else if(scene.cardsOutside)ctx.clip(scene.cardsOutside,'evenodd');
+    if(scene.textOutside){
+      // A click *on* a text region still has a visible origin.
+      const contains=b=>p.x>=b.left&&p.x<=b.right&&p.y>=b.top&&p.y<=b.bottom;
+      if(texts.some(contains)){
+        if(p.textScene!==scene){p.textScene=scene;p.textClip=textExterior(texts.filter(b=>!contains(b)));}
+        ctx.clip(p.textClip,'evenodd');
+      }else ctx.clip(scene.textOutside,'evenodd');
+    }
   }
   function expandDirty(p,r,sigma){
     const reach=r+4*sigma+6;
@@ -573,22 +626,20 @@
         if(entry)rayCache.delete(key);
         else {
           p.faces=firstFaces(p,scene);
-          entry={faces:p.faces,chain:propagation(p,scene)};
+          entry={faces:p.faces,chain:propagation(p,scene),clip:directClip(p,p.faces)};
         }
         rayCache.set(key,entry);
         if(rayCache.size>CACHE_ENTRIES)rayCache.delete(rayCache.keys().next().value);
-        p.faces=entry.faces;p.chain=entry.chain;
+        p.faces=entry.faces;p.chain=entry.chain;p.el.style.clipPath=entry.clip;
       }
       const rgb=s.getPropertyValue('--wave-rgb'),sigma=parseFloat(s.getPropertyValue('--wave-sigma'));
       const spans=r>=p.chain.lastEdge?p.chain.fullShadow:shadowFront(p,r);
-      maskIncident(p,spans);
-      const inside=clipPrimary(p,region,r,sigma);
       if(opacity>.008){
         expandDirty(p,r,sigma);
-        if(region){ctx.save();ctx.clip(inside?region.inside:region.outside,'evenodd');}
+        ctx.save();clipScatteredPaint(p,region);
         connectedDiffraction(p,spans,r,rgb,opacity,sigma);
         drawPropagation(p,r,rgb,opacity,sigma);
-        if(region)ctx.restore();
+        ctx.restore();
       }
     }
     if(pulses.length)frame=requestAnimationFrame(render);
