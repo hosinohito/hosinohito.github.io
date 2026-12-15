@@ -1,6 +1,7 @@
 (() => {
   'use strict';
-  if(new URLSearchParams(location.search).get('wave')!=='reflect')return;
+  const waveMode=new URLSearchParams(location.search).get('wave');
+  if(waveMode==='plain'||waveMode==='lighter')return;
   const layer=document.getElementById('effects');
   if(!layer || !window.MutationObserver)return;
   const canvas=document.createElement('canvas');
