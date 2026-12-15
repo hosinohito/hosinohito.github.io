@@ -17,19 +17,23 @@
   const angleDelta=(a,b)=>(b-a+TURN)%TURN;
   let width=0,height=0,scale=0,frame=0,built=-Infinity,faces=[],pulses=[],obstacle=0;
   const rayCache=new Map();
+  const welcome=document.querySelector('.welcome');
+  let barrier=null,dirty=null;
+  const CACHE_ENTRIES=24;
   function fit(){
     const w=layer.clientWidth,h=layer.clientHeight,d=Math.min(1.5,window.devicePixelRatio||1);
     if(w===width&&h===height&&d===scale)return;
-    width=w;height=h;scale=d;built=-Infinity;
+    width=w;height=h;scale=d;built=-Infinity;barrier=null;dirty=null;
     for(const p of pulses)p.faces=null;
     canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);
     ctx.setTransform(d,0,0,d,0,0);
-    ctx.lineCap='round';ctx.lineJoin='round';
+    ctx.lineCap='butt';ctx.lineJoin='round';
   }
   const visible=r=>r.width>0&&r.height>0&&r.bottom>0&&r.top<height&&r.right>0&&r.left<width;
   function makeFaces(now){
     if(now-built<120)return faces;
-    built=now;faces=[];obstacle=0;rayCache.clear();
+    const oldFaces=faces;
+    built=now;faces=[];obstacle=0;
     const root=document.querySelector('.site-wrap')||document.body;
     const seen=new Set();
     function face(a,b,gain){
@@ -101,6 +105,13 @@
         outline(r,{},[true,true,true,true],.53);
       }
     }
+    const samePoint=(a,b)=>a.x===b.x&&a.y===b.y&&a.nx===b.nx&&a.ny===b.ny;
+    const unchanged=faces.length===oldFaces.length&&faces.every((f,i)=>{
+      const old=oldFaces[i];
+      return f.gain===old.gain&&f.obstacle===old.obstacle&&samePoint(f.a,old.a)&&samePoint(f.b,old.b);
+    });
+    if(unchanged)faces=oldFaces;
+    else rayCache.clear();
     return faces;
   }
   function lerpFace(f,t){
@@ -108,7 +119,10 @@
     return {x:mix(a.x,b.x),y:mix(a.y,b.y),nx:mix(a.nx,b.nx),ny:mix(a.ny,b.ny)};
   }
   function cast(f,p,angle){
-    const ux=Math.sin(angle),uy=-Math.cos(angle),ax=f.a.x-p.x,ay=f.a.y-p.y;
+    return castUnit(f,p,Math.sin(angle),-Math.cos(angle));
+  }
+  function castUnit(f,p,ux,uy){
+    const ax=f.a.x-p.x,ay=f.a.y-p.y;
     const dx=f.b.x-f.a.x,dy=f.b.y-f.a.y,den=cross(ux,uy,dx,dy);
     if(Math.abs(den)<EPS)return null;
     const t=cross(ax,ay,ux,uy)/den,d=cross(ax,ay,dx,dy)/den;
@@ -128,8 +142,9 @@
     const active=new Set(), spans=[];
     function nearest(a){
       let face=null,d=Infinity;
+      const ux=Math.sin(a),uy=-Math.cos(a);
       for(const f of active){
-        const hit=cast(f,p,a);
+        const hit=castUnit(f,p,ux,uy);
         if(hit&&hit.d<d){face=f;d=hit.d;}
       }
       return face;
@@ -228,7 +243,7 @@
   function firstImpact(grid,x,y,vx,vy,budget){
     if(budget<.4)return null;
     const ox=x+.20*vx,oy=y+.20*vy;
-    const probe={x:ox,y:oy},angle=bearing(vx,vy),seen=new Set();
+    const probe={x:ox,y:oy}, angle=bearing(vx,vy), ux=Math.sin(angle),uy=-Math.cos(angle), seen=new Set();
     let ix=Math.floor(ox/CELL),iy=Math.floor(oy/CELL);
     const sx=Math.sign(vx),sy=Math.sign(vy);
     const strideX=Math.abs(vx)>EPS?CELL/Math.abs(vx):Infinity,strideY=Math.abs(vy)>EPS?CELL/Math.abs(vy):Infinity;
@@ -239,7 +254,7 @@
       for(const f of grid.get(ix+':'+iy)||[]){
         if(seen.has(f))continue;
         seen.add(f);
-        const q=cast(f,probe,angle);
+        const q=castUnit(f,probe,ux,uy);
         if(q&&q.d<best){
           best=q.d;
           hit={...lerpFace(f,q.t),gain:f.gain,obstacle:f.obstacle,d:q.d+.20};
@@ -283,7 +298,11 @@
   }
   function propagation(p,scene){
     const grid=sceneGrid(scene),bundles=[],started=new Set();
-    const add=(rays,skip)=>bundles.push({rays,skip});
+    const add=(rays,skip)=>{
+      let begins=Infinity;
+      for(const ray of rays)if(ray[skip])begins=Math.min(begins,ray[skip].at);
+      bundles.push({rays,skip,begins});
+    };
     for(const f of p.faces){
       const count=clamp(Math.ceil(Math.hypot(f.b.x-f.a.x,f.b.y-f.a.y)/4.5),2,72),rays=[];
       for(let i=0;i<=count;i++){
@@ -328,7 +347,9 @@
         }
       }
     }
-    return {grid,bundles,limits:new Map()};
+    let lastEdge=0;
+    for(const {a,b} of p.faces)lastEdge=Math.max(lastEdge,Math.hypot(a.x-p.x,a.y-p.y),Math.hypot(b.x-p.x,b.y-p.y));
+    return {grid,bundles,limits:new Map(),fullShadow:spans,lastEdge};
   }
   function limitEdge(p,edge,x,y){
     const vx=x-edge.x,vy=y-edge.y,d=Math.hypot(vx,vy);
@@ -344,12 +365,13 @@
   }
   function drawPropagation(p,r,rgb,opacity,sigma){
     const lanes=new Map(),tint=rgb.split(',').map(v=>Math.round(Number(v)*.9)).join(',');
-    for(const {rays,skip} of p.chain.bundles){
+    for(const {rays,skip,begins} of p.chain.bundles){
+      if(r<begins)continue;
       let previous=null;
       for(const ray of rays){
         let current=null;
         for(let i=skip;i<ray.length;i++){
-          const a=ray[i];if(r<a.at||r>=a.end)continue;
+          const a=ray[i];if(r<a.at)break;if(r>=a.end)continue;
           const t=r-a.at;
           current={x:a.x+t*a.vx,y:a.y+t*a.vy,phase:a.phase,origin:a.origin,gain:a.gain};
           break;
@@ -406,13 +428,11 @@
     let any=false;
     for(const {lo,hi,start,end} of sectors){
       let down=false,last=0;
-      const extra=Math.min(.8/r,.012);
-      const left=start&&r-start.d>.005,right=end&&r-end.d>.005;
-      const a=lo-(left?extra:0),b=hi+(right?extra:0);
+      const a=lo,b=hi;
       const count=clamp(Math.ceil((b-a)*r/1.05),3,440);
       for(let i=0;i<=count;i++){
         const angle=a+(b-a)*i/count,ux=Math.sin(angle),uy=-Math.cos(angle);
-        const reach=angle<lo||angle>hi?r:Math.max(edgeRadius(p,start,ux,uy,r)??0,edgeRadius(p,end,ux,uy,r)??0);
+        const reach=Math.max(edgeRadius(p,start,ux,uy,r)??0,edgeRadius(p,end,ux,uy,r)??0);
         if(!reach){down=false;continue;}
         const x=p.x+ux*reach,y=p.y+uy*reach;
         if(down&&Math.abs(reach-last)<Math.max(15,3*sigma))ctx.lineTo(x,y);
@@ -424,10 +444,62 @@
     // A soft crest matches the primary ring at the shared endpoints.
     stroke(rgb,opacity,Math.max(.8,2.1*sigma));
   }
+  // The introductory panel is a closed region, not an aperture. Clip both
+  // the broad incident crest and every later bounce on the origin's side.
+  function roundedOutline(box,x=0,y=0){
+    const l=box.left+x,t=box.top+y,r=box.right+x,b=box.bottom+y,c=box.radius;
+    if(!c)return 'M'+l+' '+t+'H'+r+'V'+b+'H'+l+'Z';
+    const arc='A'+c+' '+c+' 0 0 1 ';
+    return 'M'+(l+c)+' '+t+'H'+(r-c)+arc+r+' '+(t+c)+
+      'V'+(b-c)+arc+(r-c)+' '+b+'H'+(l+c)+arc+l+' '+(b-c)+
+      'V'+(t+c)+arc+(l+c)+' '+t+'Z';
+  }
+  function welcomeMask(){
+    if(barrier||!welcome)return barrier;
+    const r=welcome.getBoundingClientRect(),css=getComputedStyle(welcome);
+    if(!(r.width>0&&r.height>0))return null;
+    const token=css.borderTopLeftRadius||'0';
+    const rad=(parseFloat(token)||0)*(token.includes('%')?Math.min(r.width,r.height)/100:1);
+    barrier={left:r.left,top:r.top,right:r.right,bottom:r.bottom,radius:clamp(rad,0,Math.min(r.width,r.height)/2)};
+    const inner=roundedOutline(barrier);
+    barrier.inside=new Path2D(inner);
+    barrier.outside=new Path2D('M0 0H'+width+'V'+height+'H0Z'+inner);
+    return barrier;
+  }
+  function isInside(p,b){
+    if(p.x<b.left||p.x>b.right||p.y<b.top||p.y>b.bottom)return false;
+    const r=b.radius,dx=p.x-clamp(p.x,b.left+r,b.right-r),dy=p.y-clamp(p.y,b.top+r,b.bottom-r);
+    return dx*dx+dy*dy<=r*r;
+  }
+  function clipPrimary(p,b,r,sigma){
+    if(!b)return false;
+    const half=r+3.5*sigma,inside=isInside(p,b);
+    const intersects=p.x+half>b.left&&p.x-half<b.right&&p.y+half>b.top&&p.y-half<b.bottom;
+    if(!intersects){
+      if(p.regionClip){p.el.style.clipPath='';p.regionClip='';}
+      return inside;
+    }
+    const size=2*half;
+    const hole=roundedOutline(b,-p.x+half,-p.y+half);
+    const path='path(evenodd, "'+(inside?'':'M0 0H'+size+'V'+size+'H0Z')+hole+'")';
+    if(p.regionClip!==path){p.el.style.clipPath=path;p.regionClip=path;}
+    return inside;
+  }
+  function expandDirty(p,r,sigma){
+    const reach=r+4*sigma+6;
+    const l=Math.max(0,Math.floor(p.x-reach)),t=Math.max(0,Math.floor(p.y-reach));
+    const b=Math.min(height,Math.ceil(p.y+reach)),right=Math.min(width,Math.ceil(p.x+reach));
+    if(right<=l||b<=t)return;
+    if(!dirty)dirty={l,t,right,b};
+    else {dirty.l=Math.min(dirty.l,l);dirty.t=Math.min(dirty.t,t);dirty.right=Math.max(dirty.right,right);dirty.b=Math.max(dirty.b,b);}
+  }
   function render(now){
     frame=0;
     if(!canvas.isConnected)return;
-    fit();ctx.clearRect(0,0,width,height);
+    fit();
+    if(dirty)ctx.clearRect(dirty.l,dirty.t,dirty.right-dirty.l,dirty.b-dirty.t);
+    dirty=null;
+    const region=welcomeMask();
     pulses=pulses.filter(p=>p.el.isConnected);
     for(const p of pulses){
       const s=p.el.style,r=parseFloat(s.getPropertyValue('--wave-radius'));
@@ -436,18 +508,25 @@
       if(!p.faces){
         const scene=makeFaces(now),key=p.x+':'+p.y;
         let entry=rayCache.get(key);
-        if(!entry){
+        if(entry)rayCache.delete(key);
+        else {
           p.faces=firstFaces(p,scene);
-          entry={faces:p.faces,chain:propagation(p,scene)};rayCache.set(key,entry);
+          entry={faces:p.faces,chain:propagation(p,scene)};
         }
+        rayCache.set(key,entry);
+        if(rayCache.size>CACHE_ENTRIES)rayCache.delete(rayCache.keys().next().value);
         p.faces=entry.faces;p.chain=entry.chain;
       }
       const rgb=s.getPropertyValue('--wave-rgb'),sigma=parseFloat(s.getPropertyValue('--wave-sigma'));
-      const spans=shadowFront(p,r);
+      const spans=r>=p.chain.lastEdge?p.chain.fullShadow:shadowFront(p,r);
       maskIncident(p,spans);
+      const inside=clipPrimary(p,region,r,sigma);
       if(opacity>.008){
+        expandDirty(p,r,sigma);
+        if(region){ctx.save();ctx.clip(inside?region.inside:region.outside,'evenodd');}
         connectedDiffraction(p,spans,r,rgb,opacity,sigma);
         drawPropagation(p,r,rgb,opacity,sigma);
+        if(region)ctx.restore();
       }
     }
     if(pulses.length)frame=requestAnimationFrame(render);
@@ -461,9 +540,10 @@
     }
     if(!frame&&pulses.length)frame=requestAnimationFrame(render);
   }).observe(layer,{childList:true});
-  window.addEventListener('scroll',()=>{
-    // Bearings are in viewport coordinates. Re-trace against the new layout.
-    built=-Infinity;
+  function layoutChanged(){
+    built=-Infinity;barrier=null;
     for(const p of pulses)p.faces=null;
-  },{passive:true});
+  }
+  window.addEventListener('scroll',layoutChanged,{passive:true});
+  if(welcome&&typeof ResizeObserver==='function')new ResizeObserver(layoutChanged).observe(welcome);
 })();
