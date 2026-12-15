@@ -838,7 +838,11 @@
   function waveAppearance(t,colors){
     // The crest starts at the click itself, then accelerates out into a ring.
     const radius=176*t*(-Math.expm1(-t/.042))+24*t*t;
-    const opacity=.98*(1+t/.48)*Math.exp(-2.7*t);
+    const envelope=.98*(1+t/.48)*Math.exp(-2.7*t);
+    // Ease out sooner, then rejoin the old tail without changing its cutoff.
+    const tail=Math.min(1,t/1.65);
+    const early=(1-Math.exp(-t/.11))*(1-tail*tail*(3-2*tail));
+    const opacity=envelope*(1-.46*early);
     const sigma=.62+.18*Math.exp(-t/.025)
       +13.48*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
     const u=Math.min(1,t/.9);
