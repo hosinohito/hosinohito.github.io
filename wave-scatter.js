@@ -35,8 +35,64 @@
     const oldFaces=faces;
     built=now;faces=[];obstacle=0;
     const root=document.querySelector('.site-wrap')||document.body;
-    const seen=new Set();
+    const seen=new Set(), styles=new WeakMap(), clipping=new WeakMap(), states=new WeakMap();
+    const screen={left:0,top:0,right:width,bottom:height};
+    const cssOf=el=>{let s=styles.get(el);if(!s){s=getComputedStyle(el);styles.set(el,s);}return s;};
+    const mask=(v)=>v&&v!=='none'&&v!=='auto';
+    function alpha(color){
+      if(!color)return 1;
+      if(color==='transparent')return 0;
+      const slash=color.match(/\/\s*([.\d]+)(%?)\s*\)$/);
+      const legacy=color.match(/^rgba\([^,]+,[^,]+,[^,]+,\s*([.\d]+)(%?)\s*\)$/i);
+      const m=slash||legacy;
+      return m?Number(m[1])/(m[2]?100:1):1;
+    }
+    function paint(el){
+      if(!el)return 1;
+      if(states.has(el))return states.get(el);
+      const css=cssOf(el), parent=paint(el.parentElement);
+      const amount=css.opacity===''||css.opacity===undefined?1:Number(css.opacity);
+      const filter=css.filter||'';
+      const filterAlpha=[...filter.matchAll(/opacity\(\s*([.\d]+)(%?)\s*\)/g)]
+        .reduce((n,m)=>n*Number(m[1])/(m[2]?100:1),1);
+      const blurred=[...filter.matchAll(/blur\(\s*([.\d]+)px\s*\)/g)].some(m=>Number(m[1])>.6);
+      // A clipped/masked shape isn't its layout rectangle. Don't add a false wall.
+      const value=css.display==='none'||css.visibility!=='visible'||css.contentVisibility==='hidden'||
+        el.hasAttribute('hidden')||mask(css.clipPath)||mask(css.clip)||mask(css.maskImage)||blurred
+        ?0:parent*amount*filterAlpha;
+      states.set(el,value);
+      return value;
+    }
+    const clips=v=>/^(hidden|clip|auto|scroll)$/.test(v);
+    function clipBounds(el){
+      if(!el)return screen;
+      if(clipping.has(el))return clipping.get(el);
+      const parent=clipBounds(el.parentElement),css=cssOf(el);
+      if(!clips(css.overflowX)&&!clips(css.overflowY)){clipping.set(el,parent);return parent;}
+      const r=el.getBoundingClientRect();
+      const left=r.left+el.clientLeft,top=r.top+el.clientTop;
+      const b={
+        left:clips(css.overflowX)?Math.max(parent.left,left):parent.left,
+        right:clips(css.overflowX)?Math.min(parent.right,left+el.clientWidth):parent.right,
+        top:clips(css.overflowY)?Math.max(parent.top,top):parent.top,
+        bottom:clips(css.overflowY)?Math.min(parent.bottom,top+el.clientHeight):parent.bottom
+      };
+      clipping.set(el,b);return b;
+    }
+    let bounds=screen;
     function face(a,b,gain){
+      // Clip a real edge rather than turning the clipped box into a new wall.
+      let lo=0,hi=1;
+      for(const [origin,end,min,max] of [[a.x,b.x,bounds.left,bounds.right],[a.y,b.y,bounds.top,bounds.bottom]]){
+        const d=end-origin;
+        if(Math.abs(d)<EPS){if(origin<min||origin>max)return;continue;}
+        const l=(min-origin)/d,u=(max-origin)/d;
+        lo=Math.max(lo,Math.min(l,u));hi=Math.min(hi,Math.max(l,u));
+        if(lo>=hi)return;
+      }
+      if(lo>0||hi<1){
+        const ref={a,b}; a=lerpFace(ref,lo);b=lerpFace(ref,hi);
+      }
       if(Math.hypot(a.x-b.x,a.y-b.y)<.5)return;
       const key=[a.x,a.y,b.x,b.y].map(n=>Math.round(n*4)).join(':');
       if(seen.has(key))return;
@@ -76,32 +132,37 @@
       corner(br,r.right-br[0],r.bottom-br[1],0,bottom&&right);
       corner(bl,r.left+bl[0],r.bottom-bl[1],.5*Math.PI,bottom&&left);
     }
-    const hasBorder=(s,side)=>parseFloat(s['border'+side+'Width'])>0&&
-      !['none','hidden'].includes(s['border'+side+'Style'])&&
-      !/^(transparent|rgba\([^)]*,\s*0(?:\.0+)?\))$/i.test(s['border'+side+'Color']||'');
+    const hasBorder=(s,side,opacity)=>parseFloat(s['border'+side+'Width'])>0&&
+      !['none','hidden'].includes(s['border'+side+'Style'])&&alpha(s['border'+side+'Color'])*opacity>=.07;
     for(const el of [root,...root.querySelectorAll('*')]){
       if(el.namespaceURI!=='http://www.w3.org/1999/xhtml'||el.closest('[hidden],#effects'))continue;
       const r=el.getBoundingClientRect();
       if(!visible(r))continue;
-      const css=getComputedStyle(el);
-      if(css.visibility!=='visible'||Number(css.opacity)===0)continue;
-      const sides=['Top','Right','Bottom','Left'].map(side=>hasBorder(css,side));
+      const css=cssOf(el),opacity=paint(el);
+      if(opacity<.07)continue;
+      const sides=['Top','Right','Bottom','Left'].map(side=>hasBorder(css,side,opacity));
+      if(!sides.some(Boolean))continue;
       const isCard=el.matches('.work-entry,.featured-entry,.activity-item,.side-panel,.note-entry,.ref-entry,.memory-entry');
-      if(sides.some(Boolean))outline(r,css,sides,isCard?1:.88);
-      else if(isCard&&css.boxShadow!=='none')outline(r,css,[true,true,true,true],.92);
+      bounds=clipBounds(el.parentElement);
+      outline(r,css,sides,isCard?1:.88);
     }
     // A rectangle for each laid-out line of a text run. No per-character collision.
     const range=document.createRange(), walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
     for(let n;(n=walk.nextNode());){
       const value=n.data.trim(),el=n.parentElement;
-      if(!value||!el||el.closest('script,style,svg,textarea,[hidden],[inert],#effects'))continue;
+      // Image placeholders remain in the DOM under the product photo.
+      if(!value||!el||el.closest('script,style,svg,textarea,[hidden],[inert],#effects,.cover-fallback,.featured-symbol'))continue;
       if(!visible(el.getBoundingClientRect()))continue;
-      const css=getComputedStyle(el);
-      if(css.visibility!=='visible'||Number(css.opacity)===0)continue;
+      const css=cssOf(el),opacity=paint(el);
+      if(opacity*alpha(css.webkitTextFillColor||css.color)<.07)continue;
       const start=n.data.indexOf(value);
       range.setStart(n,start);range.setEnd(n,start+value.length);
+      bounds=clipBounds(el);
       for(const r of range.getClientRects()){
         if(!visible(r)||r.width<3||r.height<3)continue;
+        const paintedWidth=Math.min(r.right,bounds.right)-Math.max(r.left,bounds.left);
+        const paintedHeight=Math.min(r.bottom,bounds.bottom)-Math.max(r.top,bounds.top);
+        if(paintedWidth<3||paintedHeight<Math.max(3,r.height*.4))continue;
         outline(r,{},[true,true,true,true],.53);
       }
     }
