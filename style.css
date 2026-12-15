@@ -504,7 +504,16 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;}
 
 
-/* Homepage welcome has no duplicate product tile. */
-.welcome { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+/* A quiet divider and a decorative star chart, without duplicating the works list. */
+.sky-divider { display: flex; align-items: center; gap: 8px; height: 21px; padding-inline: clamp(12px, 3vw, 30px); color: var(--accent-dark); background: linear-gradient(90deg, var(--accent-soft), var(--surface) 50%, var(--accent-soft)); border-block: 1px solid var(--line); }
+.sky-divider > span { flex: 1; border-top: 1px solid var(--line); }
+.sky-divider > svg { flex: none; opacity: .72; }
+.welcome { grid-template-columns: minmax(0, 1fr) minmax(115px, 30%); min-height: 0; }
+.welcome-copy > p { max-width: none; }
+.welcome-sky { min-width: 0; color: var(--accent-dark); pointer-events: none; }
+.welcome-sky > svg { display: block; width: 100%; height: auto; }
+.sky-orbits { opacity: .35; stroke-width: 1; }
+.sky-stars { opacity: .8; }
+@media (max-width: 760px) { .welcome { grid-template-columns: minmax(0, 1fr); } .welcome-sky { display: none; } }
 .welcome h1 { display: block; overflow-wrap: anywhere; }
 .welcome .title-spark { margin-inline-start: .25em; }
