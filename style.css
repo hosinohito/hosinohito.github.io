@@ -530,3 +530,15 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 @media (max-width: 760px) { .welcome { grid-template-columns: minmax(0, 1fr); } .welcome-sky { display: none; } }
 .welcome h1 { display: block; overflow-wrap: anywhere; }
 .welcome .title-spark { margin-inline-start: .25em; }
+
+/* Small print under the profile, and a keyboard-accessible celestial gallery. */
+.about-panel .profile-roles { color: var(--accent-dark); line-height: 1.7; }
+.welcome-sky { pointer-events:auto; }
+.sky-object > svg { display:block; width:100%; height:auto; max-height:155px; }
+.sky-object > [hidden], .sky-picker > [hidden] { display:none; }
+.sky-picker { display:flex; align-items:center; justify-content:center; gap:8px; color:var(--accent-dark); font-size:10px; line-height:1.4; text-align:center; }
+.sky-picker button { flex:none; cursor:pointer; color:inherit; font:inherit; font-size:17px; line-height:1; padding:3px 8px; background:var(--surface); border:1px solid var(--line); border-radius:6px; }
+.sky-picker button:hover { background:var(--accent-soft); }
+@media (max-width: 760px) {
+  .welcome-sky { display:block; width:min(100%, 200px); justify-self:end; }
+}
