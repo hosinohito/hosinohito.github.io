@@ -848,7 +848,10 @@
     const u=Math.min(1,t/.9);
     const mix=u*u*(3-2*u);
     const [start,end]=colors;
-    const rgb=start.map((v,i)=>Math.round(v+(end[i]-v)*mix));
+    const rgb=start.map((v,i)=>{
+      const channel=v+(end[i]-v)*mix;
+      return Math.round(channel+(255-channel)*.2);
+    });
     return {radius,opacity,sigma,rgb:rgb.join(',')};
   }
   const pressedWaves=new Map();
