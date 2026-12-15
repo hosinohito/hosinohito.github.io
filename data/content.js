@@ -285,7 +285,7 @@ window.SITE_DATA = {
       "title": "FantasyPhilamentFormation",
       "category": "Unityプロジェクト",
       "date": "public",
-      "description": "Unityのプロジェクト一式を公開。詳細な内容や利用条件はリポジトリでご確認ください。",
+      "description": "Udonの入ったUnityプロジェクト。SampleSceneも入っています。",
       "url": "https://github.com/hosinohito/FantasyPhilamentFormation",
       "image": "",
       "symbol": "☼",
@@ -306,7 +306,7 @@ window.SITE_DATA = {
     {
       "category": "Beat Saber / 読みもの",
       "title": "ビートセイバー用語",
-      "description": "譜面・ノーツ・プレイスタイルなどを独自の視点も交えて整理。",
+      "description": "テック譜面から、勝手に名づけた「清楚な譜面」まで。",
       "url": "https://note.com/tanakamitaina/n/n7fb0663cbe85"
     },
     {
@@ -324,7 +324,7 @@ window.SITE_DATA = {
     {
       "category": "配信 / 考察",
       "title": "コメントへの対応を簡単にするための機械的分類",
-      "description": "配信コミュニケーションをどう整理するかを考察。",
+      "description": "配信のコメントを、返事のしかたで3つに分ける話。",
       "url": "https://note.com/tanakamitaina/n/n41ac46cbfa13"
     },
     {
@@ -336,7 +336,7 @@ window.SITE_DATA = {
     {
       "category": "Beat Saber / エッセイ",
       "title": "運動好きだけど体をうまく動かせない人に",
-      "description": "プレイ環境や動きのコントロールを見つめた長文記事。",
+      "description": "Beat Saberの譜面を星3から順に遊んできた記録。",
       "url": "https://note.com/tanakamitaina/n/nad37d3c4f455"
     }
   ],
