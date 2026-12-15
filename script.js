@@ -829,7 +829,8 @@
   function waveAppearance(t){
     const radius=4+176*t+24*t*t;
     const opacity=.96*(1+t/.36)*Math.exp(-4.05*t);
-    const stroke=.65+5.05*(1-Math.exp(-2.65*t));
+    const stroke=.48+5.15*(1-Math.exp(-2.1*Math.pow(Math.max(0,t-.095),1.7)));
+    const echo=.31*(1-Math.exp(-3.8*Math.pow(Math.max(0,t-.19),1.5)));
     let hi=waveColors.findIndex(stop=>stop[0]>t);
     let rgb;
     if(hi<1)rgb=waveColors[waveColors.length-1].slice(1);
@@ -837,7 +838,7 @@
       const a=waveColors[hi-1],b=waveColors[hi],f=(t-a[0])/(b[0]-a[0]);
       rgb=a.slice(1).map((v,i)=>Math.round(v+(b[i+1]-v)*f));
     }
-    return {radius,opacity,stroke,color:`rgb(${rgb.join(',')})`};
+    return {radius,opacity,stroke,echo,color:`rgb(${rgb.join(',')})`};
   }
   document.addEventListener('pointerdown',event=>{
     if(!canAnimate()||event.button!==0||!effectLayer)return;
@@ -855,6 +856,7 @@
       ripple.style.setProperty('--wave-opacity',state.opacity.toFixed(4));
       ripple.style.setProperty('--wave-stroke',`${state.stroke.toFixed(2)}px`);
       ripple.style.setProperty('--wave-color',state.color);
+      ripple.style.setProperty('--wave-echo',state.echo.toFixed(3));
       requestAnimationFrame(drawWave);
     }
     drawWave(started);

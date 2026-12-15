@@ -295,9 +295,9 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   width:var(--wave-diameter,8px);height:var(--wave-diameter,8px);
   transform:translate(-50%,-50%);opacity:var(--wave-opacity,.96);
   color:var(--wave-color,#b13f9f);
-  box-shadow:inset 0 0 0 var(--wave-stroke,.65px) currentColor;
+  box-shadow:inset 0 0 0 var(--wave-stroke,.48px) currentColor;
 }
-.click-ripple::after {content:'';position:absolute;inset:-4px;border-radius:50%;opacity:.42;box-shadow:inherit;}
+.click-ripple::after {content:'';position:absolute;inset:-4px;border-radius:50%;opacity:var(--wave-echo,0);box-shadow:inherit;}
 @media(max-width:1230px){
   .site-wrap {margin:14px 15px 25px;}
   .content-layout {gap:19px;padding:21px;grid-template-columns:204px minmax(0,1fr);}
@@ -523,14 +523,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .welcome h1 { display: block; overflow-wrap: anywhere; }
 .welcome .title-spark { margin-inline-start: .25em; }
 
-/* Small print under the profile, and a keyboard-accessible celestial gallery. */
+/* Small print under the profile, and a rotating celestial gallery. */
 .about-panel .profile-roles { color: var(--accent-dark); line-height: 1.7; }
-.welcome-sky { pointer-events:auto; }
 .sky-object > svg { display:block; width:100%; height:auto; max-height:155px; }
-.sky-object > [hidden], .sky-picker > [hidden] { display:none; }
-.sky-picker { display:flex; align-items:center; justify-content:center; gap:8px; color:var(--accent-dark); font-size:10px; line-height:1.4; text-align:center; }
-.sky-picker button { flex:none; cursor:pointer; color:inherit; font:inherit; font-size:17px; line-height:1; padding:3px 8px; background:var(--surface); border:1px solid var(--line); border-radius:6px; }
-.sky-picker button:hover { background:var(--accent-soft); }
+.sky-object > [hidden] { display:none; }
 @media (max-width: 760px) {
   .welcome-sky { display:block; width:min(100%, 200px); justify-self:end; }
 }
@@ -539,3 +535,5 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .brand-subtitle::before,.brand-subtitle::after {content:"";width:9px;border-top:1px solid currentColor;opacity:.45;}
 .brand-subtitle span {font-size:8px;opacity:.7;}
 @media(max-width:380px){.brand .brand-subtitle{font-size:8px;letter-spacing:.08em;gap:4px;}}
+
+.sky-caption {margin:3px 0 0;min-height:1.4em;color:var(--accent-dark);font-size:10px;line-height:1.4;text-align:center;}
