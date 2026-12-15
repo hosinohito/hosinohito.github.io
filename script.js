@@ -850,7 +850,7 @@
     const [start,end]=colors;
     const rgb=start.map((v,i)=>{
       const channel=v+(end[i]-v)*mix;
-      return Math.round(channel+(255-channel)*.2);
+      return Math.round(channel+(255-channel)*.45);
     });
     return {radius,opacity,sigma,rgb:rgb.join(',')};
   }
