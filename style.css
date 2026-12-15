@@ -291,21 +291,13 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .sparkle.round::after{width:3px;height:3px;border-radius:50%;}.sparkle.round::before{display:none;}
 @keyframes float-star{from{opacity:1;transform:translate(-50%,-50%) scale(.65)}to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(60deg) scale(1.35)}}
 .click-ripple {
-  position:absolute;z-index:1;left:0;top:0;width:8px;height:8px;border-radius:50%;
-  transform:translate(-50%,-50%);color:#ad83c6;opacity:.92;
-  box-shadow:inset 0 0 0 .65px currentColor;
-  animation:click-wave .75s cubic-bezier(.16,.64,.31,1) forwards;
+  position:absolute;z-index:1;left:0;top:0;border-radius:50%;
+  width:var(--wave-diameter,8px);height:var(--wave-diameter,8px);
+  transform:translate(-50%,-50%);opacity:var(--wave-opacity,.96);
+  color:var(--wave-color,#b13f9f);
+  box-shadow:inset 0 0 0 var(--wave-stroke,.65px) currentColor;
 }
-.click-ripple::after {
-  content:'';position:absolute;inset:-4px;border-radius:50%;opacity:.5;
-  box-shadow:inherit;
-}
-@keyframes click-wave {
-  0% {width:8px;height:8px;color:#ad83c6;box-shadow:inset 0 0 0 .65px currentColor;opacity:.92;}
-  40% {color:#849bd1;box-shadow:inset 0 0 0 1.45px currentColor;opacity:.74;}
-  78% {color:#75b6bc;box-shadow:inset 0 0 0 2.65px currentColor;opacity:.48;}
-  100% {width:126px;height:126px;color:#6bb9ac;box-shadow:inset 0 0 0 3px currentColor;opacity:0;}
-}
+.click-ripple::after {content:'';position:absolute;inset:-4px;border-radius:50%;opacity:.42;box-shadow:inherit;}
 @media(max-width:1230px){
   .site-wrap {margin:14px 15px 25px;}
   .content-layout {gap:19px;padding:21px;grid-template-columns:204px minmax(0,1fr);}

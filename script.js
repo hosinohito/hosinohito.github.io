@@ -825,14 +825,39 @@
     for(let i=0;i<3;i++)addSparkle(event.clientX+(Math.random()-.5)*21,event.clientY+(Math.random()-.5)*21);
     if(Math.random()<.7)addSparkle(event.clientX+(Math.random()-.5)*27,event.clientY+(Math.random()-.5)*27);
   },{passive:true});
+  const waveColors=[[0,177,63,159],[.18,144,73,205],[.38,52,108,205],[.68,0,143,174],[.9,0,151,133]];
+  function waveAppearance(t){
+    const radius=4+176*t+24*t*t;
+    const opacity=.96*(1+t/.36)*Math.exp(-4.05*t);
+    const stroke=.65+5.05*(1-Math.exp(-2.65*t));
+    let hi=waveColors.findIndex(stop=>stop[0]>t);
+    let rgb;
+    if(hi<1)rgb=waveColors[waveColors.length-1].slice(1);
+    else {
+      const a=waveColors[hi-1],b=waveColors[hi],f=(t-a[0])/(b[0]-a[0]);
+      rgb=a.slice(1).map((v,i)=>Math.round(v+(b[i+1]-v)*f));
+    }
+    return {radius,opacity,stroke,color:`rgb(${rgb.join(',')})`};
+  }
   document.addEventListener('pointerdown',event=>{
     if(!canAnimate()||event.button!==0||!effectLayer)return;
     const ripple=node('i','click-ripple');
     ripple.style.left=`${event.clientX}px`;
     ripple.style.top=`${event.clientY}px`;
     effectLayer.append(ripple);
-    ripple.addEventListener('animationend',()=>ripple.remove(),{once:true});
-    setTimeout(()=>ripple.remove(),1000);
+    const started=performance.now();
+    function drawWave(now){
+      if(!ripple.isConnected)return;
+      const state=waveAppearance(Math.max(0,now-started)/1000);
+      // Fade below visibility, rather than stopping or clamping at a radius.
+      if(state.opacity<.006||!canAnimate()){ripple.remove();return;}
+      ripple.style.setProperty('--wave-diameter',`${(2*state.radius).toFixed(2)}px`);
+      ripple.style.setProperty('--wave-opacity',state.opacity.toFixed(4));
+      ripple.style.setProperty('--wave-stroke',`${state.stroke.toFixed(2)}px`);
+      ripple.style.setProperty('--wave-color',state.color);
+      requestAnimationFrame(drawWave);
+    }
+    drawWave(started);
     if(finePointer?.matches){
       for(let i=0;i<9;i++){
         const angle=i*Math.PI*2/9+Math.random()*.16;
