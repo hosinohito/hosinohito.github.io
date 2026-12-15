@@ -15,7 +15,7 @@
   const cross=(x,y,u,v)=>x*v-y*u;
   const bearing=(x,y)=>(Math.atan2(x,-y)+TURN)%TURN;
   const angleDelta=(a,b)=>(b-a+TURN)%TURN;
-  let width=0,height=0,scale=0,frame=0,built=-Infinity,faces=[],pulses=[];
+  let width=0,height=0,scale=0,frame=0,built=-Infinity,faces=[],pulses=[],obstacle=0;
   const rayCache=new Map();
   function fit(){
     const w=layer.clientWidth,h=layer.clientHeight,d=Math.min(1.5,window.devicePixelRatio||1);
@@ -29,16 +29,17 @@
   const visible=r=>r.width>0&&r.height>0&&r.bottom>0&&r.top<height&&r.right>0&&r.left<width;
   function makeFaces(now){
     if(now-built<120)return faces;
-    built=now;faces=[];rayCache.clear();
+    built=now;faces=[];obstacle=0;rayCache.clear();
     const root=document.querySelector('.site-wrap')||document.body;
     const seen=new Set();
     function face(a,b,gain){
       if(Math.hypot(a.x-b.x,a.y-b.y)<.5)return;
       const key=[a.x,a.y,b.x,b.y].map(n=>Math.round(n*4)).join(':');
       if(seen.has(key))return;
-      seen.add(key);faces.push({a,b,gain});
+      seen.add(key);faces.push({a,b,gain,obstacle});
     }
     function outline(r,css,enabled,gain){
+      obstacle++;
       const [top,right,bottom,left]=enabled;
       const radius=value=>{
         const [p,q=p]=(value||'0').split(/\s+/);
@@ -169,7 +170,7 @@
     return spans.map(({lo,hi,f})=>{
       const inset=Math.min(1e-8,(hi-lo)/8);
       const a=cast(f,p,lo+inset),b=cast(f,p,hi-inset);
-      return a&&b?{a:lerpFace(f,a.t),b:lerpFace(f,b.t),gain:f.gain}:null;
+      return a&&b?{a:lerpFace(f,a.t),b:lerpFace(f,b.t),gain:f.gain,obstacle:f.obstacle}:null;
     }).filter(Boolean);
   }
   function clip(p,f,r){
@@ -185,39 +186,16 @@
       ctx.strokeStyle='rgba('+rgb+','+opacity*amount+')';ctx.lineWidth=width;ctx.stroke();
     }
   }
-  function incidentAndReflections(p,r,rgb,opacity,sigma){
-    const spans=[],shadow=[];
-    const width=clamp(1.5*sigma,1.05,5.6);
+  function shadowFront(p,r){
+    const spans=[];
     for(const f of p.faces){
       const part=clip(p,f,r);if(!part)continue;
-      let a=lerpFace(f,part.lo),b=lerpFace(f,part.hi);
+      const a=lerpFace(f,part.lo),b=lerpFace(f,part.hi);
       const seed=q=>({x:q.x-p.x,y:q.y-p.y,d:Math.hypot(q.x-p.x,q.y-p.y),angle:bearing(q.x-p.x,q.y-p.y)});
       let a1=seed(a),a2=seed(b);
       if(angleDelta(a1.angle,a2.angle)>Math.PI)[a1,a2]=[a2,a1];
       if(a1.angle<=a2.angle)spans.push({lo:a1.angle,hi:a2.angle,start:a1,end:a2});
       else spans.push({lo:a1.angle,hi:TURN,start:a1,end:null},{lo:0,hi:a2.angle,start:null,end:a2});
-      if(opacity>.008){
-        const steps=clamp(Math.ceil(Math.sqrt(part.mag)*(part.hi-part.lo)/5),1,42);
-        const points=[];
-        for(let k=0;k<=steps;k++){
-          const q=lerpFace(f,part.lo+(part.hi-part.lo)*k/steps);
-          const x=q.x-p.x,y=q.y-p.y,d=Math.hypot(x,y),n=Math.hypot(q.nx,q.ny);
-          if(d<.15||!n)continue;
-          const nx=q.nx/n,ny=q.ny/n,nn=(x*nx+y*ny)/d,length=Math.max(0,r-d);
-          points.push([q.x+length*(x/d-2*nn*nx),q.y+length*(y/d-2*nn*ny)]);
-        }
-        shadow.push({points,gain:f.gain});
-      }
-    }
-    // Stroke once per material; neighboring angular pieces do not stack alpha.
-    const tint=rgb.split(',').map(v=>Math.round(Number(v)*.90)).join(',');
-    for(const isText of [false,true]){
-      ctx.beginPath();let any=false;
-      for(const {points,gain} of shadow){
-        if((gain<.6)!==isText||points.length<2)continue;
-        ctx.moveTo(...points[0]);for(let i=1;i<points.length;i++)ctx.lineTo(...points[i]);any=true;
-      }
-      if(any)stroke(tint,opacity*(isText?.51:.87),width);
     }
     spans.sort((a,b)=>a.lo-b.lo);
     const merged=[];
@@ -228,6 +206,171 @@
       }else merged.push(span);
     }
     return merged;
+  }
+
+  // Trace the secondary fronts against the same boundaries as the direct front.
+  // A small spatial index bounds the cost without throwing away active clicks.
+  const CELL=72, LOSS=.64, MIN_GAIN=.048;
+  let indexed=null, spatial=null;
+  function sceneGrid(scene){
+    if(scene===indexed)return spatial;
+    indexed=scene;spatial=new Map();
+    for(const f of scene){
+      const x1=Math.floor(Math.min(f.a.x,f.b.x)/CELL),x2=Math.floor(Math.max(f.a.x,f.b.x)/CELL);
+      const y1=Math.floor(Math.min(f.a.y,f.b.y)/CELL),y2=Math.floor(Math.max(f.a.y,f.b.y)/CELL);
+      for(let y=y1;y<=y2;y++)for(let x=x1;x<=x2;x++){
+        const key=x+':'+y;
+        if(spatial.has(key))spatial.get(key).push(f);else spatial.set(key,[f]);
+      }
+    }
+    return spatial;
+  }
+  function firstImpact(grid,x,y,vx,vy,budget){
+    if(budget<.4)return null;
+    const ox=x+.20*vx,oy=y+.20*vy;
+    const probe={x:ox,y:oy},angle=bearing(vx,vy),seen=new Set();
+    let ix=Math.floor(ox/CELL),iy=Math.floor(oy/CELL);
+    const sx=Math.sign(vx),sy=Math.sign(vy);
+    const strideX=Math.abs(vx)>EPS?CELL/Math.abs(vx):Infinity,strideY=Math.abs(vy)>EPS?CELL/Math.abs(vy):Infinity;
+    let rx=strideX===Infinity?Infinity:((ix+(sx>0?1:0))*CELL-ox)/vx;
+    let ry=strideY===Infinity?Infinity:((iy+(sy>0?1:0))*CELL-oy)/vy;
+    let best=budget-.20,hit=null;
+    while(true){
+      for(const f of grid.get(ix+':'+iy)||[]){
+        if(seen.has(f))continue;
+        seen.add(f);
+        const q=cast(f,probe,angle);
+        if(q&&q.d<best){
+          best=q.d;
+          hit={...lerpFace(f,q.t),gain:f.gain,obstacle:f.obstacle,d:q.d+.20};
+        }
+      }
+      if(Math.min(rx,ry)>=best)break;
+      if(rx<ry){ix+=sx;rx+=strideX;}
+      else if(ry<rx){iy+=sy;ry+=strideY;}
+      else{ix+=sx;iy+=sy;rx+=strideX;ry+=strideY;}
+    }
+    return hit;
+  }
+  function bounced(vx,vy,nx,ny){
+    const length=Math.hypot(nx,ny);
+    if(length<EPS)return [vx,vy];
+    nx/=length;ny/=length;
+    const dot=vx*nx+vy*ny;
+    return [vx-2*dot*nx,vy-2*dot*ny];
+  }
+  function traceRay(grid,x,y,vx,vy,at,gain,phase,origin){
+    const legs=[];
+    while(at<REACH&&gain>=MIN_GAIN){
+      const hit=firstImpact(grid,x,y,vx,vy,REACH-at);
+      const end=hit?at+hit.d:REACH;
+      legs.push({x,y,vx,vy,at,end,gain,hit,phase,origin});
+      if(!hit)break;
+      [vx,vy]=bounced(vx,vy,hit.nx,hit.ny);
+      origin=hit.obstacle;
+      x=hit.x;y=hit.y;at=end;phase++;
+      gain*=LOSS*hit.gain;
+    }
+    return legs;
+  }
+  function fan(grid,x,y,angle,dir,spread,at,gain,phase){
+    const rays=[],count=clamp(Math.ceil(spread*21),7,30);
+    for(let i=0;i<=count;i++){
+      const a=angle+dir*spread*(i+.10)/(count+.20);
+      rays.push(traceRay(grid,x,y,Math.sin(a),-Math.cos(a),at,gain,phase,null));
+    }
+    return rays;
+  }
+  function propagation(p,scene){
+    const grid=sceneGrid(scene),bundles=[],started=new Set();
+    const add=(rays,skip)=>bundles.push({rays,skip});
+    for(const f of p.faces){
+      const count=clamp(Math.ceil(Math.hypot(f.b.x-f.a.x,f.b.y-f.a.y)/4.5),2,72),rays=[];
+      for(let i=0;i<=count;i++){
+        const a=lerpFace(f,i/count),dx=a.x-p.x,dy=a.y-p.y,d=Math.hypot(dx,dy);
+        if(d<.15||d>=REACH){rays.push([]);continue;}
+        const [vx,vy]=bounced(dx/d,dy/d,a.nx,a.ny);
+        rays.push(traceRay(grid,a.x,a.y,vx,vy,d,.87*f.gain,1,f.obstacle));
+      }
+      add(rays,0);
+    }
+
+    const spans=shadowFront(p,REACH);
+    for(const {start,end} of spans)for(const [q,dir] of [[start,1],[end,-1]]){
+      if(!q||q.d>REACH-6)continue;
+      // The first visible edge arc is still drawn analytically so it joins the
+      // original crest. Its samples are traced here for subsequent contacts.
+      add(fan(grid,p.x+q.x,p.y+q.y,q.angle,dir,1.40,q.d,.68,1),1);
+    }
+
+    // Where neighboring secondary rays straddle an obstacle edge, that edge
+    // can radiate into the shadow too. Group contacts by position and arrival
+    // so an edge is not restarted by every sample along its rounded outline.
+    for(let i=0;i<bundles.length;i++){
+      const rays=bundles[i].rays;
+      for(let j=1;j<rays.length;j++)for(let depth=0;depth<Math.max(rays[j-1].length,rays[j].length);depth++){
+        const left=rays[j-1][depth],right=rays[j][depth];
+        if(!left||!right||Math.abs(left.at-right.at)>35||Math.hypot(left.x-right.x,left.y-right.y)>35)continue;
+        const leftHit=left.hit?.obstacle,rightHit=right.hit?.obstacle;
+        if(leftHit===rightHit)continue;
+        for(const [ray,neighbor] of [[left,right],[right,left]]){
+          if(!ray.hit||ray.end>=neighbor.end+7)continue;
+          const strength=ray.gain*.35;
+          if(strength<MIN_GAIN||ray.end>REACH-7)continue;
+          const n=neighbor.end>ray.end?ray.end-neighbor.at:neighbor.end-neighbor.at;
+          const gapX=neighbor.x+Math.max(0,n)*neighbor.vx-ray.hit.x;
+          const gapY=neighbor.y+Math.max(0,n)*neighbor.vy-ray.hit.y;
+          const dir=cross(ray.vx,ray.vy,gapX,gapY)>=0?1:-1;
+          const key=[Math.round(ray.hit.x/9),Math.round(ray.hit.y/9),Math.round(ray.end/14),dir].join(':');
+          if(started.has(key))continue;
+          started.add(key);
+          add(fan(grid,ray.hit.x,ray.hit.y,bearing(ray.vx,ray.vy),dir,1.03,ray.end,strength,ray.phase+1),0);
+        }
+      }
+    }
+    return {grid,bundles,limits:new Map()};
+  }
+  function limitEdge(p,edge,x,y){
+    const vx=x-edge.x,vy=y-edge.y,d=Math.hypot(vx,vy);
+    if(d<=.38)return true;
+    const angle=bearing(vx,vy),key=[Math.round(edge.x*2),Math.round(edge.y*2),Math.round(angle*400)].join(':');
+    const cache=p.chain.limits;
+    let limit=cache.get(key);
+    if(limit===undefined){
+      const hit=firstImpact(p.chain.grid,p.x+edge.x,p.y+edge.y,vx/d,vy/d,REACH-edge.d);
+      limit=hit?hit.d:Infinity;cache.set(key,limit);
+    }
+    return d<=limit+.15;
+  }
+  function drawPropagation(p,r,rgb,opacity,sigma){
+    const lanes=new Map(),tint=rgb.split(',').map(v=>Math.round(Number(v)*.9)).join(',');
+    for(const {rays,skip} of p.chain.bundles){
+      let previous=null;
+      for(const ray of rays){
+        let current=null;
+        for(let i=skip;i<ray.length;i++){
+          const a=ray[i];if(r<a.at||r>=a.end)continue;
+          const t=r-a.at;
+          current={x:a.x+t*a.vx,y:a.y+t*a.vy,phase:a.phase,origin:a.origin,gain:a.gain};
+          break;
+        }
+        if(current&&previous&&current.phase===previous.phase&&current.origin===previous.origin&&
+           Math.hypot(current.x-previous.x,current.y-previous.y)<Math.max(16,r*.15)){
+          const key=Math.max(1,Math.round(Math.min(current.gain,previous.gain)*16));
+          if(!lanes.has(key))lanes.set(key,[]);
+          lanes.get(key).push([previous,current]);
+        }
+        previous=current;
+      }
+    }
+    for(const [key,lines] of lanes){
+      ctx.beginPath();let last=null;
+      for(const [a,b] of lines){
+        if(last!==a)ctx.moveTo(a.x,a.y);
+        ctx.lineTo(b.x,b.y);last=b;
+      }
+      stroke(tint,opacity*key/16,clamp(1.5*sigma,1,5.6));
+    }
   }
   function maskIncident(p,spans){
     if(!spans.length){if(p.mask){p.el.style.maskImage='';p.mask='';}return;}
@@ -243,13 +386,13 @@
   }
   // Pick the leading point reached along this ray by either edge wave.
   // On the shadow boundary the edge and original circle are tangent at r.
-  function edgeRadius(edge,ux,uy,r){
+  function edgeRadius(p,edge,ux,uy,r){
     if(!edge||r-edge.d<.005)return null;
     const proj=edge.x*ux+edge.y*uy;
     const side=edge.x*uy-edge.y*ux,discriminant=(r-edge.d)**2-side*side;
     if(discriminant<0)return null;
     const result=proj+Math.sqrt(discriminant);
-    return result>0?result:null;
+    return result>0&&limitEdge(p,edge,ux*result,uy*result)?result:null;
   }
   function connectedDiffraction(p,spans,r,rgb,opacity,sigma){
     if(!spans.length)return;
@@ -269,7 +412,7 @@
       const count=clamp(Math.ceil((b-a)*r/1.05),3,440);
       for(let i=0;i<=count;i++){
         const angle=a+(b-a)*i/count,ux=Math.sin(angle),uy=-Math.cos(angle);
-        const reach=angle<lo||angle>hi?r:Math.max(edgeRadius(start,ux,uy,r)??0,edgeRadius(end,ux,uy,r)??0);
+        const reach=angle<lo||angle>hi?r:Math.max(edgeRadius(p,start,ux,uy,r)??0,edgeRadius(p,end,ux,uy,r)??0);
         if(!reach){down=false;continue;}
         const x=p.x+ux*reach,y=p.y+uy*reach;
         if(down&&Math.abs(reach-last)<Math.max(15,3*sigma))ctx.lineTo(x,y);
@@ -292,13 +435,20 @@
       if(!Number.isFinite(r)||r<2||opacity<=0)continue;
       if(!p.faces){
         const scene=makeFaces(now),key=p.x+':'+p.y;
-        p.faces=rayCache.get(key)??firstFaces(p,scene);
-        rayCache.set(key,p.faces);
+        let entry=rayCache.get(key);
+        if(!entry){
+          p.faces=firstFaces(p,scene);
+          entry={faces:p.faces,chain:propagation(p,scene)};rayCache.set(key,entry);
+        }
+        p.faces=entry.faces;p.chain=entry.chain;
       }
       const rgb=s.getPropertyValue('--wave-rgb'),sigma=parseFloat(s.getPropertyValue('--wave-sigma'));
-      const spans=incidentAndReflections(p,r,rgb,opacity,sigma);
+      const spans=shadowFront(p,r);
       maskIncident(p,spans);
-      if(opacity>.008)connectedDiffraction(p,spans,r,rgb,opacity,sigma);
+      if(opacity>.008){
+        connectedDiffraction(p,spans,r,rgb,opacity,sigma);
+        drawPropagation(p,r,rgb,opacity,sigma);
+      }
     }
     if(pulses.length)frame=requestAnimationFrame(render);
   }
