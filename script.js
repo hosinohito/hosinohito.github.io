@@ -465,41 +465,41 @@
     "night": [
       "まだ起きてる人、いらっしゃい。",
       "夜更かし組の時間です。",
-      "夜中の寄り道、どうぞ。",
-      "寝るのはこのあとでも。"
+      "うしみつ",
+      "にじだぞ"
     ],
     "dawn": [
       "おはよう。夜更かしの人はおやすみ。",
-      "早起きの人、いらっしゃい。",
+      "むにゃむにゃ",
       "もう朝です。",
       "朝までおつかれさま。"
     ],
     "morning": [
-      "おはよう。",
+      "おはにゃん",
       "朝からどうも。",
-      "出かける前に、ちょっと寄り道。",
-      "午前中のうちに、ひと息。"
+      "きょうもいいあさかも",
+      "８じかも"
     ],
     "noon": [
-      "お昼です。",
+      "ひるごはん",
       "お昼休みの人、いらっしゃい。",
-      "ごはんのついでにどうぞ。",
+      "今日も太陽が燃えている",
       "午前の部、おつかれさま。"
     ],
     "afternoon": [
-      "午後の寄り道にどうぞ。",
+      "ごきげんうるわしゅう",
       "そろそろおやつの時間。",
       "作業の合間に、ひと休み。",
       "午後もぼちぼち。"
     ],
     "evening": [
-      "こんばんは。",
+      "こんばんは",
       "帰り道の人、おつかれさま。",
       "晩ごはんの前に、いらっしゃい。",
       "今日もおつかれさま。"
     ],
     "late": [
-      "寝る前の寄り道にどうぞ。",
+      "きょうはいいよるかも",
       "夜はごゆっくり。",
       "一日おつかれさまでした。",
       "眠くなったら、おやすみ。"
@@ -527,7 +527,10 @@
       // Deterministic within one time slice: refreshing does not shuffle it.
       let hash=0;
       for(const char of id)hash=(hash*31+char.charCodeAt(0))|0;
-      greeting.textContent=list[Math.abs(hash)%list.length];
+      // The last candidate in these two ranges names a specific hour.
+      const namedHour=range==='night'?2:range==='morning'?8:null;
+      if(hh===namedHour&&bucket===0)greeting.textContent=list[list.length-1];
+      else greeting.textContent=list[Math.abs(hash)%(list.length-(namedHour===null?0:1))];
       activeGreetingId=id;
     }
   }
