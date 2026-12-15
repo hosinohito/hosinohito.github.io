@@ -825,20 +825,22 @@
     for(let i=0;i<3;i++)addSparkle(event.clientX+(Math.random()-.5)*21,event.clientY+(Math.random()-.5)*21);
     if(Math.random()<.7)addSparkle(event.clientX+(Math.random()-.5)*27,event.clientY+(Math.random()-.5)*27);
   },{passive:true});
-  const waveColors=[[0,177,63,159],[.18,144,73,205],[.38,52,108,205],[.68,0,143,174],[.9,0,151,133]];
-  function waveAppearance(t){
+  const wavePalette=[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]];
+  function wavePalettePair(random=Math.random){
+    const start=Math.floor(random()*wavePalette.length);
+    let end=Math.floor(random()*(wavePalette.length-1));
+    if(end>=start)end++;
+    return [wavePalette[start],wavePalette[end]];
+  }
+  function waveAppearance(t,colors){
     const radius=4+176*t+24*t*t;
     const opacity=.96*(1+t/.36)*Math.exp(-4.05*t);
-    const stroke=.48+5.15*(1-Math.exp(-2.1*Math.pow(Math.max(0,t-.095),1.7)));
-    const echo=.31*(1-Math.exp(-3.8*Math.pow(Math.max(0,t-.19),1.5)));
-    let hi=waveColors.findIndex(stop=>stop[0]>t);
-    let rgb;
-    if(hi<1)rgb=waveColors[waveColors.length-1].slice(1);
-    else {
-      const a=waveColors[hi-1],b=waveColors[hi],f=(t-a[0])/(b[0]-a[0]);
-      rgb=a.slice(1).map((v,i)=>Math.round(v+(b[i+1]-v)*f));
-    }
-    return {radius,opacity,stroke,echo,color:`rgb(${rgb.join(',')})`};
+    const sigma=.22+14*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
+    const u=Math.min(1,t/.9);
+    const mix=u*u*(3-2*u);
+    const [start,end]=colors;
+    const rgb=start.map((v,i)=>Math.round(v+(end[i]-v)*mix));
+    return {radius,opacity,sigma,rgb:rgb.join(',')};
   }
   document.addEventListener('pointerdown',event=>{
     if(!canAnimate()||event.button!==0||!effectLayer)return;
@@ -846,17 +848,18 @@
     ripple.style.left=`${event.clientX}px`;
     ripple.style.top=`${event.clientY}px`;
     effectLayer.append(ripple);
+    const colors=wavePalettePair();
     const started=performance.now();
     function drawWave(now){
       if(!ripple.isConnected)return;
-      const state=waveAppearance(Math.max(0,now-started)/1000);
+      const state=waveAppearance(Math.max(0,now-started)/1000,colors);
       // Fade below visibility, rather than stopping or clamping at a radius.
       if(state.opacity<.006||!canAnimate()){ripple.remove();return;}
-      ripple.style.setProperty('--wave-diameter',`${(2*state.radius).toFixed(2)}px`);
+      ripple.style.setProperty('--wave-diameter',`${(2*(state.radius+3.5*state.sigma)).toFixed(2)}px`);
       ripple.style.setProperty('--wave-opacity',state.opacity.toFixed(4));
-      ripple.style.setProperty('--wave-stroke',`${state.stroke.toFixed(2)}px`);
-      ripple.style.setProperty('--wave-color',state.color);
-      ripple.style.setProperty('--wave-echo',state.echo.toFixed(3));
+      ripple.style.setProperty('--wave-radius',`${state.radius.toFixed(3)}px`);
+      ripple.style.setProperty('--wave-sigma',`${state.sigma.toFixed(3)}px`);
+      ripple.style.setProperty('--wave-rgb',state.rgb);
       requestAnimationFrame(drawWave);
     }
     drawWave(started);
