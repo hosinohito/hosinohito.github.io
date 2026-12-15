@@ -10,7 +10,7 @@
   canvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1';
   layer.prepend(canvas);
 
-  let width=0,height=0,scale=1,frame=0,lastGeometry=-Infinity,segments=[],corners=[],pulses=[];
+  let width=0,height=0,scale=1,frame=0,lastGeometry=-Infinity,lastX=Infinity,lastY=Infinity,segments=[],corners=[],pulses=[];
   const LIMIT=180;
   const MAX_PULSES=10;
   const MAX_HITS=14;
@@ -24,9 +24,9 @@
     lastGeometry=-Infinity;
   }
   const visible=r=>r.width>1&&r.height>1&&r.bottom>0&&r.top<height&&r.right>0&&r.left<width;
-  function collect(now){
-    if(now-lastGeometry<400)return;
-    lastGeometry=now;
+  function collect(now,x,y){
+    if(now-lastGeometry<400&&Math.hypot(x-lastX,y-lastY)<32)return;
+    lastGeometry=now;lastX=x;lastY=y;
     segments=[];corners=[];
     const seen=new Set();
     function add(axis,v,a,b,gain,edges){
@@ -35,6 +35,17 @@
       if(seen.has(key))return;
       seen.add(key);segments.push({axis,v,a,b,gain,edges});
     }
+    const curve=(pair,x,y,angle,enabled,gain=.9)=>{
+      const [rx,ry]=pair;
+      if(!enabled||!rx||!ry||corners.length>=100)return;
+      const points=[];
+      for(let i=0;i<=12;i++){
+        const a=angle+Math.PI*i/24;
+        const nx=Math.cos(a)/rx,ny=Math.sin(a)/ry, l=Math.hypot(nx,ny);
+        points.push({x:x+rx*Math.cos(a),y:y+ry*Math.sin(a),nx:nx/l,ny:ny/l});
+      }
+      corners.push({points,gain});
+    };
     for(const el of document.querySelectorAll('.site-wrap,header,nav,section,aside,article,hr,button,.welcome-links a,.window-bar,.work-entry,.reference-card')){
       const r=el.getBoundingClientRect();
       if(!visible(r))continue;
@@ -55,44 +66,51 @@
       if(bottom)add('h',r.bottom,r.left+bl[0],r.right-br[0],.9,!bl[0]&&!br[0]);
       if(left)add('v',r.left,r.top+tl[1],r.bottom-bl[1],.9,!tl[1]&&!bl[1]);
       if(right)add('v',r.right,r.top+tr[1],r.bottom-br[1],.9,!tr[1]&&!br[1]);
-      const vertex=(pair,x,y,angle,enabled)=>{
-        const [rx,ry]=pair;
-        if(!enabled||!rx||!ry||corners.length>=100)return;
-        const points=[];
-        for(let i=0;i<=12;i++){
-          const a=angle+Math.PI*i/24;
-          const nx=Math.cos(a)/rx,ny=Math.sin(a)/ry, l=Math.hypot(nx,ny);
-          points.push({x:x+rx*Math.cos(a),y:y+ry*Math.sin(a),nx:nx/l,ny:ny/l});
-        }
-        corners.push(points);
-      };
-      vertex(tl,r.left+tl[0],r.top+tl[1],Math.PI,top&&left);
-      vertex(tr,r.right-tr[0],r.top+tr[1],1.5*Math.PI,top&&right);
-      vertex(br,r.right-br[0],r.bottom-br[1],0,bottom&&right);
-      vertex(bl,r.left+bl[0],r.bottom-bl[1],.5*Math.PI,bottom&&left);
+      curve(tl,r.left+tl[0],r.top+tl[1],Math.PI,top&&left);
+      curve(tr,r.right-tr[0],r.top+tr[1],1.5*Math.PI,top&&right);
+      curve(br,r.right-br[0],r.bottom-br[1],0,bottom&&right);
+      curve(bl,r.left+bl[0],r.bottom-bl[1],.5*Math.PI,bottom&&left);
     }
     const root=document.querySelector('.site-wrap')||document.body;
     const range=document.createRange();
     const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
-    for(let i=0,node;(node=walker.nextNode())&&i<700&&segments.length<420;i++){
-      const el=node.parentElement;
-      const txt=node.data.trim();
+    const nearby=[];
+    for(let i=0,node;(node=walker.nextNode())&&i<700;i++){
+      const el=node.parentElement,txt=node.data.trim();
       if(!txt||!el||el.closest('script,style,svg,textarea,[hidden],[inert]'))continue;
-      if(!visible(el.getBoundingClientRect())||getComputedStyle(el).visibility!=='visible')continue;
-      const rangeStart=node.data.indexOf(txt);
-      range.setStart(node,rangeStart);range.setEnd(node,rangeStart+txt.length);
-      for(const r of range.getClientRects()){
-        if(!visible(r))continue;
-        const top=r.top+.19*r.height,bottom=r.bottom-.19*r.height;
-        add('h',top,r.left,r.right,.60,true);
-        add('h',bottom,r.left,r.right,.60,true);
-        add('v',r.left,top,bottom,.52,true);
-        add('v',r.right,top,bottom,.52,true);
+      const box=el.getBoundingClientRect();
+      if(!visible(box))continue;
+      const d=Math.hypot(clamp(x,box.left,box.right)-x,clamp(y,box.top,box.bottom)-y);
+      if(d<135&&getComputedStyle(el).visibility==='visible')nearby.push({node,d});
+    }
+    nearby.sort((a,b)=>a.d-b.d);
+    const graphemes=typeof Intl.Segmenter==='function'?new Intl.Segmenter('ja',{granularity:'grapheme'}):null;
+    let glyphs=0;
+    for(const {node} of nearby.slice(0,28)){
+      let offset=0;
+      for(const item of graphemes?graphemes.segment(node.data):Array.from(node.data)){
+        const ch=typeof item==='string'?item:item.segment;
+        const start=offset;offset+=ch.length;if(!ch.trim())continue;
+        range.setStart(node,start);range.setEnd(node,offset);
+        const r=range.getBoundingClientRect();
+        if(!visible(r)||Math.hypot(clamp(x,r.left,r.right)-x,clamp(y,r.top,r.bottom)-y)>125)continue;
+        const x1=r.left+.07*r.width,x2=r.right-.07*r.width;
+        const y1=r.top+.18*r.height,y2=r.bottom-.18*r.height;
+        const radius=Math.min(3,(x2-x1)*.23,(y2-y1)*.22);
+        add('h',y1,x1+radius,x2-radius,.67,false);
+        add('h',y2,x1+radius,x2-radius,.67,false);
+        add('v',x1,y1+radius,y2-radius,.67,false);
+        add('v',x2,y1+radius,y2-radius,.67,false);
+        curve([radius,radius],x1+radius,y1+radius,Math.PI,true,.68);
+        curve([radius,radius],x2-radius,y1+radius,1.5*Math.PI,true,.68);
+        curve([radius,radius],x2-radius,y2-radius,0,true,.68);
+        curve([radius,radius],x1+radius,y2-radius,.5*Math.PI,true,.68);
+        if(++glyphs>=36)return;
       }
     }
   }
   function targets(x,y,now){
-    collect(now);
+    collect(now,x,y);
     return segments.map(s=>{
       const axis=s.axis==='h', across=axis?y:x, along=axis?x:y;
       const n=Math.sign(across-s.v), offset=Math.abs(across-s.v);
@@ -122,63 +140,48 @@
     }
     stroke(rgb,alpha*s.gain,thickness);
   }
-  function diffract(s,p,r,rgb,alpha,thickness,ends){
-    if(!s.edges)return;
-    for(const [along,sign] of [[s.a,-1],[s.b,1]]){
-      const x=s.axis==='h'?along:s.v, y=s.axis==='h'?s.v:along;
-      const key=Math.round(x/3)+':'+Math.round(y/3);
-      if(ends.has(key)||ends.size>=10)continue;
-      const extra=r-Math.hypot(x-p.x,y-p.y);
-      if(extra<2||extra>78)continue;
-      ends.add(key);
-      const into=s.axis==='h'?Math.atan2(-s.n,sign*.88):Math.atan2(sign*.88,-s.n);
-      const spread=.72+extra*.004;
-      ctx.beginPath();ctx.arc(x,y,extra,into-spread,into+spread);
-      stroke(rgb,alpha*s.gain*.73*Math.min(1,extra/6)*(1-extra/78),thickness*.78);
-    }
-  }
   function cornerTargets(p){
-    return corners.map(points=>{
-      let dist=Infinity, hit=null;
-      for(const point of points){
-        const d=Math.hypot(point.x-p.x,point.y-p.y);
-        if(d<dist){dist=d;hit=point;}
-      }
-      return {points,hit,dist};
-    }).filter(c=>c.dist>1&&c.dist<LIMIT).sort((a,b)=>a.dist-b.dist).slice(0,8);
+    return corners.map(({points,gain})=>{
+      const dist=Math.min(...points.map(q=>Math.hypot(q.x-p.x,q.y-p.y)));
+      return {points,gain,dist};
+    }).filter(c=>c.dist<LIMIT).sort((a,b)=>a.dist/a.gain-b.dist/b.gain).slice(0,18);
   }
-  function cornerWaves(c,p,r,rgb,alpha,thickness){
-    const d=r-c.dist;
-    if(d<=0||d>=78)return;
-    const {x,y,nx,ny}=c.hit;
-    const dx=(x-p.x)/c.dist,dy=(y-p.y)/c.dist,nn=dx*nx+dy*ny;
-    const directions=[
-      [Math.atan2(dy-2*nn*ny,dx-2*nn*nx),.71,.80],
-      [Math.atan2(dy,dx),.99,.67]
-    ];
-    const strength=alpha*Math.min(1,d/4)*(1-d/78);
-    for(const [direction,spread,gain] of directions){
-      ctx.beginPath();ctx.arc(x,y,d,direction-spread,direction+spread);
-      stroke(rgb,strength*gain,thickness);
+  function cornerReflection(c,p,r,rgb,alpha,thickness){
+    if(r<=c.dist)return;
+    ctx.beginPath();
+    let down=false;
+    for(const q of c.points){
+      const x=q.x-p.x,y=q.y-p.y,d=Math.hypot(x,y);
+      if(d<.5||d>r){down=false;continue;}
+      const dot=(x*q.nx+y*q.ny)/d;
+      const t=r-d, vx=x/d-2*dot*q.nx,vy=y/d-2*dot*q.ny;
+      const px=q.x+t*vx,py=q.y+t*vy;
+      if(down)ctx.lineTo(px,py);else ctx.moveTo(px,py);
+      down=true;
     }
+    stroke(rgb,alpha*c.gain,thickness);
   }
-  function maskIncident(p,r){
-    const intervals=[];
-    const angle=(x,y)=>(Math.atan2(x,-y)*180/Math.PI+360)%360;
+  const turn=2*Math.PI;
+  const bearing=(x,y)=>(Math.atan2(x,-y)+turn)%turn;
+  function shadowIntervals(p,r){
+    const spans=[];
     function block(x1,y1,x2,y2){
       x1-=p.x;y1-=p.y;x2-=p.x;y2-=p.y;
       const dx=x2-x1,dy=y2-y1,a=dx*dx+dy*dy;
       if(a<.001)return;
-      const mid=-(x1*dx+y1*dy)/a;
-      const side=(x1*dy-y1*dx)**2/a;
+      const mid=-(x1*dx+y1*dy)/a, side=(x1*dy-y1*dx)**2/a;
       if(side>=r*r)return;
       const range=Math.sqrt((r*r-side)/a);
       const lo=Math.max(0,mid-range),hi=Math.min(1,mid+range);
       if(lo>=hi)return;
-      let begin=angle(x1+dx*lo,y1+dy*lo),end=angle(x1+dx*hi,y1+dy*hi);
-      if((end-begin+360)%360>180)[begin,end]=[end,begin];
-      if(begin<=end)intervals.push([begin,end]);
-      else intervals.push([begin,360],[0,end]);
+      function seed(t){
+        const x=x1+dx*t,y=y1+dy*t;
+        return {x,y,d:Math.hypot(x,y),angle:bearing(x,y)};
+      }
+      let a1=seed(lo),a2=seed(hi);
+      if((a2.angle-a1.angle+turn)%turn>Math.PI)[a1,a2]=[a2,a1];
+      if(a1.angle<=a2.angle)spans.push({lo:a1.angle,hi:a2.angle,start:a1,end:a2});
+      else spans.push({lo:a1.angle,hi:turn,start:a1,end:null},{lo:0,hi:a2.angle,start:null,end:a2});
     }
     for(const s of p.targets){
       if(s.axis==='h')block(s.a,s.v,s.b,s.v);else block(s.v,s.a,s.v,s.b);
@@ -186,23 +189,67 @@
     for(const c of p.corners)for(let i=1;i<c.points.length;i++){
       const a=c.points[i-1],b=c.points[i];block(a.x,a.y,b.x,b.y);
     }
-    if(!intervals.length)return;
-    intervals.sort((a,b)=>a[0]-b[0]);
+    spans.sort((a,b)=>a.lo-b.lo);
     const merged=[];
-    for(const span of intervals){
+    for(const span of spans){
       const last=merged[merged.length-1];
-      if(last && span[0]<=last[1]+.01)last[1]=Math.max(last[1],span[1]);
-      else merged.push(span);
+      if(last&&span.lo<=last.hi+1e-5){
+        if(span.hi>last.hi){last.hi=span.hi;last.end=span.end;}
+      }else merged.push(span);
     }
-    const deg=n=>n.toFixed(2)+'deg';
+    return merged;
+  }
+  function maskIncident(p,spans){
+    if(!spans.length)return;
+    const unit=n=>(n*180/Math.PI).toFixed(3)+'deg';
     const stops=[];let previous=0;
-    for(const [lo,hi] of merged){
-      if(lo>previous)stops.push('#000 '+deg(previous)+' '+deg(lo));
-      stops.push('transparent '+deg(lo)+' '+deg(hi));previous=hi;
+    for(const {lo,hi} of spans){
+      if(lo>previous)stops.push('#000 '+unit(previous)+' '+unit(lo));
+      stops.push('transparent '+unit(lo)+' '+unit(hi));previous=hi;
     }
-    if(previous<360)stops.push('#000 '+deg(previous)+' 360deg');
+    if(previous<turn)stops.push('#000 '+unit(previous)+' 360deg');
     const mask='conic-gradient('+stops.join(',')+')';
     if(mask!==p.mask){p.el.style.maskImage=mask;p.mask=mask;}
+  }
+  // Pick the leading point reached along this ray by either edge wave.
+  // On the shadow boundary the edge and original circle are tangent at r.
+  function edgeRadius(edge,ux,uy,r){
+    if(!edge||r-edge.d<.005)return null;
+    const proj=edge.x*ux+edge.y*uy;
+    const side=edge.x*uy-edge.y*ux,discriminant=(r-edge.d)**2-side*side;
+    if(discriminant<0)return null;
+    const result=proj+Math.sqrt(discriminant);
+    return result>0?result:null;
+  }
+  function connectedDiffraction(p,spans,r,rgb,opacity,sigma){
+    if(!spans.length)return;
+    const sectors=spans.slice();
+    if(sectors.length>1 && sectors[0].lo===0 && sectors[sectors.length-1].hi===turn){
+      const head=sectors.shift(),tail=sectors.pop();
+      sectors.push({lo:tail.lo,hi:head.hi+turn,start:tail.start,end:head.end});
+    }
+    if(sectors.length===1&&sectors[0].hi-sectors[0].lo>=turn-1e-5)return;
+    ctx.beginPath();
+    let any=false;
+    for(const {lo,hi,start,end} of sectors){
+      let down=false,last=0;
+      const extra=Math.min(.8/r,.012);
+      const left=start&&r-start.d>.005,right=end&&r-end.d>.005;
+      const a=lo-(left?extra:0),b=hi+(right?extra:0);
+      const count=clamp(Math.ceil((b-a)*r/1.05),3,440);
+      for(let i=0;i<=count;i++){
+        const angle=a+(b-a)*i/count,ux=Math.sin(angle),uy=-Math.cos(angle);
+        const reach=angle<lo||angle>hi?r:Math.max(edgeRadius(start,ux,uy,r)??0,edgeRadius(end,ux,uy,r)??0);
+        if(!reach){down=false;continue;}
+        const x=p.x+ux*reach,y=p.y+uy*reach;
+        if(down&&Math.abs(reach-last)<Math.max(15,3*sigma))ctx.lineTo(x,y);
+        else ctx.moveTo(x,y);
+        any=true;down=true;last=reach;
+      }
+    }
+    if(!any)return;
+    // A soft crest matches the primary ring at the shared endpoints.
+    stroke(rgb,opacity,Math.max(.8,2.1*sigma));
   }
   function render(now){
     frame=0;
@@ -215,22 +262,26 @@
       const opacity=parseFloat(style.getPropertyValue('--wave-opacity'));
       if(!Number.isFinite(r)||r<2||opacity<=0)continue;
       if(!p.targets){p.targets=targets(p.x,p.y,now);p.corners=cornerTargets(p);}
-      maskIncident(p,r);
-      if(r>280||opacity<.025)continue;
-      const rgb=style.getPropertyValue('--wave-rgb').split(',').map(v=>Math.round(Number(v)*.84)).join(',');
-      const thickness=clamp(parseFloat(style.getPropertyValue('--wave-sigma'))*.85,.95,3);
-      const ends=new Set();
-      for(const c of p.corners)cornerWaves(c,p,r,rgb,opacity*.8,thickness);
-      for(const s of p.targets){
-        reflect(s,r,rgb,opacity*.76,thickness);
-        diffract(s,p,r,rgb,opacity*.76,thickness,ends);
-      }
+      const spans=shadowIntervals(p,r);
+      maskIncident(p,spans);
+      if(opacity<.008)continue;
+      const baseColor=style.getPropertyValue('--wave-rgb');
+      const rgb=baseColor.split(',').map(v=>Math.round(Number(v)*.9)).join(',');
+      const sigma=parseFloat(style.getPropertyValue('--wave-sigma'));
+      const thickness=clamp(1.55*sigma,1.15,5);
+      connectedDiffraction(p,spans,r,baseColor,opacity,sigma);
+      // Reflections keep the normal of each sample along a rounded boundary.
+      for(const c of p.corners)cornerReflection(c,p,r,rgb,opacity*.86,thickness);
+      for(const s of p.targets)reflect(s,r,rgb,opacity*.85,thickness);
     }
     if(pulses.length)frame=requestAnimationFrame(render);
   }
   function observe(records){
     for(const record of records)for(const el of record.addedNodes){
-      if(el.nodeType!==1||!el.classList.contains('click-ripple')||pulses.length>=MAX_PULSES)continue;
+      if(el.nodeType!==1||!el.isConnected||!el.classList.contains('click-ripple'))continue;
+      pulses=pulses.filter(p=>p.el.isConnected);
+      // Never leave a ripple running without its collision mask during rapid clicks.
+      if(pulses.length>=MAX_PULSES)pulses.shift().el.remove();
       pulses.push({el,x:parseFloat(el.style.left),y:parseFloat(el.style.top),targets:null});
     }
     if(!frame&&pulses.length)frame=requestAnimationFrame(render);
@@ -243,7 +294,7 @@
   window.addEventListener('scroll',()=>{
     lastGeometry=-Infinity;
     // Existing contacts are viewport-relative, so do not move them onto other text.
-    for(const p of pulses)p.el.style.maskImage='';
+    for(const p of pulses)p.el.remove();
     pulses=[];
     if(frame){cancelAnimationFrame(frame);frame=0;}
     ctx.clearRect(0,0,width,height);
