@@ -477,8 +477,6 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 /* --- Featured works: v4-style selections, v7-scale compact layout --- */
 #works-title{align-items:center;}
 #works-title .section-icon{flex:none;}
-.featured-heading{margin:0 0 5px;color:var(--accent-dark);font-size:11px;font-weight:700;letter-spacing:.08em;}
-.featured-heading + .featured-works{margin-top:0;}
 .featured-works{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;
   margin:8px 0 14px;
