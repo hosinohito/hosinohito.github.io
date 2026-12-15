@@ -836,8 +836,8 @@
     // The crest starts at the click itself, then accelerates out into a ring.
     const radius=176*t*(-Math.expm1(-t/.042))+24*t*t;
     const opacity=.98*(1+t/.48)*Math.exp(-2.7*t);
-    const sigma=.85+2.65*Math.exp(-t/.025)
-      +13.25*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
+    const sigma=.62+.18*Math.exp(-t/.025)
+      +13.48*(1-Math.exp(-1.8*Math.pow(Math.max(0,t-.14),2.35)));
     const u=Math.min(1,t/.9);
     const mix=u*u*(3-2*u);
     const [start,end]=colors;
