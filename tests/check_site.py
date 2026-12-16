@@ -33,7 +33,7 @@ parser = SiteParser(); parser.feed(html)
 assert len(parser.ids) == len(set(parser.ids)), 'Duplicate HTML ids'
 for item_id in ['works-grid','featured-works','recent-list','time-greeting','jst-clock','weather-display','weather-source','weather-city','quake-display','quake-time','effect-button','sound-button','sound-volume','twitter-feed','twitter-official','twitter-feed-button','twitter-embed-button']:
     assert item_id in parser.ids, f'Missing element #{item_id}'
-assert parser.scripts[:4] == ['data/content.js','data/twitter-snapshot.js','script.js','ui-sound.js'], f'Wrong script order: {parser.scripts}'
+assert [urlparse(src).path for src in parser.scripts[:4]] == ['data/content.js','data/twitter-snapshot.js','script.js','ui-sound.js'], f'Wrong script order: {parser.scripts}'
 assert 'https://platform.twitter.com/widgets.js' in script, 'Official embed must be lazy loaded'
 assert parser.tweet_embeds == 1
 assert 'X / Twitter' not in html, 'Brand label should be Twitter'
