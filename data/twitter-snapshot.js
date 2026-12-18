@@ -1,46 +1,41 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-18T07:08+09:00",
+  "fetchedAt": "2026-12-19T07:02+09:00",
   "posts": [
     {
-      "id": "2133590644455362877",
-      "text": "みんなおやすみ～",
-      "date": "Thu Dec 17 15:50"
+      "id": "2133909701196943735",
+      "text": "big地震",
+      "date": "Fri Dec 18 12:58"
     },
     {
-      "id": "2133392725970137235",
-      "text": "クリスマスリースじゃなくてしめ縄やん",
-      "date": "Thu Dec 17 02:43",
+      "id": "2133878189915287997",
+      "text": "海苔。この海苔が何なのか公開できる時が来るといいなあ。",
+      "date": "Fri Dec 18 10:53",
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HZtVX_9bcAAjc1G.jpg?name=orig"
+          "url": "https://pbs.twimg.com/media/HZ0Oy93bcAAnDYz.jpg?name=orig"
         }
       ]
     },
     {
-      "id": "2133156866243088643",
-      "text": "できた。私からの修正依頼は完全に0の完璧なAIslop",
-      "date": "Wed Dec 16 11:06",
+      "id": "2133855666679017575",
+      "text": "ばっくとぅーじゃふーちゃーおもしろかった。スーパーサイズミー見る。",
+      "date": "Fri Dec 18 09:23"
+    },
+    {
+      "id": "2133842559558648295",
+      "text": "なんもわからん",
+      "date": "Fri Dec 18 08:31",
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HZp-slIa4AACJAO.jpg?name=orig"
+          "url": "https://pbs.twimg.com/media/HZzudiab0AAYrFe.png?name=orig"
         }
       ]
     },
     {
-      "id": "2133156994446180762",
-      "text": "https://vrchat.com/home/launch?worldId=wrld_afbe4909-9d05-44da-b51b-494212da8c3f",
-      "date": "Wed Dec 16 11:07"
-    },
-    {
-      "id": "2133139324636164230",
-      "text": "はたしてdotは何を作ってくれるのか。",
-      "date": "Wed Dec 16 09:57",
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZpu4HwaIAAfmR7.png?name=orig"
-        }
-      ]
+      "id": "2133817857494618429",
+      "text": "面白かった。イデオロギーに汚染されてない映画だった。",
+      "date": "Fri Dec 18 06:53"
     }
   ]
 };
