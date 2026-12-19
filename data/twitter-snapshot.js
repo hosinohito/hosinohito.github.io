@@ -1,7 +1,17 @@
 /* Generated from public posts. Edit data/content.js for site-owned works. */
 window.TWITTER_SNAPSHOT = {
-  "fetchedAt": "2026-12-19T14:17+09:00",
+  "fetchedAt": "2026-12-19T21:16+09:00",
   "posts": [
+    {
+      "id": "2134213972014612643",
+      "text": "わかる～",
+      "date": "Sat Dec 19 09:07"
+    },
+    {
+      "id": "2134158990041128970",
+      "text": "株式会社にしてしまったことが敗因か。しないと成り立たなかったのなら経営の問題か。ベンダーロックインなシステム許容してしまった開発側の問題か。技術を魔法と勘違いしてるユーザーの問題か。",
+      "date": "Sat Dec 19 05:28"
+    },
     {
       "id": "2134144207174643818",
       "text": "そうそうこういうのこういうの。こういうのが好き。",
@@ -21,21 +31,6 @@ window.TWITTER_SNAPSHOT = {
       "id": "2133909701196943735",
       "text": "big地震",
       "date": "Fri Dec 18 12:58"
-    },
-    {
-      "id": "2133878189915287997",
-      "text": "海苔。この海苔が何なのか公開できる時が来るといいなあ。",
-      "date": "Fri Dec 18 10:53",
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ0Oy93bcAAnDYz.jpg?name=orig"
-        }
-      ]
-    },
-    {
-      "id": "2133855666679017575",
-      "text": "ばっくとぅーじゃふーちゃーおもしろかった。スーパーサイズミー見る。",
-      "date": "Fri Dec 18 09:23"
     }
   ]
 };
