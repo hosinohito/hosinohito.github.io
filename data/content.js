@@ -168,6 +168,22 @@ window.SITE_DATA = {
       ]
     },
     {
+      "id": "github-ppv3-hoshibetsu",
+      "group": "code",
+      "title": "Beat Saber PPv3 星別集計",
+      "category": "スコア集計",
+      "date": "2026.12",
+      "description": "ScoreSaberの成績を星帯ごとに集計。未クリア譜面や、精度の低い順のクリア済み譜面をプレイリストにできます。",
+      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases/tag/v1.0.0",
+      "image": "",
+      "symbol": "★",
+      "tags": [
+        "Beat Saber",
+        "ScoreSaber",
+        "Windows"
+      ]
+    },
+    {
       "id": "github-tanayomi",
       "group": "code",
       "title": "たなよみ",
@@ -341,6 +357,13 @@ window.SITE_DATA = {
     }
   ],
   "recent": [
+    {
+      "id": "github-repo-1503897993",
+      "date": "2026-12-20",
+      "source": "GitHub",
+      "title": "Beat Saber PPv3 星別集計 v1.0.0を公開",
+      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases/tag/v1.0.0"
+    },
     {
       "id": "github-kodamaita-v1-2-1",
       "date": "2026-11-26",
