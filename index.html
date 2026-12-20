@@ -81,8 +81,86 @@ html[data-season="christmas"] .section-icon {
 }
 html[data-season="christmas"] .side-diamond,
 html[data-season="christmas"] .section-number { color: var(--festive-fir); }
+
+/* Common Christmas colors throughout the existing desktop and mobile layout. */
+html[data-season="christmas"] {
+  --page: #f3efe7; --page-2: #f5eee8; --surface: #fffdf8;
+  --surface-muted: #f8f5ec; --surface-tint: #eef1e8;
+  --ink: #34483e; --heading: #2e5143; --muted: #58695e; --faint: #67766b;
+  --line: #dce4d8; --line-strong: #c3d3c6;
+  --accent: #759684; --accent-dark: #41675a; --accent-soft: #e5efe5;
+  --rose: #e1b7bc; --mint: #b2d0bb; --blue: #cbddd7;
+  --shadow: 0 15px 45px #25473711;
+  --festive-paper: #fff9ec; --festive-mint: #e6efe5; --festive-blush: #f5e6e7;
+}
+html[data-season="christmas"][data-tone="moss"] {
+  --page: #e6eee5; --page-2: #f0f3e9; --surface-tint: #e9f1e8; --festive-mint: #dceadf;
+}
+html[data-season="christmas"][data-tone="blue"] {
+  --page: #e6efed; --page-2: #eef3ee; --surface-tint: #eaf2ec; --festive-mint: #e0eee9;
+}
+html[data-season="christmas"] body {
+  background: radial-gradient(ellipse at 6% 2%, var(--festive-mint), transparent 47%),
+    radial-gradient(ellipse at 98% 14%, var(--festive-blush), transparent 40%),
+    radial-gradient(ellipse at 70% 94%, var(--festive-paper), transparent 43%), var(--page);
+}
+html[data-season="christmas"] .site-wrap {
+  background-color: #fffdf8e8; border-color: #fffffff0;
+  box-shadow: 0 24px 90px #27473620, 0 0 0 1px #c0cdbc55;
+}
+html[data-season="christmas"] .site-header { background-color: #fffdf8ef; }
+html[data-season="christmas"] .welcome {
+  background: var(--festive-frost), linear-gradient(111deg, var(--festive-paper), var(--festive-mint) 64%, var(--festive-blush));
+}
+html[data-season="christmas"] .side-heading,
+html[data-season="christmas"] .site-footer,
+html[data-season="christmas"] .marquee-line {
+  color: var(--festive-fir);
+  background: linear-gradient(90deg, var(--festive-mint), var(--festive-paper) 56%, var(--festive-blush));
+}
+html[data-season="christmas"] :is(.side-end,.side-nav a small,.counter-stars,.eyebrow,.welcome-signed,
+  .welcome h1 small,.section-heading h2 small,.heading-flourish,.results-decor,.note-index,.site-footer span) {
+  color: var(--festive-gold);
+}
+html[data-season="christmas"] :is(.nav-mark,.counter-digits,.section-linkline,.platform,.note-topic,.mini-arrow,.note-link,
+  .work-info .small-arrow,.pick-up-caption span,.activity-label,.marquee-line b) { color: var(--festive-fir); }
+html[data-season="christmas"] :is(.small-star,.featured-symbol,.pick-up-fallback,.marquee-line span:first-child,.marquee-line span:last-child) {
+  color: var(--festive-berry);
+}
+html[data-season="christmas"] :is(.work-info p,.note-body small,.activity-item p,.entry-topline,.entry-date) { color: var(--muted); }
+html[data-season="christmas"] :is(.welcome-links a,.pick-up,.work-entry,.featured-entry,.featured-media,
+ .profile-emblem,.mini-banner,.filter,.interest-tags span,.note-entry,.source-label,.no-results,.side-nav a) { border-color: var(--line); }
+html[data-season="christmas"] :is(.work-entry:hover,.featured-entry:hover,.pick-up:hover,.links-list li a:hover) { border-color: var(--accent); }
+html[data-season="christmas"] :is(.note-entry:hover,.side-nav a:hover,.filter.is-selected) { background: var(--accent-soft); }
+html[data-season="christmas"] :is(.filter,.filter.is-selected,.search-icon,.search-wrap input::placeholder,.filter span) { color: var(--festive-fir); }
+html[data-season="christmas"] :is(.interest-tags span,.source-label,.entry-tags span,.no-results,.note-entry:nth-child(2n)) {
+  background-color: var(--surface-tint); color: var(--muted);
+}
+html[data-season="christmas"] :is(.featured-entry,.work-entry,.mini-banner) {
+  background: linear-gradient(125deg, var(--surface-muted), var(--surface) 56%, var(--surface-tint));
+}
+html[data-season="christmas"] :is(.work-cover,.featured-media,.pick-up-image,.profile-emblem) {
+  background: radial-gradient(circle at 58% 30%, var(--festive-paper), var(--festive-mint) 88%);
+}
+html[data-season="christmas"] :is(.work-cover.cover-2,.work-cover.cover-4) {
+  background: radial-gradient(circle at 58% 30%, var(--festive-paper), var(--festive-blush) 92%);
+}
+html[data-season="christmas"] :is(.work-cover .cover-fallback,.profile-emblem span,.mini-banner) { color: var(--festive-fir); }
+html[data-season="christmas"] .work-entry::before,
+html[data-season="christmas"] .eyebrow-line { background: var(--line-strong); }
+html[data-season="christmas"] :is(.mark-lilac,.mark-mint,.source-tag,.source-tag.source-github,.source-tag.source-note) {
+  background: var(--festive-mint); color: var(--festive-fir);
+}
+html[data-season="christmas"] :is(.mark-rose,.source-tag.source-booth) {
+  background: var(--festive-blush); color: var(--festive-berry);
+}
+html[data-season="christmas"] :is(.mark-blue,.source-tag.source-twitter) {
+  background: var(--festive-paper); color: var(--festive-gold);
+}
+html[data-season="christmas"] .dot-pair i:first-child { background-color: #af5e67; }
+html[data-season="christmas"] .dot-pair i:last-child { background-color: #82a68f; }
 </style>
-<script defer="" src="data/content.js?v=release-links-20261220"></script><script defer="" src="data/twitter-snapshot.js"></script><script defer="" src="script.js?v=release-fallback-20261220"></script><script defer="" src="ui-sound.js?v=1667783d4b"></script><script defer="" src="sky-gallery.js?v=random-20261215"></script>
+<script defer="" src="data/content.js?v=release-links-20261220"></script><script defer="" src="data/twitter-snapshot.js"></script><script defer="" src="script.js?v=christmas-colors-20261221"></script><script defer="" src="ui-sound.js?v=1667783d4b"></script><script defer="" src="sky-gallery.js?v=random-20261215"></script>
 <title>ほしのひとのほーむぺーじ</title>
 <script defer src="wave-scatter.js?v=20261215-9"></script>
 </head>
