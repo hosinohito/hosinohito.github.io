@@ -15,6 +15,73 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <link href="style.css?v=works-retro-20261215" rel="stylesheet"/>
+<!-- Christmas decoration only. The base layout, links and theme switch are unchanged. -->
+<script id="christmas-date">
+(() => {
+  const jst = new Date(Date.now() + 9 * 3600000);
+  if (jst.getUTCMonth() === 11 && jst.getUTCDate() >= 20 && jst.getUTCDate() <= 25) {
+    document.documentElement.dataset.season = "christmas";
+  }
+})();
+</script>
+<style id="christmas-decor">
+html[data-season="christmas"] {
+  --festive-fir: #41675a;
+  --festive-berry: #a74e5d;
+  --festive-gold: #98713a;
+  --festive-garland: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22104%22%20height%3D%2216%22%20viewBox%3D%220%200%20104%2016%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20stroke%3D%22%2354796a%22%20stroke-width%3D%221.15%22%20d%3D%22M0%206Q26%2014%2052%206T104%206%22%2F%3E%3Cpath%20stroke%3D%22%23739583%22%20stroke-width%3D%221.15%22%20d%3D%22M9%208l-5-5m8%206%205-5m2%206-5-6m9%206%204-5m4%205-3-6m9%206%205-6m2%205-3-6m9%204%206-5m4%203-2-3m8%202%205-3m3%204-1-4m9%204%205-3m5%204-1-4m7%206%206-4%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23b75662%22%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%2211.25%22%20r%3D%221.85%22%2F%3E%3Ccircle%20cx%3D%2263%22%20cy%3D%225%22%20r%3D%221.7%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%226.5%22%20r%3D%221.7%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23bd9043%22%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2211.6%22%20r%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%224.1%22%20r%3D%221.45%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  --festive-frost: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22173%22%20height%3D%22131%22%20viewBox%3D%220%200%20173%20131%22%3E%3Cg%20fill%3D%22%23fff%22%20opacity%3D%22.9%22%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2218%22%20r%3D%221.2%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2213%22%20r%3D%221.2%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2285%22%20r%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%22116%22%20cy%3D%2266%22%20r%3D%221.2%22%2F%3E%3Ccircle%20cx%3D%22159%22%20cy%3D%22112%22%20r%3D%221.4%22%2F%3E%3Ccircle%20cx%3D%22149%22%20cy%3D%2238%22%20r%3D%221.7%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%22112%22%20r%3D%221%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2385a99d%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.47%22%3E%3Cpath%20d%3D%22M131%2091v14m-6-10.5%2012%207m0-7-12%207M42%2023v10m-4.3-7.5%208.6%205m0-5-8.6%205M76%2056v8m-3.5-6%207%204m0-4-7%204%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+html[data-season="christmas"] body {
+  background: radial-gradient(ellipse at 6% 2%, #dcebe4 0, transparent 47%),
+    radial-gradient(ellipse at 98% 14%, #f5e2e5 0, transparent 40%),
+    radial-gradient(ellipse at 70% 94%, #ede8f2 0, transparent 43%), var(--page);
+}
+html[data-season="christmas"] .window-bar {
+  background: linear-gradient(100deg, #e2eee6, #fffaf1 49%, #f5e6e9);
+  border-bottom-color: #d6e4da;
+}
+html[data-season="christmas"] .window-greeting { color: var(--festive-fir); }
+html[data-season="christmas"] .window-ornament { color: var(--festive-gold); }
+html[data-season="christmas"] .window-lights i:nth-child(1) { background-color: #bc6874; }
+html[data-season="christmas"] .window-lights i:nth-child(2) { background-color: #d8b56b; }
+html[data-season="christmas"] .window-lights i:nth-child(3) { background-color: #81ab95; }
+html[data-season="christmas"] .brand-icon {
+  color: #f6e2ac;
+  background: radial-gradient(circle at 34% 26%, #658e7b, #31594d 82%);
+  border-color: #729383;
+  box-shadow: inset 0 0 0 1px #ffffff35, 0 2px 6px #41675a26;
+}
+html[data-season="christmas"] .brand .brand-subtitle { color: var(--festive-fir); }
+html[data-season="christmas"] .sky-divider {
+  color: var(--festive-gold);
+  background: linear-gradient(90deg, #fffbf000, #fffbf0 18%, #fffbf0 82%, #fffbf000) center / 86px 100% no-repeat,
+    var(--festive-garland) repeat-x center / 104px 16px,
+    linear-gradient(90deg, #e7f0e9, #fffbf0 50%, #f5e5e8);
+  border-block-color: #dce5dc;
+}
+html[data-season="christmas"] .sky-divider > span {
+  border-top-color: transparent;
+}
+html[data-season="christmas"] .welcome {
+  border-color: #ddd9d8;
+  background: var(--festive-frost), linear-gradient(111deg, #fffdf7, #f1f8f3 61%, #f7edf1);
+}
+html[data-season="christmas"] .welcome::before { border-color: #9aac964d; }
+html[data-season="christmas"] .welcome h1 { color: var(--festive-fir); }
+html[data-season="christmas"] .welcome .title-spark,
+html[data-season="christmas"] .welcome-corner,
+html[data-season="christmas"] .sky-caption { color: var(--festive-gold); }
+html[data-season="christmas"] .welcome-sky { color: var(--festive-fir); }
+html[data-season="christmas"] .welcome-links a:first-child { background-color: #e5f1e9; }
+html[data-season="christmas"] .section-icon {
+  color: var(--festive-berry);
+  border-color: #ebd9dc;
+  background: linear-gradient(140deg, #faecee, #fff9eb);
+}
+html[data-season="christmas"] .side-diamond,
+html[data-season="christmas"] .section-number { color: var(--festive-fir); }
+</style>
 <script defer="" src="data/content.js?v=release-links-20261220"></script><script defer="" src="data/twitter-snapshot.js"></script><script defer="" src="script.js?v=release-fallback-20261220"></script><script defer="" src="ui-sound.js?v=1667783d4b"></script><script defer="" src="sky-gallery.js?v=random-20261215"></script>
 <title>ほしのひとのほーむぺーじ</title>
 <script defer src="wave-scatter.js?v=20261215-9"></script>
