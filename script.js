@@ -286,13 +286,20 @@
       const url = `https://api.github.com/users/${username}/repos?sort=pushed&direction=desc&per_page=60`;
       const repos = await fetchJSON(url,'github-repos-'+username,settings.refreshMinutes||20);
       if(!Array.isArray(repos)) return;
+      const productLinks = new Map();
+      for (const work of works) {
+        const match = /^https:\/\/github\.com\/([^/]+)\/([^/?#]+)(?:\/releases)?\/?$/i.exec(text(work?.url));
+        if (match && match[1].toLowerCase() === username.toLowerCase()) {
+          productLinks.set(match[2].toLowerCase(), work.url);
+        }
+      }
       const rows = repos.filter(repo => repo && !repo.fork && !repo.archived && repo.owner?.login?.toLowerCase() === username.toLowerCase())
         .map(repo => ({
           id: 'github-repo-' + repo.id,
           date: toJstDateISO(repo.pushed_at),
           source:'GitHub',
           title: `${repo.name} を更新`,
-          url:repo.html_url,
+          url:productLinks.get(String(repo.name).toLowerCase()) ?? repo.html_url,
         }))
         .filter(normalizeRecent);
       recentState.github=rows;
