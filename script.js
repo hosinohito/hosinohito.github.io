@@ -45,7 +45,7 @@
   // when the image provider blocks loading. Non-image entries use their symbol.
   function renderWorks() {
     const root = byId('works-grid');
-    if(!root) return;
+    if(!root || !Array.isArray(data?.works)) return;
     const entries = works.map((work, index) => {
       const entry = node('article', 'work-entry');
       entry.dataset.group = work.group === 'booth' ? 'booth' : 'code';
@@ -90,8 +90,8 @@
   // requires editing the layout. The same image URLs and link rules as the list.
   function renderFeaturedWorks(){
     const root=byId('featured-works');
-    if(!root)return;
-    const ids=Array.isArray(settings.featuredIds)?settings.featuredIds.slice(0,3):[];
+    if(!root || !Array.isArray(data?.works) || !Array.isArray(settings.featuredIds))return;
+    const ids=settings.featuredIds.slice(0,3);
     const cards=[];
     for(const id of ids){
       const work=works.find(entry=>entry.id===id);

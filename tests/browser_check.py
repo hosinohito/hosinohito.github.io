@@ -42,6 +42,12 @@ window.fetch = async function(url) {
 '''
 for key,obj in [('REPOS',REPOS),('TWEETS',TWEETS),('PROFILE',PROFILE),('WEATHER',WEATHER),('QUAKES',QUAKES)]:
     fetch_stub=fetch_stub.replace('__'+key+'__',json.dumps(obj,ensure_ascii=False))
+content_js=(SITE/'data/content.js').read_text('utf-8')
+works=json.loads(content_js.split('window.SITE_DATA =',1)[1].strip().rstrip(';'))['works']
+expected_urls=[work['url'] for work in works]
+expected_work_count=len(works)
+expected_booth_count=sum(work['group']=='booth' for work in works)
+fallback_html=html.replace('</body>','<script>'+fetch_stub+'</script><script>'+(SITE/'script.js').read_text('utf-8')+'</script></body>')
 scripts='<script>'+fetch_stub+'</script>'
 for path in ('data/content.js','data/twitter-snapshot.js','script.js','ui-sound.js'):
     scripts+='<script>'+(SITE/path).read_text('utf-8')+'</script>'
@@ -54,7 +60,7 @@ with sync_playwright() as p:
     desktop.route('**/*',lambda route:route.abort())
     desktop.on('pageerror',lambda err:errors.append(str(err)))
     desktop.set_content(html,wait_until='domcontentloaded')
-    desktop.wait_for_function('document.querySelectorAll(".work-entry").length === 15')
+    desktop.wait_for_function('count => document.querySelectorAll(".work-entry").length === count',arg=expected_work_count)
     desktop.wait_for_function('document.querySelectorAll(".tweet-entry").length >= 1')
     assert desktop.locator(".featured-entry").count()==2
     assert desktop.locator(".tweet-entry").count()>=1
@@ -62,7 +68,7 @@ with sync_playwright() as p:
     assert '29.9' not in desktop.locator('#weather-display').inner_text()
     assert '予報' not in desktop.locator('#weather-display').inner_text()
     assert not errors,errors
-    assert desktop.locator('.work-entry').count()==15
+    assert desktop.locator('.work-entry').count()==expected_work_count
     # Stars cover the viewport; sparkle density increases on pointer movement.
     desktop.wait_for_function('document.querySelectorAll(".falling-star").length >= 8')
     assert desktop.locator('.falling-star').count() <= 32
@@ -105,14 +111,14 @@ with sync_playwright() as p:
     assert desktop.locator('#time-greeting').inner_text()!='いらっしゃいませ。'
     assert desktop.locator('.profile-emblem img').count()==1
     desktop.locator('[data-filter="booth"]').click()
-    assert desktop.locator('.work-entry:visible').count()==6
+    assert desktop.locator('.work-entry:visible').count()==expected_booth_count
     desktop.locator('#work-search').fill('桜')
     assert desktop.locator('.work-entry:visible').count()==1
     desktop.locator('#work-search').fill('ありえない作品名')
     assert desktop.locator('#no-results').is_visible()
     desktop.locator('#work-search').fill('')
     desktop.locator('[data-filter="all"]').click()
-    assert desktop.locator('.work-entry:visible').count()==15
+    assert desktop.locator('.work-entry:visible').count()==expected_work_count
     samples=desktop.evaluate('''() => {
       const p=window.__siteChecks;
       const post=(id,user,text)=>({type:'status',id,author:{screen_name:user},created_at:'2026-11-15T04:00:00Z',text});
@@ -144,7 +150,7 @@ with sync_playwright() as p:
     mobile.route('**/*',lambda route:route.abort())
     mobile.on('pageerror',lambda err:errors.append(str(err)))
     mobile.set_content(html,wait_until='domcontentloaded')
-    mobile.wait_for_function('document.querySelectorAll(".work-entry").length === 15')
+    mobile.wait_for_function('count => document.querySelectorAll(".work-entry").length === count',arg=expected_work_count)
     mobile.screenshot(path='/mnt/data/hoshinohito-v9-mobile.png',full_page=True)
     assert not mobile.evaluate('document.documentElement.scrollWidth > window.innerWidth + 3'),'Mobile horizontal overflow'
     # Offline / third-party outage: manual records and all works remain visible.
@@ -158,11 +164,22 @@ with sync_playwright() as p:
     assert offline.locator('.recent-item').count()==5
     assert offline.locator('.featured-entry').count()==2
     assert offline.locator('.tweet-entry').count()>=1
-    assert offline.locator('.work-entry').count()==15
+    assert offline.locator('.work-entry').count()==expected_work_count
     assert offline.locator('.note-entry').count()==7
     assert offline.locator('.recent-item .source-twitter').count()==0
     assert '取得できません' in offline.locator('#quake-display').inner_text()
     assert not errors,errors
+    # If only content.js fails, JavaScript should keep the static works and PICK UP links.
+    no_data=browser.new_page(viewport={'width':900,'height':700})
+    no_data.route('**/*',lambda route:route.abort())
+    no_data.set_content(fallback_html,wait_until='domcontentloaded')
+    assert no_data.evaluate("typeof window.SITE_DATA === 'undefined'")
+    static_titles=no_data.locator('#works-grid .work-entry h3 > a').evaluate_all('(links) => links.map(a => a.href)')
+    static_covers=no_data.locator('#works-grid .work-entry > .work-cover').evaluate_all('(links) => links.map(a => a.href)')
+    assert static_titles==static_covers==expected_urls
+    assert no_data.locator('#results-count').inner_text()==str(expected_work_count)
+    assert no_data.locator('#featured-works .featured-entry[href="https://github.com/hosinohito/kodamaita/releases"]').count()==1
+    no_data.close()
     # Both providers must use current conditions, even when forecast data is present.
     oldline="else if(u.includes('api.open-meteo.com/')) data = " + json.dumps(WEATHER,ensure_ascii=False) + ';'
     assert oldline in fetch_stub,'Weather mock line missing; cannot verify Firefox fallback'
