@@ -715,7 +715,8 @@
   const themeButton=byId('tone-button');
   const savedTone=memoGet('hoshinohito-tone-v4');
   if(savedTone && tones.includes(savedTone))document.documentElement.dataset.tone=savedTone;
-  const toneLabels={lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'};
+  const festive=document.documentElement.dataset.season==='christmas';
+  const toneLabels=festive?{lilac:'キャンドル',moss:'モミの森',blue:'霜'}:{lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'};
   function updateToneLabel(){
     if(themeButton)themeButton.title=`配色: ${toneLabels[document.documentElement.dataset.tone]||'ラベンダー'}（クリックで切り替え）`;
   }
@@ -738,7 +739,7 @@
   let lastSparkleAt=0,particleCount=0,fallingCount=0;
   const MAX_SPARKLES=90;
   const MAX_FALLING=32;
-  const starColors=['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb'];
+  const starColors=festive?['#d79199','#98bfa5','#dec17d','#f4e6be','#bdd8c5','#e4aab1']:['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb'];
 
   function canAnimate(){return effectsEnabled&&!reducedMotion?.matches&&!document.hidden;}
   function updateEffectLabel(){
@@ -835,7 +836,7 @@
     for(let i=0;i<3;i++)addSparkle(event.clientX+(Math.random()-.5)*21,event.clientY+(Math.random()-.5)*21);
     if(Math.random()<.7)addSparkle(event.clientX+(Math.random()-.5)*27,event.clientY+(Math.random()-.5)*27);
   },{passive:true});
-  const wavePalette=[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]];
+  const wavePalette=festive?[[224,151,160],[154,201,169],[229,195,129],[182,211,189],[237,176,165],[224,213,173]]:[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]];
   function wavePalettePair(random=Math.random){
     const start=Math.floor(random()*wavePalette.length);
     let end=Math.floor(random()*(wavePalette.length-1));
