@@ -174,7 +174,7 @@ window.SITE_DATA = {
       "category": "スコア集計",
       "date": "2026.12",
       "description": "ScoreSaberの成績を星帯ごとに集計。未クリア譜面や、精度の低い順のクリア済み譜面をプレイリストにできます。",
-      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases/tag/v1.0.0",
+      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases",
       "image": "",
       "symbol": "★",
       "tags": [
@@ -222,7 +222,7 @@ window.SITE_DATA = {
       "category": "モーションキャプチャー",
       "date": "public",
       "description": "いつものVRChatアバターをWebカメラ1台で動かし、OBSへ。表情・手指・PhysBoneの表現にも取り組むWindows向けソフト。",
-      "url": "https://github.com/hosinohito/tanakacap",
+      "url": "https://github.com/hosinohito/tanakacap/releases",
       "image": "",
       "symbol": "◉",
       "tags": [
@@ -362,14 +362,14 @@ window.SITE_DATA = {
       "date": "2026-12-20",
       "source": "GitHub",
       "title": "Beat Saber PPv3 星別集計 v1.0.0を公開",
-      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases/tag/v1.0.0"
+      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases"
     },
     {
       "id": "github-kodamaita-v1-2-1",
       "date": "2026-11-26",
       "source": "GitHub",
       "title": "こだま板（仮）1.2.1を公開",
-      "url": "https://github.com/hosinohito/kodamaita/releases/tag/v1.2.1"
+      "url": "https://github.com/hosinohito/kodamaita/releases"
     },
     {
       "id": "github-tanayomi-20261125",
