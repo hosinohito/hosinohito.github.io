@@ -168,6 +168,22 @@ window.SITE_DATA = {
       ]
     },
     {
+      "id": "github-hoshinohinode",
+      "group": "code",
+      "title": "HoshinoHinode",
+      "category": "3D空間",
+      "date": "2026.12",
+      "description": "正月の神社から初日の出と富士山を眺めるBeat Saber用カスタムプラットフォーム。一富士二鷹三茄子、動く荒波と灯籠。",
+      "url": "https://github.com/hosinohito/HoshinoHinodeBeatSaberPlatForm/releases",
+      "image": "https://raw.githubusercontent.com/hosinohito/HoshinoHinodeBeatSaberPlatForm/main/docs/preview.png",
+      "symbol": "☀",
+      "tags": [
+        "Beat Saber",
+        "3D空間",
+        "プラットフォーム"
+      ]
+    },
+    {
       "id": "github-ppv3-hoshibetsu",
       "group": "code",
       "title": "Beat Saber PPv3 星別集計",
@@ -357,6 +373,13 @@ window.SITE_DATA = {
     }
   ],
   "recent": [
+    {
+      "id": "github-hoshinohinode-v1-0-0",
+      "date": "2026-12-24",
+      "source": "GitHub",
+      "title": "Beat Saber 正月プラットフォーム「HoshinoHinode」を公開",
+      "url": "https://github.com/hosinohito/HoshinoHinodeBeatSaberPlatForm/releases"
+    },
     {
       "id": "github-repo-1503897993",
       "date": "2026-12-20",
