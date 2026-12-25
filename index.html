@@ -32,6 +32,8 @@
   // 2027-01-01 00:00 JST = 2026-12-31 15:00 UTC.
   // This is a one-way seasonal switch; it does not depend on the deployment time.
   const boundary = Date.parse("2027-01-01T00:00:00+09:00");
+  // Explicit, non-persistent preview for this URL only.
+  const previewNewYear = new URLSearchParams(window.location.search).get("preview") === "newyear";
   const root = document.documentElement;
   const now = Date.now();
   if (now < boundary) {
@@ -44,7 +46,7 @@
   function checkNewYear() {
     clearTimeout(timer);
     const remaining = boundary - Date.now();
-    if (remaining > 0) {
+    if (!previewNewYear && remaining > 0) {
       timer = setTimeout(checkNewYear, Math.min(remaining, 2147483647));
       return;
     }
