@@ -715,12 +715,15 @@
   const themeButton=byId('tone-button');
   const savedTone=memoGet('hoshinohito-tone-v4');
   if(savedTone && tones.includes(savedTone))document.documentElement.dataset.tone=savedTone;
-  const festive=document.documentElement.dataset.season==='christmas';
-  const toneLabels=festive?{lilac:'キャンドル',moss:'モミの森',blue:'霜'}:{lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'};
+  const currentSeason=()=>document.documentElement.dataset.season || 'default';
+  const seasonalToneLabels={christmas:{lilac:'キャンドル',moss:'モミの森',blue:'霜'},newyear:{lilac:'初日の出',moss:'松',blue:'新年の空'},default:{lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'}};
+  function seasonalValue(palettes){return palettes[currentSeason()]||palettes.default;}
   function updateToneLabel(){
-    if(themeButton)themeButton.title=`配色: ${toneLabels[document.documentElement.dataset.tone]||'ラベンダー'}（クリックで切り替え）`;
+    const labels=seasonalValue(seasonalToneLabels);
+    if(themeButton)themeButton.title=`配色: ${labels[document.documentElement.dataset.tone]||labels.lilac}（クリックで切り替え）`;
   }
   updateToneLabel();
+  document.addEventListener('site-season-change',updateToneLabel);
   themeButton?.addEventListener('click',()=>{
     const current=document.documentElement.dataset.tone;
     const next=tones[(tones.indexOf(current)+1)%tones.length];
@@ -739,7 +742,8 @@
   let lastSparkleAt=0,particleCount=0,fallingCount=0;
   const MAX_SPARKLES=90;
   const MAX_FALLING=32;
-  const starColors=festive?['#d79199','#98bfa5','#dec17d','#f4e6be','#bdd8c5','#e4aab1']:['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb'];
+  const seasonalStarColors={christmas:['#d79199','#98bfa5','#dec17d','#f4e6be','#bdd8c5','#e4aab1'],newyear:['#d18b77','#ddbb77','#b6c8a1','#f5e6c5','#b5c8d9','#e5b3a1'],default:['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb']};
+  function pickStarColor(){const colors=seasonalValue(seasonalStarColors);return colors[Math.floor(Math.random()*colors.length)];}
 
   function canAnimate(){return effectsEnabled&&!reducedMotion?.matches&&!document.hidden;}
   function updateEffectLabel(){
@@ -773,7 +777,7 @@
     particle.style.animationDuration=`${duration}s`;
     particle.style.setProperty('--dx',`${dx}px`);
     particle.style.setProperty('--dy',`${dy}px`);
-    particle.style.setProperty('--spark-color',starColors[Math.floor(Math.random()*starColors.length)]);
+    particle.style.setProperty('--spark-color',pickStarColor());
     effectLayer.append(particle);
     particleCount++;
     const clean=()=>{
@@ -799,7 +803,7 @@
     star.style.setProperty('--fall-drift',`${(Math.random()-.5)*135}px`);
     star.style.setProperty('--fall-rotation',`${110+Math.random()*250}deg`);
     star.style.setProperty('--fall-opacity',`${.38+Math.random()*.26}`);
-    star.style.setProperty('--fall-color',starColors[Math.floor(Math.random()*starColors.length)]);
+    star.style.setProperty('--fall-color',pickStarColor());
     if(startPartway)star.style.animationDelay=`-${Math.random()*duration*.92}s`;
     effectLayer.append(star);
     fallingCount++;
@@ -836,8 +840,9 @@
     for(let i=0;i<3;i++)addSparkle(event.clientX+(Math.random()-.5)*21,event.clientY+(Math.random()-.5)*21);
     if(Math.random()<.7)addSparkle(event.clientX+(Math.random()-.5)*27,event.clientY+(Math.random()-.5)*27);
   },{passive:true});
-  const wavePalette=festive?[[224,151,160],[154,201,169],[229,195,129],[182,211,189],[237,176,165],[224,213,173]]:[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]];
+  const wavePalettes={christmas:[[224,151,160],[154,201,169],[229,195,129],[182,211,189],[237,176,165],[224,213,173]],newyear:[[199,115,93],[219,176,98],[142,174,130],[225,193,138],[158,185,203],[231,162,132]],default:[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]]};
   function wavePalettePair(random=Math.random){
+    const wavePalette=seasonalValue(wavePalettes);
     const start=Math.floor(random()*wavePalette.length);
     let end=Math.floor(random()*(wavePalette.length-1));
     if(end>=start)end++;

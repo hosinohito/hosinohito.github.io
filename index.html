@@ -26,13 +26,39 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <link href="style.css?v=works-retro-20261215" rel="stylesheet"/>
-<!-- Christmas decoration only. The base layout, links and theme switch are unchanged. -->
-<script id="christmas-date">
+<!-- Seasonal decoration only: the New Year theme switches at 2027-01-01 00:00 JST. -->
+<script id="season-date">
 (() => {
-  const jst = new Date(Date.now() + 9 * 3600000);
-  if (jst.getUTCMonth() === 11 && jst.getUTCDate() >= 20 && jst.getUTCDate() <= 25) {
-    document.documentElement.dataset.season = "christmas";
+  // 2027-01-01 00:00 JST = 2026-12-31 15:00 UTC.
+  // This is a one-way seasonal switch; it does not depend on the deployment time.
+  const boundary = Date.parse("2027-01-01T00:00:00+09:00");
+  const root = document.documentElement;
+  const now = Date.now();
+  if (now < boundary) {
+    const jst = new Date(now + 9 * 3600000);
+    if (jst.getUTCMonth() === 11 && jst.getUTCDate() >= 20 && jst.getUTCDate() <= 25) {
+      root.dataset.season = "christmas";
+    }
   }
+  let timer;
+  function checkNewYear() {
+    clearTimeout(timer);
+    const remaining = boundary - Date.now();
+    if (remaining > 0) {
+      timer = setTimeout(checkNewYear, Math.min(remaining, 2147483647));
+      return;
+    }
+    if (root.dataset.season !== "newyear") {
+      root.dataset.season = "newyear";
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#f6eee1");
+      document.dispatchEvent(new Event("site-season-change"));
+    }
+  }
+  checkNewYear();
+  window.addEventListener("pageshow", checkNewYear);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) checkNewYear();
+  });
 })();
 </script>
 <style id="christmas-decor">
@@ -171,7 +197,135 @@ html[data-season="christmas"] :is(.mark-blue,.source-tag.source-twitter) {
 html[data-season="christmas"] .dot-pair i:first-child { background-color: #af5e67; }
 html[data-season="christmas"] .dot-pair i:last-child { background-color: #82a68f; }
 </style>
-<script defer="" src="data/content.js?v=hinode-20261224"></script><script defer="" src="data/twitter-snapshot.js"></script><script defer="" src="script.js?v=christmas-colors-20261221"></script><script defer="" src="ui-sound.js?v=1667783d4b"></script><script defer="" src="sky-gallery.js?v=random-20261215"></script>
+<style id="newyear-decor">
+/* 正月飾り: the existing layout, content and controls remain in place. */
+html[data-season="newyear"] {
+  --ny-paper: #fff8e9; --ny-blush: #f1dbce; --ny-tint: #f0e9d7;
+  --ny-red: #9f4439; --ny-gold: #8e6c30; --ny-pine: #4f6d58;
+  --ny-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22120%22%20height%3D%2220%22%20viewBox%3D%220%200%20120%2020%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-width%3D%221.15%22%3E%3Cpath%20stroke%3D%22%23b56555%22%20d%3D%22M0%206C21%206%2026%2015%2043%2015S65%206%2083%206s20%209%2037%209M0%209c21%200%2026%209%2043%209S65%209%2083%209s20%209%2037%209%22%2F%3E%3Cpath%20stroke%3D%22%23b28b45%22%20d%3D%22M0%2015C21%2015%2026%206%2043%206S65%2015%2083%2015s20-9%2037-9M0%2012c21%200%2026-9%2043-9s22%209%2040%209%2020-9%2037-9%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23d8ba76%22%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2210.5%22%20r%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22103%22%20cy%3D%2210.5%22%20r%3D%221.6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  --ny-waves: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2272%22%20height%3D%2236%22%20viewBox%3D%220%200%2072%2036%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23aa8247%22%20stroke-width%3D%22.8%22%20opacity%3D%22.14%22%3E%3Cpath%20d%3D%22M-36%2036a36%2036%200%200%201%2072%200m-63%200a27%2027%200%200%201%2054%200m-45%200a18%2018%200%200%201%2036%200m-27%200a9%209%200%200%201%2018%200M0%2018a36%2036%200%200%201%2072%200M9%2018a27%2027%200%200%201%2054%200M18%2018a18%2018%200%200%201%2036%200M27%2018a9%209%200%200%201%2018%200M36%2036a36%2036%200%200%201%2072%200M45%2036a27%2027%200%200%201%2054%200M54%2036a18%2018%200%200%201%2036%200M63%2036a9%209%200%200%201%2018%200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  --page: #f7f0e5; --page-2: #f5ece0; --surface: #fffdfa;
+  --surface-muted: #faf5e9; --surface-tint: #f5ead9;
+  --ink: #51433b; --heading: #69382f; --muted: #755e4e; --faint: #8a735e;
+  --line: #e5d6bd; --line-strong: #ceb78d;
+  --accent: #bf7863; --accent-dark: #914439; --accent-soft: #f8e6da;
+  --rose: #d99e93; --mint: #adc4ab; --blue: #c4d2df;
+  --shadow: 0 15px 45px #77512f13;
+}
+html[data-season="newyear"][data-tone="moss"] {
+  --page: #e9eee3; --page-2: #edf0e4; --surface-tint: #e8eedf;
+  --ny-tint: #dfe8d4; --heading: #455e4b; --ink: #435747;
+  --muted: #5a6d5c; --faint: #71836c;
+  --line: #d5dfcb; --line-strong: #b7c6aa;
+  --accent: #87a180; --accent-dark: #4f6d58; --accent-soft: #e3ebdc;
+}
+html[data-season="newyear"][data-tone="blue"] {
+  --page: #e8edf2; --page-2: #eff0ec; --surface-tint: #e8edf2;
+  --ny-tint: #dce7ed; --heading: #41576e; --ink: #425365;
+  --muted: #5e7183; --faint: #768795;
+  --line: #d5dfe5; --line-strong: #b6c7d4;
+  --accent: #8ca7b9; --accent-dark: #526b83; --accent-soft: #e3edf1;
+}
+html[data-season="newyear"] body {
+  background: radial-gradient(ellipse at 20% 4%, #f5d8a65c, transparent 48%),
+    radial-gradient(ellipse at 96% 14%, var(--ny-tint), transparent 44%),
+    var(--ny-waves), var(--page);
+}
+html[data-season="newyear"] .site-wrap {
+  background: #fffdfaeb; border-color: #ffffffd9; box-shadow: 0 24px 90px #76533119, 0 0 0 1px #d2bca340;
+}
+html[data-season="newyear"] .site-header { background: #fffdfaef; }
+html[data-season="newyear"] .window-bar {
+  background: linear-gradient(98deg, var(--ny-blush), var(--ny-paper) 52%, var(--ny-tint));
+  border-bottom-color: var(--line);
+}
+html[data-season="newyear"] .window-greeting { color: var(--ink); }
+html[data-season="newyear"] .window-ornament { color: var(--ny-gold); }
+html[data-season="newyear"] .window-lights i:nth-child(1) { background: #bd6b5b; }
+html[data-season="newyear"] .window-lights i:nth-child(2) { background: #d5ae63; }
+html[data-season="newyear"] .window-lights i:nth-child(3) { background: #88a381; }
+html[data-season="newyear"] .brand-icon {
+  color: #fff2ca; background: radial-gradient(circle at 32% 26%, #bc7060, #9c4238 88%);
+  border-color: #b46b56; box-shadow: inset 0 0 0 1px #f4d7b368, 0 2px 6px #a8523230;
+}
+html[data-season="newyear"] .brand .brand-subtitle { color: var(--ny-gold); }
+html[data-season="newyear"] .sky-divider {
+  color: var(--ny-gold);
+  background: linear-gradient(90deg, #fff8e900, var(--ny-paper) 19%, var(--ny-paper) 81%, #fff8e900) center / 90px 100% no-repeat,
+    var(--ny-ribbon) repeat-x center / 120px 20px,
+    linear-gradient(90deg, var(--ny-blush), var(--ny-paper) 50%, var(--ny-tint));
+  border-color: var(--line);
+}
+html[data-season="newyear"] .sky-divider > span { border-top-color: transparent; }
+html[data-season="newyear"] .welcome {
+  border-color: var(--line);
+  background: radial-gradient(ellipse at 83% 13%, #efd29866, transparent 54%),
+    var(--ny-waves), linear-gradient(111deg, #fffdf7, var(--ny-paper) 56%, var(--ny-tint));
+}
+html[data-season="newyear"] .welcome::before { border-color: #b99a574c; }
+html[data-season="newyear"] .welcome h1 { color: var(--heading); }
+html[data-season="newyear"] .welcome .eyebrow::after {
+  content: "迎春";
+  display: inline-block; flex: none; border: 1px solid #c78c73; border-radius: 3px;
+  padding: 3px 6px 4px; background: #fff8ea; color: var(--ny-red);
+  font: 700 10px 'Zen Maru Gothic', Meiryo, sans-serif; letter-spacing: .14em; line-height: 1;
+}
+html[data-season="newyear"] .welcome .title-spark,
+html[data-season="newyear"] .welcome-corner, html[data-season="newyear"] .sky-caption { color: var(--ny-gold); }
+html[data-season="newyear"] .welcome-links a:first-child { background: var(--accent-soft); }
+html[data-season="newyear"] .welcome-sky { color: var(--accent-dark); }
+html[data-season="newyear"] .section-icon {
+  color: var(--ny-red); border-color: #e8cabb;
+  background: linear-gradient(140deg, #fae5db, var(--ny-paper));
+}
+html[data-season="newyear"] .side-heading,
+html[data-season="newyear"] .site-footer,
+html[data-season="newyear"] .marquee-line {
+  color: var(--accent-dark);
+  background: linear-gradient(90deg, var(--ny-tint), var(--ny-paper) 58%, var(--ny-blush));
+}
+html[data-season="newyear"] :is(.side-end,.side-nav a small,.counter-stars,.eyebrow,.welcome-signed,
+  .welcome h1 small,.section-heading h2 small,.heading-flourish,.results-decor,.note-index,.site-footer span) { color: var(--ny-gold); }
+html[data-season="newyear"] :is(.nav-mark,.counter-digits,.section-linkline,.platform,.note-topic,.mini-arrow,.note-link,
+  .small-arrow,.pick-up-caption span,.activity-label,.marquee-line b,.section-number,.side-diamond) { color: var(--accent-dark); }
+html[data-season="newyear"] :is(.small-star,.featured-symbol,.pick-up-fallback,.marquee-line span:first-child,.marquee-line span:last-child) { color: var(--ny-red); }
+html[data-season="newyear"] :is(.work-info p,.note-body small,.activity-item p,.entry-topline,.entry-date) { color: var(--muted); }
+html[data-season="newyear"] :is(.welcome-links a,.pick-up,.work-entry,.featured-entry,.featured-media,
+  .profile-emblem,.mini-banner,.filter,.interest-tags span,.note-entry,.source-label,.no-results,.side-nav a) { border-color: var(--line); }
+html[data-season="newyear"] :is(.work-entry:hover,.featured-entry:hover,.pick-up:hover,.links-list li a:hover) { border-color: var(--accent); }
+html[data-season="newyear"] :is(.note-entry:hover,.side-nav a:hover,.filter.is-selected) { background: var(--accent-soft); }
+html[data-season="newyear"] :is(.filter,.search-icon,.search-wrap input::placeholder,.filter span) { color: var(--accent-dark); }
+html[data-season="newyear"] :is(.interest-tags span,.source-label,.entry-tags span,.no-results,.note-entry:nth-child(2n)) {
+  background-color: var(--surface-tint); color: var(--muted);
+}
+html[data-season="newyear"] :is(.featured-entry,.work-entry,.mini-banner) {
+  background: linear-gradient(125deg, var(--surface-muted), var(--surface) 56%, var(--surface-tint));
+}
+html[data-season="newyear"] :is(.work-cover,.featured-media,.pick-up-image,.profile-emblem) {
+  background: radial-gradient(circle at 58% 30%, var(--ny-paper), var(--ny-tint) 88%);
+}
+html[data-season="newyear"] :is(.work-cover.cover-2,.work-cover.cover-4) {
+  background: radial-gradient(circle at 58% 30%, var(--ny-paper), var(--ny-blush) 92%);
+}
+html[data-season="newyear"] :is(.work-cover .cover-fallback,.profile-emblem span,.mini-banner) { color: var(--accent-dark); }
+html[data-season="newyear"] .work-entry::before,
+html[data-season="newyear"] .eyebrow-line { background: var(--line-strong); }
+html[data-season="newyear"] :is(.mark-lilac,.mark-mint,.source-tag,.source-tag.source-github,.source-tag.source-note) {
+  background: var(--ny-tint); color: var(--accent-dark);
+}
+html[data-season="newyear"] :is(.mark-rose,.source-tag.source-booth) {
+  background: var(--ny-blush); color: var(--ny-red);
+}
+html[data-season="newyear"] :is(.mark-blue,.source-tag.source-twitter) {
+  background: var(--ny-paper); color: var(--ny-gold);
+}
+html[data-season="newyear"] .dot-pair i:first-child { background: #b96b59; }
+html[data-season="newyear"] .dot-pair i:last-child { background: #77946f; }
+@media(max-width:730px) {
+  html[data-season="newyear"] .site-wrap { border:0; box-shadow:none; }
+}
+</style>
+<script defer="" src="data/content.js?v=hinode-20261224"></script><script defer="" src="data/twitter-snapshot.js"></script><script defer="" src="script.js?v=newyear-20270101"></script><script defer="" src="ui-sound.js?v=1667783d4b"></script><script defer="" src="sky-gallery.js?v=random-20261215"></script>
 <title>ほしのひとのほーむぺーじ</title>
 <script defer src="wave-scatter.js?v=20261215-9"></script>
 </head>
