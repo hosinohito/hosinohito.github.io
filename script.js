@@ -716,7 +716,7 @@
   const savedTone=memoGet('hoshinohito-tone-v4');
   if(savedTone && tones.includes(savedTone))document.documentElement.dataset.tone=savedTone;
   const currentSeason=()=>document.documentElement.dataset.season || 'default';
-  const seasonalToneLabels={christmas:{lilac:'キャンドル',moss:'モミの森',blue:'霜'},newyear:{lilac:'初日の出',moss:'松',blue:'新年の空'},default:{lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'}};
+  const seasonalToneLabels={christmas:{lilac:'キャンドル',moss:'モミの森',blue:'霜'},newyear:{lilac:'初日の出',moss:'松',blue:'新年の空'},"setsubun":{"lilac":"豆まき","moss":"青鬼","blue":"冬の空"},"hinamatsuri":{"lilac":"桃の花","moss":"若草","blue":"雛あられ"},"entrance":{"lilac":"桜","moss":"新緑","blue":"春の空"},"childrensday":{"lilac":"鯉のぼり","moss":"柏の葉","blue":"五月晴れ"},"rainy":{"lilac":"紫陽花","moss":"雨の葉","blue":"雨粒"},"tanabata":{"lilac":"星空","moss":"笹の葉","blue":"天の川"},"sea":{"lilac":"海","moss":"潮風","blue":"青空"},"obon":{"lilac":"夕暮れ","moss":"蓮","blue":"灯籠"},"halloween":{"lilac":"かぼちゃ","moss":"秋の森","blue":"夜空"},default:{lilac:'ラベンダー',moss:'ミント',blue:'ブルーグレー'}};
   function seasonalValue(palettes){return palettes[currentSeason()]||palettes.default;}
   function updateToneLabel(){
     const labels=seasonalValue(seasonalToneLabels);
@@ -742,7 +742,7 @@
   let lastSparkleAt=0,particleCount=0,fallingCount=0;
   const MAX_SPARKLES=90;
   const MAX_FALLING=32;
-  const seasonalStarColors={christmas:['#d79199','#98bfa5','#dec17d','#f4e6be','#bdd8c5','#e4aab1'],newyear:['#d18b77','#ddbb77','#b6c8a1','#f5e6c5','#b5c8d9','#e5b3a1'],default:['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb']};
+  const seasonalStarColors={christmas:['#d79199','#98bfa5','#dec17d','#f4e6be','#bdd8c5','#e4aab1'],newyear:['#d18b77','#ddbb77','#b6c8a1','#f5e6c5','#b5c8d9','#e5b3a1'],"setsubun":["#b86650","#577781","#e3b569","#d4a396","#92a7ad","#ebcb96"],"hinamatsuri":["#c5819c","#92a879","#e2be73","#dcb3c4","#b8c6a8","#ebd29d"],"entrance":["#ca8ca8","#89a886","#9db4d5","#dfbacb","#b2c6b0","#bacbe2"],"childrensday":["#6285a9","#7caa84","#d69b78","#a1b6cb","#aac8af","#e2b9a1"],"rainy":["#8a88b8","#6f9f98","#9dbedb","#b9b8d4","#a1c1bc","#bad2e6"],"tanabata":["#777eb9","#79a591","#d6b76e","#adb2d5","#a8c5b8","#e2cd9a"],"sea":["#5ea4bf","#77b5ae","#e6b76f","#9ec8d9","#a7cfca","#eecd9a"],"obon":["#ad88b4","#8fa98c","#e2b375","#ceb8d2","#b6c7b4","#ebca9e"],"halloween":["#ce8850","#8c9a70","#aa8bb8","#e2b896","#b4bda2","#c4aecd"],default:['#c2a8dc','#a9cdd5','#e3bdce','#b9cbea','#d8c7ab','#dbd5eb']};
   function pickStarColor(){const colors=seasonalValue(seasonalStarColors);return colors[Math.floor(Math.random()*colors.length)];}
 
   function canAnimate(){return effectsEnabled&&!reducedMotion?.matches&&!document.hidden;}
@@ -840,7 +840,7 @@
     for(let i=0;i<3;i++)addSparkle(event.clientX+(Math.random()-.5)*21,event.clientY+(Math.random()-.5)*21);
     if(Math.random()<.7)addSparkle(event.clientX+(Math.random()-.5)*27,event.clientY+(Math.random()-.5)*27);
   },{passive:true});
-  const wavePalettes={christmas:[[224,151,160],[154,201,169],[229,195,129],[182,211,189],[237,176,165],[224,213,173]],newyear:[[199,115,93],[219,176,98],[142,174,130],[225,193,138],[158,185,203],[231,162,132]],default:[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]]};
+  const wavePalettes={christmas:[[224,151,160],[154,201,169],[229,195,129],[182,211,189],[237,176,165],[224,213,173]],newyear:[[199,115,93],[219,176,98],[142,174,130],[225,193,138],[158,185,203],[231,162,132]],"setsubun":[[184,102,80],[87,119,129],[227,181,105],[212,163,150],[146,167,173],[235,203,150]],"hinamatsuri":[[197,129,156],[146,168,121],[226,190,115],[220,179,196],[184,198,168],[235,210,157]],"entrance":[[202,140,168],[137,168,134],[157,180,213],[223,186,203],[178,198,176],[186,203,226]],"childrensday":[[98,133,169],[124,170,132],[214,155,120],[161,182,203],[170,200,175],[226,185,161]],"rainy":[[138,136,184],[111,159,152],[157,190,219],[185,184,212],[161,193,188],[186,210,230]],"tanabata":[[119,126,185],[121,165,145],[214,183,110],[173,178,213],[168,197,184],[226,205,154]],"sea":[[94,164,191],[119,181,174],[230,183,111],[158,200,217],[167,207,202],[238,205,154]],"obon":[[173,136,180],[143,169,140],[226,179,117],[206,184,210],[182,199,180],[235,202,158]],"halloween":[[206,136,80],[140,154,112],[170,139,184],[226,184,150],[180,189,162],[196,174,205]],default:[[210,130,177],[161,136,210],[125,162,218],[102,174,196],[118,184,157],[168,187,112],[224,164,114],[216,137,133]]};
   function wavePalettePair(random=Math.random){
     const wavePalette=seasonalValue(wavePalettes);
     const start=Math.floor(random()*wavePalette.length);
