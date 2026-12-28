@@ -14,7 +14,10 @@ window.SITE_DATA = {
     "githubUser": "hosinohito",
     "recentCount": 5,
     "weatherDefault": "tokyo",
-    "featuredIds": ["booth-9137355", "github-kodamaita"],
+    "featuredIds": [
+      "booth-9137355",
+      "github-kodamaita"
+    ],
     "weatherCities": [
       {
         "id": "tokyo",
@@ -189,7 +192,7 @@ window.SITE_DATA = {
       "title": "Beat Saber PPv3 星別集計",
       "category": "スコア集計",
       "date": "2026.12",
-      "description": "ScoreSaberの成績を星帯ごとに集計。未クリア譜面や、精度の低い順のクリア済み譜面をプレイリストにできます。",
+      "description": "ScoreSaberの成績を星帯ごとに集計し、プレイリストを作成。PPv2.9とv3の星の上昇幅が大きい上位100譜面も比較できます。",
       "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases",
       "image": "",
       "symbol": "★",
@@ -200,11 +203,59 @@ window.SITE_DATA = {
       ]
     },
     {
+      "id": "github-kodamaita-beatsaber",
+      "group": "code",
+      "title": "こだま板 for Beat Saber",
+      "category": "Beat Saber Mod",
+      "date": "2026.12",
+      "description": "こだま板のスレッドをゲーム内で読み、レスに書かれた譜面キーから曲情報の確認や譜面の取得ができます。",
+      "url": "https://github.com/hosinohito/KodamaitaBeatSaber/releases",
+      "image": "",
+      "symbol": "◌",
+      "tags": [
+        "Beat Saber",
+        "掲示板",
+        "Mod"
+      ]
+    },
+    {
+      "id": "github-beatsaber-japanese-font-fix",
+      "group": "code",
+      "title": "Beat Saber Japanese Font Fix",
+      "category": "Beat Saber Mod",
+      "date": "2026.12",
+      "description": "日本語のかな・漢字に游ゴシック UI を優先して使い、文字サイズのばらつきを抑えるMod。",
+      "url": "https://github.com/hosinohito/BeatSaberJapaneseFontFix/releases",
+      "image": "",
+      "symbol": "あ",
+      "tags": [
+        "Beat Saber",
+        "日本語",
+        "フォント"
+      ]
+    },
+    {
+      "id": "github-trackpoint-chord",
+      "group": "code",
+      "title": "TrackPointChord",
+      "category": "Windows 入力支援",
+      "date": "2026.12",
+      "description": "ThinkPad Compact Bluetooth Keyboard の中ボタンを使いやすくし、左右ボタン同時押しでスクロールできるツール。",
+      "url": "https://github.com/hosinohito/TrackPointChord/releases",
+      "image": "",
+      "symbol": "↕",
+      "tags": [
+        "Windows",
+        "TrackPoint",
+        "入力"
+      ]
+    },
+    {
       "id": "github-tanayomi",
       "group": "code",
       "title": "たなよみ",
       "category": "チャット読み上げ",
-      "date": "2026.11",
+      "date": "2026.12",
       "description": "Twitch・YouTubeのチャットを日本語で読み上げるアプリ。OS標準音声やUTAU音源に対応し、C#とAvaloniaで開発。",
       "url": "https://github.com/hosinohito/tanayomi",
       "image": "",
@@ -236,7 +287,7 @@ window.SITE_DATA = {
       "group": "code",
       "title": "TanakaCap",
       "category": "モーションキャプチャー",
-      "date": "public",
+      "date": "2026.12",
       "description": "いつものVRChatアバターをWebカメラ1台で動かし、OBSへ。表情・手指・PhysBoneの表現にも取り組むWindows向けソフト。",
       "url": "https://github.com/hosinohito/tanakacap/releases",
       "image": "",
@@ -312,23 +363,47 @@ window.SITE_DATA = {
       ]
     },
     {
-      "id": "github-fantasyphilamentformation",
+      "id": "github-sleepwithtwitch",
       "group": "code",
-      "title": "FantasyPhilamentFormation",
-      "category": "Unityプロジェクト",
-      "date": "public",
-      "description": "Udonの入ったUnityプロジェクト。SampleSceneも入っています。",
-      "url": "https://github.com/hosinohito/FantasyPhilamentFormation",
+      "title": "sleepWithTwitch",
+      "category": "Chrome拡張",
+      "date": "2026.09",
+      "description": "Twitchを見ながら寝落ちするとき、レイド先へ移動すると音量を自動で1%以下に抑える拡張機能。",
+      "url": "https://github.com/hosinohito/sleepWithTwitch/releases",
       "image": "",
-      "symbol": "☼",
+      "symbol": "☾",
       "tags": [
-        "Unity",
-        "実験",
-        "ソースコード"
+        "Twitch",
+        "Chrome",
+        "音量"
       ]
     }
   ],
   "notes": [
+    {
+      "category": "Beat Saber / エッセイ",
+      "title": "[プレゼント付き!] #BeatSaber とリハビリテーション",
+      "description": "Beat Saberと体の動かし方について、2026年アドベントカレンダーの記事。",
+      "url": "https://note.com/tanakamitaina/n/n1d3194f5f1b7"
+    },
+    {
+      "category": "Beat Saber / 上達",
+      "title": "#BeatSaberはタイミングゲー",
+      "description": "ノーツの切り方とタイミングについて。",
+      "url": "https://note.com/tanakamitaina/n/n2b2ac4675705"
+    },
+    {
+      "category": "Beat Saber / 読みもの",
+      "title": "#BeatSaber 手首を痛めないコツ",
+      "description": "セイバーを振るときの手首の使い方についてのメモ。",
+      "url": "https://note.com/tanakamitaina/n/nbbf216b3e429"
+    },
+    {
+      "category": "Beat Saber / 読みもの",
+      "title": "#BeatSaber 痛めた手首の治し方",
+      "description": "プレイに伴う手首の痛みについての個人の記録。",
+      "url": "https://note.com/tanakamitaina/n/n0653bf099670"
+    },
     {
       "category": "VRChat / 制作",
       "title": "アバターのお洋服着せ替えVRMの作り方",
@@ -374,6 +449,48 @@ window.SITE_DATA = {
   ],
   "recent": [
     {
+      "id": "github-kodamaita-mod-alpha27",
+      "date": "2026-12-28",
+      "source": "GitHub",
+      "title": "こだま板 for Beat Saber alpha.27を公開",
+      "url": "https://github.com/hosinohito/KodamaitaBeatSaber/releases/tag/v0.1.0-alpha.27"
+    },
+    {
+      "id": "github-japanese-font-alpha2",
+      "date": "2026-12-28",
+      "source": "GitHub",
+      "title": "Beat Saber 日本語フォント修正Modを公開",
+      "url": "https://github.com/hosinohito/BeatSaberJapaneseFontFix/releases/tag/v0.1.0-alpha.2"
+    },
+    {
+      "id": "github-kodamaita-v2-0-11",
+      "date": "2026-12-28",
+      "source": "GitHub",
+      "title": "こだま板（β）2.0.11を公開",
+      "url": "https://github.com/hosinohito/kodamaita/releases/tag/v2.0.11"
+    },
+    {
+      "id": "github-trackpoint-v1-0-2",
+      "date": "2026-12-27",
+      "source": "GitHub",
+      "title": "TrackPointChord 1.0.2を公開",
+      "url": "https://github.com/hosinohito/TrackPointChord/releases/tag/v1.0.2"
+    },
+    {
+      "id": "github-ppv3-v1-1-0",
+      "date": "2026-12-27",
+      "source": "GitHub",
+      "title": "Beat Saber PPv2.9 / v3 星比較を追加",
+      "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases/tag/v1.1.0"
+    },
+    {
+      "id": "note-beatsaber-rehabilitation-2026",
+      "date": "2026-12-24",
+      "source": "note",
+      "title": "[プレゼント付き!] #BeatSaber とリハビリテーション",
+      "url": "https://note.com/tanakamitaina/n/n1d3194f5f1b7"
+    },
+    {
       "id": "github-hoshinohinode-v1-0-0",
       "date": "2026-12-24",
       "source": "GitHub",
@@ -386,6 +503,13 @@ window.SITE_DATA = {
       "source": "GitHub",
       "title": "Beat Saber PPv3 星別集計 v1.0.0を公開",
       "url": "https://github.com/hosinohito/PPV3HoshibetsuSyuukei/releases"
+    },
+    {
+      "id": "github-tanakacap-v0-1-7",
+      "date": "2026-12-01",
+      "source": "GitHub",
+      "title": "TanakaCap 0.1.7を公開",
+      "url": "https://github.com/hosinohito/tanakacap/releases/tag/v0.1.7"
     },
     {
       "id": "github-kodamaita-v1-2-1",
@@ -444,18 +568,18 @@ window.SITE_DATA = {
       "url": "https://booth.pm/ja/items/5380824"
     },
     {
-      "id": "booth-eye-2023",
-      "date": "2023-08",
-      "source": "BOOTH",
-      "title": "多結晶風きらきらアイテクスチャを公開",
-      "url": "https://booth.pm/ja/items/4991077"
-    },
-    {
       "id": "note-tips-2023",
       "date": "2023-08-07",
       "source": "note",
       "title": "Beat Saberの各得点獲得までのTips",
       "url": "https://note.com/tanakamitaina/n/nb2db47418bdc"
+    },
+    {
+      "id": "booth-eye-2023",
+      "date": "2023-08",
+      "source": "BOOTH",
+      "title": "多結晶風きらきらアイテクスチャを公開",
+      "url": "https://booth.pm/ja/items/4991077"
     }
   ]
 };
