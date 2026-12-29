@@ -449,6 +449,20 @@ window.SITE_DATA = {
   ],
   "recent": [
     {
+      "id": "github-kodamaita-mod-alpha31",
+      "date": "2026-12-30",
+      "source": "GitHub",
+      "title": "こだま板 for Beat Saber alpha.31を公開",
+      "url": "https://github.com/hosinohito/KodamaitaBeatSaber/releases/tag/v0.1.0-alpha.31"
+    },
+    {
+      "id": "github-japanese-font-alpha4-songrowfix-alpha1",
+      "date": "2026-12-30",
+      "source": "GitHub",
+      "title": "Beat Saber 日本語フォント修正Mod alpha.4・曲名表示修正Mod alpha.1を公開",
+      "url": "https://github.com/hosinohito/BeatSaberJapaneseFontFix/releases/tag/v0.1.0-alpha.4"
+    },
+    {
       "id": "github-kodamaita-mod-alpha28",
       "date": "2026-12-28",
       "source": "GitHub",
