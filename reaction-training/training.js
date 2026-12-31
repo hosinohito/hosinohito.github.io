@@ -127,7 +127,7 @@ class TrainingEngine{
       this.block=[];
       const old=this.level;this.level=Math.min(MAX,Math.max(MIN,this.level+shift));shift=this.level-old;
     }
-    return {row,shift,rateShift,level:this.level};
+    return {row,shift,rateShift,level:this.level,missed:expected.filter(([hand])=>!Object.hasOwn(t.answers,hand)).map(([hand])=>hand)};
   }
   discard(){this.trial=null;}
 }
@@ -143,9 +143,11 @@ function mount(){
   function currentSettings(){return {level:engine?engine.level:Number(select.value),mode:engine?engine.mode:mode.value,rate:engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue()};}
   let autoRate=12;
   function currentHand(){return handMode(handSelect.value);}
-  function renderHandMode(){for(const hand of hands){const visible=currentHand()==="both"||currentHand()===hand;cards[hand].hidden=!visible;$(hand+"-touch").hidden=!visible;cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
+  function warn(hand){const card=cards[hand];if(!card||card.hidden)return;card.dataset.warning=card.dataset.warning==="a"?"b":"a";}
+  function clearWarning(){for(const hand of hands)delete cards[hand].dataset.warning;}
+  function renderHandMode(){clearWarning();for(const hand of hands){const visible=currentHand()==="both"||currentHand()===hand;cards[hand].hidden=!visible;$(hand+"-touch").hidden=!visible;cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
   function showTargets(t){for(const hand of hands){const card=cards[hand],arrow=arrows[hand],active=Object.hasOwn(t.targets,hand);card.dataset.active=String(active);if(active){arrow.textContent=directionGlyph[t.targets[hand]];arrow.setAttribute("aria-label",handNames[hand]+" "+directionGlyph[t.targets[hand]]);card.dataset.phase=card.dataset.phase==="0"?"1":"0";card.style.setProperty("--period",t.period+"ms");}else{arrow.removeAttribute("aria-label");}}}
-  function restDisplay(){for(const hand of hands){cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
+  function restDisplay(){clearWarning();for(const hand of hands){cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
   function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
   function fmt(n){return n===null?"—":Math.round(n)+" ms";}
   function rate(v){return v.count?Math.round(v.rate*100)+"% ("+v.correct+"/"+v.count+")":"—";}
@@ -183,6 +185,7 @@ function mount(){
       showTargets(t);
       later(()=>{
         const r=engine.finish();if(!r)return;
+        for(const hand of r.missed)warn(hand);
         records.append(r.row,currentSettings());if(records.error)$("saved-status").textContent="ブラウザへの保存に失敗しました。練習は続けられます。";
         gap=true;
         setLevel();if(r.shift||r.rateShift){const changes=[];if(r.shift)changes.push(r.shift>0?"レベルを上げました":"レベルを下げました");if(r.rateShift)changes.push("例外割合 "+engine.exceptionRate+"%");note.textContent=changes.join(" ／ ");}
@@ -209,7 +212,9 @@ function mount(){
   }
   function input(hand,direction){
     if(state!=="running"||gap)return;
-    if(engine.trial)engine.respond(hand,direction,performance.now()-started);
+    const t=engine.trial;if(!t)return;
+    const rt=performance.now()-started;
+    if(engine.respond(hand,direction,rt)&&(t.targets[hand]!==direction||rt<65))warn(hand);
   }
   document.addEventListener("keydown",event=>{
     if(event.key==="Escape"){suspend();return;}
