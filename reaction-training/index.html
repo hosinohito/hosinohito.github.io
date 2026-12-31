@@ -31,14 +31,15 @@
 <div class="exception-config"><label for="exception-mode">例外の割合 <select id="exception-mode"><option value="auto" selected>自動調整</option><option value="manual">手動指定</option></select></label><label for="exception-manual"><input type="range" min="0" max="50" step="1" value="12" id="exception-manual" disabled aria-label="手動の例外割合"><output id="manual-value" for="exception-manual">12%</output></label><span>設定：<strong class="num" id="exception-setting">自動 12%</strong></span><span>実際（完了分）：<strong class="num" id="exception-actual">—</strong></span></div>
 <div class="stage"><div id="arrow" class="arrow" aria-live="off">—</div></div>
 <div class="touch" aria-label="タッチ操作"><button data-direction="0" type="button" aria-label="左">←</button><button data-direction="1" type="button" aria-label="上">↑</button><button data-direction="2" type="button" aria-label="右">→</button><button data-direction="3" type="button" aria-label="下">↓</button></div>
-<div class="help"><p>矢印と同じ方向の <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> キーを押してください。<kbd>Esc</kbd> で一時停止。</p><p>規則的な順番に、時々別の方向が混ざります。見えてから押してください。レベルは成績に応じて自動で変わります。例外の割合は初期12%で、適応状況に応じて8〜24%に自動調整するか、0〜50%で固定できます。</p><p>成績・レベルは保存、送信しません。次に遊ぶときは最後のレベルを自分で選んでください。</p></div>
+<div class="help"><p>矢印と同じ方向の <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> キーを押してください。<kbd>Esc</kbd> で一時停止。</p><p>規則的な順番に、時々別の方向が混ざります。見えてから押してください。レベルは成績に応じて自動で変わります。例外の割合は初期12%で、適応状況に応じて8〜24%に自動調整するか、0〜50%で固定できます。</p><p>成績・到達レベル・例外割合の設定は、このブラウザ内に保存します。次回は最後のレベルから始められます。外部には送信しません。</p></div>
 </section>
 <section class="summary" id="summary" aria-label="直近の成績" hidden>
 <h2>直近の成績（最大120回）</h2><table><thead><tr><th scope="col">配置</th><th scope="col">正答率</th><th scope="col">反応時間（中央値）</th></tr></thead><tbody><tr><th scope="row">規則通り</th><td id="normal-rate">—</td><td id="normal-time">—</td></tr><tr><th scope="row">例外</th><td id="unexpected-rate">—</td><td id="unexpected-time">—</td></tr></tbody></table>
-<p>例外による反応時間の差：<strong id="difference">—</strong>　先行入力：<span id="early-count">0</span> 回</p><p>次回の開始レベル：<strong id="recommend">8</strong></p>
-</section><noscript><p>JavaScriptを有効にしてください。</p></noscript>
+<p>例外による反応時間の差：<strong id="difference">—</strong>　先行入力：<span id="early-count">0</span> 回</p><p>例外で予測した方向を押した割合：<strong id="prediction-error">—</strong>　例外後に通常の反応へ戻るまで：<strong id="recovery">—</strong></p><p>次回の開始レベル：<strong id="recommend">8</strong></p>
+</section>
+<section class="summary" aria-label="保存済みの訓練記録"><h2>訓練記録</h2><p id="saved-status" role="status">まだ記録がありません。</p><div style="overflow-x:auto"><table aria-label="訓練履歴"><thead><tr><th scope="col">日時</th><th scope="col">終了レベル</th><th scope="col">回数</th><th scope="col">規則通り</th><th scope="col">例外</th><th scope="col">予測方向の誤入力</th><th scope="col">例外後の復帰</th></tr></thead><tbody id="history"></tbody></table></div><p>直近30回の練習を表示しています。復帰は、直前8回以内の正答した通常配置の反応時間中央値＋25%以内に戻るまでの配置数を参考値として表示します。</p></section><noscript><p>JavaScriptを有効にしてください。</p></noscript>
 <p class="footer">✧ · ✳ · ✧　© hoshinohito</p>
 </main></div></div>
-<script src="training.js?v=20270101-slider" defer></script>
+<script src="training.js?v=20270101-local" defer></script>
 </body>
 </html>

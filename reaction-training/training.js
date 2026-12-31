@@ -7,7 +7,59 @@ function median(values){const a=values.slice().sort((x,y)=>x-y);return !a.length
 function measures(rows){
   const calc=kind=>{const selected=rows.filter(x=>x.exception===kind), good=selected.filter(x=>x.correct);return {count:selected.length,correct:good.length,rate:selected.length?good.length/selected.length:null,median:median(good.map(x=>x.rt))};};
   const normal=calc(false),unexpected=calc(true);
-  return {normal,unexpected,penalty:normal.median!==null&&unexpected.median!==null?unexpected.median-normal.median:null,anticipations:rows.filter(x=>x.anticipated).length,total:rows.length};
+  return {normal,unexpected,penalty:normal.median!==null&&unexpected.median!==null?unexpected.median-normal.median:null,anticipations:rows.filter(x=>x.anticipated).length,predictionErrors:rows.filter(x=>x.exception&&x.predictionError).length,recovery:recoveryMeasures(rows),total:rows.length};
+}
+
+function recoveryMeasures(rows){
+  const recovered=[];let baseline=[], pending=null;
+  for(const row of rows){
+    if(row.exception){const ref=median(baseline);pending=baseline.length>=4&&ref!==null?{target:ref*1.25,steps:0}:null;continue;}
+    if(pending){pending.steps++;if(row.correct&&row.rt<=pending.target){recovered.push(pending.steps);pending=null;}}
+    if(row.correct){baseline.push(row.rt);if(baseline.length>8)baseline.shift();}
+  }
+  return median(recovered);
+}
+
+const STORE_PREFIX="hoshinohito.reaction-training.v1.", SETTINGS_KEY=STORE_PREFIX+"settings", CHUNK_PREFIX=STORE_PREFIX+"chunk.";
+function cleanSettings(s){
+  if(!s||!Number.isInteger(s.level)||s.level<MIN||s.level>MAX)return null;
+  let mode=s.mode==="manual"?"manual":"auto", rate=Number(s.rate);
+  if(!Number.isFinite(rate))rate=12;
+  return {level:s.level,mode,rate:Math.round(Math.max(mode==="auto"?8:0,Math.min(mode==="auto"?24:50,rate)))};
+}
+function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.anticipated?1:0,r.predictionError?1:0,r.level,r.rate];}
+function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6]};}
+class TrainingStore{
+  constructor(storage){
+    this.storage=storage;this.error=false;this.sessions=new Map();this.settings=null;this.current=null;
+    try{
+      try{const raw=storage.getItem(SETTINGS_KEY);if(raw)this.settings=cleanSettings(JSON.parse(raw));}catch(_){this.error=true;}
+      for(let i=0;i<storage.length;i++){
+        const key=storage.key(i);if(!key||!key.startsWith(CHUNK_PREFIX))continue;
+        try{
+          const c=JSON.parse(storage.getItem(key));if(!c||typeof c.id!=="string"||!Number.isFinite(c.started)||!Number.isInteger(c.index)||c.index<0||!Array.isArray(c.rows)||c.rows.length>120||!c.rows.every(r=>Array.isArray(r)&&r.length===7&&r.every(Number.isFinite)))continue;
+          let s=this.sessions.get(c.id);if(!s){s={id:c.id,started:c.started,chunks:new Map()};this.sessions.set(c.id,s);}
+          s.chunks.set(c.index,c);
+        }catch(_){this.error=true;}
+      }
+    }catch(_){this.error=true;}
+    if(!this.settings){const latest=this.latest();if(latest)this.settings=cleanSettings(latest.settings);}
+  }
+  latest(){return this.history()[0]||null;}
+  history(){return Array.from(this.sessions.values()).map(s=>{
+    const chunks=Array.from(s.chunks.values()).sort((a,b)=>a.index-b.index);const rows=chunks.flatMap(c=>c.rows.map(unpackRow));return {started:s.started,rows,settings:chunks.at(-1)?.settings};
+  }).filter(s=>s.rows.length).sort((a,b)=>b.started-a.started);}
+  start(){const started=Date.now(),id=globalThis.crypto?.randomUUID?.()||started.toString(36)+"-"+Math.random().toString(36).slice(2);this.current={id,started,chunks:new Map()};}
+  saveSettings(s){this.settings=cleanSettings(s);try{this.storage.setItem(SETTINGS_KEY,JSON.stringify(this.settings));}catch(_){this.error=true;}}
+  append(row,settings){
+    if(!this.current)this.start();
+    const s=this.current;let index=s.chunks.size-1,chunk=s.chunks.get(index);
+    if(!chunk||chunk.rows.length===120){index++;chunk={id:s.id,started:s.started,index,rows:[]};s.chunks.set(index,chunk);}
+    chunk.rows.push(packRow(row));chunk.settings=cleanSettings(settings);this.sessions.set(s.id,s);
+    // Only the current block is rewritten; finished blocks remain intact.
+    try{this.storage.setItem(CHUNK_PREFIX+s.id+"."+index,JSON.stringify(chunk));}catch(_){this.error=true;}
+    this.saveSettings(settings);
+  }
 }
 
 class TrainingEngine{
@@ -24,14 +76,14 @@ class TrainingEngine{
   respond(direction,rt,anticipated=false){
     if(!this.trial||this.trial.answer)return false;
     const early=anticipated||rt<65;
-    this.trial.answer={correct:!early&&direction===this.trial.direction,rt:Math.max(0,rt),anticipated:early};
+    this.trial.answer={correct:!early&&direction===this.trial.direction,rt:Math.max(0,rt),anticipated:early,predictionError:this.trial.exception&&direction===this.trial.predicted};
     return true;
   }
   finish(){
     if(!this.trial)return null;
     const t=this.trial;this.trial=null;
     const answer=t.answer||{correct:false,rt:t.period,anticipated:false};
-    const row={exception:t.exception,...answer};
+    const row={exception:t.exception,...answer,level:this.level,rate:this.exceptionRate};
     this.rows.push(row);if(this.rows.length>120)this.rows.shift();
     this.block.push(row);this.completed++;if(row.exception)this.exceptions++;
     const stats=measures(this.block);
@@ -57,19 +109,37 @@ class TrainingEngine{
 function mount(){
   const $=id=>document.getElementById(id);
   const start=$("start"),pause=$("pause"),end=$("end"),select=$("initial-level"),arrow=$("arrow"),status=$("status"),lv=$("level"),speed=$("interval"),summary=$("summary"),note=$("note"),mode=$("exception-mode"),manual=$("exception-manual"),settingRate=$("exception-setting"),actualRate=$("exception-actual"),manualReadout=$("manual-value");
+  let storage=null;try{storage=window.localStorage;}catch(_){}
+  const records=new TrainingStore(storage);
   let engine=null, state="idle",timer=0,raf=0,token=0,started=0,gap=false,early=false;
   function cancel(){++token;clearTimeout(timer);cancelAnimationFrame(raf);timer=raf=0;gap=false;early=false;}
   function manualValue(){return Math.max(0,Math.min(50,Math.round(Number(manual.value)||0)));}
-  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?12:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
+  function currentSettings(){return {level:engine?engine.level:Number(select.value),mode:engine?engine.mode:mode.value,rate:engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue()};}
+  let autoRate=records.settings?.mode==="auto"?records.settings.rate:12;
+  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
   function fmt(n){return n===null?"—":Math.round(n)+" ms";}
   function rate(v){return v.count?Math.round(v.rate*100)+"% ("+v.correct+"/"+v.count+")":"—";}
   function refreshSummary(){
-    if(!engine){summary.hidden=true;return;}
-    const m=measures(engine.rows);summary.hidden=false;
+    const previous=engine?null:records.latest();const rows=engine?engine.rows:previous?.rows.slice(-120);
+    if(!rows||!rows.length){summary.hidden=true;return;}
+    const m=measures(rows);summary.hidden=false;
     $("normal-rate").textContent=rate(m.normal);$("unexpected-rate").textContent=rate(m.unexpected);
     $("normal-time").textContent=fmt(m.normal.median);$("unexpected-time").textContent=fmt(m.unexpected.median);
     $("difference").textContent=m.penalty===null?"—":(m.penalty>=0?"+":"")+Math.round(m.penalty)+" ms";
-    $("early-count").textContent=String(m.anticipations);$("recommend").textContent=String(engine.level);
+    $("early-count").textContent=String(m.anticipations);$("recommend").textContent=String(engine?engine.level:previous.settings.level);
+    $("prediction-error").textContent=m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"% ("+m.predictionErrors+"/"+m.unexpected.count+")":"—";
+    $("recovery").textContent=m.recovery===null?"—":m.recovery+" 配置";
+  }
+  function refreshHistory(){
+    const history=records.history(),tbody=$("history");tbody.replaceChildren();
+    for(const s of history.slice(0,30)){
+      const m=measures(s.rows),tr=document.createElement("tr");
+      for(const value of [new Date(s.started).toLocaleString("ja-JP"),s.settings?.level??"—",m.total,rate(m.normal),rate(m.unexpected),m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"%":"—",m.recovery===null?"—":m.recovery+" 配置"]){
+        const td=document.createElement("td");td.textContent=String(value);tr.append(td);
+      }
+      tbody.append(tr);
+    }
+    $("saved-status").textContent=records.error?"ブラウザへの保存に失敗した記録があります。このページ内では練習を続けられます。":history.length?history.length+" 回の練習 ／ "+history.reduce((n,s)=>n+s.rows.length,0).toLocaleString("ja-JP")+" 配置を保存済み":"まだ記録がありません。";
   }
   function controls(){start.textContent=state==="paused"?"再開":"開始";start.disabled=state==="running"||state==="countdown";pause.disabled=state!=="running"&&state!=="countdown";end.disabled=state==="idle"||state==="finished";select.disabled=state==="running"||state==="countdown"||state==="paused";mode.disabled=state==="running"||state==="countdown";manual.disabled=mode.disabled||mode.value!=="manual";}
   function frame(fn){const id=token;raf=requestAnimationFrame(()=>{if(id===token)fn();});}
@@ -84,6 +154,7 @@ function mount(){
       const blank=Math.min(45,Math.round(t.period*.13));
       later(()=>{
         const r=engine.finish();if(!r)return;
+        records.append(r.row,currentSettings());if(records.error)$("saved-status").textContent="ブラウザへの保存に失敗しました。練習は続けられます。";
         arrow.textContent="";arrow.removeAttribute("aria-label");gap=true;
         setLevel();if(r.shift||r.rateShift){const changes=[];if(r.shift)changes.push(r.shift>0?"レベルを上げました":"レベルを下げました");if(r.rateShift)changes.push("例外割合 "+engine.exceptionRate+"%");note.textContent=changes.join(" ／ ");}
         later(present,blank);
@@ -92,8 +163,8 @@ function mount(){
   }
   function begin(){
     if(state==="running"||state==="countdown")return;
-    if(state!=="paused")engine=new TrainingEngine(Number(select.value),Math.random,mode.value,manualValue());else{engine.step=0;engine.configure(mode.value,manualValue());}
-    cancel();state="countdown";controls();summary.hidden=true;setLevel();note.textContent="";status.textContent="準備";
+    if(state!=="paused"){engine=new TrainingEngine(Number(select.value),Math.random,mode.value,manualValue());if(engine.mode==="auto")engine.exceptionRate=autoRate;records.start();}else{engine.step=0;engine.configure(mode.value,manualValue());}
+    cancel();state="countdown";controls();summary.hidden=true;if(!records.error)$("saved-status").textContent="練習中の記録は自動保存します。";setLevel();note.textContent="";status.textContent="準備";
     let count=3;arrow.textContent=String(count);
     const tick=()=>{count--;if(count>0){arrow.textContent=String(count);later(tick,1000);}
       else{state="running";status.textContent="練習中";controls();arrow.textContent="";present();}};
@@ -101,11 +172,11 @@ function mount(){
   }
   function suspend(reason="一時停止"){
     if(state!=="running"&&state!=="countdown")return;
-    cancel();engine.discard();state="paused";arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent=reason;controls();refreshSummary();
+    cancel();engine.discard();state="paused";arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent=reason;controls();refreshSummary();refreshHistory();
   }
   function finish(){
     if(!engine||state==="idle"||state==="finished")return;
-    cancel();engine.discard();state="finished";select.value=String(engine.level);setLevel();arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent="終了";controls();refreshSummary();
+    cancel();engine.discard();state="finished";select.value=String(engine.level);if(engine.mode==="auto")autoRate=engine.exceptionRate;setLevel();arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent="終了";controls();refreshSummary();refreshHistory();
   }
   function input(direction){
     if(state!=="running")return;
@@ -123,8 +194,9 @@ function mount(){
   window.addEventListener("blur",()=>suspend("画面を離れたため一時停止"));
   document.querySelectorAll("[data-direction]").forEach(button=>button.addEventListener("pointerdown",e=>{e.preventDefault();input(Number(button.dataset.direction));}));
   for(let n=MIN;n<=MAX;++n){const op=document.createElement("option");op.value=String(n);op.textContent="レベル "+n+"（"+interval(n)+" ms）";select.append(op);}
-  select.value="8";select.addEventListener("change",()=>{if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";controls();}setLevel();});
-  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();};mode.addEventListener("change",changeSettings);manual.addEventListener("input",changeSettings);manual.addEventListener("change",changeSettings);
-  start.addEventListener("click",begin);pause.addEventListener("click",()=>suspend());end.addEventListener("click",finish);controls();setLevel();
+  select.value=String(records.settings?.level??8);mode.value=records.settings?.mode??"auto";manual.value=String(records.settings?.rate??12);
+  select.addEventListener("change",()=>{if(state==="finished"){engine=null;state="idle";status.textContent="準備";controls();}setLevel();records.saveSettings(currentSettings());});
+  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();records.saveSettings(currentSettings());};mode.addEventListener("change",changeSettings);manual.addEventListener("input",changeSettings);manual.addEventListener("change",changeSettings);
+  start.addEventListener("click",begin);pause.addEventListener("click",()=>suspend());end.addEventListener("click",finish);controls();setLevel();refreshSummary();refreshHistory();
 }
 mount();
