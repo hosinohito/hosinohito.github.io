@@ -67,13 +67,15 @@ class TrainingStore{
 }
 
 class TrainingEngine{
-  constructor(level=8,random=Math.random,mode="auto",rate=12,hand="right"){this.hand=handMode(hand);this.handSteps={left:0,right:0};this.density=1;this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
+  constructor(level=8,random=Math.random,mode="auto",rate=12,hand="right"){this.hand=handMode(hand);this.handSteps={left:0,right:0};this.lastDirection={left:null,right:null};this.life=50;this.density=1;this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
   validRate(rate){return Math.max(0,Math.min(50,Math.round(Number(rate)||0)));}
   configure(mode,rate){const next=mode==="manual"?"manual":"auto";const value=next==="manual"?this.validRate(rate):this.mode==="auto"?this.exceptionRate:12;if(next!==this.mode||value!==this.exceptionRate){this.mode=next;this.exceptionRate=value;if(value===0)this.density=1;this.block=[];this.streak=0;}}
-  resetPattern(){this.step=0;this.handSteps={left:0,right:0};this.density=1;}
+  resetPattern(){this.step=0;this.handSteps={left:0,right:0};this.lastDirection={left:null,right:null};this.density=1;}
+  // Four strokes on one axis, then four on the other. Each hand reverses its own last actual direction when on the same axis (including after exceptions).
+  baseDirection(hand){const horizontal=Math.floor(this.handSteps[hand]/4)%2===1,last=this.lastDirection[hand];return last!==null&&(last%2===0)===horizontal?(last+2)%4:horizontal?(hand==="left"?2:0):1;}
   next(){
     const predictedHand=this.hand==="both"?hands[this.step%2]:this.hand;
-    const predictedDirection=this.handSteps[predictedHand]%4;
+    const predictedDirection=this.baseDirection(predictedHand);
     const exception=this.step>=(this.hand==="both"?8:4)&&this.random()<this.exceptionRate/100;
     let kind="normal",targets={[predictedHand]:predictedDirection};
     if(exception){
@@ -85,11 +87,11 @@ class TrainingEngine{
       }else{
         const choice=this.hand==="both"?Math.min(2,Math.floor((lottery-.4)*5)):0;
         if(choice===0){kind="direction";targets[predictedHand]=(predictedDirection+1+Math.min(2,Math.floor(this.random()*3)))%4;}
-        else if(choice===1){kind="hand";const other=predictedHand==="left"?"right":"left";targets={[other]:this.handSteps[other]%4};}
-        else{kind="both";targets={left:this.handSteps.left%4,right:this.handSteps.right%4};}
+        else if(choice===1){kind="hand";const other=predictedHand==="left"?"right":"left";targets={[other]:this.baseDirection(other)};}
+        else{kind="both";targets={left:this.baseDirection("left"),right:this.baseDirection("right")};}
       }
     }
-    for(const hand of Object.keys(targets))this.handSteps[hand]++;
+    for(const [hand,direction] of Object.entries(targets)){this.handSteps[hand]++;this.lastDirection[hand]=direction;}
     this.step++;
     return this.trial={predictedHand,predictedDirection,targets,exception,kind,period:Math.max(160,Math.round(interval(this.level)*this.density)),answers:{},anticipated:false,predictionError:false};
   }
@@ -97,7 +99,7 @@ class TrainingEngine{
     const t=this.trial;if(!t||!hands.includes(hand)||Object.hasOwn(t.answers,hand))return false;
     if(this.hand!=="both"&&hand!==this.hand)return false;
     const early=anticipated||rt<65;t.anticipated||=early;
-    t.answers[hand]={direction,rt:Math.max(0,rt)};
+    t.answers[hand]={direction,rt:Math.max(0,rt),early};
     if(t.exception&&t.kind!=="tempo"&&hand===t.predictedHand&&direction===t.predictedDirection&&t.targets[hand]!==direction)t.predictionError=true;
     if(t.kind==="hand"&&hand===t.predictedHand)t.predictionError=true;
     return true;
@@ -113,21 +115,29 @@ class TrainingEngine{
     this.rows.push(row);if(this.rows.length>120)this.rows.shift();
     this.block.push(row);this.completed++;if(row.exception)this.exceptions++;
     const stats=measures(this.block);
+    const oldLevel=this.level;let lifeLost=false;
+    const applyLife=delta=>{this.life=Math.min(100,this.life+delta);if(this.life<=0){this.life=50;this.level=Math.max(MIN,this.level-1);lifeLost=true;}};
+    // Evaluate each accepted cut in input order, then misses at the deadline.
+    // A wrong-hand attempt at the sole unanswered arrow is a bad cut, not also a miss.
+    let wrongHand=0;for(const [hand,answer] of answered){if(!Object.hasOwn(t.targets,hand))wrongHand++;applyLife(!answer.early&&t.targets[hand]===answer.direction?1:-10);}
+    for(const [hand] of expected)if(!Object.hasOwn(t.answers,hand)){if(expected.length===1&&wrongHand>0)wrongHand--;else applyLife(-15);}
     let shift=0,rateShift=0;
     if((this.block.length>=24&&(this.exceptionRate===0||stats.unexpected.count>=4)&&stats.normal.count>=16)||this.block.length>=96){
       const n=stats.normal.rate??0,e=stats.unexpected.rate;
       const enough=stats.unexpected.count>=4&&stats.normal.count>=16;
       const regularOnly=this.exceptionRate===0||(!enough&&this.block.length>=96);
       const challengeMedian=median(this.block.filter(r=>r.correct&&r.exception===enough).map(r=>r.rt/r.period));
-      if(n<.76||(enough&&e<.55)){shift=-1;this.streak=0;}
-      else if((enough||regularOnly)&&n>=.92&&(!enough||e>=.8)&&(challengeMedian??Infinity)<.82){
+      if(n<.76||(enough&&e<.55)){this.streak=0;}
+      else if(!lifeLost&&(enough||regularOnly)&&n>=.92&&(!enough||e>=.8)&&(challengeMedian??Infinity)<.82){
         shift=n===1&&(!enough||e===1)&&(challengeMedian??Infinity)<.55?2:1;this.streak=0;
       }else this.streak=0;
       if(this.mode==="auto"&&enough){const before=this.exceptionRate;if(n>=.92&&e>=.8)this.exceptionRate=Math.min(24,before+2);else if(n<.76||e<.55)this.exceptionRate=Math.max(8,before-2);rateShift=this.exceptionRate-before;}
       this.block=[];
-      const old=this.level;this.level=Math.min(MAX,Math.max(MIN,this.level+shift));shift=this.level-old;
+      this.level=Math.min(MAX,Math.max(MIN,this.level+shift));
     }
-    return {row,shift,rateShift,level:this.level,missed:expected.filter(([hand])=>!Object.hasOwn(t.answers,hand)).map(([hand])=>hand)};
+    if(lifeLost){this.block=[];this.streak=0;}
+    shift=this.level-oldLevel;
+    return {row,shift,rateShift,level:this.level,lifeLost,missed:expected.filter(([hand])=>!Object.hasOwn(t.answers,hand)).map(([hand])=>hand)};
   }
   discard(){this.trial=null;}
 }
@@ -148,7 +158,7 @@ function mount(){
   function renderHandMode(){clearWarning();for(const hand of hands){const visible=currentHand()==="both"||currentHand()===hand;cards[hand].hidden=!visible;$(hand+"-touch").hidden=!visible;cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
   function showTargets(t){for(const hand of hands){const card=cards[hand],arrow=arrows[hand],active=Object.hasOwn(t.targets,hand);card.dataset.active=String(active);if(active){arrow.textContent=directionGlyph[t.targets[hand]];arrow.setAttribute("aria-label",handNames[hand]+" "+directionGlyph[t.targets[hand]]);card.dataset.phase=card.dataset.phase==="0"?"1":"0";card.style.setProperty("--period",t.period+"ms");}else{arrow.removeAttribute("aria-label");}}}
   function restDisplay(){clearWarning();for(const hand of hands){cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
-  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
+  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const hp=engine?.life??50;const health=$("life-bar");health.setAttribute("aria-valuenow",String(hp));$("life-value").textContent=String(hp);$("life-fill").style.width=hp+"%";health.dataset.low=String(hp<=25);const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
   function fmt(n){return n===null?"—":Math.round(n)+" ms";}
   function rate(v){return v.count?Math.round(v.rate*100)+"% ("+v.correct+"/"+v.count+")":"—";}
   function refreshSummary(){
@@ -188,7 +198,7 @@ function mount(){
         for(const hand of r.missed)warn(hand);
         records.append(r.row,currentSettings());if(records.error)$("saved-status").textContent="ブラウザへの保存に失敗しました。練習は続けられます。";
         gap=true;
-        setLevel();if(r.shift||r.rateShift){const changes=[];if(r.shift)changes.push(r.shift>0?"レベルを上げました":"レベルを下げました");if(r.rateShift)changes.push("例外割合 "+engine.exceptionRate+"%");note.textContent=changes.join(" ／ ");}
+        setLevel();if(r.shift||r.rateShift||r.lifeLost){const changes=[];if(r.lifeLost)changes.push(r.shift<0?"ライフ切れ：レベルを下げました":"ライフ切れ：ライフ50で継続");else if(r.shift)changes.push("レベルを上げました");if(r.rateShift)changes.push("例外割合 "+engine.exceptionRate+"%");note.textContent=changes.join(" ／ ");}
         present();
       },t.period);
     });
