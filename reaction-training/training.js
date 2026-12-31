@@ -33,9 +33,9 @@ function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.ant
 function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6],kind:r[7]===1?"hand":r[7]===2?"both":r[0]===1?"direction":"normal"};}
 class TrainingStore{
   constructor(storage){
-    this.storage=storage;this.error=false;this.sessions=new Map();this.settings={};this.current=null;this.selectedHand="right";
+    this.storage=storage;this.error=false;this.sessions=new Map();this.settings={};this.current=null;this.selectedHand="both";
     try{
-      try{this.selectedHand=handMode(storage.getItem(HAND_KEY));}catch(_){this.error=true;}
+      try{const savedHand=storage.getItem(HAND_KEY);if(savedHand==="left"||savedHand==="right"||savedHand==="both")this.selectedHand=savedHand;}catch(_){this.error=true;}
       for(const hand of [...hands,"both"]){try{const raw=storage.getItem(settingsKey(hand));if(raw)this.settings[hand]=cleanSettings(JSON.parse(raw));}catch(_){this.error=true;}}
       for(let i=0;i<storage.length;i++){
         const key=storage.key(i);if(!key||!key.startsWith(CHUNK_PREFIX))continue;
