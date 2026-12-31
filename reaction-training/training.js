@@ -56,11 +56,11 @@ class TrainingEngine{
 
 function mount(){
   const $=id=>document.getElementById(id);
-  const start=$("start"),pause=$("pause"),end=$("end"),select=$("initial-level"),arrow=$("arrow"),status=$("status"),lv=$("level"),speed=$("interval"),summary=$("summary"),note=$("note"),mode=$("exception-mode"),manual=$("exception-manual"),settingRate=$("exception-setting"),actualRate=$("exception-actual");
+  const start=$("start"),pause=$("pause"),end=$("end"),select=$("initial-level"),arrow=$("arrow"),status=$("status"),lv=$("level"),speed=$("interval"),summary=$("summary"),note=$("note"),mode=$("exception-mode"),manual=$("exception-manual"),settingRate=$("exception-setting"),actualRate=$("exception-actual"),manualReadout=$("manual-value");
   let engine=null, state="idle",timer=0,raf=0,token=0,started=0,gap=false,early=false;
   function cancel(){++token;clearTimeout(timer);cancelAnimationFrame(raf);timer=raf=0;gap=false;early=false;}
   function manualValue(){return Math.max(0,Math.min(50,Math.round(Number(manual.value)||0)));}
-  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?12:manualValue();const displayedMode=engine?engine.mode:mode.value;settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
+  function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?12:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
   function fmt(n){return n===null?"—":Math.round(n)+" ms";}
   function rate(v){return v.count?Math.round(v.rate*100)+"% ("+v.correct+"/"+v.count+")":"—";}
   function refreshSummary(){
@@ -124,7 +124,7 @@ function mount(){
   document.querySelectorAll("[data-direction]").forEach(button=>button.addEventListener("pointerdown",e=>{e.preventDefault();input(Number(button.dataset.direction));}));
   for(let n=MIN;n<=MAX;++n){const op=document.createElement("option");op.value=String(n);op.textContent="レベル "+n+"（"+interval(n)+" ms）";select.append(op);}
   select.value="8";select.addEventListener("change",()=>{if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";controls();}setLevel();});
-  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();};mode.addEventListener("change",changeSettings);manual.addEventListener("change",changeSettings);
+  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();};mode.addEventListener("change",changeSettings);manual.addEventListener("input",changeSettings);manual.addEventListener("change",changeSettings);
   start.addEventListener("click",begin);pause.addEventListener("click",()=>suspend());end.addEventListener("click",finish);controls();setLevel();
 }
 mount();
