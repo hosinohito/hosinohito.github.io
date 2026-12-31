@@ -1,5 +1,5 @@
 "use strict";
-const keys=["ArrowLeft","ArrowUp","ArrowRight","ArrowDown"], directionGlyph=["←","↑","→","↓"], MIN=1, MAX=25;
+const rightKeys=["ArrowLeft","ArrowUp","ArrowRight","ArrowDown"],leftKeys=["a","w","d","s"],hands=["left","right"],handNames={left:"左手",right:"右手",both:"両手"},directionGlyph=["←","↑","→","↓"], MIN=1, MAX=25;
 function interval(level){return Math.max(235,Math.round(1300*Math.pow(.93,Math.max(0,Math.min(MAX,level)-1))));}
 
 function median(values){const a=values.slice().sort((x,y)=>x-y);return !a.length?null:(a[(a.length-1)>>1]+a[a.length>>1])/2;}
@@ -20,70 +20,89 @@ function recoveryMeasures(rows){
   return median(recovered);
 }
 
-const STORE_PREFIX="hoshinohito.reaction-training.v1.", SETTINGS_KEY=STORE_PREFIX+"settings", CHUNK_PREFIX=STORE_PREFIX+"chunk.";
+const STORE_PREFIX="hoshinohito.reaction-training.v1.", SETTINGS_KEY=STORE_PREFIX+"settings", CHUNK_PREFIX=STORE_PREFIX+"chunk.", HAND_KEY=STORE_PREFIX+"hand";
+function handMode(v){return v==="left"||v==="both"?v:"right";}
+function settingsKey(hand){return SETTINGS_KEY+(hand==="right"?"":"."+hand);}
 function cleanSettings(s){
   if(!s||!Number.isInteger(s.level)||s.level<MIN||s.level>MAX)return null;
   let mode=s.mode==="manual"?"manual":"auto", rate=Number(s.rate);
   if(!Number.isFinite(rate))rate=12;
   return {level:s.level,mode,rate:Math.round(Math.max(mode==="auto"?8:0,Math.min(mode==="auto"?24:50,rate)))};
 }
-function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.anticipated?1:0,r.predictionError?1:0,r.level,r.rate];}
-function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6]};}
+function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.anticipated?1:0,r.predictionError?1:0,r.level,r.rate,r.kind==="hand"?1:r.kind==="both"?2:r.exception?3:0];}
+function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6],kind:r[7]===1?"hand":r[7]===2?"both":r[0]===1?"direction":"normal"};}
 class TrainingStore{
   constructor(storage){
-    this.storage=storage;this.error=false;this.sessions=new Map();this.settings=null;this.current=null;
+    this.storage=storage;this.error=false;this.sessions=new Map();this.settings={};this.current=null;this.selectedHand="right";
     try{
-      try{const raw=storage.getItem(SETTINGS_KEY);if(raw)this.settings=cleanSettings(JSON.parse(raw));}catch(_){this.error=true;}
+      try{this.selectedHand=handMode(storage.getItem(HAND_KEY));}catch(_){this.error=true;}
+      for(const hand of [...hands,"both"]){try{const raw=storage.getItem(settingsKey(hand));if(raw)this.settings[hand]=cleanSettings(JSON.parse(raw));}catch(_){this.error=true;}}
       for(let i=0;i<storage.length;i++){
         const key=storage.key(i);if(!key||!key.startsWith(CHUNK_PREFIX))continue;
         try{
-          const c=JSON.parse(storage.getItem(key));if(!c||typeof c.id!=="string"||!Number.isFinite(c.started)||!Number.isInteger(c.index)||c.index<0||!Array.isArray(c.rows)||c.rows.length>120||!c.rows.every(r=>Array.isArray(r)&&r.length===7&&r.every(Number.isFinite)))continue;
-          let s=this.sessions.get(c.id);if(!s){s={id:c.id,started:c.started,chunks:new Map()};this.sessions.set(c.id,s);}
+          const c=JSON.parse(storage.getItem(key));if(!c||typeof c.id!=="string"||!Number.isFinite(c.started)||!Number.isInteger(c.index)||c.index<0||!Array.isArray(c.rows)||c.rows.length>120||!c.rows.every(r=>Array.isArray(r)&&(r.length===7||r.length===8)&&r.every(Number.isFinite)))continue;
+          let s=this.sessions.get(c.id);if(!s){s={id:c.id,started:c.started,hand:handMode(c.hand),chunks:new Map()};this.sessions.set(c.id,s);}
           s.chunks.set(c.index,c);
         }catch(_){this.error=true;}
       }
     }catch(_){this.error=true;}
-    if(!this.settings){const latest=this.latest();if(latest)this.settings=cleanSettings(latest.settings);}
+    for(const hand of [...hands,"both"]){if(!this.settings[hand]){const latest=this.latest(hand);if(latest)this.settings[hand]=cleanSettings(latest.settings);}}
   }
-  latest(){return this.history()[0]||null;}
-  history(){return Array.from(this.sessions.values()).map(s=>{
-    const chunks=Array.from(s.chunks.values()).sort((a,b)=>a.index-b.index);const rows=chunks.flatMap(c=>c.rows.map(unpackRow));return {started:s.started,rows,settings:chunks.at(-1)?.settings};
+  latest(hand){return this.history(hand)[0]||null;}
+  history(hand){return Array.from(this.sessions.values()).filter(s=>s.hand===handMode(hand)).map(s=>{
+    const chunks=Array.from(s.chunks.values()).sort((a,b)=>a.index-b.index);const rows=chunks.flatMap(c=>c.rows.map(unpackRow));return {started:s.started,hand:s.hand,rows,settings:chunks.at(-1)?.settings};
   }).filter(s=>s.rows.length).sort((a,b)=>b.started-a.started);}
-  start(){const started=Date.now(),id=globalThis.crypto?.randomUUID?.()||started.toString(36)+"-"+Math.random().toString(36).slice(2);this.current={id,started,chunks:new Map()};}
-  saveSettings(s){this.settings=cleanSettings(s);try{this.storage.setItem(SETTINGS_KEY,JSON.stringify(this.settings));}catch(_){this.error=true;}}
+  start(hand){const started=Date.now(),id=globalThis.crypto?.randomUUID?.()||started.toString(36)+"-"+Math.random().toString(36).slice(2);this.current={id,started,hand:handMode(hand),chunks:new Map()};}
+  choose(hand){this.selectedHand=handMode(hand);try{this.storage.setItem(HAND_KEY,this.selectedHand);}catch(_){this.error=true;}}
+  saveSettings(s,hand){hand=handMode(hand);this.settings[hand]=cleanSettings(s);try{this.storage.setItem(settingsKey(hand),JSON.stringify(this.settings[hand]));}catch(_){this.error=true;}}
   append(row,settings){
-    if(!this.current)this.start();
+    if(!this.current)this.start(this.selectedHand);
     const s=this.current;let index=s.chunks.size-1,chunk=s.chunks.get(index);
-    if(!chunk||chunk.rows.length===120){index++;chunk={id:s.id,started:s.started,index,rows:[]};s.chunks.set(index,chunk);}
+    if(!chunk||chunk.rows.length===120){index++;chunk={id:s.id,started:s.started,hand:s.hand,index,rows:[]};s.chunks.set(index,chunk);}
     chunk.rows.push(packRow(row));chunk.settings=cleanSettings(settings);this.sessions.set(s.id,s);
     // Only the current block is rewritten; finished blocks remain intact.
     try{this.storage.setItem(CHUNK_PREFIX+s.id+"."+index,JSON.stringify(chunk));}catch(_){this.error=true;}
-    this.saveSettings(settings);
+    this.saveSettings(settings,s.hand);
   }
 }
 
 class TrainingEngine{
-  constructor(level=8,random=Math.random,mode="auto",rate=12){this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
+  constructor(level=8,random=Math.random,mode="auto",rate=12,hand="right"){this.hand=handMode(hand);this.handSteps={left:0,right:0};this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
   validRate(rate){return Math.max(0,Math.min(50,Math.round(Number(rate)||0)));}
   configure(mode,rate){const next=mode==="manual"?"manual":"auto";const value=next==="manual"?this.validRate(rate):this.mode==="auto"?this.exceptionRate:12;if(next!==this.mode||value!==this.exceptionRate){this.mode=next;this.exceptionRate=value;this.block=[];this.streak=0;}}
+  resetPattern(){this.step=0;this.handSteps={left:0,right:0};}
   next(){
-    const predicted=this.step%4;
-    const exception=this.step>=4&&this.random()<this.exceptionRate/100;
-    const direction=exception?(predicted+1+Math.min(2,Math.floor(this.random()*3)))%4:predicted;
+    const predictedHand=this.hand==="both"?hands[this.step%2]:this.hand;
+    const predictedDirection=this.handSteps[predictedHand]%4;
+    const exception=this.step>=(this.hand==="both"?8:4)&&this.random()<this.exceptionRate/100;
+    let kind="normal",targets={[predictedHand]:predictedDirection};
+    if(exception){
+      const choice=this.hand==="both"?Math.min(2,Math.floor(this.random()*3)):0;
+      if(choice===0){kind="direction";targets[predictedHand]=(predictedDirection+1+Math.min(2,Math.floor(this.random()*3)))%4;}
+      else if(choice===1){kind="hand";const other=predictedHand==="left"?"right":"left";targets={[other]:this.handSteps[other]%4};}
+      else{kind="both";targets={left:this.handSteps.left%4,right:this.handSteps.right%4};}
+    }
+    for(const hand of Object.keys(targets))this.handSteps[hand]++;
     this.step++;
-    return this.trial={predicted,direction,exception,period:interval(this.level),answer:null};
+    return this.trial={predictedHand,predictedDirection,targets,exception,kind,period:interval(this.level),answers:{},anticipated:false,predictionError:false};
   }
-  respond(direction,rt,anticipated=false){
-    if(!this.trial||this.trial.answer)return false;
-    const early=anticipated||rt<65;
-    this.trial.answer={correct:!early&&direction===this.trial.direction,rt:Math.max(0,rt),anticipated:early,predictionError:this.trial.exception&&direction===this.trial.predicted};
+  respond(hand,direction,rt,anticipated=false){
+    const t=this.trial;if(!t||!hands.includes(hand)||Object.hasOwn(t.answers,hand))return false;
+    if(this.hand!=="both"&&hand!==this.hand)return false;
+    const early=anticipated||rt<65;t.anticipated||=early;
+    t.answers[hand]={direction,rt:Math.max(0,rt)};
+    if(t.exception&&hand===t.predictedHand&&direction===t.predictedDirection&&t.targets[hand]!==direction)t.predictionError=true;
+    if(t.kind==="hand"&&hand===t.predictedHand)t.predictionError=true;
     return true;
   }
   finish(){
     if(!this.trial)return null;
     const t=this.trial;this.trial=null;
-    const answer=t.answer||{correct:false,rt:t.period,anticipated:false};
-    const row={exception:t.exception,...answer,level:this.level,rate:this.exceptionRate};
+    const expected=Object.entries(t.targets), answered=Object.entries(t.answers);
+    const correct=!t.anticipated&&expected.length===answered.length&&expected.every(([hand,d])=>t.answers[hand]?.direction===d);
+    const rt=correct?Math.max(...answered.map(([,v])=>v.rt)):t.period;
+    const predictionError=t.predictionError||(t.kind==="both"&&answered.length===1&&t.answers[t.predictedHand]?.direction===t.predictedDirection);
+    const row={exception:t.exception,correct,rt,anticipated:t.anticipated,predictionError,kind:t.kind,level:this.level,rate:this.exceptionRate};
     this.rows.push(row);if(this.rows.length>120)this.rows.shift();
     this.block.push(row);this.completed++;if(row.exception)this.exceptions++;
     const stats=measures(this.block);
@@ -108,19 +127,23 @@ class TrainingEngine{
 
 function mount(){
   const $=id=>document.getElementById(id);
-  const start=$("start"),pause=$("pause"),end=$("end"),select=$("initial-level"),arrow=$("arrow"),status=$("status"),lv=$("level"),speed=$("interval"),summary=$("summary"),note=$("note"),mode=$("exception-mode"),manual=$("exception-manual"),settingRate=$("exception-setting"),actualRate=$("exception-actual"),manualReadout=$("manual-value");
+  const start=$("start"),pause=$("pause"),end=$("end"),select=$("initial-level"),handSelect=$("hand-mode"), countdown=$("countdown"), cards={left:$("left-card"),right:$("right-card")},arrows={left:$("left-arrow"),right:$("right-arrow")},status=$("status"),lv=$("level"),speed=$("interval"),summary=$("summary"),note=$("note"),mode=$("exception-mode"),manual=$("exception-manual"),settingRate=$("exception-setting"),actualRate=$("exception-actual"),manualReadout=$("manual-value");
   let storage=null;try{storage=window.localStorage;}catch(_){}
   const records=new TrainingStore(storage);
-  let engine=null, state="idle",timer=0,raf=0,token=0,started=0,gap=false,early=false;
-  function cancel(){++token;clearTimeout(timer);cancelAnimationFrame(raf);timer=raf=0;gap=false;early=false;}
+  let engine=null, state="idle",timer=0,raf=0,token=0,started=0,gap=false;
+  function cancel(){++token;clearTimeout(timer);cancelAnimationFrame(raf);timer=raf=0;gap=false;}
   function manualValue(){return Math.max(0,Math.min(50,Math.round(Number(manual.value)||0)));}
   function currentSettings(){return {level:engine?engine.level:Number(select.value),mode:engine?engine.mode:mode.value,rate:engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue()};}
-  let autoRate=records.settings?.mode==="auto"?records.settings.rate:12;
+  let autoRate=12;
+  function currentHand(){return handMode(handSelect.value);}
+  function renderHandMode(){for(const hand of hands){const visible=currentHand()==="both"||currentHand()===hand;cards[hand].hidden=!visible;$(hand+"-touch").hidden=!visible;cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
+  function showTargets(t){for(const hand of hands){const card=cards[hand],arrow=arrows[hand],active=Object.hasOwn(t.targets,hand);card.dataset.active=String(active);if(active){arrow.textContent=directionGlyph[t.targets[hand]];arrow.setAttribute("aria-label",handNames[hand]+" "+directionGlyph[t.targets[hand]]);card.dataset.phase=card.dataset.phase==="0"?"1":"0";card.style.setProperty("--period",t.period+"ms");}else{arrow.removeAttribute("aria-label");}}}
+  function restDisplay(){for(const hand of hands){cards[hand].dataset.active="false";arrows[hand].textContent="—";arrows[hand].removeAttribute("aria-label");}countdown.hidden=true;}
   function setLevel(){const n=engine?engine.level:Number(select.value);lv.textContent=String(n);speed.textContent=String(interval(n));const displayedRate=engine?engine.exceptionRate:mode.value==="auto"?autoRate:manualValue();const displayedMode=engine?engine.mode:mode.value;if(displayedMode==="auto")manual.value=String(displayedRate);manualReadout.textContent=manualValue()+"%";settingRate.textContent=(displayedMode==="auto"?"自動 ":"手動 ")+displayedRate+"%";actualRate.textContent=engine&&engine.completed?(100*engine.exceptions/engine.completed).toFixed(1)+"% ("+engine.exceptions+"/"+engine.completed+")":"—";}
   function fmt(n){return n===null?"—":Math.round(n)+" ms";}
   function rate(v){return v.count?Math.round(v.rate*100)+"% ("+v.correct+"/"+v.count+")":"—";}
   function refreshSummary(){
-    const previous=engine?null:records.latest();const rows=engine?engine.rows:previous?.rows.slice(-120);
+    const previous=engine?null:records.latest(currentHand());$("summary-hand").textContent=handNames[currentHand()];const rows=engine?engine.rows:previous?.rows.slice(-120);
     if(!rows||!rows.length){summary.hidden=true;return;}
     const m=measures(rows);summary.hidden=false;
     $("normal-rate").textContent=rate(m.normal);$("unexpected-rate").textContent=rate(m.unexpected);
@@ -129,9 +152,10 @@ function mount(){
     $("early-count").textContent=String(m.anticipations);$("recommend").textContent=String(engine?engine.level:previous.settings.level);
     $("prediction-error").textContent=m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"% ("+m.predictionErrors+"/"+m.unexpected.count+")":"—";
     $("recovery").textContent=m.recovery===null?"—":m.recovery+" 配置";
+    $("both-breakdown").hidden=currentHand()!=="both";for(const kind of ["direction","hand","both"]){const s=measures(rows.filter(r=>r.kind===kind)).unexpected;$(kind+"-rate").textContent=rate(s);$(kind+"-time").textContent=fmt(s.median);}
   }
   function refreshHistory(){
-    const history=records.history(),tbody=$("history");tbody.replaceChildren();
+    const history=records.history(currentHand()),tbody=$("history");$("history-hand").textContent=handNames[currentHand()];tbody.replaceChildren();
     for(const s of history.slice(0,30)){
       const m=measures(s.rows),tr=document.createElement("tr");
       for(const value of [new Date(s.started).toLocaleString("ja-JP"),s.settings?.level??"—",m.total,rate(m.normal),rate(m.unexpected),m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"%":"—",m.recovery===null?"—":m.recovery+" 配置"]){
@@ -141,7 +165,7 @@ function mount(){
     }
     $("saved-status").textContent=records.error?"ブラウザへの保存に失敗した記録があります。このページ内では練習を続けられます。":history.length?history.length+" 回の練習 ／ "+history.reduce((n,s)=>n+s.rows.length,0).toLocaleString("ja-JP")+" 配置を保存済み":"まだ記録がありません。";
   }
-  function controls(){start.textContent=state==="paused"?"再開":"開始";start.disabled=state==="running"||state==="countdown";pause.disabled=state!=="running"&&state!=="countdown";end.disabled=state==="idle"||state==="finished";select.disabled=state==="running"||state==="countdown"||state==="paused";mode.disabled=state==="running"||state==="countdown";manual.disabled=mode.disabled||mode.value!=="manual";}
+  function controls(){start.textContent=state==="paused"?"再開":"開始";start.disabled=state==="running"||state==="countdown";pause.disabled=state!=="running"&&state!=="countdown";end.disabled=state==="idle"||state==="finished";select.disabled=state==="running"||state==="countdown"||state==="paused";handSelect.disabled=select.disabled;mode.disabled=state==="running"||state==="countdown";manual.disabled=mode.disabled||mode.value!=="manual";}
   function frame(fn){const id=token;raf=requestAnimationFrame(()=>{if(id===token)fn();});}
   function later(fn,ms){const id=token;timer=setTimeout(()=>{if(id===token)fn();},ms);}
   function present(){
@@ -149,54 +173,52 @@ function mount(){
     frame(()=>{
       if(state!=="running")return;
       const t=engine.next();gap=false;started=performance.now();
-      arrow.textContent=directionGlyph[t.direction];arrow.setAttribute("aria-label",directionGlyph[t.direction]);
-      const wasEarly=early;early=false;if(wasEarly)engine.respond(-1,0,true);
-      const blank=Math.min(45,Math.round(t.period*.13));
+      showTargets(t);
       later(()=>{
         const r=engine.finish();if(!r)return;
         records.append(r.row,currentSettings());if(records.error)$("saved-status").textContent="ブラウザへの保存に失敗しました。練習は続けられます。";
-        arrow.textContent="";arrow.removeAttribute("aria-label");gap=true;
+        gap=true;
         setLevel();if(r.shift||r.rateShift){const changes=[];if(r.shift)changes.push(r.shift>0?"レベルを上げました":"レベルを下げました");if(r.rateShift)changes.push("例外割合 "+engine.exceptionRate+"%");note.textContent=changes.join(" ／ ");}
-        later(present,blank);
-      },t.period-blank);
+        present();
+      },t.period);
     });
   }
   function begin(){
     if(state==="running"||state==="countdown")return;
-    if(state!=="paused"){engine=new TrainingEngine(Number(select.value),Math.random,mode.value,manualValue());if(engine.mode==="auto")engine.exceptionRate=autoRate;records.start();}else{engine.step=0;engine.configure(mode.value,manualValue());}
+    if(state!=="paused"){engine=new TrainingEngine(Number(select.value),Math.random,mode.value,manualValue(),currentHand());if(engine.mode==="auto")engine.exceptionRate=autoRate;records.start(currentHand());}else{engine.resetPattern();engine.configure(mode.value,manualValue());}
     cancel();state="countdown";controls();summary.hidden=true;if(!records.error)$("saved-status").textContent="練習中の記録は自動保存します。";setLevel();note.textContent="";status.textContent="準備";
-    let count=3;arrow.textContent=String(count);
-    const tick=()=>{count--;if(count>0){arrow.textContent=String(count);later(tick,1000);}
-      else{state="running";status.textContent="練習中";controls();arrow.textContent="";present();}};
+    restDisplay();let count=3;countdown.hidden=false;countdown.textContent=String(count);
+    const tick=()=>{count--;if(count>0){countdown.textContent=String(count);later(tick,1000);}
+      else{state="running";status.textContent="練習中";controls();countdown.hidden=true;present();}};
     later(tick,1000);
   }
   function suspend(reason="一時停止"){
     if(state!=="running"&&state!=="countdown")return;
-    cancel();engine.discard();state="paused";arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent=reason;controls();refreshSummary();refreshHistory();
+    cancel();engine.discard();state="paused";restDisplay();status.textContent=reason;controls();refreshSummary();refreshHistory();
   }
   function finish(){
     if(!engine||state==="idle"||state==="finished")return;
-    cancel();engine.discard();state="finished";select.value=String(engine.level);if(engine.mode==="auto")autoRate=engine.exceptionRate;setLevel();arrow.textContent="—";arrow.removeAttribute("aria-label");status.textContent="終了";controls();refreshSummary();refreshHistory();
+    cancel();engine.discard();state="finished";select.value=String(engine.level);if(engine.mode==="auto")autoRate=engine.exceptionRate;setLevel();restDisplay();status.textContent="終了";controls();refreshSummary();refreshHistory();
   }
-  function input(direction){
-    if(state!=="running")return;
-    if(gap){early=true;return;}
-    if(engine.trial)engine.respond(direction,performance.now()-started);
+  function input(hand,direction){
+    if(state!=="running"||gap)return;
+    if(engine.trial)engine.respond(hand,direction,performance.now()-started);
   }
   document.addEventListener("keydown",event=>{
     if(event.key==="Escape"){suspend();return;}
-    const direction=keys.indexOf(event.key);
-    if(direction<0||state!=="running")return;
+    const key=event.key.length===1?event.key.toLowerCase():event.key;let direction=rightKeys.indexOf(key),hand="right";if(direction<0){direction=leftKeys.indexOf(key);hand="left";}
+    if(direction<0||state!=="running"||(currentHand()!=="both"&&hand!==currentHand()))return;
     event.preventDefault();
-    if(!event.repeat)input(direction);
+    if(!event.repeat)input(hand,direction);
   });
   document.addEventListener("visibilitychange",()=>{if(document.hidden)suspend("タブを離れたため一時停止");});
   window.addEventListener("blur",()=>suspend("画面を離れたため一時停止"));
-  document.querySelectorAll("[data-direction]").forEach(button=>button.addEventListener("pointerdown",e=>{e.preventDefault();input(Number(button.dataset.direction));}));
+  document.querySelectorAll("[data-direction]").forEach(button=>button.addEventListener("pointerdown",e=>{e.preventDefault();input(button.dataset.hand,Number(button.dataset.direction));}));
   for(let n=MIN;n<=MAX;++n){const op=document.createElement("option");op.value=String(n);op.textContent="レベル "+n+"（"+interval(n)+" ms）";select.append(op);}
-  select.value=String(records.settings?.level??8);mode.value=records.settings?.mode??"auto";manual.value=String(records.settings?.rate??12);
-  select.addEventListener("change",()=>{if(state==="finished"){engine=null;state="idle";status.textContent="準備";controls();}setLevel();records.saveSettings(currentSettings());});
-  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();records.saveSettings(currentSettings());};mode.addEventListener("change",changeSettings);manual.addEventListener("input",changeSettings);manual.addEventListener("change",changeSettings);
+  function loadHand(){const s=records.settings[currentHand()];select.value=String(s?.level??8);mode.value=s?.mode??"auto";manual.value=String(s?.rate??12);autoRate=s?.mode==="auto"?s.rate:12;renderHandMode();controls();setLevel();refreshSummary();refreshHistory();}
+  handSelect.value=records.selectedHand;loadHand();handSelect.addEventListener("change",()=>{if(handSelect.disabled){handSelect.value=engine?.hand??records.selectedHand;return;}engine=null;state="idle";status.textContent="準備";note.textContent="";records.choose(currentHand());loadHand();});
+  select.addEventListener("change",()=>{if(state==="finished"){engine=null;state="idle";status.textContent="準備";controls();}setLevel();records.saveSettings(currentSettings(),currentHand());});
+  const changeSettings=()=>{manual.value=String(manualValue());if(state==="paused"&&engine)engine.configure(mode.value,manualValue());else if(state==="finished"){engine=null;state="idle";summary.hidden=true;status.textContent="準備";}controls();setLevel();records.saveSettings(currentSettings(),currentHand());};mode.addEventListener("change",changeSettings);manual.addEventListener("input",changeSettings);manual.addEventListener("change",changeSettings);
   start.addEventListener("click",begin);pause.addEventListener("click",()=>suspend());end.addEventListener("click",finish);controls();setLevel();refreshSummary();refreshHistory();
 }
 mount();
