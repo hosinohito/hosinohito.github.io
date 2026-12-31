@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="規則的な矢印の中に突然現れる例外に反応する練習。遊んでいる間にレベルを自動調整します。">
+<meta name="theme-color" content="#eeedf5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<title>予測外反応の練習 | ほしのひと田中</title>
+<style>
+:root{color:#464458;background:#eeedf5;font-family:"Zen Maru Gothic","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;font-size:14px;--line:#d5d1e4;--accent:#756995;--muted:#817d96;--surface:#fffdfd;--tint:#f5f3fa;--ink:#464458;--heading:#45415b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 8% 0%,#e4dbf6 0%,transparent 45%),radial-gradient(ellipse at 100% 80%,#e4f0ee 0%,transparent 45%),#eeedf5;min-height:100vh}a{color:#5f6395;text-decoration:none}a:hover{text-decoration:underline}button,select{font:inherit;color:var(--ink)}button,select,a{touch-action:manipulation}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #7667a1;outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:850px;margin:24px auto;padding:0 14px}.window{border:1px solid var(--line);background:#faf9fd;border-radius:10px;overflow:hidden;box-shadow:0 10px 32px #55546f13}.bar{background:linear-gradient(90deg,#e2ddf0,#dcebf0);font-size:12px;padding:8px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:#746a89}.lights{display:inline-flex;gap:5px;margin-right:7px;vertical-align:middle}.lights i{width:7px;height:7px;border-radius:50%;background:#d7becd}.lights i:nth-child(2){background:#dbd0b8}.lights i:nth-child(3){background:#bbd9d0}
+.header{padding:18px 20px 12px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}.header h1{margin:0;font-size:25px;color:var(--heading);letter-spacing:.04em}.header p{margin:4px 0 0;color:#666c81;font-size:12px}.back{font-size:12px}.eyebrow{letter-spacing:.12em;color:#9b91b0;font-size:10px;font-weight:700}.main{padding:0 14px 14px}.panel{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden;min-width:0}
+.info{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:9px 12px;font-size:12px;background:#f5f3fa;border-bottom:1px solid var(--line)}.num{font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}.note{min-height:1.3em;color:#756995;font-size:11px}
+.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-bottom:1px solid var(--line)}.controls label{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-right:auto;font-size:12px}.controls select{max-width:100%;padding:6px 8px;background:white;border:1px solid var(--line);border-radius:4px}.controls button{border:1px solid #c9c0da;border-radius:4px;padding:6px 16px;background:#f4effa;font-weight:600;cursor:pointer}.controls button:first-of-type{background:#e8e2f3}.controls button:hover:not(:disabled){background:#e9e5f1}.controls :disabled{opacity:.48;cursor:default}
+.stage{height:clamp(230px,43vh,370px);display:grid;place-items:center;background:linear-gradient(160deg,#fff 0%,#fbfafd 100%);position:relative}.arrow{font-family:"Segoe UI Symbol","Arial Unicode MS",sans-serif;font-size:clamp(100px,17vw,174px);font-weight:600;line-height:1;width:1.6em;height:1.2em;display:grid;place-items:center;color:#45415b;user-select:none}.touch{display:none;padding:8px 12px 14px;gap:7px;justify-content:center;align-items:center}.touch button{width:57px;height:48px;font-size:25px;line-height:1;border:1px solid #cec5e0;border-radius:5px;background:#f0ecf7;touch-action:none;cursor:pointer}.touch button:active{background:#ddd4ee}
+@media(pointer:coarse){.touch{display:flex}}.help{padding:10px 12px;border-top:1px solid var(--line);font-size:12px;color:#666c81}.help p{margin:4px 0}.help kbd{font:inherit;padding:1px 4px;border:1px solid #d9d2e4;border-radius:3px;background:#faf9fd;color:var(--heading)}
+.summary{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:7px;background:white}.summary h2{font-size:14px;margin:0 0 8px;color:var(--heading)}.summary table{border-collapse:collapse;width:100%;font-size:12px;text-align:right}.summary th,.summary td{padding:7px 5px;border-bottom:1px solid #eeeaf3;font-variant-numeric:tabular-nums}.summary th:first-child,.summary td:first-child{text-align:left}.summary th{color:#817d96;font-weight:500}.summary p{font-size:12px;margin:8px 0 0;color:#666c81}.summary strong{color:var(--accent)}.footer{text-align:center;color:#a29ab2;font-size:11px;margin-top:10px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:600px){.wrap{margin:8px auto;padding:0 6px}.header{padding:12px}.header h1{font-size:21px}.main{padding:0 8px 8px}.controls{gap:6px}.controls label{width:100%}.controls button{padding:7px 12px}.stage{height:clamp(205px,34vh,300px)}.touch{display:flex}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="window">
+<div class="bar"><span><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span> REFERENCES / 08</span><span aria-hidden="true">✦　⌁　✦</span></div>
+<header class="header"><div><div class="eyebrow">◇ 資料室</div><h1>予測外反応の練習</h1><p>繰り返しの中で突然変わる矢印に反応する練習。</p></div><a class="back" href="../#references">← 資料室へ戻る</a></header>
+<main class="main">
+<section class="panel" aria-label="反応練習">
+<div class="info"><span id="status">準備</span><span>現在のレベル <strong class="num" id="level">8</strong> ／ 間隔 <span class="num" id="interval">—</span> ms</span><span class="note" id="note" aria-live="polite"></span></div>
+<div class="controls"><label for="initial-level">開始レベル <select id="initial-level" aria-label="開始レベル"></select></label><button id="start" type="button">開始</button><button id="pause" type="button" disabled>一時停止</button><button id="end" type="button" disabled>終了</button></div>
+<div class="stage"><div id="arrow" class="arrow" aria-live="off">—</div></div>
+<div class="touch" aria-label="タッチ操作"><button data-direction="0" type="button" aria-label="左">←</button><button data-direction="1" type="button" aria-label="上">↑</button><button data-direction="2" type="button" aria-label="右">→</button><button data-direction="3" type="button" aria-label="下">↓</button></div>
+<div class="help"><p>矢印と同じ方向の <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> キーを押してください。<kbd>Esc</kbd> で一時停止。</p><p>規則的な順番に、時々別の方向が混ざります。見えてから押してください。レベルは成績に応じて自動で変わります。</p><p>成績・レベルは保存、送信しません。次に遊ぶときは最後のレベルを自分で選んでください。</p></div>
+</section>
+<section class="summary" id="summary" aria-label="直近の成績" hidden>
+<h2>直近の成績（最大120回）</h2><table><thead><tr><th scope="col">配置</th><th scope="col">正答率</th><th scope="col">反応時間（中央値）</th></tr></thead><tbody><tr><th scope="row">規則通り</th><td id="normal-rate">—</td><td id="normal-time">—</td></tr><tr><th scope="row">例外</th><td id="unexpected-rate">—</td><td id="unexpected-time">—</td></tr></tbody></table>
+<p>例外による反応時間の差：<strong id="difference">—</strong>　先行入力：<span id="early-count">0</span> 回</p><p>次回の開始レベル：<strong id="recommend">8</strong></p>
+</section><noscript><p>JavaScriptを有効にしてください。</p></noscript>
+<p class="footer">✧ · ✳ · ✧　© hoshinohito</p>
+</main></div></div>
+<script src="training.js" defer></script>
+</body>
+</html>
