@@ -6,8 +6,8 @@ function median(values){const a=values.slice().sort((x,y)=>x-y);return !a.length
 
 function measures(rows){
   const calc=kind=>{const selected=rows.filter(x=>x.exception===kind), good=selected.filter(x=>x.correct);return {count:selected.length,correct:good.length,rate:selected.length?good.length/selected.length:null,median:median(good.map(x=>x.rt))};};
-  const normal=calc(false),unexpected=calc(true);
-  return {normal,unexpected,penalty:normal.median!==null&&unexpected.median!==null?unexpected.median-normal.median:null,anticipations:rows.filter(x=>x.anticipated).length,predictionErrors:rows.filter(x=>x.exception&&x.predictionError).length,recovery:recoveryMeasures(rows),total:rows.length};
+  const normal=calc(false),unexpected=calc(true),predictionTrials=rows.filter(x=>x.exception&&x.kind!=="tempo").length;
+  return {normal,unexpected,penalty:normal.median!==null&&unexpected.median!==null?unexpected.median-normal.median:null,anticipations:rows.filter(x=>x.anticipated).length,predictionErrors:rows.filter(x=>x.exception&&x.kind!=="tempo"&&x.predictionError).length,predictionTrials,recovery:recoveryMeasures(rows),total:rows.length};
 }
 
 function recoveryMeasures(rows){
@@ -29,8 +29,8 @@ function cleanSettings(s){
   if(!Number.isFinite(rate))rate=12;
   return {level:s.level,mode,rate:Math.round(Math.max(mode==="auto"?8:0,Math.min(mode==="auto"?24:50,rate)))};
 }
-function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.anticipated?1:0,r.predictionError?1:0,r.level,r.rate,r.kind==="hand"?1:r.kind==="both"?2:r.exception?3:0];}
-function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6],kind:r[7]===1?"hand":r[7]===2?"both":r[0]===1?"direction":"normal"};}
+function packRow(r){return [r.exception?1:0,r.correct?1:0,Math.round(r.rt),r.anticipated?1:0,r.predictionError?1:0,r.level,r.rate,r.kind==="hand"?1:r.kind==="both"?2:r.kind==="tempo"?4:r.exception?3:0,r.period??interval(r.level)];}
+function unpackRow(r){return {exception:r[0]===1,correct:r[1]===1,rt:r[2],anticipated:r[3]===1,predictionError:r[4]===1,level:r[5],rate:r[6],kind:r[7]===1?"hand":r[7]===2?"both":r[7]===4?"tempo":r[0]===1?"direction":"normal",period:r[8]??interval(r[5])};}
 class TrainingStore{
   constructor(storage){
     this.storage=storage;this.error=false;this.sessions=new Map();this.settings={};this.current=null;this.selectedHand="both";
@@ -40,7 +40,7 @@ class TrainingStore{
       for(let i=0;i<storage.length;i++){
         const key=storage.key(i);if(!key||!key.startsWith(CHUNK_PREFIX))continue;
         try{
-          const c=JSON.parse(storage.getItem(key));if(!c||typeof c.id!=="string"||!Number.isFinite(c.started)||!Number.isInteger(c.index)||c.index<0||!Array.isArray(c.rows)||c.rows.length>120||!c.rows.every(r=>Array.isArray(r)&&(r.length===7||r.length===8)&&r.every(Number.isFinite)))continue;
+          const c=JSON.parse(storage.getItem(key));if(!c||typeof c.id!=="string"||!Number.isFinite(c.started)||!Number.isInteger(c.index)||c.index<0||!Array.isArray(c.rows)||c.rows.length>120||!c.rows.every(r=>Array.isArray(r)&&(r.length===7||r.length===8||r.length===9)&&r.every(Number.isFinite)))continue;
           let s=this.sessions.get(c.id);if(!s){s={id:c.id,started:c.started,hand:handMode(c.hand),chunks:new Map()};this.sessions.set(c.id,s);}
           s.chunks.set(c.index,c);
         }catch(_){this.error=true;}
@@ -67,31 +67,38 @@ class TrainingStore{
 }
 
 class TrainingEngine{
-  constructor(level=8,random=Math.random,mode="auto",rate=12,hand="right"){this.hand=handMode(hand);this.handSteps={left:0,right:0};this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
+  constructor(level=8,random=Math.random,mode="auto",rate=12,hand="right"){this.hand=handMode(hand);this.handSteps={left:0,right:0};this.density=1;this.level=Math.max(MIN,Math.min(MAX,Math.round(Number(level)||8)));this.random=random;this.mode=mode==="manual"?"manual":"auto";this.exceptionRate=this.mode==="auto"?12:this.validRate(rate);this.exceptions=0;this.step=0;this.rows=[];this.block=[];this.streak=0;this.trial=null;this.completed=0;}
   validRate(rate){return Math.max(0,Math.min(50,Math.round(Number(rate)||0)));}
-  configure(mode,rate){const next=mode==="manual"?"manual":"auto";const value=next==="manual"?this.validRate(rate):this.mode==="auto"?this.exceptionRate:12;if(next!==this.mode||value!==this.exceptionRate){this.mode=next;this.exceptionRate=value;this.block=[];this.streak=0;}}
-  resetPattern(){this.step=0;this.handSteps={left:0,right:0};}
+  configure(mode,rate){const next=mode==="manual"?"manual":"auto";const value=next==="manual"?this.validRate(rate):this.mode==="auto"?this.exceptionRate:12;if(next!==this.mode||value!==this.exceptionRate){this.mode=next;this.exceptionRate=value;if(value===0)this.density=1;this.block=[];this.streak=0;}}
+  resetPattern(){this.step=0;this.handSteps={left:0,right:0};this.density=1;}
   next(){
     const predictedHand=this.hand==="both"?hands[this.step%2]:this.hand;
     const predictedDirection=this.handSteps[predictedHand]%4;
     const exception=this.step>=(this.hand==="both"?8:4)&&this.random()<this.exceptionRate/100;
     let kind="normal",targets={[predictedHand]:predictedDirection};
     if(exception){
-      const choice=this.hand==="both"?Math.min(2,Math.floor(this.random()*3)):0;
-      if(choice===0){kind="direction";targets[predictedHand]=(predictedDirection+1+Math.min(2,Math.floor(this.random()*3)))%4;}
-      else if(choice===1){kind="hand";const other=predictedHand==="left"?"right":"left";targets={[other]:this.handSteps[other]%4};}
-      else{kind="both";targets={left:this.handSteps.left%4,right:this.handSteps.right%4};}
+      const lottery=this.random();
+      if(lottery<.4){
+        kind="tempo";
+        const choices=[.65,1,1.5].filter(x=>x!==this.density);
+        this.density=choices[Math.min(1,Math.floor(this.random()*2))];
+      }else{
+        const choice=this.hand==="both"?Math.min(2,Math.floor((lottery-.4)*5)):0;
+        if(choice===0){kind="direction";targets[predictedHand]=(predictedDirection+1+Math.min(2,Math.floor(this.random()*3)))%4;}
+        else if(choice===1){kind="hand";const other=predictedHand==="left"?"right":"left";targets={[other]:this.handSteps[other]%4};}
+        else{kind="both";targets={left:this.handSteps.left%4,right:this.handSteps.right%4};}
+      }
     }
     for(const hand of Object.keys(targets))this.handSteps[hand]++;
     this.step++;
-    return this.trial={predictedHand,predictedDirection,targets,exception,kind,period:interval(this.level),answers:{},anticipated:false,predictionError:false};
+    return this.trial={predictedHand,predictedDirection,targets,exception,kind,period:Math.max(160,Math.round(interval(this.level)*this.density)),answers:{},anticipated:false,predictionError:false};
   }
   respond(hand,direction,rt,anticipated=false){
     const t=this.trial;if(!t||!hands.includes(hand)||Object.hasOwn(t.answers,hand))return false;
     if(this.hand!=="both"&&hand!==this.hand)return false;
     const early=anticipated||rt<65;t.anticipated||=early;
     t.answers[hand]={direction,rt:Math.max(0,rt)};
-    if(t.exception&&hand===t.predictedHand&&direction===t.predictedDirection&&t.targets[hand]!==direction)t.predictionError=true;
+    if(t.exception&&t.kind!=="tempo"&&hand===t.predictedHand&&direction===t.predictedDirection&&t.targets[hand]!==direction)t.predictionError=true;
     if(t.kind==="hand"&&hand===t.predictedHand)t.predictionError=true;
     return true;
   }
@@ -102,7 +109,7 @@ class TrainingEngine{
     const correct=!t.anticipated&&expected.length===answered.length&&expected.every(([hand,d])=>t.answers[hand]?.direction===d);
     const rt=correct?Math.max(...answered.map(([,v])=>v.rt)):t.period;
     const predictionError=t.predictionError||(t.kind==="both"&&answered.length===1&&t.answers[t.predictedHand]?.direction===t.predictedDirection);
-    const row={exception:t.exception,correct,rt,anticipated:t.anticipated,predictionError,kind:t.kind,level:this.level,rate:this.exceptionRate};
+    const row={exception:t.exception,correct,rt,anticipated:t.anticipated,predictionError,kind:t.kind,level:this.level,rate:this.exceptionRate,period:t.period};
     this.rows.push(row);if(this.rows.length>120)this.rows.shift();
     this.block.push(row);this.completed++;if(row.exception)this.exceptions++;
     const stats=measures(this.block);
@@ -111,10 +118,10 @@ class TrainingEngine{
       const n=stats.normal.rate??0,e=stats.unexpected.rate;
       const enough=stats.unexpected.count>=4&&stats.normal.count>=16;
       const regularOnly=this.exceptionRate===0||(!enough&&this.block.length>=96);
-      const challengeMedian=enough?stats.unexpected.median:stats.normal.median;
+      const challengeMedian=median(this.block.filter(r=>r.correct&&r.exception===enough).map(r=>r.rt/r.period));
       if(n<.76||(enough&&e<.55)){shift=-1;this.streak=0;}
-      else if((enough||regularOnly)&&n>=.92&&(!enough||e>=.8)&&(challengeMedian??Infinity)<interval(this.level)*.82){
-        shift=n===1&&(!enough||e===1)&&(challengeMedian??Infinity)<interval(this.level)*.55?2:1;this.streak=0;
+      else if((enough||regularOnly)&&n>=.92&&(!enough||e>=.8)&&(challengeMedian??Infinity)<.82){
+        shift=n===1&&(!enough||e===1)&&(challengeMedian??Infinity)<.55?2:1;this.streak=0;
       }else this.streak=0;
       if(this.mode==="auto"&&enough){const before=this.exceptionRate;if(n>=.92&&e>=.8)this.exceptionRate=Math.min(24,before+2);else if(n<.76||e<.55)this.exceptionRate=Math.max(8,before-2);rateShift=this.exceptionRate-before;}
       this.block=[];
@@ -150,15 +157,15 @@ function mount(){
     $("normal-time").textContent=fmt(m.normal.median);$("unexpected-time").textContent=fmt(m.unexpected.median);
     $("difference").textContent=m.penalty===null?"—":(m.penalty>=0?"+":"")+Math.round(m.penalty)+" ms";
     $("early-count").textContent=String(m.anticipations);$("recommend").textContent=String(engine?engine.level:previous.settings.level);
-    $("prediction-error").textContent=m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"% ("+m.predictionErrors+"/"+m.unexpected.count+")":"—";
+    $("prediction-error").textContent=m.predictionTrials?Math.round(100*m.predictionErrors/m.predictionTrials)+"% ("+m.predictionErrors+"/"+m.predictionTrials+")":"—";
     $("recovery").textContent=m.recovery===null?"—":m.recovery+" 配置";
-    $("both-breakdown").hidden=currentHand()!=="both";for(const kind of ["direction","hand","both"]){const s=measures(rows.filter(r=>r.kind===kind)).unexpected;$(kind+"-rate").textContent=rate(s);$(kind+"-time").textContent=fmt(s.median);}
+    $("both-breakdown").hidden=currentHand()!=="both";for(const kind of ["direction","hand","both","tempo"]){const s=measures(rows.filter(r=>r.kind===kind)).unexpected;$(kind+"-rate").textContent=rate(s);$(kind+"-time").textContent=fmt(s.median);}
   }
   function refreshHistory(){
     const history=records.history(currentHand()),tbody=$("history");$("history-hand").textContent=handNames[currentHand()];tbody.replaceChildren();
     for(const s of history.slice(0,30)){
       const m=measures(s.rows),tr=document.createElement("tr");
-      for(const value of [new Date(s.started).toLocaleString("ja-JP"),s.settings?.level??"—",m.total,rate(m.normal),rate(m.unexpected),m.unexpected.count?Math.round(100*m.predictionErrors/m.unexpected.count)+"%":"—",m.recovery===null?"—":m.recovery+" 配置"]){
+      for(const value of [new Date(s.started).toLocaleString("ja-JP"),s.settings?.level??"—",m.total,rate(m.normal),rate(m.unexpected),m.predictionTrials?Math.round(100*m.predictionErrors/m.predictionTrials)+"%":"—",m.recovery===null?"—":m.recovery+" 配置"]){
         const td=document.createElement("td");td.textContent=String(value);tr.append(td);
       }
       tbody.append(tr);
