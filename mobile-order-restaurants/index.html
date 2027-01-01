@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="客自身のスマートフォンを使った店内注文を前提とする飲食店の一覧。店舗案内と口コミをもとに、必要性と代替手段の有無を区別しています。">
+<meta name="theme-color" content="#eeedf5">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<title>スマホ注文が前提の飲食店 | ほしのひと田中</title>
+<style>
+:root{color:#464458;background:radial-gradient(ellipse 35vw 32vw at 0% 3%,rgba(227,217,246,.65),transparent 78%),radial-gradient(ellipse 36vw 26vw at 100% 15%,rgba(211,233,230,.5),transparent 80%),radial-gradient(ellipse 30vw 24vw at 68% 95%,rgba(240,213,230,.35),transparent 78%),#edf0f6;background-attachment:fixed;background-repeat:no-repeat;min-height:100%;font-family:"Zen Maru Gothic","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;font-size:14px;--line:#d5d1e4;--muted:#817d96;--heading:#45415b;--tint:#f5f3fa}
+*{box-sizing:border-box}body{margin:0;padding:24px 0 20px;min-height:100vh}a{color:#5f6395;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #7667a1;outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1120px;margin:auto;padding:0 14px}.window{border:1px solid var(--line);background:#faf9fd;border-radius:10px;overflow:hidden;box-shadow:0 10px 32px #55546f13}.bar{background:linear-gradient(90deg,#e2ddf0,#dcebf0);font-size:12px;padding:8px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:#746a89}.lights{display:inline-flex;gap:5px;margin-right:7px;vertical-align:middle}.lights i{width:7px;height:7px;background:#dcb8c9;border-radius:50%}.lights i:nth-child(2){background:#dcd3b8}.lights i:nth-child(3){background:#b7d6d3}
+.header{padding:18px 20px 12px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.12em}h1{font-size:24px;color:var(--heading);margin:2px 0 8px;line-height:1.4}p{line-height:1.65;margin:5px 0}.header p,.explanation{font-size:13px}.back{flex:none;font-size:12px;white-space:nowrap}.main{padding:0 14px 16px}.note{padding:10px 12px;border:1px solid var(--line);background:var(--tint);border-radius:6px;font-size:12px}.toc{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.toc a{border:1px solid var(--line);background:#fffdfd;padding:4px 8px;border-radius:4px;font-size:12px}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:9px 11px;background:var(--tint);border:1px solid var(--line);border-radius:6px;margin-bottom:13px}input,select{font:inherit;color:inherit;background:#fffdfd;border:1px solid var(--line);border-radius:4px;padding:6px 8px}input{min-width:0;width:235px;max-width:100%}label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#results{font-size:12px;color:var(--muted);margin-left:auto}
+.panel{border:1px solid var(--line);background:#fffdfd;border-radius:6px;overflow:hidden;margin:12px 0;scroll-margin-top:12px}.panel h2{margin:0;padding:9px 12px;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:linear-gradient(90deg,#ece7f5,#eef2f5);border-bottom:1px solid var(--line);color:var(--heading)}.count{font-size:12px;color:var(--muted);font-weight:normal;white-space:nowrap}.explanation{padding:4px 12px 7px;color:#716d80}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13px;line-height:1.55}th,td{vertical-align:top;text-align:left;padding:8px 10px;border-top:1px solid #e5e1ec;overflow-wrap:anywhere}thead th{background:#f8f6fa;color:#716d80;font-size:12px;font-weight:500}thead th:first-child{width:25%}thead th:nth-child(2){width:13%}thead th:last-child{width:15%}tbody th{font-weight:600;color:var(--heading)}tbody tr:nth-child(even){background:#faf9fc}.area{color:#716d80}.sources a{font-size:12px;display:inline-block}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:12px 15px}
+@media(max-width:640px){body{padding:12px 0}.wrap{padding:0 8px}.header{padding:14px 12px;display:block}.back{display:inline-block;margin-top:8px}h1{font-size:21px}.main{padding:0 8px 10px}.controls{align-items:stretch}label{width:100%}input,select{flex:1}#results{margin-left:0}.panel h2{font-size:15px}table{table-layout:auto}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;padding:9px 11px;border-top:1px solid #e5e1ec}tbody th,tbody td{padding:0;border:0;display:block;min-width:0}tbody td:nth-child(3),tbody td:nth-child(4){grid-column:1/-1;margin-top:3px}.sources br{display:none}.sources a+a{margin-left:10px}.area{font-size:12px;text-align:right}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="window">
+<div class="bar"><span><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span> REFERENCES / 09</span><span aria-hidden="true">✦　⌁　✦</span></div>
+<header class="header"><div><div class="eyebrow">◇ 資料室</div><h1>スマホ注文が前提の飲食店</h1><p>店内で、自分のスマホを使って注文する方式を採用している飲食店の調査一覧。</p><p>調査日：2027年1月1日 ／ 54件（チェーン・施設は店舗をまとめて掲載）</p></div><a class="back" href="../#references">← 資料室へ戻る</a></header>
+<main class="main">
+<div class="note"><strong>掲載基準</strong><p>客の端末で行う店内注文が対象。持ち帰り・事前注文だけのサービス、備え付けタブレット等で通常どおり注文できる店は原則除外しています。店舗案内と来店者の口コミを区別し、スマホを持っていない場合に注文できるかは、確認できた範囲だけを記載しています。</p><p>店舗や利用したコース・時期により方式が異なることがあります。チェーン全店の運用を保証するものではありません。口コミは投稿者が訪れた時点の情報です。</p></div>
+<nav class="toc" aria-label="分類別の目次"><a href="#required">スマホ持参が必要との案内あり (2)</a><a href="#reported">スマホ以外で注文しにくかったとの報告 (5)</a><a href="#standard">スマホが通常の注文方法・代替手段は不明 (28)</a><a href="#alternative">スマホが基本だが、口頭などの代替対応あり (15)</a><a href="#historic">過去の導入・利用記録（現在の運用は不明） (4)</a></nav>
+<div class="controls" id="controls" hidden><label>検索 <input id="query" type="search" placeholder="店名・地域・注文方法" autocomplete="off"></label><label>分類 <select id="category"><option value="">すべて</option><option value="required">スマホ持参が必要との案内あり</option><option value="reported">スマホ以外で注文しにくかったとの報告</option><option value="standard">スマホが通常の注文方法・代替手段は不明</option><option value="alternative">スマホが基本だが、口頭などの代替対応あり</option><option value="historic">過去の導入・利用記録（現在の運用は不明）</option></select></label><span id="results" role="status"></span></div>
+<section class="panel" id="required" data-group="required"><h2>スマホ持参が必要との案内あり <span class="count">2件</span></h2><p class="explanation">店やコースの案内で、スマートフォンが必要と明記されているもの。</p><div class="table-wrap"><table><thead><tr><th scope="col">店・チェーン</th><th scope="col">確認地域</th><th scope="col">確認できた内容</th><th scope="col">出典</th></tr></thead><tbody>
+<tr><th scope="row">SUSHI WORKS</th><td class="area">東京・埼玉</td><td>池袋・南越谷・浦和。1卓につき通信可能なスマホ1台以上。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1305/A130501/13316570/table/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">焼肉の店 ぜろはち</th><td class="area">大阪</td><td>難波OCAT本店。食べ放題コースでスマホが必要。</td><td class="sources"><a href="https://r.gnavi.co.jp/plan/dcxrgf7b0000/course/" target="_blank" rel="noopener noreferrer">コース案内 ↗</a></td></tr>
+</tbody></table></div></section>
+<section class="panel" id="reported" data-group="reported"><h2>スマホ以外で注文しにくかったとの報告 <span class="count">5件</span></h2><p class="explanation">利用者の体験や店の返信から、代替手段を使えなかった、またはスマホのみとされた事例。現在の全店共通ルールとは限らない。</p><div class="table-wrap"><table><thead><tr><th scope="col">店・チェーン</th><th scope="col">確認地域</th><th scope="col">確認できた内容</th><th scope="col">出典</th></tr></thead><tbody>
+<tr><th scope="row">天麩羅 えびのや</th><td class="area">茨城</td><td>イオンモール水戸内原店。スマホ注文のみだったとの報告。</td><td class="sources"><a href="https://tabelog.com/ibaraki/A0801/A080101/8022047/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">大衆酒場 ひつじ</th><td class="area">茨城</td><td>日立。QRを読み取るスマホ注文のみとの報告。</td><td class="sources"><a href="https://tabelog.com/ibaraki/A0805/A080501/8022024/dtlrvwlst/B493035075/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">麺屋りゅう</th><td class="area">東京</td><td>錦糸町。口頭で頼もうとしたところQR注文を案内されたという報告。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1312/A131201/13176590/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">RAKU CAFE</th><td class="area">東京</td><td>池袋1号店のコラボカフェ。注文エラーで同行者のスマホを使用したという報告。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1305/A130501/13303633/dtlrvwlst/B530334195/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">和食 海の幸（おーしゃん）</th><td class="area">北海道</td><td>札幌。店舗返信でLINE連携が必要な注文方式と、代替対応の検討を説明。</td><td class="sources"><a href="https://tabelog.com/hokkaido/A0101/A010103/1072775/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ・店舗返信 ↗</a></td></tr>
+</tbody></table></div></section>
+<section class="panel" id="standard" data-group="standard"><h2>スマホが通常の注文方法・代替手段は不明 <span class="count">28件</span></h2><p class="explanation">店側の案内または来店者の報告で、客自身のスマホを使う店内注文を確認したもの。持参必須とは断定しない。</p><div class="table-wrap"><table><thead><tr><th scope="col">店・チェーン</th><th scope="col">確認地域</th><th scope="col">確認できた内容</th><th scope="col">出典</th></tr></thead><tbody>
+<tr><th scope="row">肉汁水餃子 餃包</th><td class="area">東京</td><td>六本木交差点店。</td><td class="sources"><a href="https://gyopao.com/page/2/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">256nicom</th><td class="area">千葉</td><td>2階席・ガレージ席がモバイルオーダー制。</td><td class="sources"><a href="https://www.tablecheck.com/ja/shops/256nicom/reserve" target="_blank" rel="noopener noreferrer">予約案内 ↗</a></td></tr>
+<tr><th scope="row">山鳥（やまちょう）</th><td class="area">香川</td><td>屋島店・高松南店。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ001119462/food/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">ステーキ・そば 牧の里</th><td class="area">栃木</td><td>スマホ注文の報告。</td><td class="sources"><a href="https://tabelog.com/tochigi/A0902/A090203/9020299/dtlrvwlst/B532991420/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">Underground Table</th><td class="area">石川</td><td>スマホ注文の案内。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ003297866" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">いちやす亭</th><td class="area">広島</td><td>広島市安佐南区。席から自身のスマホで注文する案内。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ004509550/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">月島もんじゃ 大関</th><td class="area">東京</td><td>スマホ注文の案内。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1313/A131302/13329117/" target="_blank" rel="noopener noreferrer">店舗ページ ↗</a></td></tr>
+<tr><th scope="row">焼肉 春夏秋冬</th><td class="area">大分</td><td>採用情報でモバイルオーダー運用に言及。</td><td class="sources"><a href="https://job.inshokuten.com/kyushu/work/detail/79786" target="_blank" rel="noopener noreferrer">採用情報 ↗</a></td></tr>
+<tr><th scope="row">LABAR</th><td class="area">大阪</td><td>心斎橋。全注文がモバイルオーダーとの案内。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ001275852/food/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">馬肉酒場 ジョッキー</th><td class="area">千葉</td><td>船橋店。飲み放題コース。</td><td class="sources"><a href="https://www.mail.hotpepper.jp/strJ001185926/course_cnod02/" target="_blank" rel="noopener noreferrer">コース案内 ↗</a></td></tr>
+<tr><th scope="row">仙台みらいん横丁</th><td class="area">宮城</td><td>館内の複数飲食店をスマホで注文する方式。</td><td class="sources"><a href="https://redine.jp/sendai" target="_blank" rel="noopener noreferrer">公式案内 ↗</a></td></tr>
+<tr><th scope="row">re:Dine大阪</th><td class="area">大阪</td><td>館内の複数飲食店をスマホで注文する方式。</td><td class="sources"><a href="https://redine.jp/osaka" target="_blank" rel="noopener noreferrer">公式案内 ↗</a></td></tr>
+<tr><th scope="row">GURUNAVI FOODHALL WYE Cafe</th><td class="area">広島</td><td>広島HiroPa。館内の店舗をスマホで注文する方式。</td><td class="sources"><a href="https://redine.jp/gurunavifoodhall-hiropa" target="_blank" rel="noopener noreferrer">公式案内 ↗</a></td></tr>
+<tr><th scope="row">すしざんまい匠</th><td class="area">東京</td><td>六本木ラピロス店。入店時にスマホ注文を案内されたとの報告。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1307/A130701/13277926/dtlrvwlst/B469466879/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">築地玉寿司</th><td class="area">東京</td><td>池袋サンシャイン店。基本スマホ、一部メニューは口頭。スマホなしの全品注文可否は不明。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1305/A130501/13044190/dtlrvwlst/B533044243/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">はなの舞</th><td class="area">岡山</td><td>アルファー・ワン倉敷南口店。</td><td class="sources"><a href="https://tabelog.com/okayama/A3302/A330201/33011252/dtlrvwlst/B521836975/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">スシエビス</th><td class="area">東京</td><td>恵比寿本店。最初は口頭、追加はスマホとの報告。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1303/A130302/13251807/dtlrvwlst/B503342668/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">釜玉中華そば ナポレオン軒</th><td class="area">東京</td><td>六本木店。席のQRから注文。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1307/A130701/13291066/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">カフェカルディーノ / HAGARE</th><td class="area">東京</td><td>ヤエチカ店。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1302/A130201/13270177/dtlrvwlst/B536699435/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">焼肉Lab</th><td class="area">大阪</td><td>梅田店。</td><td class="sources"><a href="https://tabelog.com/osaka/A2701/A270101/27113236/dtlrvwlst/B425059498/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">トリサカナ</th><td class="area">大阪</td><td>梅田店。</td><td class="sources"><a href="https://tabelog.com/osaka/A2701/A270101/27136328/dtlrvwlst/B529713094/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">九州うまかもん エビス</th><td class="area">東京</td><td>戸越総本店。初回ドリンクは口頭、以降はスマホ。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1317/A131712/13287566/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">大衆酒場 おにやんま</th><td class="area">宮城</td><td>仙台一番町店。最初のドリンクは口頭、以降はスマホ。</td><td class="sources"><a href="https://tabelog.com/miyagi/A0401/A040101/4019602/dtlrvwlst/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">ぶた いながき</th><td class="area">愛知</td><td>名古屋。待機時に渡されるQRコードから注文。</td><td class="sources"><a href="https://tabelog.com/aichi/A2301/A230108/23071466/dtlrvwlst/B497014185/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">肉カフェ Trim</th><td class="area">埼玉</td><td>北浦和。紙メニューなしとの報告。</td><td class="sources"><a href="https://tabelog.com/saitama/A1101/A110102/11044232/dtlrvwlst/B536381790/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">いしもん</th><td class="area">大阪</td><td>本店。</td><td class="sources"><a href="https://tabelog.com/osaka/A2701/A270102/27071970/dtlrvwlst/B520040546/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">京の焼肉処 弘</th><td class="area">京都</td><td>四条木屋町店。初回ドリンク・一品は対面、その後スマホを案内。</td><td class="sources"><a href="https://toreta.in/case/toreta-ox/15480/" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+<tr><th scope="row">四十八漁場</th><td class="area">複数店舗</td><td>導入取材時に店内注文のおよそ7割がスマホ経由。</td><td class="sources"><a href="https://www.lycbiz.com/jp/case-study/line-mini-app/yonpachi/" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+</tbody></table></div></section>
+<section class="panel" id="alternative" data-group="alternative"><h2>スマホが基本だが、口頭などの代替対応あり <span class="count">15件</span></h2><p class="explanation">店側または利用者が代替の注文方法を確認したもの。スマホ必須ではない。</p><div class="table-wrap"><table><thead><tr><th scope="col">店・チェーン</th><th scope="col">確認地域</th><th scope="col">確認できた内容</th><th scope="col">出典</th></tr></thead><tbody>
+<tr><th scope="row">サイゼリヤ</th><td class="area">全国</td><td>紙の注文票からスマホ入力に移行。卓上ベルで口頭注文可。</td><td class="sources"><a href="https://www.saizeriya.co.jp/how-to-use-saizeriya/" target="_blank" rel="noopener noreferrer">公式利用案内 ↗</a></td></tr>
+<tr><th scope="row">いきなり！ステーキ</th><td class="area">複数店舗</td><td>船橋店のスマホ注文報告。門前仲町店では口頭も可。</td><td class="sources"><a href="https://map.yahoo.co.jp/v3/place/olY-vJF-Y8I/review/tDw_woGSRQCNZMam0Svofw" target="_blank" rel="noopener noreferrer">口コミ ↗</a><br><a href="https://note.com/susuki_rindou/n/n4cbcf8052b55" target="_blank" rel="noopener noreferrer">別の口コミ ↗</a></td></tr>
+<tr><th scope="row">大戸屋</th><td class="area">複数店舗</td><td>横須賀モアーズ・経堂・横浜ジョイナス等。横浜ジョイナスでは店員への注文も可能との報告。</td><td class="sources"><a href="https://tabelog.com/kanagawa/A1401/A140101/14011899/dtlrvwlst/B533096966/" target="_blank" rel="noopener noreferrer">口コミ ↗</a><br><a href="https://tabelog.com/kanagawa/A1406/A140601/14088930/dtlrvwlst/B470815462/" target="_blank" rel="noopener noreferrer">別の口コミ ↗</a></td></tr>
+<tr><th scope="row">CoCo壱番屋</th><td class="area">東京</td><td>御徒町昭和通店。スマホがない人は口頭で可との報告。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1311/A131101/13092247/dtlrvwlst/B491226576/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">とりいちず</th><td class="area">広島・沖縄ほか</td><td>那覇松山・広島福山店。初回口頭、追加QR。福山で全品口頭対応の報告。</td><td class="sources"><a href="https://tabelog.com/hiroshima/A3403/A340301/34034390/dtlrvwlst/B524085667/" target="_blank" rel="noopener noreferrer">口コミ ↗</a><br><a href="https://tabelog.com/okinawa/A4701/A470101/47032396/" target="_blank" rel="noopener noreferrer">別の口コミ ↗</a></td></tr>
+<tr><th scope="row">塚田農場</th><td class="area">複数店舗</td><td>福井・表参道・池袋・横浜・武蔵小杉など。紙メニュー対応の案内あり。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ004005673/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">三田製麺所</th><td class="area">神奈川</td><td>藤沢石川店。スマホなしの場合は従業員が注文を受け付ける。</td><td class="sources"><a href="https://crea.bunshun.jp/ud/pressrelease/6aec11047079c8098400000a" target="_blank" rel="noopener noreferrer">導入案内 ↗</a></td></tr>
+<tr><th scope="row">関根精肉店</th><td class="area">東京</td><td>八王子店。紙メニューによる注文も可能。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ000662254/appearance/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">焼鳥酒場 みのり堂</th><td class="area">岐阜</td><td>紙メニューによる注文も可能。</td><td class="sources"><a href="https://www.hotpepper.jp/strJ001136392/appearance/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">焼肉レストラン 炙家bis</th><td class="area">徳島</td><td>北島店。スマホがない場合はスタッフへ相談。</td><td class="sources"><a href="https://tabelog.com/tokushima/A3601/A360101/36008413/dtlmenu/" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">居酒屋とおるちゃん</th><td class="area">東京</td><td>操作が難しい場合、店員が注文を受ける。</td><td class="sources"><a href="https://dinii.jp/casestudy/interview/case_izakayatoruchan/" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+<tr><th scope="row">韓国大衆酒場 ラッキーソウル</th><td class="area">東京</td><td>西新宿。原則モバイル注文、例外対応あり。</td><td class="sources"><a href="https://fooddeploy.net/posts/ubiregi-pos-order-efficiency" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+<tr><th scope="row">茶寮都路里</th><td class="area">大阪</td><td>心斎橋店。非対応機種はスタッフが対応。</td><td class="sources"><a href="https://www.giontsujiri.co.jp/uploads/b12b77dc9c2b848f61884b6ba7e66b5c175889e3.pdf" target="_blank" rel="noopener noreferrer">店舗案内 ↗</a></td></tr>
+<tr><th scope="row">ら～麺屋めん丸</th><td class="area">岩手</td><td>北上インター店。スマホなし、操作が難しい場合は口頭可。</td><td class="sources"><a href="https://tabelog.com/iwate/A0302/A030202/3001757/dtlrvwlst/B447347967/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+<tr><th scope="row">大衆酒場 ひとめぼれ</th><td class="area">岐阜</td><td>岐阜駅前店。地下で電波が悪く全品口頭だったという報告。</td><td class="sources"><a href="https://tabelog.com/gifu/A2101/A210101/21024131/dtlrvwlst/B533593417/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+</tbody></table></div></section>
+<section class="panel" id="historic" data-group="historic"><h2>過去の導入・利用記録（現在の運用は不明） <span class="count">4件</span></h2><p class="explanation">導入時点の記録。スマホが現在の主な注文手段か、代替手段があるかは断定しない。</p><div class="table-wrap"><table><thead><tr><th scope="col">店・チェーン</th><th scope="col">確認地域</th><th scope="col">確認できた内容</th><th scope="col">出典</th></tr></thead><tbody>
+<tr><th scope="row">串カツ田中</th><td class="area">複数店舗</td><td>2023年末の直営150店導入、2024年取材で大半の注文がスマホ。</td><td class="sources"><a href="https://www.lycbiz.com/jp/case-study/line-official-account/kushi-tanaka/" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+<tr><th scope="row">よなよなビアワークス</th><td class="area">複数店舗</td><td>2022年時点で全店に導入。</td><td class="sources"><a href="https://prtimes.jp/main/html/rd/p/000000443.000007752.html" target="_blank" rel="noopener noreferrer">発表資料 ↗</a></td></tr>
+<tr><th scope="row">喜鳥家</th><td class="area">複数店舗</td><td>2024年時点で7店舗に導入。</td><td class="sources"><a href="https://dinii.jp/casestudy/interview/case_kidoriya/" target="_blank" rel="noopener noreferrer">導入事例 ↗</a></td></tr>
+<tr><th scope="row">Italian Kitchen VANSAN</th><td class="area">東京</td><td>亀戸店。過去の口コミではスマホ前提、口頭可。</td><td class="sources"><a href="https://tabelog.com/tokyo/A1312/A131202/13232200/dtlrvwlst/B433303430/" target="_blank" rel="noopener noreferrer">口コミ ↗</a></td></tr>
+</tbody></table></div></section>
+<p id="empty" hidden>該当する店はありません。</p>
+</main>
+<footer class="footer">各行の出典リンクから、店舗案内・導入事例・口コミを確認できます。掲載内容は調査時点の情報です。</footer>
+</div></div>
+<script>
+(function(){
+  const query=document.getElementById('query'), category=document.getElementById('category'), sections=[...document.querySelectorAll('[data-group]')];
+  const norm=s=>s.normalize('NFKC').toLocaleLowerCase('ja');
+  function filter(){
+    const terms=norm(query.value).trim().split(/\s+/).filter(Boolean);
+    let total=0;
+    sections.forEach(section=>{
+      let count=0;
+      const allowed=!category.value || section.dataset.group===category.value;
+      section.querySelectorAll('tbody tr').forEach(row=>{
+        const visible=allowed && terms.every(term=>norm(row.textContent).includes(term));
+        row.hidden=!visible;
+        if(visible) count++;
+      });
+      section.hidden=count===0;
+      section.querySelector('.count').textContent=count+'件';
+      total+=count;
+    });
+    document.getElementById('results').textContent=total+'件表示';
+    document.getElementById('empty').hidden=total!==0;
+  }
+  query.addEventListener('input',filter);
+  category.addEventListener('change',filter);
+  document.querySelectorAll('.toc a').forEach(a=>a.addEventListener('click',()=>{category.value='';query.value='';filter()}));
+  document.getElementById('controls').hidden=false;
+  filter();
+})();
+</script>
+</body>
+</html>
